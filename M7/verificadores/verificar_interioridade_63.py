@@ -22,7 +22,6 @@ def read_rows():
     return rows
 
 def check_row(row):
-    t = [None] + [Fraction(row[k]) for k in ("t1", "t2", "t3", "t4", "t5", "t6", "t7")] if "t1" in row else None
     # Coordenadas duais conforme a normalização documentada.
     p, q, r, s, v = (Fraction(row[k]) for k in ("p", "q", "r", "s", "v"))
     h, a, b, c = (Fraction(row[k]) for k in ("h", "a", "b", "c"))

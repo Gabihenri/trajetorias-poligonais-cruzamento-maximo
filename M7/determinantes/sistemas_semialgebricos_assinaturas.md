@@ -399,3 +399,48 @@ assert len(valid) == 288
 \`\`\`
 
 **Novo teto combinatório:** no máximo 288 das 1.024 assinaturas podem satisfazer essas quatro consequências necessárias. Não se afirma que qualquer uma das 288 seja realizável: ainda faltam as demais condições constantes, a interseção completa dos limites em \(c\), a interioridade dos segmentos e a validação geométrica.
+
+
+
+## Novas ordens de raízes envolvendo E137 e E357
+
+As raízes externas relevantes são
+\[
+R_{137}=0,\quad R_{147}=\frac{vh}{q},\quad
+R_{157}=\frac{av}{r},\quad
+R_{357}=\frac{(v-1)a}{r-1}.
+\]
+Como \(h,v,q>0\), temos \(R_{147}>R_{137}=0\). Logo, se \(E_{137}>0\), então \(c<0<R_{147}\), o que força
+\[
+\boxed{E_{137}>0\Longrightarrow E_{147}>0.}
+\]
+
+Além disso,
+\[
+R_{157}-R_{357}
+=\frac{a(r-v)}{r(r-1)}.
+\]
+Como \(r-v<0\), a ordem entre essas duas raízes depende do sinal de \(a\), que é determinado por \(E_{135}=-a\).
+
+- Se \(E_{135}>0\), então \(a<0\), de modo que \(R_{157}>R_{357}\). Portanto,
+  \[
+  \boxed{E_{357}>0\Longrightarrow E_{157}>0.}
+  \]
+- Se \(E_{135}<0\), então \(a>0\), de modo que \(R_{157}<R_{357}\). Portanto,
+  \[
+  \boxed{E_{157}>0\Longrightarrow E_{357}>0.}
+  \]
+
+As implicações usam o fato de todos os seis determinantes externos dependentes de \(c\) serem funções estritamente decrescentes de \(c\).
+
+### Nova contagem combinatória
+
+Aplicando simultaneamente as quatro regras anteriores e estas três consequências (a última dividida nos dois setores de sinal de \(a\)), a enumeração dos 1.024 vetores binários deixa **185 vetores**. É uma contagem combinatória exata das assinaturas que não contradizem essas implicações necessárias; não é uma prova de que as 185 sejam semialgebricamente viáveis.
+
+O código reprodutível deve aplicar:
+- \(E_{137}>0\Rightarrow E_{147}>0\);
+- se \(E_{135}>0\), \(E_{357}>0\Rightarrow E_{157}>0\);
+- se \(E_{135}<0\), \(E_{157}>0\Rightarrow E_{357}>0\);
+além das quatro regras anteriores.
+
+**Status:** as ordens de raízes e as implicações estão demonstradas; o número 185 é apenas o novo teto combinatório. A próxima redução deve usar as comparações estritas entre todos os limites inferiores e superiores em \(c\).

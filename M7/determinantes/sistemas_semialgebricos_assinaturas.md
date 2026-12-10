@@ -291,3 +291,75 @@ As condições constantes das cadeias, isoladamente, admitem as outras três com
 A substituição exata nas 16 expressões constantes das cadeias dá valores estritamente positivos para as três testemunhas. Elas demonstram apenas a compatibilidade dessas três combinações com as 16 condições constantes; não certificam os sinais dos outros seis determinantes externos, a existência de \(c\), nem a interioridade dos segmentos.
 
 **Conclusão local:** entre os quatro pares de sinais de \((E_{146},E_{246})\), no máximo três podem ocorrer. A restrição é necessária e a exclusão do quarto par está provada; a viabilidade global permanece em aberto.
+
+
+
+## Ordem forçada de raízes: pares (E147,E247) e (E157,E257)
+
+Os seis determinantes externos dependentes de \(c\) têm coeficientes estritamente negativos. Portanto, se \(R_{ijk}\) é a raiz de \(E_{ijk}\), então
+\[
+E_{ijk}>0\iff c<R_{ijk},\qquad
+E_{ijk}<0\iff c>R_{ijk}.
+\]
+
+As condições constantes C2:124 e C3:125 são, respectivamente,
+\[
+q-hp>0\quad\Longrightarrow\quad hp<q,
+\]
+\[
+r-ap>0\quad\Longrightarrow\quad ap<r.
+\]
+
+### Primeiro par
+
+Com
+\[
+R_{147}=\frac{vh}{q},\qquad
+R_{247}=1+\frac{(v-p)(h-1)}{q-p},
+\]
+a diferença simplifica exatamente para
+\[
+R_{147}-R_{247}
+=\frac{(v-q)(q-hp)}{q(q-p)}>0.
+\]
+Logo \(R_{147}>R_{247}\). Como ambos os determinantes decrescem estritamente com \(c\),
+\[
+\boxed{E_{147}<0\Longrightarrow E_{247}<0,}
+\]
+e, equivalentemente,
+\[
+\boxed{E_{247}>0\Longrightarrow E_{147}>0.}
+\]
+Assim, o par de sinais \((E_{147},E_{247})=(-,+)\) é impossível.
+
+### Segundo par
+
+Com
+\[
+R_{157}=\frac{av}{r},\qquad
+R_{257}=1+\frac{(v-p)(a-1)}{r-p},
+\]
+obtemos
+\[
+R_{157}-R_{257}
+=\frac{(v-r)(r-ap)}{r(r-p)}>0.
+\]
+A positividade decorre de \(v>r\), \(r-ap>0\), \(r>0\) e \(r-p>0\). Portanto,
+\[
+\boxed{E_{157}<0\Longrightarrow E_{257}<0,}
+\]
+e, equivalentemente,
+\[
+\boxed{E_{257}>0\Longrightarrow E_{157}>0.}
+\]
+O par \((E_{157},E_{257})=(-,+)\) também é impossível.
+
+### Consequência combinatória
+
+Cada implicação exclui uma combinação de dois sinais, mantendo os outros oito sinais livres. Em conjunto, as duas restrições excluem no máximo
+\[
+2\cdot 2^8=512
+\]
+assinaturas da enumeração bruta. Isso é uma contagem de vetores de sinais excluídos por essas duas regras, não uma classificação das assinaturas restantes. As restrições anteriores sobre \(E_{135},E_{136},E_{146},E_{246}\) ainda devem ser intersectadas; para contar o total exato de vetores sobreviventes, é necessário considerar sobreposições entre as exclusões.
+
+**Status:** as duas ordens de raízes são provadas por fatoração exata e pelas condições constantes já exigidas. A conclusão refere-se aos sinais dos determinantes; não substitui as condições de interioridade dos segmentos.

@@ -295,3 +295,12 @@ Pendências centrais:
 - provar a não atingibilidade no caso par.
 
 Esta nota preserva a afirmação e o histórico do documento, mas prevalece como qualificação do estado de auditoria até a conclusão das tarefas acima.
+
+
+## 10. Registros técnicos M4–M6 recuperados em 2026-12-10
+
+- M4: demonstração detalhada de A4, incluindo família admissível, cruzamentos, funcional e não atingimento: M4/demonstracao_A4_familia_e_supremo.md. Verificador: M4/verificadores/verificar_A4.py.
+- M5: construção exata com seis vértices em Q(√3), seis cruzamentos próprios, seis pontos distintos e funcional √3/2: M5/demonstracao_A5_construcao_exata.md. Verificador: M5/verificadores/verificar_A5.py.
+- M6: experimento de 1.000 trajetórias inteiras e auditoria separada do candidato reportado com a(P)=0.86598: M6/experimento_1000_trajetorias_2026-12-06.md e M6/auditoria_candidato_086598.md. O experimento de 1.000 não prova A6; o candidato 0.86598 aguarda recuperação das coordenadas não arredondadas.
+
+Esses registros não substituem os estudos anteriores; acrescentam proveniência, detalhes de verificação e classificação epistemológica. Ver também os READMEs locais de M4, M5 e M6.

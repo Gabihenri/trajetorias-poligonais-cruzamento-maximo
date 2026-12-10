@@ -9,6 +9,8 @@ keywords:
   - cruzamentos próprios
   - otimização angular
 lang: pt-BR
+bibliography: referencias.bib
+csl: https://www.zotero.org/styles/apa
 ---
 
 ## 1. Formulação
@@ -55,7 +57,17 @@ Os casos particulares registrados incluem:
 
 **Nota de rigor editorial.** Esta tabela reproduz o estado declarado no documento mestre do projeto. Antes de submissão, a prova geral, a construção admissível e a auditoria bibliográfica deverão ser consolidadas e verificadas em sua forma final. A investigação de classificação de ordens e componentes em \(M=7\) permanece um problema separado e não deve ser apresentada como concluída.
 
-## 3. Programa de verificação computacional
+## 3. Contexto bibliográfico e delimitação do problema
+
+A literatura sobre cruzamentos em grafos geométricos fornece um contexto próximo, mas não deve ser confundida com o problema de otimização aqui formulado.
+
+Álvarez-Rebollar et al. estudam famílias de grafos geométricos mutuamente cruzantes, ciclos hamiltonianos com muitos cruzamentos e famílias intersectantes de triângulos. Em particular, determinam o máximo número de cruzamentos de um ciclo hamiltoniano em conjuntos de pontos, sob a definição de cruzamento entre arestas [@alvarezrebollar2024]. O foco, contudo, é diferente: neste trabalho, a ordem dos segmentos de uma única trajetória poligonal é fixa, exige-se que **cada par de segmentos não consecutivos** se cruze propriamente, e otimiza-se o menor seno do ângulo entre suas direções.
+
+Eppstein, Goodrich e Strash tratam de algoritmos para grafos geométricos com número sublinear de cruzamentos e de técnicas de planarização de cadeias poligonais auto-intersectantes [@eppstein2010]. Essa contribuição é relevante para o contexto computacional de interseções, mas não resolve o problema extremal angular definido neste manuscrito.
+
+Assim, essas referências são antecedentes em geometria combinatória e computacional relacionados a cruzamentos, não provas de prioridade nem demonstrações de que o problema presente seja inédito. Uma afirmação de novidade exige uma busca bibliográfica mais ampla, incluindo terminologia alternativa e literatura de arranjos de retas, sequências de cruzamentos e otimização de direções.
+
+## 4. Programa de verificação computacional
 
 A pesquisa mantém uma separação explícita entre:
 
@@ -67,11 +79,11 @@ A pesquisa mantém uma separação explícita entre:
 
 Os scripts e certificados devem ser citados a partir de seus caminhos no repositório, com identificação de versão ou commit quando a afirmação depender de uma execução específica.
 
-## 4. Reprodutibilidade e histórico
+## 5. Reprodutibilidade e histórico
 
 O material técnico e o histórico de correções permanecem no [repositório principal](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo). Este manuscrito é uma camada editorial: não substitui os arquivos de demonstração, os verificadores ou as auditorias técnicas.
 
-## 5. Etapas editoriais pendentes
+## 6. Etapas editoriais pendentes
 
 1. Consolidar a prova geral em formato de artigo, com todas as hipóteses e lemas explícitos.
 2. Revisar as construções de admissibilidade e os casos particulares.

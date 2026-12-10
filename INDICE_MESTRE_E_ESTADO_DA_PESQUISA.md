@@ -31,7 +31,7 @@ Atualizado em 10/12/2026. Este repositório é a fonte oficial do projeto. Conve
 - Duas cópias independentes comparadas: hashes idênticos. Uma cópia está preservada na Biblioteca de arquivos como `resultados_M6_1000_trajetorias(1)(1).csv`.
 - Script: SHA-256 `b7caa5feece9d8c9e0eea23629c57df6afac82e4818f3173668679a6d47e518d`.
 - Relatório JSON: SHA-256 `e550ab2091dff1ff137dbee79868733a3d95386ed829411cc26a2633708d394d`.
-- Resultado: tentativa 912 com 10 cruzamentos próprios; média 2,37. Isso não determina A6.
+- Resultado: tentativa 912 com 10 cruzamentos próprios; média 2,37. Em 10/12/2026, as 1.000 linhas foram reauditadas independentemente com Fraction: 1.000/1.000 coincidiram exatamente em pares e coordenadas de interseção; frequências 0–10 = 132,232,224,182,107,58,44,11,6,3,1. Ver `M6_experimento_1000/auditoria.md` e `M6_experimento_1000/verificar_M6.py`. O CSV integral continua preservado na Biblioteca, ainda não versionado no Git. Isso não determina A6.
 
 ### M=7 — seção simétrica de direções fixas
 
@@ -72,3 +72,19 @@ Foram recuperadas trajetórias inteiras para M=7 e M=8 que atingem o limite comb
 - Reprodução: `python M7_M8_cruzamentos_maximos/verificar_construcoes.py`.
 
 **Escopo:** certifica o máximo do número de cruzamentos para essas trajetórias, não o funcional angular (a(P)), não (A_7) ou (A_8), e não a fórmula geral angular.
+
+
+## Construções gerais M=3 a M=30 — auditoria 10/12/2026
+
+Foi incorporado em `M3_M30_construcoes_maximas/` o CSV com 28 casos consecutivos (M=3,...,30), o gerador determinístico e um verificador independente. Todos os casos foram regenerados com a semente-base 20261206; todas as interseções foram recalculadas por aritmética racional exata (`Fraction`), com interioridade estrita e pontos distintos.
+
+- 28/28 casos aprovados.
+- Em cada M, a contagem coincide com Q(M)=(M-1)(M-2)/2.
+- M=30: 406 cruzamentos próprios distintos.
+- Reprodução: `python M3_M30_construcoes_maximas/verificar_construcoes.py`.
+
+**Escopo:** certifica as construções e a contagem combinatória dos casos listados; não demonstra o funcional angular A_M nem a fórmula angular geral.
+
+## Revalidação do pacote M7 recebido em 10/12/2026
+
+O ZIP recebido nesta conversa tem o mesmo SHA-256 já registrado anteriormente (`311a11f64c3ea7c708565c66ece8b820badca8f44a9d77266df544e8eb38783d`). A integridade ZIP foi aprovada e o verificador foi reexecutado: 63 testemunhas racionais, 961 certificados de Gordan e 1.024 assinaturas classificados sem lacunas. Trata-se da mesma seção simétrica de direções fixas, não do lote separado de 230 certificados com gaps variáveis.

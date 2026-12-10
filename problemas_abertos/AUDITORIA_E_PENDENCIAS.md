@@ -38,6 +38,7 @@ Arquivos centrais:
 - [x] Provar que E146<0 implica E246<0 usando C2:124; verificar três testemunhas racionais para os demais pares de sinais nas 16 condições constantes.
 - [x] Provar as ordens R147>R247 e R157>R257 e as implicações correspondentes entre sinais dos determinantes.
 - [x] Enumerar a interseção combinatória das quatro regras necessárias: 288 vetores de sinais sobreviventes (não é classificação de viabilidade).
+- [x] Derivar E137>0 implica E147>0 e as implicações condicionais entre E157 e E357 conforme o sinal de E135; interseção combinatória atual: 185 vetores (sem classificação de viabilidade).
 - [x] Usar E146=hs-qb>0 quando b<0 para forçar E135>0 e E146>0 no setor E136>0; reduzir o teto combinatório para 640 assinaturas.\n- [ ] Determinar a satisfatibilidade conjunta das condições de cada assinatura e obter certificados de viabilidade/inviabilidade.
 - [ ] Eliminar ou parametrizar os oito parâmetros restantes sob as desigualdades.
 - [ ] Classificar quais assinaturas dos dez determinantes externos são realizáveis.

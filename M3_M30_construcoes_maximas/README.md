@@ -79,3 +79,23 @@ python construcao_deterministica_racional.py 8
 Opcionalmente, `--max-denominator N` limita a busca; sem esse parâmetro, a enumeração prossegue sem limite. A prova de existência no documento geral garante que a busca ilimitada termina: as escolhas válidas contêm um aberto não vazio e a união das grades racionais é densa.
 
 **Limitação computacional:** a enumeração percorre um produto cartesiano de dimensão M+1 e não tem garantia de tempo prático ou complexidade polinomial. O algoritmo é determinístico e teoricamente terminante, mas não é uma fórmula fechada eficiente. O parâmetro `--max-denominator` pode fazer uma execução limitada parar sem encontrar solução; isso não contradiz o teorema.
+
+
+## Ensaio executado da enumeração racional — 10/12/2026
+
+Foi executada uma reprodução independente do núcleo do script `construcao_deterministica_racional.py` em Python 3.13, com `Fraction` e a mesma ordem de enumeração. Para cada M=3,...,25, a busca encontrou uma solução já na grade de denominador n=5, portanto antes de precisar refinar a grade. O número de tuplas examinadas até a primeira solução foi:
+
+| M | candidatos | M | candidatos | M | candidatos |
+|---:|---:|---:|---:|---:|---:|
+| 3 | 1 | 11 | 1 | 19 | 1 |
+| 4 | 1 | 12 | 1 | 20 | 1.081 |
+| 5 | 1 | 13 | 1 | 21 | 3.241 |
+| 6 | 1 | 14 | 118 | 22 | 1 |
+| 7 | 1 | 15 | 352 | 23 | 1 |
+| 8 | 2 | 16 | 1 | 24 | 1.054 |
+| 9 | 5 | 17 | 1 | 25 | 3.160 |
+| 10 | 1 | 18 | 1 | | |
+
+Em todos esses casos, as soluções foram validadas por interseções racionais estritas e pontos de cruzamento distintos, e o escalonamento devolveu coordenadas inteiras. Este ensaio não substitui a execução do arquivo por meio do comando de reprodução acima: foi uma execução independente do mesmo núcleo algorítmico transcrito do arquivo versionado.
+
+**Limite do ensaio:** a execução em sequência foi interrompida durante M=26 por limite de tempo do ambiente. Não há resultado reportado para M≥26 neste ensaio. Os casos M=3,...,30 do CSV original são um conjunto distinto, previamente auditado pelo verificador próprio. O ensaio confirma que a enumeração racional é prática em parte do intervalo, mas também evidencia crescimento irregular e potencialmente elevado do número de candidatos; não estabelece complexidade polinomial.

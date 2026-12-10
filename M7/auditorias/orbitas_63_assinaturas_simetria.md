@@ -93,3 +93,18 @@ Consolidar uma tabela global dos 1.272 representantes de ordens, identificando s
 4. órbitas sem evidência localizada.
 
 A enumeração não deve repetir a triagem LP anterior. A busca deve começar pelos certificados e registros já existentes no repositório.
+
+
+## 6. Relação com as 32 orientações de interioridade
+
+A partir das coordenadas racionais de cada linha do CSV, calculei exatamente as abscissas
+[
+x_{ij}=\frac{z_i-z_j}{t_i-t_j}
+]
+e comparei, para cada segmento interno (i=2,\ldots,6), as abscissas dos dois vértices adjacentes. Codificando bit 0 quando (x_{i,i-1}<x_{i,i+1}) e bit 1 quando ocorre a desigualdade inversa, **as 63 testemunhas têm o mesmo vetor de orientação ((0,1,0,1,0))**.
+
+A comparação foi feita com frações racionais por multiplicação cruzada de inteiros, sem conversão para ponto flutuante. Portanto, as 63 assinaturas externas documentadas estão todas contidas em uma única das duas orientações viáveis identificadas na classificação das 32 orientações.
+
+A outra orientação viável, ((1,0,1,0,1)), é certificada por uma testemunha primal no verificador `M7/verificadores/verificar_32_orientacoes_ordem_crescente.py`, mas não aparece entre as 63 linhas do CSV.
+
+**Consequência:** a classificação 30/2 das orientações e a tabela de 63 assinaturas são níveis distintos e compatíveis: há duas orientações de interioridade viáveis; o CSV atual documenta 63 assinaturas externas distintas apenas na orientação ((0,1,0,1,0)). Não se deve interpretar as 63 assinaturas como 63 orientações de interioridade.

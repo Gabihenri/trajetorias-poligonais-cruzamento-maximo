@@ -13,7 +13,7 @@ Este diretório registra uma auditoria exata de uma seção específica do espa�
 ## Estado dos artefatos no Git
 
 - `verificar_M7.py`: versionado neste diretório.
-- `certificados_M7.json`: recuperado e auditado localmente, mas ainda não incorporado ao Git. O verificador não pode ser executado em um clone limpo até que esse arquivo seja versionado no mesmo diretório.
+- `certificados_M7.json`: recuperado e auditado; cópia persistente na Biblioteca em `/Pesquisa_Trajetorias_Poligonais/M7/secao_simetrica_direcoes_fixas/certificados_M7.json` e também dentro do ZIP arquivado na mesma pasta. Ainda não incorporado ao Git. O verificador não pode ser executado em um clone limpo até que esse arquivo seja versionado no mesmo diretório.
 - ZIP original: recuperado localmente, 8.372 bytes, SHA-256 `311a11f64c3ea7c708565c66ece8b820badca8f44a9d77266df544e8eb38783d`.
 
 Hashes do pacote recuperado:

@@ -1,17 +1,25 @@
 # Caso M=6
 
-O valor ótimo (A_6) permanece em aberto.
+O valor ótimo A_6 permanece em aberto.
 
 ## Experimento de 1.000 trajetórias inteiras — 06/12/2026
 
-Os artefatos originais foram recuperados. O código e o relatório JSON estão versionados em [experimentos](experimentos/README.md); a cópia bruta CSV foi localizada na Biblioteca e auditada integralmente (1.000 registros), mas sua incorporação ao Git permanece pendente por limitação da leitura textual intermediária. O hash e o tamanho do original estão registrados no README de experimentos.
+O código e o relatório JSON estão versionados em [experimentos](experimentos/README.md). O CSV bruto foi recuperado e auditado localmente, mas sua incorporação como artefato bruto ao Git ainda precisa ser concluída; não considerar a cópia local como preservação permanente no repositório.
 
-Parâmetros recuperados: 6 segmentos, 1.000 tentativas, semente `20261206`, coordenadas inteiras em ([-1000,1000]). A tentativa 912 realiza os dez cruzamentos próprios possíveis. A reprodução da tabela confirmou uma única trajetória com dez cruzamentos e média de 2,37 cruzamentos por trajetória.
+- Arquivo: `resultados_M6_1000_trajetorias.csv`
+- Tamanho: 328.330 bytes.
+- SHA-256: `7cb63684989253c337503ccf341bd9ab28c3dd3529c6297207132b03a8e0ade2`.
+- 1.000 registros de dados + cabeçalho, 5 colunas.
+- Duas cópias recuperadas têm hashes idênticos.
+- Script SHA-256: `b7caa5feece9d8c9e0eea23629c57df6afac82e4818f3173668679a6d47e518d`.
+- Relatório JSON SHA-256: `e550ab2091dff1ff137dbee79868733a3d95386ed829411cc26a2633708d394d`.
 
-A trajetória da tentativa 912 tem separação angular mínima aproximada (0,6421138102830419), no par ((S_4,S_6)). Portanto, o experimento maximiza quantidade de cruzamentos, não o funcional angular.
+Parâmetros: 6 segmentos, 1.000 tentativas, semente `20261206`, coordenadas inteiras em [-1000,1000]. A tentativa 912 realiza os dez cruzamentos próprios possíveis. Média: 2,37 cruzamentos por trajetória.
 
-## Candidato reportado com (a(P)=0,86598) — 09/12/2026
+A trajetória da tentativa 912 tem separação angular mínima aproximada 0,6421138102830419, no par (S4,S6). Portanto, o experimento maximiza quantidade de cruzamentos, não o funcional angular.
 
-Ver [auditoria do candidato](auditoria_candidato_086598.md). Foram recuperados apenas vértices arredondados a três casas e direções reportadas. Ao usar esses arredondamentos como coordenadas exatas, alguns parâmetros de interseção ficam fora de ((0,1)). Isso não invalida a construção original, mas mostra que os dados arredondados não a certificam. Coordenadas originais com precisão integral e verificador permanecem pendentes.
+## Candidato reportado com a(P)=0,86598 — 09/12/2026
 
-**Não confundir os dois estudos.** Nenhum deles demonstra o valor ótimo (A_6).
+Ver [auditoria do candidato](auditoria_candidato_086598.md). Foram recuperados apenas vértices arredondados a três casas e direções reportadas. Ao usar esses arredondamentos como coordenadas exatas, alguns parâmetros de interseção ficam fora de (0,1). Isso não invalida a construção original, mas mostra que os dados arredondados não a certificam. Coordenadas originais com precisão integral e verificador permanecem pendentes.
+
+**Não confundir os dois estudos.** Nenhum deles demonstra o valor ótimo A_6.

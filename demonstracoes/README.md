@@ -19,6 +19,8 @@ Separar claramente prova matemática, evidência computacional, conjectura e tar
 - [Auditoria dos determinantes e normalização](../M7/determinantes/35_determinantes_normalizacao.md)
 - [Limites em c impostos pelas cinco cadeias](../M7/determinantes/limites_c_cadeias.md)
 - [Dez determinantes fora das cadeias](../M7/determinantes/10_determinantes_externos.md)
+- [Sistema conjunto de intervalos em c](../M7/determinantes/sistema_conjunto_intervalos_c.md)
+- [Demonstração algébrica detalhada da normalização](../M7/demonstracoes/determinantes_normalizacao_tipos_ordem.md)
 - [Auditoria e pendências](../problemas_abertos/AUDITORIA_E_PENDENCIAS.md)
 
 Os documentos acima registram derivações algébricas e verificações parciais. Eles **não** constituem ainda uma prova completa da classificação de assinaturas nem da admissibilidade geométrica global de M=7.

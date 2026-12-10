@@ -1043,3 +1043,50 @@ A décima regra foi acrescentada ao verificador \`M7/verificadores/reconstruir_r
 | 1–10 | **91** |
 
 O número 91 é somente um limite superior combinatório para as assinaturas ainda não contraditas pelas dez implicações necessárias. Não é uma classificação de viabilidade semialgébrica nem uma prova de que qualquer uma dessas assinaturas seja realizável.
+
+
+## Décima primeira e décima segunda implicações: sinais de E157 e E357 determinados por E135 e E137 em dois setores
+
+Temos
+\[
+E_{135}=-a,\qquad E_{137}=-c,
+\]
+e
+\[
+E_{157}=av-cr,\qquad E_{357}=(v-1)a-(r-1)c.
+\]
+A normalização impõe \(r>1\) e \(v>r\), portanto todos os coeficientes \(v,r,v-1,r-1\) são positivos.
+
+**Setor A:** se \(E_{135}<0\) e \(E_{137}>0\), então \(a>0\) e \(c<0\). Consequentemente,
+\[
+E_{157}=av-cr>0,\qquad E_{357}=(v-1)a-(r-1)c>0.
+\]
+Logo,
+\[
+\boxed{E_{135}<0,\ E_{137}>0
+\Longrightarrow E_{157}>0,\ E_{357}>0.}
+\]
+
+**Setor B:** se \(E_{135}>0\) e \(E_{137}<0\), então \(a<0\) e \(c>0\). Portanto,
+\[
+E_{157}=av-cr<0,\qquad E_{357}=(v-1)a-(r-1)c<0.
+\]
+Logo,
+\[
+\boxed{E_{135}>0,\ E_{137}<0
+\Longrightarrow E_{157}<0,\ E_{357}<0.}
+\]
+
+As duas implicações são diretas, estritas e não dependem das demais condições das cadeias. Foram acrescentadas como regras 11 e 12 ao verificador.
+
+### Enumeração após doze regras necessárias
+
+A enumeração exata dos 1.024 vetores, com aplicação cumulativa das doze regras, fornece:
+
+| Regras aplicadas | Assinaturas sobreviventes |
+|---:|---:|
+| 1–10 | 91 |
+| 1–11 | 83 |
+| 1–12 | **63** |
+
+O total 63 é apenas o número de vetores de sinais que não contradizem as doze implicações necessárias. Ainda não é uma classificação de viabilidade: as condições independentes de \(c\), as comparações restantes entre limites e a interioridade dos segmentos continuam pendentes.

@@ -57,13 +57,14 @@ def valid(M, eps):
     return P
 
 
-def search(M, max_denominator=100):
+def search(M, max_denominator=None):
     if M < 3:
         raise ValueError("M deve ser >=3")
     # A união das grades {a/n: |a/n|<1/4} é densa no cubo aberto.
     # A região admissível sem degenerescências é aberta e não vazia;
     # logo algum denominador n será bem-sucedido.
-    for n in range(5, max_denominator+1):
+    n=5
+    while max_denominator is None or n <= max_denominator:
         numerators=range(-(n-1)//4, (n-1)//4+1)
         vals=[Fraction(a,n) for a in numerators if abs(Fraction(a,n)) < Fraction(1,4)]
         for coeffs in product(vals, repeat=M+1):
@@ -78,13 +79,14 @@ def search(M, max_denominator=100):
                         "vertices":integer_vertices,
                         "crossings":(M-1)*(M-2)//2,
                         "grid_denominator":n}
+        n += 1
     raise RuntimeError("Nenhuma solução até max_denominator; aumente o limite.")
 
 
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("M",type=int)
-    ap.add_argument("--max-denominator",type=int,default=100)
+    ap.add_argument("--max-denominator",type=int,default=None)
     args=ap.parse_args()
     print(json.dumps(search(args.M,args.max_denominator),indent=2))
 

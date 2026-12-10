@@ -27,3 +27,6 @@ O arquivo demonstra:
 - que a igualdade a(P)=1 forçaria S1 e S2 paralelos e, por consequência, faria S1 e S3 se encontrarem somente no extremo P2 de S3, contrariando o cruzamento próprio.
 
 Classificação atual: A4=1, supremo não atingido, com prova autocontida no arquivo vinculado.
+
+
+Verificador simbólico: `verificadores/verificar_A4.py`. As identidades algébricas foram executadas nesta sessão com SymPy e passaram. A execução a partir de checkout limpo ainda não foi registrada.

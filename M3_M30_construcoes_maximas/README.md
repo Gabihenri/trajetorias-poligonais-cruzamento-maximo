@@ -99,3 +99,26 @@ Foi executada uma reprodução independente do núcleo do script `construcao_det
 Em todos esses casos, as soluções foram validadas por interseções racionais estritas e pontos de cruzamento distintos, e o escalonamento devolveu coordenadas inteiras. Este ensaio não substitui a execução do arquivo por meio do comando de reprodução acima: foi uma execução independente do mesmo núcleo algorítmico transcrito do arquivo versionado.
 
 **Limite do ensaio:** a execução em sequência foi interrompida durante M=26 por limite de tempo do ambiente. Não há resultado reportado para M≥26 neste ensaio. Os casos M=3,...,30 do CSV original são um conjunto distinto, previamente auditado pelo verificador próprio. O ensaio confirma que a enumeração racional é prática em parte do intervalo, mas também evidencia crescimento irregular e potencialmente elevado do número de candidatos; não estabelece complexidade polinomial.
+
+
+## Nova construção explícita cúbica — auditoria finita até M=150
+
+Foi encontrada uma família de dimensão um que substitui a enumeração cartesiana para gerar candidatos:
+
+[
+C_k=\left(k,\ k^2+\frac{k^3}{10M^3}\right),\qquad 0\le k\le M.
+]
+
+A trajetória visita os pontos na ordem dos índices pares seguida dos ímpares, usando a mesma permutação já demonstrada no lema de alternância. Após multiplicar por (10M^3), as coordenadas são inteiras:
+
+[
+X_k=10M^3k,\qquad Y_k=10M^3k^2+k^3.
+]
+
+Novo arquivo: [construcao_explicita_cubica.py](construcao_explicita_cubica.py). O verificador calcula cada interseção com `Fraction`, exige interioridade estrita e testa a distinção de todos os pontos.
+
+**Auditoria computacional:** a fórmula foi testada com aritmética racional exata para cada M=3,...,150; todos os pares não consecutivos cruzaram propriamente e todos os pontos foram distintos. Essa checagem é finita e não prova a propriedade para todo M.
+
+**Estado matemático:** a convexidade estrita é imediata, pois a segunda diferença de (k^2+k^3/(10M^3)) é positiva. A alternância dos extremos continua garantida pelo lema anterior. A pendência essencial é provar que, para todo M, não ocorre concorrência de três retas-suporte das cordas envolvidas (nem outra coincidência de cruzamentos). A família é, portanto, uma construção explícita inteira com certificação computacional até M=150, mas ainda não substitui a prova genérica de existência para todo M.
+
+A escala das coordenadas é (10M^3), e os valores absolutos das ordenadas escaladas são (O(M^5)). Isso fornece crescimento polinomial para a família candidata, independentemente da pendência de não concorrência global.

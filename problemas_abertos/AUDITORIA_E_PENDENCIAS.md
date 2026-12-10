@@ -39,6 +39,7 @@ Arquivos centrais:
 - [x] Provar as ordens R147>R247 e R157>R257 e as implicações correspondentes entre sinais dos determinantes.
 - [x] Enumerar a interseção combinatória das quatro regras necessárias: 288 vetores de sinais sobreviventes (não é classificação de viabilidade).
 - [x] Derivar E137>0 implica E147>0 e as implicações condicionais entre E157 e E357 conforme o sinal de E135; interseção combinatória atual: 185 vetores (sem classificação de viabilidade).
+- [x] Comparar R147 com U1=bv/s: R147-U1=vE146/(qs), logo E147<0 implica E146<0 e, consequentemente, E246<0; filtro combinatório acumulado: 80 vetores (não é classificação de viabilidade).
 - [x] Usar E146=hs-qb>0 quando b<0 para forçar E135>0 e E146>0 no setor E136>0; reduzir o teto combinatório para 640 assinaturas.\n- [ ] Determinar a satisfatibilidade conjunta das condições de cada assinatura e obter certificados de viabilidade/inviabilidade.
 - [ ] Eliminar ou parametrizar os oito parâmetros restantes sob as desigualdades.
 - [ ] Classificar quais assinaturas dos dez determinantes externos são realizáveis.

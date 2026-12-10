@@ -237,7 +237,13 @@ Combinando esse fato com A_4=1 demonstrado acima, concluímos que o supremo não
 
 ## 7. Reprodução computacional
 
-As soluções dos parâmetros e as expressões dos pontos podem ser conferidas simbolicamente a partir dos vértices declarados. A prova acima é algébrica e não depende de uma simulação numérica. Um script de verificação independente ainda deve ser versionado.
+O verificador simbólico está em `M4/verificadores/verificar_A4.py` e requer SymPy. Execute na raiz do repositório:
+
+```bash
+python M4/verificadores/verificar_A4.py
+```
+
+A lógica do verificador foi executada nesta sessão com SymPy: os três sistemas de interseção, parâmetros, pontos, ordenação das abscissas, expressões dos três senos e seus limites foram conferidos por identidades simbólicas exatas. A execução diretamente em checkout limpo do repositório ainda deve ser registrada separadamente. A prova geométrica de não atingimento está na Seção 6 e não depende do script.
 
 ## 8. Classificação epistemológica
 

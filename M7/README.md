@@ -30,3 +30,8 @@ A dualidade Q_i=(t_i,z_i) ↔ L_i: y=t_i x-z_i permite testar diretamente se cad
 Foi registrado o lote local de 230 certificados racionais para sistemas de 50 desigualdades (40 de interioridade e 10 de determinantes externos), com inclinações parametrizadas por seis gaps positivos. As 230 identidades polinomiais foram comunicadas como verificadas simbolicamente de forma exata; 213 certificados têm suporte 4 e 17 têm suporte 6. Restam 93 dos 323 pares originalmente triados sem certificado por esse procedimento.
 
 Ver [registro técnico detalhado do lote de 230](auditorias/certificados_gordan_variaveis_gaps_lote_230.md). Atenção: o CSV e o verificador completos do lote ainda precisam ser incorporados. A inclusão dos 72 certificados antigos no lote de 230 ainda precisa de comparação formal das chaves; portanto, a contagem de 158 novos não está confirmada neste registro.
+
+
+## Auditoria de recuperação do lote de 230 certificados
+
+A recuperação dos artefatos brutos ainda está pendente. O relatório de recuperação em [recuperacao_pendente_artefatos_lote_230.md](auditorias/recuperacao_pendente_artefatos_lote_230.md) discrimina o que foi encontrado, o que falta e o procedimento necessário para comparar o lote com os 72 certificados já versionados. Não se devem inferir os 158 casos adicionais nem classificar os 93 sem certificado como viáveis.

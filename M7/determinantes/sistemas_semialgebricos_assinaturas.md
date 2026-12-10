@@ -158,3 +158,18 @@ Essas desigualdades são condições necessárias, não uma solução completa. 
 O sinal escolhido para E135 e E136 força, respectivamente, o sinal de -a e -b. Portanto, qualquer uso posterior de hipóteses adicionais sobre a e b deve ser deduzido do próprio sistema, e não presumido.
 
 **Status desta etapa:** expressões constantes derivadas e registradas; ainda não foi feita a eliminação completa das assinaturas nem provada a suficiência dessas condições para a geometria dos segmentos finitos.
+
+
+## Auditoria do teste: correção de identidade simbólica
+
+Na revisão do teste `M7/testes/test_assinaturas_estrutura.py`, foi identificado que a comparação dos seis coeficientes externos usava objetos `Symbol` recriados sem a hipótese `real=True`. Embora tivessem os mesmos nomes, esses símbolos não eram idênticos aos símbolos usados nas expressões do módulo, o que poderia provocar uma falha espúria no teste.
+
+A comparação foi corrigida para usar os próprios símbolos importados do módulo (`p,q,r`). O arquivo foi recuperado do GitHub após a gravação para confirmar a alteração.
+
+Em sessão SymPy independente, foram reconstruídos os determinantes a partir da definição geométrica e verificados:
+- os seis coeficientes externos não nulos, com conjunto `{-1,-q,-r,p-q,p-r,1-r}`;
+- os 16 termos constantes das cadeias;
+- os quatro determinantes externos independentes de c;
+- a enumeração estrutural das 1.024 assinaturas, com 20 condições constantes, 15 limites por assinatura e 49.664 comparações cruzadas.
+
+**Escopo da validação:** esta reprodução executou a lógica simbólica em sessão Python/SymPy; não equivale à execução do arquivo versionado nem do `pytest` no ambiente do repositório. A viabilidade semialgébrica das assinaturas continua sem decisão.

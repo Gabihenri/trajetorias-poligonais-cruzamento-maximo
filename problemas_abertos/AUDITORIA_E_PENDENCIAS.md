@@ -60,3 +60,5 @@ Arquivos centrais:
 ## Regra de preservação
 
 Qualquer correção deve preservar o histórico: registrar a fórmula anterior, a fórmula corrigida, a causa do erro e o teste que detectou a divergência. Toda demonstração completa e toda derivação intermediária devem ser versionadas no diretório temático correspondente.
+
+- [x] Derivar que, se E136>0 (b<0), então E146>0 e E135>0; reduzir o teto combinatório para 640 assinaturas.

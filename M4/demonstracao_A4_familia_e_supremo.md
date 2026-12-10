@@ -76,7 +76,7 @@ e
 Ambas são verdadeiras no intervalo considerado. O ponto é
 \[
 I_{14}=\left(\frac{3(2-d^2)}{6-d^2},
-\frac{3d(2-d^2)}{6-d^2}\right).
+-\frac{3d(2-d^2)}{6-d^2}\right).
 \]
 
 ### Par (S_2,S_4)

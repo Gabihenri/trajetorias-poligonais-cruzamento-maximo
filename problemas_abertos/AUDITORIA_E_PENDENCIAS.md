@@ -31,7 +31,8 @@ Arquivos centrais:
 - [ ] Executar os arquivos verificadores diretamente na raiz do repositório e integrar sua saída ao registro reprodutível.
 - [x] Otimizar o gerador por pré-computação dos termos, coeficientes e partes constantes.
 - [x] Alterar o teste para chamar diretamente as funções do gerador versionado.
-- [ ] Executar o pytest no ambiente do repositório; a reprodução local em sessão SymPy não substitui essa execução.\n- [x] Corrigir no teste a comparação dos coeficientes externos para reutilizar os símbolos SymPy importados (evita objetos Symbol incompatíveis por hipóteses distintas).\n- [x] Reproduzir em sessão SymPy a conferência dos seis coeficientes, dos 16 termos constantes, dos quatro externos independentes e da enumeração estrutural.
+- [ ] Executar o pytest no ambiente do repositório; a reprodução local em sessão SymPy não substitui essa execução. 
+- [x] Corrigir no teste a comparação dos coeficientes externos para reutilizar os símbolos SymPy importados (evita objetos Symbol incompatíveis por hipóteses distintas).\n- [x] Reproduzir em sessão SymPy a conferência dos seis coeficientes, dos 16 termos constantes, dos quatro externos independentes e da enumeração estrutural.
 - [x] Eliminar a combinação de sinais a>0,b<0 (equivalentemente sgn(E135),sgn(E136)=(-,+)) por contradição direta com C3:356; restam no máximo 768 assinaturas.\n- [x] Derivar b>a no setor a>0,b>0 a partir de C3:356 e da ordem r<s.
 - [x] Derivar que E136>0 força simultaneamente E135>0 e E146>0; teto combinatório reduzido a 640 assinaturas.
 - [x] Usar E146=hs-qb>0 quando b<0 para forçar E135>0 e E146>0 no setor E136>0; reduzir o teto combinatório para 640 assinaturas.\n- [ ] Determinar a satisfatibilidade conjunta das condições de cada assinatura e obter certificados de viabilidade/inviabilidade.
@@ -62,4 +63,3 @@ Arquivos centrais:
 
 Qualquer correção deve preservar o histórico: registrar a fórmula anterior, a fórmula corrigida, a causa do erro e o teste que detectou a divergência. Toda demonstração completa e toda derivação intermediária devem ser versionadas no diretório temático correspondente.
 
-- [x] Derivar que, se E136>0 (b<0), então E146>0 e E135>0; reduzir o teto combinatório para 640 assinaturas.

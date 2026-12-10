@@ -200,3 +200,52 @@ Uma observação útil: para três cordas arbitrárias com seis extremos distint
 Para as arestas da permutação par/ímpar, foi feita uma busca exata por triplas de arestas com seis extremos distintos, para cada M=3,...,79. Não foi encontrada nenhuma tripla com \(D_0=D_2=0\). Esta é evidência computacional finita, não uma demonstração para todo M. Uma tentativa ampliada até M=200 foi interrompida por limite de execução e não produziu resultado aproveitável.
 
 **Próxima redução:** caracterizar algebricamente os pares de índices das arestas da permutação par/ímpar e provar que a configuração de três cordas não pode realizar a degenerescência simultânea. Depois, tratar separadamente o caso \(D_0\ne0\), no qual ainda pode haver cancelamento em \(\lambda=1/(10M^3)\).
+
+
+## Prova do caso degenerado \(D_0=0\) — 10/12/2026
+
+Este caso agora está fechado para quaisquer três cordas que se cruzem duas a duas e tenham seis extremos distintos. Ordenando os seis extremos e renomeando as cordas pelo primeiro extremo, a alternância par a par força o emparelhamento
+\[
+(a,d),\ (b,e),\ (c,f),\qquad a<b<c<d<e<f.
+\]
+(As três cordas precisam cruzar duas a duas; não se trata de três pares arbitrários.)
+
+Introduza os intervalos positivos
+\[
+x=b-a,\ y=c-b,\ z=d-c,\ w=e-d,\ v=f-e.
+\]
+A expressão do coeficiente constante reduz-se a
+\[
+D_0=v y(w-xz/y)+wy(w+x+y+z)
+=v(wy-xz)+wy(w+x+y+z).
+\]
+Portanto, se \(D_0=0\),
+\[
+v(xz-wy)=wy(w+x+y+z),
+\]
+e, em particular, \(xz-wy>0\) e
+\[
+v=\frac{wy(w+x+y+z)}{xz-wy}.
+\]
+Substituindo essa relação na expressão de \(D_2\) e simplificando exatamente, resulta
+\[
+\boxed{
+D_2=
+\frac{wxyz(w+x)(w+z)(x+y)(y+z)(w+x+y+z)}
+{(xz-wy)^2}>0.
+}
+\]
+Todos os fatores são estritamente positivos. Assim, para qualquer \(\lambda>0\),
+\[
+D(\lambda)=D_0[1+\lambda(s_1+s_2+s_3)]+\lambda^2D_2
+=\lambda^2D_2>0.
+\]
+Logo, **três cordas mutuamente cruzantes com seis extremos distintos não podem ser concorrentes quando \(D_0=0\) e \(\lambda>0\)**. Isso fecha integralmente o primeiro dos dois casos da prova da família cúbica.
+
+A derivação foi obtida por substituição algébrica simbólica nas variáveis dos cinco intervalos; a expressão final é uma identidade racional exata. O caso restante é \(D_0\ne0\), no qual ainda é necessário excluir
+\[
+D_0[1+\lambda(s_1+s_2+s_3)]+\lambda^2D_2=0
+\]
+para \(\lambda=1/(10M^3)\). Portanto, a ausência universal de concorrência tripla ainda não está provada.
+
+**Correção de escopo de uma observação anterior:** o emparelhamento \((0,5),(1,4),(2,3)\), citado anteriormente como exemplo de degenerescência para cordas arbitrárias, é aninhado e não representa três cordas que se cruzam duas a duas. Ele não é um contraexemplo relevante para esta prova. A análise atual usa explicitamente a alternância par a par.

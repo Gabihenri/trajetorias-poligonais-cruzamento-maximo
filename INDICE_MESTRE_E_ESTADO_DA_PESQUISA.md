@@ -61,3 +61,14 @@ Atualizado em 10/12/2026. Este repositório é a fonte oficial do projeto. Conve
 - Todo resultado computacional deve ter fonte, comando, dependências, saída e hash.
 - Toda prova deve listar hipóteses, lemas, passos, casos-limite e dependências.
 - A branch de integração não deve ser mesclada em `main` sem autorização explícita.
+
+
+## Construções de cruzamento máximo — M7 e M8 (resultado combinatório separado)
+
+Foram recuperadas trajetórias inteiras para M=7 e M=8 que atingem o limite combinatório de cruzamentos entre pares não consecutivos. Um verificador independente com aritmética racional exata foi incorporado em `M7_M8_cruzamentos_maximos/`.
+
+- M7: 15/15 pares cruzam propriamente, com 15 pontos distintos.
+- M8: 21/21 pares cruzam propriamente, com 21 pontos distintos.
+- Reprodução: `python M7_M8_cruzamentos_maximos/verificar_construcoes.py`.
+
+**Escopo:** certifica o máximo do número de cruzamentos para essas trajetórias, não o funcional angular (a(P)), não (A_7) ou (A_8), e não a fórmula geral angular.

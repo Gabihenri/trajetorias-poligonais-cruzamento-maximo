@@ -19,6 +19,7 @@ def test_all_1024_signatures_have_20_constants_and_15_bounds():
     external = {t: determinant(*t) for t in EXTERNAL}
     coefficients = {t: sp.diff(e, c) for t, e in external.items()}
     distribution = Counter()
+    total_pairs = 0
     for signs in product((-1, 1), repeat=10):
         sigma = dict(zip(EXTERNAL, signs))
         expressions = list(chain.items())
@@ -40,7 +41,9 @@ def test_all_1024_signatures_have_20_constants_and_15_bounds():
         assert constant == 20
         assert lower + upper == 15
         distribution[(lower, upper)] += 1
+        total_pairs += lower * upper
     assert sum(distribution.values()) == 1024
+    assert total_pairs == 49664
     assert distribution == {
         (2,13):16, (3,12):96, (4,11):240, (5,10):320,
         (6,9):240, (7,8):96, (8,7):16,

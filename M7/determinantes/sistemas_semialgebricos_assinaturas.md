@@ -41,6 +41,26 @@ Executar a partir da raiz:
 python M7/verificadores/classificar_sistemas_assinaturas.py
 ```
 
+## Resultado da enumeração estrutural reproduzida
+
+A enumeração das 1024 assinaturas foi reproduzida com SymPy. Em cada assinatura foram confirmados 20 termos independentes de c e 15 limites dependentes de c. O número de comparações cruzadas inferiores-superiores varia conforme a quantidade de limites inferiores:
+
+| Inferiores | Superiores | Comparações por assinatura | Assinaturas |
+|---:|---:|---:|---:|
+| 2 | 13 | 26 | 16 |
+| 3 | 12 | 36 | 96 |
+| 4 | 11 | 44 | 240 |
+| 5 | 10 | 50 | 320 |
+| 6 | 9 | 54 | 240 |
+| 7 | 8 | 56 | 96 |
+| 8 | 7 | 56 | 16 |
+
+Total: **49.664 comparações cruzadas** geradas para os 1.024 sistemas.
+
+A distribuição é estrutural: os seis determinantes externos dependentes de c escolhem, independentemente no nível combinatório, se acrescentam um limite inferior ou superior; os quatro sinais externos independentes de c multiplicam cada classe por 16. Não é uma contagem de assinaturas realizáveis.
+
+Foi adicionado M7/testes/test_assinaturas_estrutura.py, que verifica a distribuição, as 20 condições constantes, os 15 limites e os seis coeficientes externos. A lógica do teste foi reproduzida em sessão SymPy e passou. **O pytest do repositório ainda não foi executado.**
+
 ## Limite lógico e status
 
 **Importante:** gerar 1024 sistemas não equivale a resolver sua viabilidade. Nesta etapa, não há certificado de existência ou impossibilidade para qualquer assinatura geral. Para isso, ainda é necessário resolver as condições semialgébricas nos parâmetros p,q,r,s,v,h,a,b, ou produzir testemunhas e certificados rigorosos.

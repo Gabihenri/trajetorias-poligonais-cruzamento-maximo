@@ -156,3 +156,22 @@ Detalhamento em `M7/demonstracoes/cobertura_ordens_inclinacoes_252.md`. O númer
 ## Correção de contagem — 2026-12-10
 
 A contagem anterior de 252 ordens estava errada por um fator 10. O número correto é \(7!/2=5040/2=2520\). A condição \(t_1<t_3\) seleciona metade das 7! permutações. Portanto, são 2.520 classes de ordem após fixar a orientação e normalizar \(t_1=0,t_3=1\). Esta correção substitui toda ocorrência de 252 como contagem global.
+
+
+## Certificados universais com gaps variáveis — atualização de 2026-12-10
+
+Registro detalhado: [M7/auditorias/certificados_gordan_variaveis_gaps_lote_230.md](../M7/auditorias/certificados_gordan_variaveis_gaps_lote_230.md).
+
+- [x] Registrar o escopo do sistema: 50 desigualdades estritas em sete variáveis z, sendo 40 condições de interioridade e dez sinais externos.
+- [x] Registrar a parametrização das inclinações por seis gaps positivos.
+- [x] Registrar o mecanismo de certificado: escalas polinomiais positivas q_i(d) e vetor racional constante mu não negativo com mu^T B(d) identicamente nulo.
+- [x] Registrar as contagens comunicadas: 230 certificados exatos, 213 com suporte 4 e 17 com suporte 6; 93 pares permanecem sem certificado por este procedimento.
+- [ ] Incorporar o CSV completo dos 230 certificados.
+- [ ] Incorporar o script exato usado para gerar/racionalizar os candidatos.
+- [ ] Incorporar um verificador independente para os 230 certificados.
+- [ ] Comparar formalmente as chaves dos 230 certificados com o CSV dos 72 anteriores.
+- [ ] Confirmar a contagem de certificados realmente novos; não assumir 158 antes da comparação.
+- [ ] Executar o verificador em checkout limpo e registrar versão das dependências, comando, saída e hashes dos artefatos.
+- [ ] Atualizar o inventário dos 323 pares com estado individual: certificado universal, testemunha, ou ainda não classificado.
+
+**Nota epistemológica:** os 93 pares sem certificado não são, por isso, classificados como viáveis. O resultado dos 230 só cobre os pares efetivamente presentes no conjunto de dados original da execução.

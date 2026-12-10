@@ -215,3 +215,10 @@ A tentativa de melhorar o expoente das coordenadas por uma cota universal \(|D_2
 Além do limite universal \(A_6\le\sqrt3/2\) e da prova de não atingibilidade, foi demonstrada uma estimativa de estabilidade: se \(a(P)\ge\sqrt3/2-\varepsilon\), para \(0\le\varepsilon<(\sqrt3-\sqrt2)/2\), então cada par consecutivo de segmentos tem distância angular projetiva no máximo \(6\varepsilon\). Ver `M6/estabilidade_angular_perto_raiz3_2.md`.
 
 **Escopo:** condição necessária para sequências maximizantes; não prova a existência de tais sequências e não determina se \(A_6=\sqrt3/2\). A constante 6 não foi otimizada.
+
+
+## M=6 — colapso relativo dos pontos de cruzamento (10/12/2026)
+
+Foi incorporada uma identidade exata para a distância entre as interseções de duas retas que passam por um mesmo vértice com uma transversal. Junto da estabilidade angular, resulta que a separação entre os dois cruzamentos selecionados, dividida pela distância do vértice à transversal, é \(O(\varepsilon)\) quando \(a(P)\ge\sqrt3/2-\varepsilon\). Ver `M6/colapso_relativo_pontos_cruzamento.md`.
+
+**Escopo:** colapso relativo, não absoluto; não há controle de escala nem construção de família admissível. O resultado não determina \(A_6\).

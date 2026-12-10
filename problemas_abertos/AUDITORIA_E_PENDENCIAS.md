@@ -140,3 +140,14 @@ Pendências atualizadas:
 - [ ] Investigar a conectividade/componentes do espaço geométrico; 63 assinaturas não implicam 63 componentes.
 
 **Conclusão local:** cada uma das 63 testemunhas é geometricamente realizável sob a dualidade declarada; a exaustividade global e a classificação de componentes continuam abertas.
+
+
+## 2026-12-10 — auditoria da cobertura das ordens de inclinação
+
+- [x] Demonstrado que as sete inclinações duais são distintas, pois todos os pares de retas se intersectam em pontos finitos.
+- [x] Fixada a orientação por t1<t3 e normalizados t1=0, t3=1, existem 7!/2=252 ordens relativas possíveis.
+- [x] Identificado que a classe 0=t1<t2<t3=1<t4<t5<t6<t7, estudada na análise das 63 assinaturas, é apenas uma dessas classes.
+- [ ] Determinar quais das 252 ordens são compatíveis com as condições de interioridade dos segmentos.
+- [ ] Cobrir as classes restantes e só então discutir exaustividade global das assinaturas.
+
+Detalhamento em `M7/demonstracoes/cobertura_ordens_inclinacoes_252.md`. O número 252 é combinatório, não uma afirmação de que todas as ordens sejam geometricamente realizáveis.

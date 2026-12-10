@@ -214,3 +214,25 @@ pois \(s>r>1\). Assim, nesse setor necessariamente \(b>a>0\). A condição C1:15
 \]
 
 **Classificação lógica:** eliminação necessária e rigorosa de 256 assinaturas pelo par de sinais (E135,E136); redução adicional a \(b>a\) no setor positivo. Nenhuma afirmação de suficiência ou viabilidade das demais assinaturas é feita aqui.
+
+
+
+## Nova redução combinatória: sinais de E135, E136 e E146
+
+A normalização impõe (0<p<1<q<r<s<v) e a condição constante C1:134 exige (h>0). Além disso, (s>0) e (q>0).
+
+Se (b<0), então
+[
+E_{146}=hs-qb>0,
+]
+pois (hs>0) e (-qb>0). Como (E_{136}=-b), a condição (b<0) equivale a (E_{136}>0). Portanto, toda assinatura viável com (E_{136}>0) tem necessariamente (E_{146}>0).
+
+O resultado anterior, obtido de C3:356, mostrou que (a>0,b<0) é impossível. Como (E_{135}=-a), segue que, no mesmo setor (E_{136}>0), também é necessário (E_{135}>0).
+
+Assim, para qualquer assinatura viável:
+- se (E_{136}>0), então (E_{135}>0) e (E_{146}>0);
+- se (E_{136}<0), então (b>0), mas esta etapa não determina os sinais de (E_{135}) e (E_{146}).
+
+Na enumeração puramente combinatória dos dez sinais, o bloco (E_{136}>0) deixa apenas uma combinação dos sinais (E_{135},E_{146}), entre quatro possíveis. Isso elimina (3\cdot 2^7=384) assinaturas e reduz o teto de 1.024 para **640** assinaturas que ainda poderiam ser viáveis. O bloco (E_{136}<0) permanece sem redução nesta etapa.
+
+**Classificação lógica:** as duas implicações são necessárias e rigorosas. As 640 assinaturas restantes não foram declaradas realizáveis; continuam sujeitas às demais condições constantes, às comparações dos limites em (c), às condições de interioridade e à admissibilidade geométrica dos segmentos finitos.

@@ -444,3 +444,42 @@ O código reprodutível deve aplicar:
 além das quatro regras anteriores.
 
 **Status:** as ordens de raízes e as implicações estão demonstradas; o número 185 é apenas o novo teto combinatório. A próxima redução deve usar as comparações estritas entre todos os limites inferiores e superiores em \(c\).
+
+
+
+## Eliminação adicional pela comparação de uma raiz externa com um limite da cadeia
+
+A condição da cadeia C1 que fornece o limite superior
+\[
+c<U_1=\frac{bv}{s}
+\]
+deve ser satisfeita simultaneamente com a condição externa E147. A raiz correspondente é
+\[
+R_{147}=\frac{vh}{q},
+\qquad E_{147}>0\iff c<R_{147},
+\quad E_{147}<0\iff c>R_{147}.
+\]
+
+A diferença entre a raiz e o limite superior é
+\[
+R_{147}-U_1
+=\frac{vh}{q}-\frac{bv}{s}
+=\frac{v}{qs}(hs-bq)
+=\frac{v}{qs}E_{146}.
+\]
+Como \(v,q,s>0\), o sinal dessa diferença é exatamente o sinal de \(E_{146}\).
+
+Se \(E_{147}<0\), então \(c>R_{147}\). Mas a cadeia exige \(c<U_1\), logo necessariamente \(R_{147}<U_1\), o que força \(E_{146}<0\). Portanto,
+\[
+\boxed{E_{147}<0\Longrightarrow E_{146}<0.}
+\]
+Com a implicação já demonstrada \(E_{146}<0\Rightarrow E_{246}<0\), obtemos também
+\[
+E_{147}<0\Longrightarrow E_{246}<0.
+\]
+
+### Contagem combinatória atualizada
+
+Aplicando esta nova implicação às regras necessárias acumuladas anteriormente, a enumeração exata dos \(2^{10}=1024\) vetores de sinais deixa **80 assinaturas**. A contagem foi reproduzida por enumeração exaustiva local dos vetores binários.
+
+Este resultado ainda é apenas um filtro combinatório: não prova que alguma das 80 assinaturas seja realizável, nem que todas as demais sejam geometricamente impossíveis sem as hipóteses usadas nas implicações já demonstradas. O próximo passo é comparar sistematicamente as demais raízes externas com os limites \(L_1,L_2,U_1,\ldots,U_7\) e registrar cada eliminação com suas hipóteses explícitas.

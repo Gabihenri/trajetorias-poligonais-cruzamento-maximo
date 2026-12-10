@@ -75,3 +75,16 @@ Os pontos de cruzamento continuam distintos em cada trajetória admissível; o r
 - Não determina o valor de \(A_6\).
 
 **Classificação:** identidade geométrica exata e consequência quantitativa demonstradas, condicionadas à estimativa angular anterior.
+
+
+## Corolário após normalização por diâmetro
+
+Seja \(D=\operatorname{diam}\{P_0,\ldots,P_6\}>0\). Para qualquer vértice \(V_i\) e qualquer reta suporte \(T_i\) de um segmento da trajetória, escolha um extremo \(Q\) desse segmento. Então
+\[
+d(V_i,T_i)\leq|V_i-Q|\leq D.
+\]
+Logo a estimativa anterior implica a forma absoluta, independente da escala:
+\[
+\boxed{\frac{|X_i-Y_i|}{D}\leq\frac{6\varepsilon}{(\sqrt3/2-\varepsilon)^2}.}
+\]
+Portanto, em trajetórias normalizadas por diâmetro \(D=1\), os dois cruzamentos de cada par selecionado se aproximam em distância absoluta, com taxa \(O(\varepsilon)\). Isso não diz que o ponto-limite seja o vértice comum; apenas prova o colapso mútuo dos dois cruzamentos na normalização indicada.

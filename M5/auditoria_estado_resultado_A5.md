@@ -60,3 +60,10 @@ Esses registros não são suficientes para identificar qual cálculo ou constru�
 O resultado \(A_5=\sqrt3/2\) deve permanecer preservado como afirmação registrada na história da pesquisa, mas seu status de teorema atingido está **pendente de recuperação e auditoria documental**. Esta classificação não afirma que o resultado seja falso; afirma apenas que os artefatos necessários para conferir a prova não foram recuperados nesta etapa.
 
 Nenhuma coordenada ou vetor foi inventado para preencher a lacuna.
+
+
+## Atualização de 10/12/2026 — construção recuperada
+
+A lacuna de dados geométricos foi resolvida: a construção original foi recuperada do registro da conversa de 09/12/2026. Consulte demonstracao_A5_construcao_exata.md para os seis vértices, vetores, seis pares de cruzamento, parâmetros exatos, pontos e cálculo angular. O script verificável está em verificadores/verificar_A5.py.
+
+A classificação provisória da Seção 5 deve ser atualizada à luz desse documento: a construção completa foi recuperada e os seis cruzamentos próprios, pontos distintos e senos foram derivados simbolicamente nesta etapa. A execução do script no repositório em checkout limpo ainda é uma pendência de reprodução computacional, não uma pendência dos dados geométricos.

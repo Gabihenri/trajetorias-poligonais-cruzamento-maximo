@@ -175,3 +175,15 @@ D_2=\frac{wxyz(w+x)(w+z)(x+y)(y+z)(w+x+y+z)}{(xz-wy)^2}>0.
 Consequentemente, para λ>0, D(λ)=λ²D₂>0 quando D₀=0. O caso degenerado está provado para toda tripla de cordas mutuamente cruzantes, não apenas para arestas da permutação par/ímpar. A demonstração detalhada está no README de M3–M30.
 
 O caso D₀≠0 permanece aberto: é necessário excluir cancelamento em D₀[1+λ(s₁+s₂+s₃)]+λ²D₂ para λ=1/(10M³). A família cúbica ainda não possui prova universal completa.
+
+
+## Prova universal concluída — família cúbica explícita M≥3 (10/12/2026)
+
+A pendência de não concorrência tripla da família C_k=(k,k²+k³/(10M³)) foi fechada. Para três cordas mutuamente cruzantes com seis extremos distintos, o determinante normalizado tem a forma D(λ)=D₀(1+λS)+λ²D₂, com S=s₁+s₂+s₃≥0 e D₀ inteiro.
+
+- Caso D₀=0: usando os gaps positivos x,y,z,w,v dos seis extremos ordenados, a condição D₀=0 implica xz−wy>0 e a identidade exata D₂=wxyz(w+x)(w+z)(x+y)(y+z)(w+x+y+z)/(xz−wy)²>0. Logo D(λ)>0 para λ>0.
+- Caso D₀≠0: como |D₀|≥1, 0≤q_i≤4M² e 0≤p_is_i≤2M³, obtém-se |D₂|≤16M⁵. Para λ=1/(10M³), |λ²D₂|≤4/(25M)<1≤|D₀(1+λS)|; portanto não há cancelamento e D(λ)≠0.
+
+Com convexidade estrita e alternância das extremidades pela permutação par/ímpar, isso prova que a construção cúbica inteira realiza todos os Q(M)=(M−1)(M−2)/2 cruzamentos próprios e distintos para todo M≥3. Coordenadas inteiras: X_k=10M³k, Y_k=10M³k²+k³; crescimento máximo O(M⁵). Demonstração detalhada no README de M3_M30_construcoes_maximas/.
+
+**Classificação:** teorema combinatório universal com construção explícita e coordenadas de crescimento polinomial. Não é resultado sobre o funcional angular A_M.

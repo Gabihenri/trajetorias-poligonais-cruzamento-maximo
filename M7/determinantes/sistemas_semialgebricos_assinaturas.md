@@ -1139,3 +1139,42 @@ O verificador agora contém onze regras necessárias válidas: as oito regras in
 A enumeração exata encontrou testemunhas racionais para 63 dessas 97 assinaturas; as 34 restantes não foram eliminadas nem certificadas como realizáveis nesta etapa. As 63 testemunhas satisfazem exatamente as 25 desigualdades orientadas das cadeias e os dez sinais externos, por substituição racional na definição dos determinantes.
 
 **Status corrigido:** 97 assinaturas passam pelo filtro de onze implicações necessárias; 63 delas já têm testemunhas racionais exatas. Nenhuma dessas contagens, isoladamente, classifica componentes globais ou substitui a auditoria completa da admissibilidade geométrica.
+
+
+### Coordenadas exatas do contraexemplo da errata
+
+Na normalização geral, tome
+\[
+\begin{aligned}
+(p,q,r,s,v,h,a,b,c)=\bigg(&
+\frac{350025383}{992501842},
+\frac{2310896086}{963469589},
+\frac{2254507193}{692045625},
+\frac{2238238623}{504510616},
+\frac{4766537263}{923529714},\\
+&\frac{667548524}{458931331},
+-\frac{960824403}{925482650},
+\frac{1569905559}{640795778},
+\frac{1756479519}{664220072}
+\bigg).
+\end{aligned}
+\]
+A substituição racional exata fornece a assinatura
+\[
+(+,-,-,+,+,-,-,-,-,-).
+\]
+Em particular, \(E_{146}>0\) e \(E_{247}<0\). Além disso, as diferenças exatas são
+\[
+c-R_{247}
+=
+\frac{158615396025498907002175838970638012301237877}
+{275373822603950318586011007528798407400007800}>0,
+\]
+e
+\[
+U_4-c
+=
+\frac{1017909822904815381285695980841327900570545686358655}
+{6382222342426117350982392769937406478653949922683608}>0.
+\]
+Portanto, \(R_{247}<c<U_4\) é estrito, como exigido. Este é o contraexemplo racional explícito que invalida a antiga regra 9.

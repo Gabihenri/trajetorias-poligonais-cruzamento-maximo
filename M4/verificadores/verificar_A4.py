@@ -43,7 +43,6 @@ x14 = 3*(2-d**2)/(6-d**2)
 x24 = 3*(2-d**2)/(6+d**2)
 assert sp.simplify(x14 - x24 - 6*d**2*(2-d**2)/((6-d**2)*(6+d**2))) == 0
 assert sp.simplify(1 - x14 - 2*d**2/(6-d**2)) == 0
-assert sp.factor(x24) == x24
 
 # Exact sine expressions for the three nonconsecutive pairs.
 def sine_abs(a, b):

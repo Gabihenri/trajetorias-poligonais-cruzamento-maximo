@@ -1178,3 +1178,34 @@ U_4-c
 {6382222342426117350982392769937406478653949922683608}>0.
 \]
 Portanto, \(R_{247}<c<U_4\) é estrito, como exigido. Este é o contraexemplo racional explícito que invalida a antiga regra 9.
+
+
+## Recuperação da redução para 80: implicação correta via U2
+
+A errata anterior retirou corretamente a afirmação falsa \(E_{247}<0\Rightarrow E_{146}<0\), que havia sido associada por engano à comparação com \(U_4\). Entretanto, a comparação de \(R_{247}\) com **\(U_2\)** produz uma implicação diferente e válida:
+\[
+R_{247}-U_2
+=\frac{v-p}{(q-p)(s-p)}E_{246}.
+\]
+Sob \(0<p<1<q<r<s<v\), o fator é estritamente positivo.
+
+Se \(E_{247}<0\), então \(c>R_{247}\). A cadeia impõe \(c<U_2\). Logo \(R_{247}<U_2\), o que implica \(E_{246}<0\). Portanto,
+\[
+\boxed{E_{247}<0\Longrightarrow E_{246}<0.}
+\]
+
+Esta é a décima segunda regra do verificador corrigido. Ela não recupera a regra falsa envolvendo \(E_{146}\); usa o determinante \(E_{246}\) e o limite \(U_2\).
+
+### Contagem corrigida do filtro
+
+Com as onze regras válidas anteriores e esta nova implicação, a enumeração exata dos 1.024 vetores resulta em:
+
+| Regras aplicadas | Assinaturas restantes |
+|---:|---:|
+| 1–8 | 157 |
+| 1–9 | 137 |
+| 1–10 | 125 |
+| 1–11 | 97 |
+| 1–12 | **80** |
+
+As 63 testemunhas racionais exatas encontradas anteriormente pertencem a esse conjunto de 80. Restam 17 assinaturas sem testemunha nesta busca; isso não é certificado de inviabilidade. O filtro de 80 é combinatório e necessário, não uma classificação semialgébrica completa.

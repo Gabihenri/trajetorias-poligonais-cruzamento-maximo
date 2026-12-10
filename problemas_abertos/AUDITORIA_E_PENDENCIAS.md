@@ -16,10 +16,13 @@ Arquivos centrais:
 - [limites das cadeias](../M7/determinantes/limites_c_cadeias.md)
 - [dez determinantes externos](../M7/determinantes/10_determinantes_externos.md)
 - [sistema conjunto de intervalos](../M7/determinantes/sistema_conjunto_intervalos_c.md)
+- [comparações das 14 diferenças](../M7/determinantes/comparacoes_limites_cadeias.md)
+- [verificador das comparações](../M7/verificadores/comparar_limites_cadeias.py)
 - [demonstração algébrica detalhada](../M7/demonstracoes/determinantes_normalizacao_tipos_ordem.md)
 
 ### Pendências matemáticas
-- [ ] Comparar/fatorar simbolicamente todas as diferenças entre limites inferiores e superiores.
+- [x] Derivar e fatorar as 14 diferenças entre os dois limites inferiores e os sete superiores das cadeias; verificar as identidades com SymPy.
+- [ ] Determinar a satisfatibilidade conjunta das 13 condições não automáticas e integrá-las aos seis limites externos por assinatura.
 - [ ] Eliminar ou parametrizar os oito parâmetros restantes sob as desigualdades.
 - [ ] Classificar quais assinaturas dos dez determinantes externos são realizáveis.
 - [ ] Incorporar as 20 condições de interioridade dos segmentos internos.

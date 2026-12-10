@@ -116,3 +116,16 @@ A terminação da versão ilimitada decorre da prova de existência: a região a
 O núcleo do algoritmo `M3_M30_construcoes_maximas/construcao_deterministica_racional.py` foi executado independentemente em Python 3.13 com aritmética `Fraction`. Para todos os M=3,...,25, encontrou uma realização na primeira grade n=5. O número de tuplas examinadas até a primeira solução variou de 1 a 3.241; a tabela completa está no README do diretório. A validação incluiu todos os pares não consecutivos, interioridade estrita, distinção dos pontos e escalonamento para coordenadas inteiras.
 
 A execução sequencial foi interrompida durante M=26 por limite de tempo do ambiente. Não há conclusão desse ensaio para M≥26. A execução foi uma transcrição independente do núcleo do arquivo versionado, não uma chamada direta ao script baixado; por isso, o registro não deve ser descrito como teste automatizado do arquivo em si. A enumeração continua sem garantia de eficiência polinomial. Este resultado é exclusivamente combinatório e não altera qualquer conclusão sobre A_M.
+
+
+## Construção explícita cúbica — novo candidato com escala polinomial (10/12/2026)
+
+Foi incorporado `M3_M30_construcoes_maximas/construcao_explicita_cubica.py`, baseado em
+[
+C_k=(k,k^2+k^3/(10M^3)),quad k=0,ldots,M.
+]
+A trajetória usa a permutação par/ímpar já provada. Multiplicando por (10M^3), obtêm-se coordenadas inteiras (X_k=10M^3k), (Y_k=10M^3k^2+k^3). A escala é (O(M^3)) e a maior coordenada é (O(M^5)).
+
+**Evidência:** auditoria exata com `Fraction` para todos os M=3,...,150: todos os pares não consecutivos cruzam propriamente e todos os pontos de cruzamento são distintos. A família evita a enumeração cartesiana e tem fórmula explícita.
+
+**Limite lógico:** ainda falta provar para todo M a não concorrência tripla das retas-suporte dessa família. Portanto, até essa prova, o resultado é uma construção candidata com validação finita até M=150, não um novo teorema universal. A prova genérica de existência anterior continua sendo a garantia universal de existência, sem o limite polinomial explícito.

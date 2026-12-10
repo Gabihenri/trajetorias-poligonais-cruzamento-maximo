@@ -20,11 +20,11 @@ C=h(r-1)-a(q-1)>0,
 \[
 hr-aq>0,\qquad r-ap>0,
 \]
-além de \(0<p<1<q<r<s<v\) e \(a,b,h>0\) quando usados abaixo.
+além de \(0<p<1<q<r<s<v\) e \(h>0\).
 
 ## 1. Prova de L2 < U1
 
-Como o denominador comum é positivo, basta provar que o numerador de \(U_1-L_2\) é positivo. Ele é
+O numerador de \(U_1-L_2\) é
 \[
 N_{21}=as(q-v)+bv(r-q)+hs(v-r).
 \]
@@ -72,7 +72,7 @@ Os três termos são positivos: \(v>q\), \(r-ap>0\) (condição C3:125), \(r>q\)
 
 ## Situação após esta rodada
 
-Ficam demonstradas cinco das sete comparações de \(L_2\) com os limites superiores:
+Ficam demonstradas seis das sete comparações de \(L_2\) com os limites superiores:
 \[
 L_2<U_1,\ U_3,\ U_4,\ U_5,\ U_6,\ U_7.
 \]

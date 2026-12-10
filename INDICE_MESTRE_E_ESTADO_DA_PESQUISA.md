@@ -88,3 +88,17 @@ Foi incorporado em `M3_M30_construcoes_maximas/` o CSV com 28 casos consecutivos
 ## Revalidação do pacote M7 recebido em 10/12/2026
 
 O ZIP recebido nesta conversa tem o mesmo SHA-256 já registrado anteriormente (`311a11f64c3ea7c708565c66ece8b820badca8f44a9d77266df544e8eb38783d`). A integridade ZIP foi aprovada e o verificador foi reexecutado: 63 testemunhas racionais, 961 certificados de Gordan e 1.024 assinaturas classificados sem lacunas. Trata-se da mesma seção simétrica de direções fixas, não do lote separado de 230 certificados com gaps variáveis.
+
+
+## Novo resultado geral — existência combinatória para todo M≥3 (10/12/2026)
+
+Foi incorporada a demonstração `M3_M30_construcoes_maximas/demonstracao_geral_existencia_M_todo.md`. O teorema prova, para todo M≥3, a existência de uma trajetória poligonal com coordenadas inteiras em que todos os pares de segmentos não consecutivos se cruzam propriamente e todos os pontos de cruzamento são distintos. Portanto, a construção atinge Q(M)=(M-1)(M-2)/2.
+
+A prova usa:
+- pontos em gráfico estritamente convexo;
+- permutação dos índices pares seguida dos ímpares;
+- lema de alternância das extremidades de duas arestas não consecutivas;
+- escolha racional genérica para excluir colinearidades triplas e concorrências de três retas-suporte;
+- homotetia por denominador comum para obter coordenadas inteiras.
+
+**Classificação:** prova matemática de existência combinatória, não apenas evidência M3–M30. Não fornece fórmula explícita simples nem limite ótimo de tamanho das coordenadas. Não implica resultado para o funcional angular A_M. O gerador probabilístico atual é uma ferramenta experimental e não deve ser confundido com o argumento genérico de existência.

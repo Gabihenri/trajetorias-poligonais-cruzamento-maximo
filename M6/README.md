@@ -72,3 +72,8 @@ Foi provada uma identidade exata para duas retas que passam por um vértice comu
 Assim, a separação entre esses cruzamentos tende a zero relativamente à distância do vértice comum à reta transversal, quando \(\varepsilon\to0\). Não há limite absoluto sem controle de escala. Ver [colapso_relativo_pontos_cruzamento.md](colapso_relativo_pontos_cruzamento.md).
 
 **Refinamento:** normalizando a trajetória pelo diâmetro dos vértices \(D\), vale também \(|X_i-Y_i|/D\le6\varepsilon/(\sqrt3/2-\varepsilon)^2\). Portanto, os pares de cruzamentos selecionados colapsam em distância absoluta na normalização de diâmetro 1. Isso não identifica o ponto-limite.
+
+
+## Obstrução compacta a sequências quase ótimas — 10/12/2026
+
+Provado que não pode existir sequência admissível normalizada por diâmetro, com \(a(P^{(n)})\to\sqrt3/2\), se todos os comprimentos dos seis segmentos permanecerem uniformemente positivos e os cruzamentos selecionados com as transversais permanecerem uniformemente afastados das extremidades dos segmentos. A prova combina estabilidade angular, colapso normalizado dos cruzamentos e compactação. Portanto, qualquer sequência quase ótima, se existir, precisa degenerar: algum segmento pode encurtar até zero ou algum cruzamento selecionado pode se aproximar de uma extremidade. Ver [obstrucao_compacta_sequencias_quase_otimas.md](obstrucao_compacta_sequencias_quase_otimas.md).

@@ -61,3 +61,12 @@ Provado que, se \(a(P)\ge\sqrt3/2-\varepsilon\), com \(0\le\varepsilon<(\sqrt3-\
 d_\pi(\theta_1,\theta_2),\ d_\pi(\theta_3,\theta_4),\ d_\pi(\theta_5,\theta_6)\le6\varepsilon.
 \]
 A prova usa um lema de estabilidade para três direções no círculo projetivo e a estimativa \(\pi-3\arcsin(\sqrt3/2-\varepsilon)\le6\varepsilon\). A constante 6 é explícita, mas não se afirma que seja ótima. Trata-se de condição necessária; não constrói uma família admissível nem determina \(A_6\). Ver [estabilidade_angular_perto_raiz3_2.md](estabilidade_angular_perto_raiz3_2.md).
+
+
+## Colapso relativo dos pontos de cruzamento — 10/12/2026
+
+Foi provada uma identidade exata para duas retas que passam por um vértice comum e cruzam uma transversal. Combinada à estabilidade angular, ela mostra que, se \(a(P)\ge\sqrt3/2-\varepsilon\), então, para cada par consecutivo \((S_1,S_2),(S_3,S_4),(S_5,S_6)\), há uma transversal não consecutiva que cruza ambos e os dois cruzamentos satisfazem
+\[
+|X_i-Y_i|\le\frac{6\varepsilon}{(\sqrt3/2-\varepsilon)^2}d(V_i,T_i).
+\]
+Assim, a separação entre esses cruzamentos tende a zero relativamente à distância do vértice comum à reta transversal, quando \(\varepsilon\to0\). Não há limite absoluto sem controle de escala. Ver [colapso_relativo_pontos_cruzamento.md](colapso_relativo_pontos_cruzamento.md).

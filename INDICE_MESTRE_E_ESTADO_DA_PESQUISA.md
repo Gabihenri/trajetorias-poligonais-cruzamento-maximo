@@ -208,3 +208,10 @@ Usando q=u²+uv+v²<=3M² e ps=uv(u+v)<=2M³, obtém-se |D2|<=12M^5, em vez de 1
 ## 10/12/2026 — auditoria de uma possível cota condicional para D₂
 
 A tentativa de melhorar o expoente das coordenadas por uma cota universal \(|D_2|\le C M^2|D_0|\) foi refutada por uma família exata de cinco gaps positivos. Para \((x,y,z,w,v)=(1,t,t+1,1,2t^2+3t+1)\), temos \(D_0=-1\), \(D_2=(2t+3)(4t^5+18t^4+32t^3+25t^2+t-8)\) e \(M=2t^2+5t+4\); logo \(|D_2|/(M^2|D_0|)\to\infty\). Isso não altera a construção universal com coordenadas O(M^(9/2)); apenas mostra que a hipótese de cruzamento mútuo das três cordas, sozinha, não fornece a cota quadrática desejada. Documento: M3_M30_construcoes_maximas/contraexemplo_cota_condicional_D2_M2.md.
+
+
+## M=6 — estabilidade angular perto do limite superior (10/12/2026)
+
+Além do limite universal \(A_6\le\sqrt3/2\) e da prova de não atingibilidade, foi demonstrada uma estimativa de estabilidade: se \(a(P)\ge\sqrt3/2-\varepsilon\), para \(0\le\varepsilon<(\sqrt3-\sqrt2)/2\), então cada par consecutivo de segmentos tem distância angular projetiva no máximo \(6\varepsilon\). Ver `M6/estabilidade_angular_perto_raiz3_2.md`.
+
+**Escopo:** condição necessária para sequências maximizantes; não prova a existência de tais sequências e não determina se \(A_6=\sqrt3/2\). A constante 6 não foi otimizada.

@@ -363,3 +363,39 @@ Cada implicação exclui uma combinação de dois sinais, mantendo os outros oit
 assinaturas da enumeração bruta. Isso é uma contagem de vetores de sinais excluídos por essas duas regras, não uma classificação das assinaturas restantes. As restrições anteriores sobre \(E_{135},E_{136},E_{146},E_{246}\) ainda devem ser intersectadas; para contar o total exato de vetores sobreviventes, é necessário considerar sobreposições entre as exclusões.
 
 **Status:** as duas ordens de raízes são provadas por fatoração exata e pelas condições constantes já exigidas. A conclusão refere-se aos sinais dos determinantes; não substitui as condições de interioridade dos segmentos.
+
+
+### Interseção combinatória exata das quatro regras de sinais
+
+As quatro implicações necessárias registradas até aqui são:
+1. \(E_{136}>0\Rightarrow E_{135}>0\) e \(E_{146}>0\);
+2. \(E_{146}<0\Rightarrow E_{246}<0\);
+3. \(E_{147}<0\Rightarrow E_{247}<0\);
+4. \(E_{157}<0\Rightarrow E_{257}<0\).
+
+Enumerando os \(2^{10}=1024\) vetores binários de sinais e aplicando simultaneamente essas regras, sem impor ainda as demais desigualdades semialgébricas, restam exatamente **288 vetores**. A contagem considera as interseções entre as exclusões, evitando somar eliminações sobrepostas.
+
+A enumeração é puramente combinatória e pode ser reproduzida com o seguinte código Python:
+
+\`\`\`python
+from itertools import product
+
+names = ("135", "136", "137", "146", "147",
+         "157", "246", "247", "257", "357")
+valid = []
+for signs in product((-1, 1), repeat=10):
+    e = dict(zip(names, signs))
+    if e["136"] == 1 and (e["135"] != 1 or e["146"] != 1):
+        continue
+    if e["146"] == -1 and e["246"] != -1:
+        continue
+    if e["147"] == -1 and e["247"] != -1:
+        continue
+    if e["157"] == -1 and e["257"] != -1:
+        continue
+    valid.append(e)
+
+assert len(valid) == 288
+\`\`\`
+
+**Novo teto combinatório:** no máximo 288 das 1.024 assinaturas podem satisfazer essas quatro consequências necessárias. Não se afirma que qualquer uma das 288 seja realizável: ainda faltam as demais condições constantes, a interseção completa dos limites em \(c\), a interioridade dos segmentos e a validação geométrica.

@@ -136,3 +136,16 @@ A trajetória usa a permutação par/ímpar já provada. Multiplicando por (10M^
 A concorrência tripla para (C(t)=(t,t^2+\lambda t^3)) foi reduzida ao determinante quadrático (D_0+\lambda D_1+\lambda^2D_2), com coeficientes inteiros explícitos nas seis extremidades das três cordas. Para a família inteira, (\lambda=1/(10M^3)). O termo cúbico desaparece estruturalmente. Ver a derivação e o estado da pendência em `M3_M30_construcoes_maximas/README.md`.
 
 **Pendente:** provar que (100M^6D_0+10M^3D_1+D_2\ne0) para toda tripla de arestas relevantes com seis extremos distintos. A redução não é, por si só, uma prova de não concorrência.
+
+
+## Refinamento da redução algébrica cúbica — 10/12/2026
+
+A reta-suporte da corda (u_i,v_i), após normalização por v_i-u_i, tem coeficientes (-s_i-λq_i,1,p_i(1+λs_i)), com s_i=u_i+v_i, p_i=u_iv_i e q_i=s_i²-p_i. Para três cordas, a expansão exata do determinante pode ser organizada como
+
+D(λ)=D₀[1-λ(s₁+s₂+s₃)]+λ²D₂,
+
+D₀=(s₁-s₂)(p₃-p₁)-(s₁-s₃)(p₂-p₁),
+
+D₂=-(q₂-q₁)(p₃s₃-p₁s₁)+(q₃-q₁)(p₂s₂-p₁s₁).
+
+Logo, o coeficiente linear é exatamente -(s₁+s₂+s₃)D₀, não um termo independente. Isso sugere a divisão da prova em D₀=0 e D₀≠0. Se D₀=0, basta excluir D₂=0; se D₀≠0, ainda é necessário excluir cancelamento com o termo quadrático. Identidade simbólica obtida e conferida por substituição racional exata; prova universal ainda não concluída. Detalhes no README de M3_M30_construcoes_maximas/.

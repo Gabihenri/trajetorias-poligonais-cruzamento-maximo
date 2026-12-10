@@ -33,7 +33,7 @@ O verificador reconstrói simbolicamente as 50 linhas, limpa os denominadores li
 - as escalas (q_i) como polinômios não nulos com coeficientes não negativos;
 - as sete identidades polinomiais (mu^TB(d)=0) para cada certificado.
 
-Resultado da execução local: **72 certificados verificados; 504 identidades polinomiais exatas**.
+A rotina algébrica foi reproduzida localmente com SymPy e aritmética exata: **72 certificados verificados; 504 identidades polinomiais exatas**. O script publicado ainda não foi executado em GitHub Actions.
 
 Reprodução:
 ```bash

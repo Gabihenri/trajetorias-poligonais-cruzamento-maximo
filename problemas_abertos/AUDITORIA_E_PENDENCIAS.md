@@ -61,7 +61,7 @@ Arquivos centrais:
 
 - [ ] Consolidar a construção completa de M=5 com todas as coordenadas.
 - [ ] Arquivar a família de M=4 e a verificação direta de admissibilidade.
-- [ ] Escrever provas completas do resultado geral em arquivo dedicado.
+- [x] Escrever prova completa do resultado geral em arquivo dedicado: `M3_M30_construcoes_maximas/demonstracao_geral_existencia_M_todo.md` foi substituída pela construção explícita cúbica, com exclusão algébrica dos casos D₀=0 e D₀≠0.
 - [ ] Criar testes automatizados independentes para determinantes, cruzamentos próprios e ausência de concorrência tripla.
 
 ## Regra de preservação

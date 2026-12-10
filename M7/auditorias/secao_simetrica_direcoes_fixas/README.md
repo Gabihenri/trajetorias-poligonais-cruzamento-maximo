@@ -7,18 +7,23 @@ Este diretório registra uma auditoria exata de uma seção específica do espa�
 - Direções fixas: theta_i=(i-1)pi/8.
 - Normalização: c1=c3=0.
 - Variáveis: (c2,c4,c5,c6,c7).
-- O JSON contém 63 testemunhas racionais e 961 certificados de Gordan.
-- As 1.024 assinaturas correspondem a esta seção simétrica.
+- O pacote recuperado contém 63 testemunhas racionais e 961 certificados de Gordan.
+- As 1.024 assinaturas correspondem somente a esta seção simétrica.
 
-## Reprodução
+## Estado dos artefatos no Git
 
-Dependência: Python e SymPy.
+- `verificar_M7.py`: versionado neste diretório.
+- `certificados_M7.json`: recuperado e auditado localmente, mas ainda não incorporado ao Git. O verificador não pode ser executado em um clone limpo até que esse arquivo seja versionado no mesmo diretório.
+- ZIP original: recuperado localmente, 8.372 bytes, SHA-256 `311a11f64c3ea7c708565c66ece8b820badca8f44a9d77266df544e8eb38783d`.
 
-```bash
-python verificar_M7.py
-```
+Hashes do pacote recuperado:
+- JSON: `39ea55cabe3c3fb3ccb5307c9f531d9da0377f292febff7b4bcad7ccda9b2ef4`.
+- Verificador: `8a4cf8e3486d16c4884248972c7c2d0409b72ddea2826344b030ec7e9e455f86`.
+- LEIA-ME: `652ff04ac1a04dc4605f337a85392f311a9cf73f7a2bad201a858ca883cdd7f8`.
 
-Saída registrada em 10/12/2026:
+## Verificação já executada
+
+O verificador foi executado com o JSON original recuperado em 10/12/2026 e retornou:
 
 ```text
 AUDITORIA EXATA APROVADA
@@ -27,15 +32,11 @@ AUDITORIA EXATA APROVADA
 1024 assinaturas classificadas sem lacunas
 ```
 
-## Integridade do pacote original
+Após versionar `certificados_M7.json`, reproduzir com Python e SymPy:
 
-ZIP recuperado: 8.372 bytes  
-SHA-256: `311a11f64c3ea7c708565c66ece8b820badca8f44a9d77266df544e8eb38783d`
-
-Arquivos internos:
-- `certificados_M7.json` — 232.449 bytes; SHA-256 `39ea55cabe3c3fb3ccb5307c9f531d9da0377f292febff7b4bcad7ccda9b2ef4`.
-- `verificar_M7.py` — 2.096 bytes; SHA-256 `8a4cf8e3486d16c4884248972c7c2d0409b72ddea2826344b030ec7e9e455f86`.
-- `LEIA-ME.txt` — 652 bytes; SHA-256 `652ff04ac1a04dc4605f337a85392f311a9cf73f7a2bad201a858ca883cdd7f8`.
+```bash
+python verificar_M7.py
+```
 
 ## Não confundir
 

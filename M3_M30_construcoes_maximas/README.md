@@ -140,3 +140,48 @@ sem termo cúbico. Para a construção inteira deste diretório, (\lambda=1/(10M
 Essa identidade reduz a prova universal a mostrar que (D_0+ D_1/(10M^3)+D_2/(100M^6)\ne0) para toda tripla de arestas da permutação par/ímpar com seis extremos distintos. Os coeficientes são inteiros explícitos em seis índices.
 
 **Status:** redução simbólica estabelecida; ainda não foi demonstrada uma desigualdade uniforme que exclua o zero para todas as triplas e todo M. As verificações computacionais finitas anteriores até M=150 permanecem evidência, não substituem essa prova. Não declarar a família cúbica universalmente livre de concorrências triplas antes de fechar essa desigualdade.
+
+
+## Simplificação adicional do determinante cúbico — 10/12/2026
+
+Para cada uma das três cordas, escreva (s_i=u_i+v_i), (p_i=u_iv_i), (q_i=s_i^2-p_i). Após dividir a linha de coeficientes da reta por (v_i-u_i), a linha normalizada é
+
+\[
+(-s_i-\lambda q_i,\ 1,\ p_i(1+\lambda s_i)).
+\]
+
+Como a segunda coluna é constante, o determinante pode ser escrito diretamente como
+
+\[
+D(\lambda)=(x_2-x_1)(z_3-z_1)-(x_3-x_1)(z_2-z_1),
+\]
+
+com (x_i=-s_i-\lambda q_i) e (z_i=p_i+\lambda p_is_i). Portanto,
+
+\[
+D(\lambda)=D_0+\lambda D_1+\lambda^2D_2,
+\]
+
+onde
+
+\[
+D_0=(s_1-s_2)(p_3-p_1)-(s_1-s_3)(p_2-p_1),
+\]
+
+\[
+D_1=-(s_1+s_2+s_3)D_0,
+\]
+
+\[
+D_2=-(q_2-q_1)(p_3s_3-p_1s_1)+(q_3-q_1)(p_2s_2-p_1s_1).
+\]
+
+Em particular, a expressão assume a forma compacta
+
+\[
+\boxed{D(\lambda)=D_0[1-\lambda(s_1+s_2+s_3)]+\lambda^2D_2.}
+\]
+
+Essa identidade foi obtida por expansão simbólica e conferida por substituição exata em um caso racional. Ela melhora a redução anterior: o termo linear não é independente do termo constante. Para a escolha (\lambda=1/(10M^3)), a condição de não concorrência finita continua sendo (D(\lambda)\ne0).
+
+**Consequência para a estratégia de prova:** separar os casos (D_0\ne0) e (D_0=0). No segundo caso, o determinante reduz a (\lambda^2D_2), de modo que basta provar (D_2\ne0). No primeiro, ainda é necessário excluir o cancelamento entre (D_0[1-\lambda\sum s_i]) e (\lambda^2D_2). A identidade, por si só, não fecha nenhum desses casos universalmente; não altera o status de candidato validado finitamente até M=150.

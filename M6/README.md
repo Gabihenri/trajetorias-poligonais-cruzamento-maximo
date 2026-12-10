@@ -9,7 +9,7 @@ O código e o relatório JSON estão versionados em [experimentos](experimentos/
 - Arquivo: `resultados_M6_1000_trajetorias.csv`
 - Tamanho: 328.330 bytes.
 - SHA-256: `7cb63684989253c337503ccf341bd9ab28c3dd3529c6297207132b03a8e0ade2`.
-- 1.000 registros de dados + cabeçalho, 5 colunas.
+- 1.000 registros de dados + cabeçalho, 5 colunas. Cabeçalho confirmado: `trial`, `pair_crossings`, `distinct_points`, `vertices`, `intersections`.
 - Duas cópias recuperadas têm hashes idênticos.
 - Script SHA-256: `b7caa5feece9d8c9e0eea23629c57df6afac82e4818f3173668679a6d47e518d`.
 - Relatório JSON SHA-256: `e550ab2091dff1ff137dbee79868733a3d95386ed829411cc26a2633708d394d`.

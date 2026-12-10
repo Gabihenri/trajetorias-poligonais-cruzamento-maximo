@@ -328,3 +328,8 @@ A prova combina convexidade estrita, alternância das extremidades e exclusão e
 ## 12. Refinamento da construção combinatória — coordenadas O(M^(9/2)) (2026-12-10)
 
 A construção explícita da Seção 11 admite parâmetro mais econômico. Tomando n=ceil(5M^(5/2)) e lambda=1/n, a estimativa |D2|<=16M^5 implica |lambda^2 D2|<=16/25<1, impedindo o cancelamento do termo principal quando D0!=0. Para D0=0, permanece a identidade D2>0 válida para todo lambda>0. As coordenadas inteiras são X_k=nk, Y_k=nk^2+k^3, e crescem no máximo como O(M^(9/2)). Isso melhora o limite O(M^5) da Seção 11, sem provar optimalidade. Demonstração detalhada: M3_M30_construcoes_maximas/refinamento_coordenadas_O_M_9_2.md.
+
+
+## 13. Refinamento da constante de escala (2026-12-10)
+
+A desigualdade q=u²+uv+v²<=3M², junto de ps=uv(u+v)<=2M³, melhora |D2|<=16M^5 para |D2|<=12M^5. Logo n=ceil(4M^(5/2)) já basta para impedir cancelamento no caso D0!=0, pois |D2|/n²<=3/4<1. As coordenadas permanecem X_k=nk, Y_k=nk²+k³ e o expoente máximo continua 9/2. A prova completa e os limites estão em M3_M30_construcoes_maximas/refinamento_coordenadas_O_M_9_2.md.

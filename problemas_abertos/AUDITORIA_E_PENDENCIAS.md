@@ -17,12 +17,16 @@ Arquivos centrais:
 - [dez determinantes externos](../M7/determinantes/10_determinantes_externos.md)
 - [sistema conjunto de intervalos](../M7/determinantes/sistema_conjunto_intervalos_c.md)
 - [comparações das 14 diferenças](../M7/determinantes/comparacoes_limites_cadeias.md)
+- [sistemas semialgébricos por assinatura](../M7/determinantes/sistemas_semialgebricos_assinaturas.md)
+- [gerador de sistemas por assinatura](../M7/verificadores/classificar_sistemas_assinaturas.py)
 - [verificador das comparações](../M7/verificadores/comparar_limites_cadeias.py)
 - [demonstração algébrica detalhada](../M7/demonstracoes/determinantes_normalizacao_tipos_ordem.md)
 
 ### Pendências matemáticas
 - [x] Derivar e fatorar as 14 diferenças entre os dois limites inferiores e os sete superiores das cadeias; verificar as identidades com SymPy.
-- [ ] Determinar a satisfatibilidade conjunta das 13 condições não automáticas e integrá-las aos seis limites externos por assinatura.
+- [x] Construir simbolicamente os sistemas de limites e condições constantes para as 1024 assinaturas externas (geração estrutural, sem decisão de viabilidade).
+- [ ] Executar independentemente os verificadores de limites e de geração de assinaturas.
+- [ ] Determinar a satisfatibilidade conjunta das condições de cada assinatura e obter certificados de viabilidade/inviabilidade.
 - [ ] Eliminar ou parametrizar os oito parâmetros restantes sob as desigualdades.
 - [ ] Classificar quais assinaturas dos dez determinantes externos são realizáveis.
 - [ ] Incorporar as 20 condições de interioridade dos segmentos internos.

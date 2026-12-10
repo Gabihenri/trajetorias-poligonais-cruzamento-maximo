@@ -100,3 +100,10 @@ Total: **49.664 comparações cruzadas** geradas estruturalmente.
 Foram também reproduzidas as autoverificações estruturais do construtor: 25 termos de cadeia, 2 limites inferiores e 7 superiores das cadeias, 10 determinantes externos, 6 coeficientes externos não nulos e duas assinaturas extremas com contagens (2,13,20) e (8,7,20).
 
 **Limite de execução:** a primeira implementação do gerador mostrou custo excessivo por refatorar repetidamente determinantes e diferenças. Ela foi otimizada para pré-computar expressões e não fatorar todas as comparações durante a enumeração. A lógica otimizada foi executada em sessão SymPy e passou nos testes estruturais; a execução do arquivo Python diretamente no ambiente do repositório ainda deve ser repetida. Esses números não são contagens de assinaturas viáveis: são apenas a distribuição combinatória de limites e comparações.
+
+
+## Otimização do gerador e teste direto
+
+O gerador foi revisado para pré-computar, uma única vez, os 25 termos das cadeias, os dez determinantes externos, seus coeficientes em c e suas partes constantes. A enumeração não executa mais fatorações dentro do laço das 1024 assinaturas. O programa também passou a verificar internamente a distribuição esperada e o total de 49.664 comparações.
+
+O teste de regressão foi ajustado para importar e chamar diretamente `all_signatures()` e `build_system()` do gerador versionado, em vez de duplicar sua lógica. A mesma lógica otimizada foi reproduzida em sessão SymPy e confirmou os números acima. **Ainda falta executar o arquivo versionado e o pytest no ambiente do repositório**; portanto, a validação de execução independente permanece aberta.

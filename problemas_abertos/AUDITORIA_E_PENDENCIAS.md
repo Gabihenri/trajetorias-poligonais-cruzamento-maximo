@@ -35,6 +35,7 @@ Arquivos centrais:
 - [x] Corrigir no teste a comparação dos coeficientes externos para reutilizar os símbolos SymPy importados (evita objetos Symbol incompatíveis por hipóteses distintas).\n- [x] Reproduzir em sessão SymPy a conferência dos seis coeficientes, dos 16 termos constantes, dos quatro externos independentes e da enumeração estrutural.
 - [x] Eliminar a combinação de sinais a>0,b<0 (equivalentemente sgn(E135),sgn(E136)=(-,+)) por contradição direta com C3:356; restam no máximo 768 assinaturas.\n- [x] Derivar b>a no setor a>0,b>0 a partir de C3:356 e da ordem r<s.
 - [x] Derivar que E136>0 força simultaneamente E135>0 e E146>0; teto combinatório reduzido a 640 assinaturas.
+- [x] Provar que E146<0 implica E246<0 usando C2:124; verificar três testemunhas racionais para os demais pares de sinais nas 16 condições constantes.
 - [x] Usar E146=hs-qb>0 quando b<0 para forçar E135>0 e E146>0 no setor E136>0; reduzir o teto combinatório para 640 assinaturas.\n- [ ] Determinar a satisfatibilidade conjunta das condições de cada assinatura e obter certificados de viabilidade/inviabilidade.
 - [ ] Eliminar ou parametrizar os oito parâmetros restantes sob as desigualdades.
 - [ ] Classificar quais assinaturas dos dez determinantes externos são realizáveis.

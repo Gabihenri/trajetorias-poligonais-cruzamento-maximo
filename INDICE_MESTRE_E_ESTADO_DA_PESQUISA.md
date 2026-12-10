@@ -222,3 +222,8 @@ Além do limite universal \(A_6\le\sqrt3/2\) e da prova de não atingibilidade, 
 Foi incorporada uma identidade exata para a distância entre as interseções de duas retas que passam por um mesmo vértice com uma transversal. Junto da estabilidade angular, resulta que a separação entre os dois cruzamentos selecionados, dividida pela distância do vértice à transversal, é \(O(\varepsilon)\) quando \(a(P)\ge\sqrt3/2-\varepsilon\). Ver `M6/colapso_relativo_pontos_cruzamento.md`.
 
 **Escopo:** colapso relativo, não absoluto; não há controle de escala nem construção de família admissível. O resultado não determina \(A_6\).
+
+
+## M=6 — obstrução compacta a sequências quase ótimas (10/12/2026)
+
+Foi demonstrado um resultado condicional por compactação: nenhuma sequência normalizada com funcional tendendo a \(\sqrt3/2\) pode manter simultaneamente todos os comprimentos de segmentos uniformemente positivos e os cruzamentos selecionados uniformemente interiores. Se uma sequência quase ótima existir, terá de degenerar em comprimento de segmento ou posição de cruzamento. Documento: `M6/obstrucao_compacta_sequencias_quase_otimas.md`. O resultado não exclui sequências degenerantes e não determina \(A_6\).

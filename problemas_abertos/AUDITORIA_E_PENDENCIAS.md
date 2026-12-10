@@ -29,6 +29,9 @@ Arquivos centrais:
 - [x] Reproduzir em sessão SymPy as autoverificações estruturais do construtor e enumerar as 1024 assinaturas: 20 condições constantes e 15 limites por assinatura.
 - [x] Registrar a distribuição combinatória das quantidades de limites e as 49.664 comparações cruzadas geradas.
 - [ ] Executar os arquivos verificadores diretamente na raiz do repositório e integrar sua saída ao registro reprodutível.
+- [x] Otimizar o gerador por pré-computação dos termos, coeficientes e partes constantes.
+- [x] Alterar o teste para chamar diretamente as funções do gerador versionado.
+- [ ] Executar o pytest no ambiente do repositório; a reprodução local em sessão SymPy não substitui essa execução.
 - [ ] Determinar a satisfatibilidade conjunta das condições de cada assinatura e obter certificados de viabilidade/inviabilidade.
 - [ ] Eliminar ou parametrizar os oito parâmetros restantes sob as desigualdades.
 - [ ] Classificar quais assinaturas dos dez determinantes externos são realizáveis.

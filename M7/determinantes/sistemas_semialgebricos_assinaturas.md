@@ -831,3 +831,41 @@ Em particular, isso vale no setor \(E_{136}<0\), pois \(E_{136}=-b\). Para \(b<0
 ### Efeito sobre a enumeração
 
 A primeira relação é universal; as outras duas são condicionais a sinais já presentes na enumeração. Elas removem comparações de limites em setores específicos, mas não acrescentam, por si só, uma nova implicação entre sinais externos. A contagem combinatória permanece em 80 candidatas; ainda não foi feita a decisão de viabilidade semialgébrica de cada sistema.
+
+
+
+## Refinamento algébrico e correção de decomposições
+
+A comparação \(R_{247}-U_2\) admite a forma mais informativa
+\[
+R_{247}-U_2
+=\frac{E_{146}(v-p)+(q-hp)(v-s)}{q(s-p)}.
+\]
+Como \(q-hp>0\), \(v-s>0\), e \(q(s-p)>0\), o segundo termo do numerador é positivo. Portanto, o sinal não é determinado apenas pelo sinal de \(E_{146}\). Em particular, \(E_{146}\ge0\) implica \(R_{247}>U_2\), mas \(E_{146}<0\) exige uma comparação quantitativa:
+\[
+R_{247}<U_2
+\iff
+E_{146}<-\frac{(q-hp)(v-s)}{v-p}.
+\]
+Isso é mais forte do que a condição \(E_{146}<0\).
+
+**Correção de rigor sobre as comparações de \(R_{257}\).** As expressões simplificadas registradas anteriormente para \(R_{257}-U_3\) e \(R_{257}-U_6\), quando escritas apenas com \(C_{3:356}\) ou \(C_{3:345}\), omitiam um termo adicional. As identidades exatas são:
+\[
+R_{257}-U_3
+=\frac{-vC_{3:356}+b(r-v)}{r(s-1)}
++\frac{(r-v)(ap-r)}{r(p-r)},
+\]
+\[
+R_{257}-U_6
+=\frac{-vC_{3:345}+h(r-v)}{r(q-1)}
++\frac{(r-v)(ap-r)}{r(p-r)}.
+\]
+Pelas condições \(C_{3:356}>0\), \(C_{3:345}>0\), \(r-v<0\), \(ap-r<0\) e \(p-r<0\), o termo adicional é estritamente negativo. Assim, as conclusões anteriores permanecem válidas:
+\[
+b\ge0\Rightarrow R_{257}<U_3,
+\qquad
+R_{257}<U_6\quad\text{sempre}.
+\]
+A justificativa agora fica completa, sem omitir o termo que surge da definição de \(R_{257}\).
+
+Nenhuma dessas relações acrescenta, por si só, uma nova implicação entre sinais externos além das já contabilizadas. A enumeração de 80 continua sendo combinatória, não uma classificação de viabilidade.

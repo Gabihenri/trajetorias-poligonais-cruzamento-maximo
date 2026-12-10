@@ -3,6 +3,9 @@
 from collections import Counter
 from itertools import product
 import sympy as sp
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "verificadores"))
 from intersecao_intervalos_c import EXTERNAL, signed_chain_terms, determinant, c
 
 CHAIN_SIGNS = {

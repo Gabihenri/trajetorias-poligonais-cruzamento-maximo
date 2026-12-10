@@ -30,11 +30,11 @@ Esta é a área orientada dupla associada aos vetores (Q_j-Q_i) e (Q_k-Q_i); em 
 A substituição direta das coordenadas na definição produz as 35 expressões documentadas em [35_determinantes_normalizacao.md](../determinantes/35_determinantes_normalizacao.md). A lista é conferida por um verificador que reconstrói cada determinante a partir das coordenadas, em [verificar_determinantes.py](../verificadores/verificar_determinantes.py), e por um teste de regressão em [test_determinantes.py](../testes/test_determinantes.py).
 
 Uma correção que deve permanecer explícita é
-[
+\[
 E_{234}=hp-h-q+1,
-qquad -E_{234}=q-1+(1-p)h.
-]
-Logo, a expressão anterior (-p?\) não deve ser usada; a fórmula correta decorre diretamente da definição acima.
+\qquad -E_{234}=q-1+(1-p)h.
+\]
+A expressão correta decorre diretamente da definição acima e deve ser usada em todas as verificações subsequentes.
 
 ## 4. As cinco cadeias
 
@@ -50,36 +50,36 @@ end{aligned}
 ]
 No ramo em que (E_{123}=1>0), a condição de cadeia exige que os 25 termos escritos acima sejam positivos.
 
-Dezesseis desses termos não dependem de (c). Os nove dependentes de (c), já com o sinal orientado da cadeia, são:
-[
-egin{array}{ll}
-E_{167}=bv-sc,&-E_{256}=(p-s)c-bp+bv+s-v,\
+Dezesseis desses termos não dependem de \(c\). Os nove dependentes de \(c\), já com o sinal orientado da cadeia, são:
+\[
+\begin{array}{ll}
+E_{167}=bv-sc,&-E_{256}=(p-s)c-bp+bv+s-v,\\
 E_{367}=(1-s)c+b(v-1),&
-E_{467}=(q-s)c+b(v-q)+h(s-v),\
-E_{127}=v-pc,&-E_{237}=(1-p)c+v-1,\
+E_{467}=(q-s)c+b(v-q)+h(s-v),\\
+E_{127}=v-pc,&-E_{237}=(1-p)c+v-1,\\
 E_{347}=(1-q)c+h(v-1),&
--E_{457}=(r-q)c+a(q-v)+h(v-r),\
+-E_{457}=(r-q)c+a(q-v)+h(v-r),\\
 E_{567}=(r-s)c+a(s-v)+b(v-r).
-end{array}
-]
-Como (0<p<1<q<r<s<v), os coeficientes de (c) têm sinais determinados. Isolando (c), obtemos dois limites inferiores:
-[
-c>-rac{v-1}{1-p},qquad
-c>rac{a(v-q)+h(r-v)}{r-q},
-]
+\end{array}
+\]
+Como \(0<p<1<q<r<s<v\), os coeficientes de \(c\) têm sinais determinados. Isolando \(c\), obtemos dois limites inferiores:
+\[
+c>-\frac{v-1}{1-p},\qquad
+c>\frac{a(v-q)+h(r-v)}{r-q},
+\]
 e sete limites superiores:
-[
-egin{aligned}
-c&<rac{bv}{s},&
-c&<rac{b(v-p)+s-v}{s-p},&
-c&<rac{b(v-1)}{s-1},\
-c&<rac{b(v-q)+h(s-v)}{s-q},&
-c&<rac vp,&
-c&<rac{h(v-1)}{q-1},\
-c&<&rac{a(s-v)+b(v-r)}{s-r}.
-end{aligned}
-]
-A última desigualdade deve ser lida como (c<(a(s-v)+b(v-r))/(s-r)). Assim, as cadeias, isoladamente, impõem dois limites inferiores e sete superiores.
+\[
+\begin{aligned}
+c&<\frac{bv}{s},&
+c&<\frac{b(v-p)+s-v}{s-p},&
+c&<\frac{b(v-1)}{s-1},\\
+c&<\frac{b(v-q)+h(s-v)}{s-q},&
+c&<\frac vp,&
+c&<\frac{h(v-1)}{q-1},\\
+c&<\frac{a(s-v)+b(v-r)}{s-r}.
+\end{aligned}
+\]
+Assim, as cadeias, isoladamente, impõem dois limites inferiores e sete superiores.
 
 ## 5. Os dez determinantes externos
 

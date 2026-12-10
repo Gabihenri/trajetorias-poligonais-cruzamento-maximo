@@ -45,14 +45,11 @@ Este diretório trata exclusivamente da **contagem combinatória de cruzamentos*
 
 ## Demonstração geral para todo M
 
-Foi acrescentada a demonstração [demonstracao_geral_existencia_M_todo.md](demonstracao_geral_existencia_M_todo.md). Ela prova que, para todo M≥3, existe uma trajetória com coordenadas inteiras que realiza todos os Q(M) cruzamentos próprios em pontos distintos.
+Foi acrescentada a demonstração [demonstracao_geral_existencia_M_todo.md](demonstracao_geral_existencia_M_todo.md), agora baseada na construção explícita cúbica. Para todo M≥3, ela fornece coordenadas inteiras X_k=10M³k e Y_k=10M³k²+k³ e prova que todos os Q(M) pares não consecutivos se cruzam propriamente em pontos distintos.
 
-A prova separa três ingredientes:
-1. a permutação dos índices pares e ímpares, que garante a alternância das extremidades de quaisquer duas arestas não consecutivas;
-2. a convexidade estrita dos pontos sobre um gráfico, que transforma alternância em cruzamento próprio;
-3. uma escolha racional genérica que exclui colinearidades triplas e concorrências de três retas-suporte, assegurando a distinção dos cruzamentos.
+A prova combina: (1) convexidade estrita da curva k↦(k,k²+k³/(10M³)); (2) alternância das extremidades pela permutação par/ímpar; (3) exclusão algébrica da concorrência tripla, separando D₀=0 e D₀≠0 no determinante normalizado.
 
-A busca computacional M3–M30 fornece exemplos reproduzíveis; a prova geral não depende desses 28 exemplos. Uma fórmula explícita simples para as coordenadas inteiras e limites quantitativos para seu tamanho continuam em aberto. Este resultado é exclusivamente combinatório e não resolve A_M.
+A família tem coordenadas de tamanho máximo O(M⁵). A demonstração é universal e não depende dos 28 exemplos M3–M30 nem da auditoria finita até M=150. O antigo argumento de escolha racional genérica não é mais necessário para este teorema. O resultado é exclusivamente combinatório e não resolve A_M.
 
 
 ### Verificação computacional auxiliar do lema

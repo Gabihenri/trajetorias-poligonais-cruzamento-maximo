@@ -42,3 +42,10 @@ Nenhuma fórmula ou conclusão pendente de verificação deve ser promovida a re
 
 - [Auditoria da fórmula geral para A_M](demonstracoes/auditoria_formula_geral_AM.md): separa o limite superior já justificável das lacunas na admissibilidade da construção e na não atingibilidade para M par.
 - [Registro técnico do lote de 230 certificados universais com gaps variáveis em M=7](M7/auditorias/certificados_gordan_variaveis_gaps_lote_230.md): resultado algébrico documentado, com artefatos de reprodução ainda pendentes.
+
+
+## Estudos M4–M6 com documentação técnica
+
+- M4: [demonstração completa de A4](M4/demonstracao_A4_familia_e_supremo.md) e [verificador simbólico](M4/verificadores/verificar_A4.py).
+- M5: [construção exata atingente de A5](M5/demonstracao_A5_construcao_exata.md) e [verificador simbólico](M5/verificadores/verificar_A5.py).
+- M6: [índice e estado dos estudos](M6/README.md), [experimento de 1.000 trajetórias](M6/experimento_1000_trajetorias_2026-12-06.md) e [auditoria do candidato 0.86598](M6/auditoria_candidato_086598.md).

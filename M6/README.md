@@ -70,3 +70,5 @@ Foi provada uma identidade exata para duas retas que passam por um vértice comu
 |X_i-Y_i|\le\frac{6\varepsilon}{(\sqrt3/2-\varepsilon)^2}d(V_i,T_i).
 \]
 Assim, a separação entre esses cruzamentos tende a zero relativamente à distância do vértice comum à reta transversal, quando \(\varepsilon\to0\). Não há limite absoluto sem controle de escala. Ver [colapso_relativo_pontos_cruzamento.md](colapso_relativo_pontos_cruzamento.md).
+
+**Refinamento:** normalizando a trajetória pelo diâmetro dos vértices \(D\), vale também \(|X_i-Y_i|/D\le6\varepsilon/(\sqrt3/2-\varepsilon)^2\). Portanto, os pares de cruzamentos selecionados colapsam em distância absoluta na normalização de diâmetro 1. Isso não identifica o ponto-limite.

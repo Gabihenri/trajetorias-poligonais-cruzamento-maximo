@@ -43,3 +43,12 @@ A prova considera o trio de segmentos não consecutivos \(S_1,S_3,S_5\): três d
 Demonstração e escopo: [limite_superior_A6_raiz3_2.md](limite_superior_A6_raiz3_2.md).
 
 **Classificação:** limite superior universal demonstrado. Não prova atingibilidade, não prova que \(A_6\) seja igual ao limite e não valida o candidato histórico reportado como 0,86598. Permanecem em aberto a compatibilidade geométrica das condições de igualdade e a recuperação das coordenadas originais desse candidato.
+
+
+## Não atingibilidade do limite superior — 10/12/2026
+
+Foi demonstrado por contradição que nenhuma trajetória admissível de seis segmentos atinge exatamente \(\sqrt3/2\). Se a igualdade ocorresse, os quatro trios independentes (1,3,5), (1,3,6), (1,4,6) e (2,4,6) teriam de ser equiespaçados no círculo projetivo. A unicidade da terceira direção força \(S_1\parallel S_2\), \(S_3\parallel S_4\) e \(S_5\parallel S_6\). Em particular, \(S_3,S_4\) seriam colineares consecutivos; como seus interiores não podem se sobrepor, \(S_1\) não poderia cruzar propriamente ambos, embora os pares (1,3) e (1,4) devam cruzar.
+
+Demonstração: [nao_atingibilidade_limite_raiz3_2.md](nao_atingibilidade_limite_raiz3_2.md).
+
+**Conclusão precisa:** \(A_6\le\sqrt3/2\), e nenhum elemento admissível atinge esse limite. Isso não decide se o supremo é igual ao limite ou estritamente menor. A prova depende da regra de admissibilidade que proíbe sobreposição colinear também para segmentos consecutivos; essa hipótese deve permanecer explícita na definição formal.

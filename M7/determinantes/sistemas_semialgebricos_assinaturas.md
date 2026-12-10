@@ -728,3 +728,55 @@ Isso não elimina uma assinatura isoladamente, mas informa a ordem entre a raiz 
 ### Estado das comparações
 
 Foram estabelecidas \(L_2<R_{247}\), \(L_2<R_{257}\) e a identidade de sinal entre \(R_{247}-U_4\) e \(E_{146}\). As comparações restantes de \(R_{247}\) com \(U_2,U_3\) e de \(R_{257}\) com \(U_3,U_4,U_6\) continuam sem sinal universal demonstrado. A contagem combinatória de 80 não muda; ainda não é uma contagem de sistemas semialgebricamente viáveis.
+
+
+
+## Auditoria algébrica das cinco comparações restantes
+
+Substituindo as definições das raízes e dos limites, as diferenças ficam:
+
+\[
+R_{247}-U_2=
+\frac{bpq-bqv-hpv+hsv-qs+qv}{q(s-p)}.
+\]
+
+\[
+R_{247}-U_3=
+\frac{hv(s-1)-bq(v-1)}{q(s-1)}.
+\]
+
+\[
+R_{257}-U_3=
+\frac{N_{573}}{(p-r)(s-1)},
+\]
+com
+\[
+N_{573}=aps-ap-asv+av-bpv+bp+brv-br-rs+r+sv-v.
+\]
+
+\[
+R_{257}-U_4=
+\frac{N_{574}}{(p-r)(q-s)},
+\]
+com
+\[
+\begin{aligned}
+N_{574}={}&apq-aps-aqv+asv-bpq+bpv+bqr-brv\\
+&+hps-hpv-hrs+hrv-qr+qv+rs-sv.
+\end{aligned}
+\]
+
+\[
+R_{257}-U_6=
+\frac{N_{576}}{(p-r)(q-1)},
+\]
+com
+\[
+N_{576}=apq-ap-aqv+av-hpv+hp+hrv-hr-qr+qv+r-v.
+\]
+
+Sob a ordem \(0<p<1<q<r<s<v\), os sinais dos denominadores são conhecidos. Entretanto, não foi demonstrado que os numeradores tenham sinal fixo a partir das 16 condições constantes e das demais desigualdades já estabelecidas. Portanto, estas expressões permanecem comparações abertas: não são usadas para eliminar assinaturas nem para afirmar uma ordem universal.
+
+A comparação \(R_{247}-U_4\) já está resolvida pela identidade proporcional a \(E_{146}\) registrada acima. Esta seção documenta somente as cinco comparações ainda pendentes e suas expressões exatas, evitando substituir uma prova de sinal por inspeção numérica.
+
+**Estado:** nenhuma nova regra de implicação entre sinais foi acrescentada; a contagem combinatória permanece em 80 candidatas, sem conclusão sobre a viabilidade semialgébrica global.

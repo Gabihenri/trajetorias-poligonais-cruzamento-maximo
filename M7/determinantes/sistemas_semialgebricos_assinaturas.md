@@ -630,3 +630,57 @@ As diferenças \(R_{157}-U_2\), \(R_{357}-U_2\), \(R_{157}-U_4\) e \(R_{357}-U_4
 ### Efeito sobre a análise
 
 A nova relação \(R_{357}<U_3\) simplifica a interseção em \(c\), mas não produz nova implicação entre sinais externos. A contagem combinatória permanece em 80 candidatas segundo as regras necessárias já enumeradas. A viabilidade semialgébrica dessas candidatas continua em aberto.
+
+
+
+## Comparações de R247 e R257 com limites: relações provadas
+
+Usando as condições constantes \(C_{2:234}=q-1+h(1-p)>0\),
+\(C_{3:235}=a(1-p)+r-1>0\) e \(C_{2:256}=b(r-p)-a(s-p)+(s-r)>0\), além de \(hp<q\) e \(r-ap>0\), obtemos:
+
+\[
+R_{247}-L_1
+=\frac{(p-v)[hp-h-q+1]}{(p-1)(p-q)}>0,
+\]
+pois \(hp-h-q+1=-C_{2:234}<0\), \(p-v<0\) e \((p-1)(p-q)>0\). Portanto \(L_1<R_{247}\).
+
+\[
+R_{257}-L_1
+=\frac{(p-v)[ap-a-r+1]}{(p-1)(p-r)}>0,
+\]
+pois \(ap-a-r+1=-C_{3:235}<0\). Portanto \(L_1<R_{257}\).
+
+Duas comparações com limites superiores:
+\[
+R_{247}-U_5=\frac{(p-v)(hp-q)}{p(p-q)}<0,
+\qquad
+R_{247}-U_6=
+\frac{(q-v)[hp-h-q+1]}{(p-q)(q-1)}<0.
+\]
+Logo \(R_{247}<U_5\) e \(R_{247}<U_6\).
+
+Para \(R_{257}\), escrevendo
+\[
+H=ap-as-bp+br-r+s=C_{2:256}>0,
+\]
+temos
+\[
+R_{257}-U_2=\frac{(p-v)H}{(p-r)(p-s)}<0,
+\]
+\[
+R_{257}-U_7=\frac{(r-v)H}{(p-r)(r-s)}<0.
+\]
+Assim, \(R_{257}<U_2\) e \(R_{257}<U_7\). Além disso,
+\[
+R_{257}-U_5=\frac{(p-v)(ap-r)}{p(p-r)}<0
+\]
+por \(r-ap>0\). Portanto \(R_{257}<U_5\).
+
+### Consequências condicionais
+
+- \(E_{247}>0\Rightarrow c<R_{247}<U_5,U_6\); esses dois limites superiores são automáticos.
+- \(E_{247}<0\Rightarrow c>R_{247}>L_1\); o limite inferior \(L_1\) é automático.
+- \(E_{257}>0\Rightarrow c<R_{257}<U_2,U_5,U_7\); esses três limites superiores são automáticos.
+- \(E_{257}<0\Rightarrow c>R_{257}>L_1\); o limite inferior \(L_1\) é automático.
+
+As comparações \(R_{247}-L_2\), \(R_{247}-U_2\), \(R_{247}-U_4\), \(R_{257}-L_2\), \(R_{257}-U_3\), \(R_{257}-U_4\) e \(R_{257}-U_6\) não recebem sinal universal a partir das condições usadas nesta seção. Não se conclui nova eliminação de assinaturas. A contagem de 80 continua sendo apenas a contagem combinatória após as implicações necessárias já registradas, não uma contagem de sistemas semialgebricamente viáveis.

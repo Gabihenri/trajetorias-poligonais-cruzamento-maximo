@@ -23,3 +23,10 @@ A trajetória da tentativa 912 tem separação angular mínima aproximada 0,6421
 Ver [auditoria do candidato](auditoria_candidato_086598.md). Foram recuperados apenas vértices arredondados a três casas e direções reportadas. Ao usar esses arredondamentos como coordenadas exatas, alguns parâmetros de interseção ficam fora de (0,1). Isso não invalida a construção original, mas mostra que os dados arredondados não a certificam. Coordenadas originais com precisão integral e verificador permanecem pendentes.
 
 **Não confundir os dois estudos.** Nenhum deles demonstra o valor ótimo A_6.
+
+
+## Revalidação independente do CSV — 10/12/2026
+
+O arquivo recuperado em outro chat tem tamanho de 328.330 bytes e SHA-256 idêntico ao artefato histórico já registrado acima. Uma auditoria independente com `fractions.Fraction` reconstituiu os parâmetros de cada cruzamento e verificou interioridade estrita, pares não consecutivos, coordenadas racionais exatas, ausência de pontos repetidos e consistência das contagens em todos os 1.000 registros. Resultado: 1.000/1.000 trajetórias aprovadas e 2.370 interseções próprias verificadas. Relatório: [auditoria_revalidacao_csv_1000_2026-12-10.md](auditoria_revalidacao_csv_1000_2026-12-10.md).
+
+A revalidação confirma a integridade do experimento, mas não determina (A_6). O CSV bruto ainda precisa ser incorporado ao Git; o relatório não substitui o arquivo de dados.

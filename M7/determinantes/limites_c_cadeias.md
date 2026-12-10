@@ -22,7 +22,7 @@ As cinco cadeias orientadas têm 25 termos positivos. Dezesseis deles não depen
 | \((r-q)c+a(q-v)+h(v-r)\) | \(r-q>0\) | \(c>\dfrac{a(v-q)+h(r-v)}{r-q}\) |
 | \((r-s)c+a(s-v)+b(v-r)\) | \(r-s<0\) | \(c<\dfrac{a(s-v)+b(v-r)}{s-r}\) |
 
-Portanto, **somente a partir das cinco cadeias**, as condições dependentes de \(c\) são equivalentes a quatro limites inferiores e cinco superiores, conforme a tabela.
+Portanto, **somente a partir das cinco cadeias**, as condições dependentes de \(c\) são equivalentes a **dois limites inferiores e sete superiores**, conforme a tabela.
 
 ## Verificação computacional
 

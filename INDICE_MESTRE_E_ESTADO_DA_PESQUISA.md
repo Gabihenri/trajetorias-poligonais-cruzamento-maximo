@@ -128,7 +128,7 @@ A trajetória usa a permutação par/ímpar já provada. Multiplicando por (10M^
 
 **Evidência:** auditoria exata com `Fraction` para todos os M=3,...,150: todos os pares não consecutivos cruzam propriamente e todos os pontos de cruzamento são distintos. A família evita a enumeração cartesiana e tem fórmula explícita.
 
-**Limite lógico:** ainda falta provar para todo M a não concorrência tripla das retas-suporte dessa família. Portanto, até essa prova, o resultado é uma construção candidata com validação finita até M=150, não um novo teorema universal. A prova genérica de existência anterior continua sendo a garantia universal de existência, sem o limite polinomial explícito.
+**Estado atualizado em 10/12/2026:** a não concorrência tripla foi provada universalmente, separando os casos D₀=0 e D₀≠0 no determinante normalizado. A família cúbica é agora uma construção explícita inteira provada para todo M≥3, com crescimento máximo O(M⁵). A demonstração completa substitui a antiga prova genérica como argumento principal: M3_M30_construcoes_maximas/demonstracao_geral_existencia_M_todo.md.
 
 
 ## Redução simbólica da pendência da família cúbica
@@ -187,3 +187,9 @@ A pendência de não concorrência tripla da família C_k=(k,k²+k³/(10M³)) fo
 Com convexidade estrita e alternância das extremidades pela permutação par/ímpar, isso prova que a construção cúbica inteira realiza todos os Q(M)=(M−1)(M−2)/2 cruzamentos próprios e distintos para todo M≥3. Coordenadas inteiras: X_k=10M³k, Y_k=10M³k²+k³; crescimento máximo O(M⁵). Demonstração detalhada no README de M3_M30_construcoes_maximas/.
 
 **Classificação:** teorema combinatório universal com construção explícita e coordenadas de crescimento polinomial. Não é resultado sobre o funcional angular A_M.
+
+
+## Auditoria editorial da prova geral combinatória — 10/12/2026
+
+A demonstração geral foi reescrita para usar exclusivamente a família cúbica explícita, em vez da escolha genérica racional. O texto agora contém a prova de convexidade, o lema de alternância, a fórmula do determinante de três cordas, a estimativa |D₂|≤16M⁵ para D₀≠0 e a identidade positiva por gaps para D₀=0. Também explicita a distinção de cruzamentos quando duas arestas compartilham um extremo. O README local e a lista de pendências foram sincronizados; a tarefa de escrever a prova geral completa foi marcada como concluída.
+

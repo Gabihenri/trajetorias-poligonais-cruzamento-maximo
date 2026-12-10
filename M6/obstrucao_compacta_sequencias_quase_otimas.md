@@ -50,3 +50,27 @@ Esta é uma disjunção necessária; não identifica qual mecanismo ocorre, nem 
 - Se a admissibilidade apenas proibir sobreposição entre pares não consecutivos, o argumento não estabelece contradição e deverá ser reformulado.
 
 **Classificação:** teorema condicional demonstrado por compactação, com hipóteses explícitas.
+
+
+## Corolário quantitativo em forma de mínimo
+
+Para cada trajetória \(P^{(n)}\), denote por
+\[
+\ell_n=\min_{1\leq i\leq6}|S_i^{(n)}|
+\]
+o menor comprimento de segmento. Seja \(\mu_n\) o menor, entre todos os cruzamentos selecionados na condição 3 (para os três pares consecutivos), dos parâmetros normalizados de posição e de suas distâncias a 1:
+\[
+\mu_n=\min\{t,1-t:\ t\text{ é um parâmetro de um cruzamento selecionado em um dos segmentos envolvidos}\}.
+\]
+Defina
+\[
+\rho_n=\min\{\ell_n,\mu_n\}.
+\]
+Se \(a(P^{(n)})\to\sqrt3/2\), então necessariamente
+\[
+\boxed{\liminf_{n\to\infty}\rho_n=0.}
+\]
+
+**Prova.** Se o liminf fosse positivo, existiria \(c>0\) e uma subsequência na qual \(\ell_n\geq c\) e \(\mu_n\geq c\). Isso forneceria exatamente as uniformidades das condições 2 e 3 do teorema, contradizendo a obstrução compacta. Portanto, o liminf é zero. Extraindo uma subsequência, \(\rho_n\to0\). \(\square\)
+
+**Leitura correta:** ao longo de alguma subsequência, o menor comprimento ou a menor margem de extremidade dos cruzamentos selecionados tende a zero. O corolário não determina qual dos dois mecanismos ocorre, nem afirma que todos os segmentos ou todos os cruzamentos degeneram.

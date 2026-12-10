@@ -83,3 +83,7 @@ Provado que não pode existir sequência admissível normalizada por diâmetro, 
 ## Obstrução à degeneração por extremidades — 10/12/2026
 
 Refinamento do teorema de compactação: se uma sequência M6 normalizada satisfaz \(a(P^{(n)})\to\sqrt3/2\) e todos os seis segmentos têm comprimento uniformemente positivo, então surge uma contradição mesmo sem supor que os cruzamentos estejam afastados das extremidades. A separação angular entre a transversal \(S_1\) e \(S_3,S_4\) exclui o caso em que os dois cruzamentos colapsam no vértice comum. Portanto, qualquer sequência quase ótima, se existir, precisa ter algum comprimento de segmento tendendo a zero ao longo de uma subsequência. Ver [obstrucao_extremidades_por_separacao_angular.md](obstrucao_extremidades_por_separacao_angular.md). A conclusão depende da proibição de sobreposição colinear também para pares consecutivos.
+
+## Propagação da degeneração — 10/12/2026
+
+Se \(S_1\to0\) numa sequência quase ótima M6, os quatro cruzamentos de \(S_1\) com \(S_3,S_4,S_5,S_6\) ficam mutuamente próximos. Aplicando a obstrução local aos pares consecutivos \((S_3,S_4)\) e \((S_5,S_6)\), ambos cruzados por \(S_1\), segue que \(\min(|S_3|,|S_4|)\to0\) e \(\min(|S_5|,|S_6|)\to0\). É uma propagação necessária, não uma contradição. Ver [propagacao_degeneracao_segmento_curto.md](propagacao_degeneracao_segmento_curto.md).

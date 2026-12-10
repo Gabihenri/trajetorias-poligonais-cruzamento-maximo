@@ -19,6 +19,7 @@ Arquivos centrais:
 - [comparações das 14 diferenças](../M7/determinantes/comparacoes_limites_cadeias.md)
 - [sistemas semialgébricos por assinatura](../M7/determinantes/sistemas_semialgebricos_assinaturas.md)
 - [gerador de sistemas por assinatura](../M7/verificadores/classificar_sistemas_assinaturas.py)
+- [teste estrutural das assinaturas](../M7/testes/test_assinaturas_estrutura.py)
 - [verificador das comparações](../M7/verificadores/comparar_limites_cadeias.py)
 - [demonstração algébrica detalhada](../M7/demonstracoes/determinantes_normalizacao_tipos_ordem.md)
 

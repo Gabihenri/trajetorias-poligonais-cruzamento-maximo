@@ -11,7 +11,7 @@ EXPECTED_CUMULATIVE = (640, 512, 384, 288, 240, 215, 185, 157, 101)
 
 
 def implications(s):
-    """Retorna as oito regras necessárias, na ordem documentada."""
+    """Retorna as nove regras necessárias, na ordem documentada."""
     return (
         not (s[136] > 0 and (s[135] < 0 or s[146] < 0)),
         not (s[146] < 0 and s[246] > 0),

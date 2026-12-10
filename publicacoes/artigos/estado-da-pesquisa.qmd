@@ -1,0 +1,80 @@
+---
+title: "Trajetórias poligonais com cruzamento próprio entre segmentos não consecutivos"
+subtitle: "Formulação do problema e estado dos resultados"
+abstract: |
+  Estudamos trajetórias poligonais planas nas quais todo par de segmentos não consecutivos se cruza propriamente. O problema angular consiste em maximizar o menor seno do ângulo entre as direções de tais segmentos, sob condições de não degenerescência, distinção dos pontos de cruzamento e ausência de concorrências triplas. Este manuscrito organiza a formulação e apresenta o estado dos resultados registrados no projeto; a consolidação das demonstrações e a auditoria bibliográfica precedem a submissão editorial.
+keywords:
+  - geometria combinatória
+  - trajetórias poligonais
+  - cruzamentos próprios
+  - otimização angular
+lang: pt-BR
+---
+
+## 1. Formulação
+
+Considere uma trajetória poligonal
+\[
+P_0\to P_1\to\cdots\to P_M,
+\]
+com segmentos \(S_i=P_{i-1}P_i\) e direções angulares \(\theta_i\), consideradas módulo \(\pi\).
+
+A trajetória é admissível quando:
+
+1. todos os segmentos são não degenerados;
+2. todo par de segmentos não consecutivos se cruza propriamente;
+3. os pontos de cruzamento são distintos;
+4. não há concorrência de três ou mais segmentos;
+5. não há sobreposições colineares.
+
+Definimos
+\[
+a(P)=\min_{|i-j|\geq 2}|\sin(\theta_i-\theta_j)|
+\]
+e
+\[
+A_M=\sup_{P\in\mathcal C_M}a(P),
+\]
+onde \(\mathcal C_M\) é a classe das trajetórias admissíveis com \(M\) segmentos.
+
+## 2. Resultados registrados no projeto
+
+O documento mestre do repositório registra a fórmula geral
+\[
+A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right),\qquad M\geq3,
+\]
+com máximo atingido para \(M\) ímpar e supremo não atingido para \(M\) par.
+
+Os casos particulares registrados incluem:
+
+| Caso | Valor | Situação registrada |
+|---|---:|---|
+| \(M=4\) | \(1\) | Supremo não atingido |
+| \(M=5\) | \(\sqrt{3}/2\) | Atingido |
+| \(M=7\) | \(\sqrt{2}/2\) | Atingido |
+
+**Nota de rigor editorial.** Esta tabela reproduz o estado declarado no documento mestre do projeto. Antes de submissão, a prova geral, a construção admissível e a auditoria bibliográfica deverão ser consolidadas e verificadas em sua forma final. A investigação de classificação de ordens e componentes em \(M=7\) permanece um problema separado e não deve ser apresentada como concluída.
+
+## 3. Programa de verificação computacional
+
+A pesquisa mantém uma separação explícita entre:
+
+- demonstrações matemáticas;
+- derivações simbólicas;
+- scripts ainda não executados;
+- testes efetivamente executados;
+- conjecturas e questões abertas.
+
+Os scripts e certificados devem ser citados a partir de seus caminhos no repositório, com identificação de versão ou commit quando a afirmação depender de uma execução específica.
+
+## 4. Reprodutibilidade e histórico
+
+O material técnico e o histórico de correções permanecem no [repositório principal](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo). Este manuscrito é uma camada editorial: não substitui os arquivos de demonstração, os verificadores ou as auditorias técnicas.
+
+## 5. Etapas editoriais pendentes
+
+1. Consolidar a prova geral em formato de artigo, com todas as hipóteses e lemas explícitos.
+2. Revisar as construções de admissibilidade e os casos particulares.
+3. Concluir a auditoria bibliográfica de novidade.
+4. Vincular cada afirmação computacional ao seu script e certificado reproduzível.
+5. Definir autoria, afiliação, referências bibliográficas e periódico ou evento de destino.

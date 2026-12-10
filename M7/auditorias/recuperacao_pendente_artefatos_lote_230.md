@@ -46,3 +46,16 @@ Até essa execução, a alegação de que o lote 230 contém os 72 anteriores e,
 ## Próximo passo técnico
 
 Recuperar o arquivo original de dados/ZIP da conversa ou do ambiente em que a execução foi realizada. Depois, incorporar os arquivos sem sobrescrever os artefatos de 72, calcular hashes e executar o comparador e o verificador independente.
+
+
+## Atualização de recuperação — 10/12/2026, etapa seguinte
+
+Foi feita nova varredura da Biblioteca persistente, incluindo listagem recursiva de arquivos e busca por nomes/conteúdo associados a M7, certificados, Gordan, auditoria e gaps. Foram recuperados outros artefatos de otimização M7/M8, mas **nenhum deles é o lote de 230 certificados de Gordan com gaps variáveis**.
+
+Em particular, o arquivo `relatorio_otimizacao_M7_M8.json` (5.908 bytes) contém duas trajetórias inteiras de busca local, uma para M7 e outra para M8. Essas trajetórias foram auditadas separadamente com interseções calculadas em `fractions.Fraction`:
+- M7: os 15 pares não consecutivos cruzam propriamente e os 15 pontos são distintos;
+- M8: os 21 pares não consecutivos cruzam propriamente e os 21 pontos são distintos.
+
+Esse resultado combinatório foi documentado em `M7_M8_cruzamentos_maximos/` com verificador independente. **Não é certificado de Gordan, não trata gaps variáveis e não substitui o lote de 230.** A separação explícita foi registrada para impedir mistura de artefatos com nomes/escopos próximos.
+
+O arquivo bruto de 230 continua não localizado. A comparação formal com as 72 chaves permanece bloqueada; a contagem de 158 adicionais continua não confirmada. Não houve reconstrução inferida de pesos nem geração de certificados substitutos.

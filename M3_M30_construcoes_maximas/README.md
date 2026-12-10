@@ -41,3 +41,15 @@ Contagens verificadas: Q(M)=(M-1)(M-2)/2, de M=3 a M=30.
 ## Limite do resultado
 
 Este diretório trata exclusivamente da **contagem combinatória de cruzamentos**. Não calcula nem certifica o funcional angular a(P), os supremos A_M, nem a fórmula geral angular. Coordenadas grandes também não são evidência de otimalidade angular.
+
+
+## Demonstração geral para todo M
+
+Foi acrescentada a demonstração [demonstracao_geral_existencia_M_todo.md](demonstracao_geral_existencia_M_todo.md). Ela prova que, para todo M≥3, existe uma trajetória com coordenadas inteiras que realiza todos os Q(M) cruzamentos próprios em pontos distintos.
+
+A prova separa três ingredientes:
+1. a permutação dos índices pares e ímpares, que garante a alternância das extremidades de quaisquer duas arestas não consecutivas;
+2. a convexidade estrita dos pontos sobre um gráfico, que transforma alternância em cruzamento próprio;
+3. uma escolha racional genérica que exclui colinearidades triplas e concorrências de três retas-suporte, assegurando a distinção dos cruzamentos.
+
+A busca computacional M3–M30 fornece exemplos reproduzíveis; a prova geral não depende desses 28 exemplos. Uma fórmula explícita simples para as coordenadas inteiras e limites quantitativos para seu tamanho continuam em aberto. Este resultado é exclusivamente combinatório e não resolve A_M.

@@ -483,3 +483,38 @@ E_{147}<0\Longrightarrow E_{246}<0.
 Aplicando esta nova implicação às regras necessárias acumuladas anteriormente, a enumeração exata dos \(2^{10}=1024\) vetores de sinais deixa **80 assinaturas**. A contagem foi reproduzida por enumeração exaustiva local dos vetores binários.
 
 Este resultado ainda é apenas um filtro combinatório: não prova que alguma das 80 assinaturas seja realizável, nem que todas as demais sejam geometricamente impossíveis sem as hipóteses usadas nas implicações já demonstradas. O próximo passo é comparar sistematicamente as demais raízes externas com os limites \(L_1,L_2,U_1,\ldots,U_7\) e registrar cada eliminação com suas hipóteses explícitas.
+
+
+
+## Auditoria cruzada de R147 com os limites U1, U3, U4 e U6
+
+A raiz de \(E_{147}\) é \(R_{147}=vh/q\). As diferenças com três limites superiores das cadeias simplificam para
+
+\[
+R_{147}-U_1=\frac{v}{qs}E_{146},
+\]
+\[
+R_{147}-U_3=\frac{v-1}{q(s-1)}E_{146},
+\]
+\[
+R_{147}-U_4=\frac{v-q}{q(s-q)}E_{146}.
+\]
+
+Sob \(1<q<r<s<v\), todos os fatores que multiplicam \(E_{146}\) são estritamente positivos. Portanto, as três diferenças têm o mesmo sinal:
+\[
+\operatorname{sgn}(R_{147}-U_1)
+=\operatorname{sgn}(R_{147}-U_3)
+=\operatorname{sgn}(R_{147}-U_4)
+=\operatorname{sgn}(E_{146}).
+\]
+
+Consequência: a exigência simultânea \(c>R_{147}\) (isto é, \(E_{147}<0\)) e \(c<U_j\), para qualquer \(j\in\{1,3,4\}\), força \(E_{146}<0\). As três comparações não são três eliminações independentes; são a mesma restrição repetida em três limites da cadeia.
+
+Há ainda
+\[
+R_{147}-U_6
+=\frac{h(q-v)}{q(q-1)}<0,
+\]
+pois \(h>0\) e \(v>q>1\). Assim \(R_{147}<U_6\) sempre. Quando \(E_{147}>0\), temos \(c<R_{147}<U_6\), de modo que a condição \(c<U_6\) fica automaticamente satisfeita. Quando \(E_{147}<0\), essa comparação não elimina a assinatura por si só.
+
+**Resultado desta auditoria:** confirmação algébrica independente das comparações com \(U_1,U_3,U_4,U_6\); nenhuma nova redução no número de assinaturas além da implicação já registrada \(E_{147}<0\Rightarrow E_{146}<0\). A contagem combinatória permanece em 80 sob o conjunto de regras acumuladas.

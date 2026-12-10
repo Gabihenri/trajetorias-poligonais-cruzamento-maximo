@@ -102,3 +102,10 @@ A prova usa:
 - homotetia por denominador comum para obter coordenadas inteiras.
 
 **Classificação:** prova matemática de existência combinatória, não apenas evidência M3–M30. Não fornece fórmula explícita simples nem limite ótimo de tamanho das coordenadas. Não implica resultado para o funcional angular A_M. O gerador probabilístico atual é uma ferramenta experimental e não deve ser confundido com o argumento genérico de existência.
+
+
+## Construção determinística efetiva — enumeração racional
+
+Adicionado `M3_M30_construcoes_maximas/construcao_deterministica_racional.py`. Para entrada M≥3, enumera grades racionais de perturbações ε_k no cubo |ε_k|<1/4, testa a convexidade, todos os cruzamentos próprios e a distinção dos pontos com aritmética exata e devolve coordenadas inteiras após multiplicação por denominador comum.
+
+A terminação da versão ilimitada decorre da prova de existência: a região admissível é aberta e não vazia, e a união das grades racionais é densa. Não há, por enquanto, limite explícito para o denominador da primeira grade bem-sucedida, nem garantia de eficiência; a busca percorre produtos cartesianos de dimensão M+1. Portanto, esta é uma construção algorítmica determinística e teoricamente terminante, não uma fórmula fechada eficiente nem um limite quantitativo de coordenadas.

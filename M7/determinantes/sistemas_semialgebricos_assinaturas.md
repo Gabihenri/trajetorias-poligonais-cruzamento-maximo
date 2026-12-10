@@ -984,16 +984,16 @@ A raiz do determinante externo (E_{247}) e o limite superior (U_4) satisfazem a 
 [
 R_{247}-U_4
 =\frac{q-v}{q(q-s)}E_{146}.
-]
+\\]
 Pela ordem (1<q<s<v), temos (q-v<0), (q-s<0) e (q>0); portanto, o fator é estritamente positivo. Assim,
 [
 \operatorname{sgn}(R_{247}-U_4)=\operatorname{sgn}(E_{146}).
-]
+\\]
 
 Se (E_{247}<0), como seu coeficiente em (c) é negativo, necessariamente (c>R_{247}). Entretanto, a cadeia correspondente exige (c<U_4). A existência de qualquer (c) que satisfaça ambas as condições requer
 [
 R_{247}<U_4.
-]
+\\]
 Pela identidade anterior, isso implica (E_{146}<0). Portanto,
 [
 \boxed{E_{247}<0\Longrightarrow E_{146}<0.}

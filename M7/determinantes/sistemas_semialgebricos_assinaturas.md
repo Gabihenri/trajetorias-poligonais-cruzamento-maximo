@@ -236,3 +236,58 @@ Assim, para qualquer assinatura viável:
 Na enumeração puramente combinatória dos dez sinais, o bloco \(E_{136}>0\) deixa apenas uma combinação dos sinais \(E_{135},E_{146}\), entre quatro possíveis. Isso elimina \(3\cdot 2^7=384\) assinaturas e reduz o teto de 1.024 para **640** assinaturas que ainda poderiam ser viáveis. O bloco \(E_{136}<0\) permanece sem redução nesta etapa.
 
 **Classificação lógica:** as duas implicações são necessárias e rigorosas. As 640 assinaturas restantes não foram declaradas realizáveis; continuam sujeitas às demais condições constantes, às comparações dos limites em \(c\), às condições de interioridade e à admissibilidade geométrica dos segmentos finitos.
+
+
+
+## Restrição conjunta entre E146 e E246
+
+A condição constante C2:124 exige
+\[
+q-hp>0,\qquad\text{isto é, }hp<q.
+\]
+Os dois determinantes independentes de \(c\) são
+\[
+E_{146}=hs-qb,\qquad
+E_{246}=h(s-p)-b(q-p)-(s-q).
+\]
+
+Não podem ocorrer simultaneamente \(E_{146}<0\) e \(E_{246}>0\). De fato, suponha essas duas desigualdades. Da primeira,
+\[
+b>\frac{hs}{q}.
+\]
+Como \(q-p>0\), a segunda implica
+\[
+b<\frac{h(s-p)-(s-q)}{q-p}.
+\]
+A existência de um tal \(b\) exigiria
+\[
+\frac{hs}{q}<\frac{h(s-p)-(s-q)}{q-p}.
+\]
+Multiplicando pelos denominadores positivos e simplificando,
+\[
+hp(s-q)>q(s-q).
+\]
+Como \(s-q>0\), concluiríamos \(hp>q\), em contradição com C2:124.
+
+Logo,
+\[
+\boxed{E_{146}<0\ \Longrightarrow\ E_{246}<0.}
+\]
+Equivalentemente, o par de sinais \((\operatorname{sgn}E_{146},\operatorname{sgn}E_{246})=(-,+)\) é impossível.
+
+### Testemunhas racionais para as outras três combinações
+
+As condições constantes das cadeias, isoladamente, admitem as outras três combinações. Em todas as linhas abaixo,
+\[
+(p,q,r,s,v)=\left(\frac12,\frac32,\frac52,\frac72,\frac92\right).
+\]
+
+| \((h,a,b)\) | \(E_{146}\) | \(E_{246}\) | Sinais |
+|---|---:|---:|---|
+| \((1,-2,\frac12)\) | \(11/4\) | \(1/2\) | \((+,+)\) |
+| \((\frac12,-2,\frac12)\) | \(1\) | \(-1\) | \((+,-)\) |
+| \((\frac12,-2,\frac32)\) | \(-1/2\) | \(-2\) | \((-,-)\) |
+
+A substituição exata nas 16 expressões constantes das cadeias dá valores estritamente positivos para as três testemunhas. Elas demonstram apenas a compatibilidade dessas três combinações com as 16 condições constantes; não certificam os sinais dos outros seis determinantes externos, a existência de \(c\), nem a interioridade dos segmentos.
+
+**Conclusão local:** entre os quatro pares de sinais de \((E_{146},E_{246})\), no máximo três podem ocorrer. A restrição é necessária e a exclusão do quarto par está provada; a viabilidade global permanece em aberto.

@@ -160,3 +160,18 @@ D(\lambda)=D_0[1+\lambda(s_1+s_2+s_3)]+\lambda^2D_2.
 Uma caixa-resumo anterior no README de M3–M30 apresentava sinal negativo por erro de transcrição; foi corrigida.
 
 A condição \(D_0=D_2=0\) é possível para três cordas arbitrárias com seis extremos distintos (exemplo: (0,5), (1,4), (2,3)). Logo, a prova precisa usar a estrutura especial das arestas par/ímpar. Busca exata finita nessa estrutura, para M=3,...,79, não encontrou triplas disjuntas com \(D_0=D_2=0\). Tentativa ampliada até M=200 interrompida por limite de execução, sem resultado. Não há prova universal ainda.
+
+
+## Novo lema exato para a família cúbica: caso \(D_0=0\) excluído — 10/12/2026
+
+Para três cordas que se cruzam duas a duas, com seis extremos distintos, a ordenação dos extremos pode ser escrita como (a,d), (b,e), (c,f), com a<b<c<d<e<f. Definindo x=b-a, y=c-b, z=d-c, w=e-d, v=f-e, todos positivos, a condição D₀=0 implica
+\[
+v=\frac{wy(w+x+y+z)}{xz-wy},\qquad xz-wy>0.
+\]
+Substituindo em D₂, obtém-se a identidade
+\[
+D_2=\frac{wxyz(w+x)(w+z)(x+y)(y+z)(w+x+y+z)}{(xz-wy)^2}>0.
+\]
+Consequentemente, para λ>0, D(λ)=λ²D₂>0 quando D₀=0. O caso degenerado está provado para toda tripla de cordas mutuamente cruzantes, não apenas para arestas da permutação par/ímpar. A demonstração detalhada está no README de M3–M30.
+
+O caso D₀≠0 permanece aberto: é necessário excluir cancelamento em D₀[1+λ(s₁+s₂+s₃)]+λ²D₂ para λ=1/(10M³). A família cúbica ainda não possui prova universal completa.

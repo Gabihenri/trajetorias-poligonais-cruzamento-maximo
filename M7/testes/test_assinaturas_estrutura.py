@@ -7,7 +7,7 @@ import sympy as sp
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "verificadores"))
 from classificar_sistemas_assinaturas import all_signatures, build_system
-from intersecao_intervalos_c import EXTERNAL, determinant, c
+from intersecao_intervalos_c import (EXTERNAL, determinant, c, p, q, r, s, h, a, b, signed_chain_terms)
 
 def test_generator_enumerates_all_signatures_and_expected_distribution():
     distribution = Counter()

@@ -20,6 +20,7 @@ Separar claramente prova matemática, evidência computacional, conjectura e tar
 - [Limites em c impostos pelas cinco cadeias](../M7/determinantes/limites_c_cadeias.md)
 - [Dez determinantes fora das cadeias](../M7/determinantes/10_determinantes_externos.md)
 - [Sistema conjunto de intervalos em c](../M7/determinantes/sistema_conjunto_intervalos_c.md)
+- [Comparações e fatorações das 14 diferenças entre limites das cadeias](../M7/determinantes/comparacoes_limites_cadeias.md)
 - [Demonstração algébrica detalhada da normalização](../M7/demonstracoes/determinantes_normalizacao_tipos_ordem.md)
 - [Auditoria e pendências](../problemas_abertos/AUDITORIA_E_PENDENCIAS.md)
 

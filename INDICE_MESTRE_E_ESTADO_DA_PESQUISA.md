@@ -109,3 +109,10 @@ A prova usa:
 Adicionado `M3_M30_construcoes_maximas/construcao_deterministica_racional.py`. Para entrada M≥3, enumera grades racionais de perturbações ε_k no cubo |ε_k|<1/4, testa a convexidade, todos os cruzamentos próprios e a distinção dos pontos com aritmética exata e devolve coordenadas inteiras após multiplicação por denominador comum.
 
 A terminação da versão ilimitada decorre da prova de existência: a região admissível é aberta e não vazia, e a união das grades racionais é densa. Não há, por enquanto, limite explícito para o denominador da primeira grade bem-sucedida, nem garantia de eficiência; a busca percorre produtos cartesianos de dimensão M+1. Portanto, esta é uma construção algorítmica determinística e teoricamente terminante, não uma fórmula fechada eficiente nem um limite quantitativo de coordenadas.
+
+
+## Ensaio executado da enumeração racional — 10/12/2026
+
+O núcleo do algoritmo `M3_M30_construcoes_maximas/construcao_deterministica_racional.py` foi executado independentemente em Python 3.13 com aritmética `Fraction`. Para todos os M=3,...,25, encontrou uma realização na primeira grade n=5. O número de tuplas examinadas até a primeira solução variou de 1 a 3.241; a tabela completa está no README do diretório. A validação incluiu todos os pares não consecutivos, interioridade estrita, distinção dos pontos e escalonamento para coordenadas inteiras.
+
+A execução sequencial foi interrompida durante M=26 por limite de tempo do ambiente. Não há conclusão desse ensaio para M≥26. A execução foi uma transcrição independente do núcleo do arquivo versionado, não uma chamada direta ao script baixado; por isso, o registro não deve ser descrito como teste automatizado do arquivo em si. A enumeração continua sem garantia de eficiência polinomial. Este resultado é exclusivamente combinatório e não altera qualquer conclusão sobre A_M.

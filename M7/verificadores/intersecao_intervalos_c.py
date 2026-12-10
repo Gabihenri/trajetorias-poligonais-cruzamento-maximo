@@ -131,6 +131,16 @@ def self_check():
     for triple, formula in expected.items():
         assert sp.factor(determinant(*triple)-formula) == 0
 
+    # Testes estruturais de duas assinaturas extremas:
+    # todos os externos positivos: seis limites externos superiores;
+    # todos negativos: seis limites externos inferiores.
+    all_positive = {triple: 1 for triple in EXTERNAL}
+    lo, up, const = collect_bounds(all_positive)
+    assert (len(lo), len(up), len(const)) == (2, 13, 4)
+    all_negative = {triple: -1 for triple in EXTERNAL}
+    lo, up, const = collect_bounds(all_negative)
+    assert (len(lo), len(up), len(const)) == (8, 7, 4)
+
 if __name__ == "__main__":
     self_check()
     print("OK: 25 desigualdades das cadeias reconstruídas.")

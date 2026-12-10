@@ -287,3 +287,8 @@ Combinando este argumento com a identidade estritamente positiva do caso D₀=0,
 A família C_k=(k,k²+k³/(10M³)), visitada na ordem par/ímpar, tem convexidade estrita e alternância das extremidades. A prova acima exclui concorrências triplas entre quaisquer três cordas mutuamente cruzantes com seis índices distintos. Assim, todos os cruzamentos entre pares de arestas não consecutivas são distintos: se dois cruzamentos coincidissem, as três retas-suporte correspondentes seriam concorrentes; no caso de duas arestas compartilharem um extremo, a convexidade estrita impede que as duas retas distintas passem pelo mesmo vértice da curva. Logo, a família cúbica é uma construção explícita inteira que realiza Q(M)=(M−1)(M−2)/2 cruzamentos próprios distintos para todo M≥3.
 
 **Classificação:** prova matemática universal da construção explícita cúbica; não apenas auditoria finita até M=150. As coordenadas inteiras são X_k=10M³k e Y_k=10M³k²+k³, com crescimento máximo O(M⁵). Resultado exclusivamente combinatório; não implica qualquer conclusão sobre o funcional angular A_M.
+
+
+## Refinamento da escala das coordenadas — 10/12/2026
+
+A constante lambda=1/(10M^3) da primeira versão não é essencial. A estimativa universal |D2|<=16M^5 permite escolher n=ceil(5M^(5/2)) e lambda=1/n, pois |lambda^2 D2|<=16/25<1. Para D0=0, a identidade positiva de D2 vale para todo lambda>0. As coordenadas inteiras passam a X_k=nk, Y_k=nk^2+k^3, com máximo O(M^(9/2), em vez de O(M^5). A prova detalhada está em refinamento_coordenadas_O_M_9_2.md. Não se afirma que o expoente 9/2 seja ótimo.

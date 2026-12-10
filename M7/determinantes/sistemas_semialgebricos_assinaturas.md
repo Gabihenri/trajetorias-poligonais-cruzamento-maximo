@@ -1090,3 +1090,52 @@ A enumeração exata dos 1.024 vetores, com aplicação cumulativa das doze regr
 | 1–12 | **63** |
 
 O total 63 é apenas o número de vetores de sinais que não contradizem as doze implicações necessárias. Ainda não é uma classificação de viabilidade: as condições independentes de \(c\), as comparações restantes entre limites e a interioridade dos segmentos continuam pendentes.
+
+
+## ERRATA — retirada da implicação E247<0 => E146<0 e contagem corrigida
+
+A implicação registrada anteriormente
+\[
+E_{247}<0\Longrightarrow E_{146}<0
+\]
+é **falsa** e foi retirada do verificador. O erro está na identidade usada para comparar a raiz \(R_{247}\) com o limite \(U_4\). A expansão correta é
+\[
+R_{247}-U_4
+=
+-\frac{(q-v)\,[\,b(p-q)-hp+hs+q-s\,]}
+{(p-q)(q-s)}.
+\]
+O fator exterior é positivo sob \(0<p<1<q<s<v\), mas o sinal do termo entre colchetes não é determinado pelo sinal isolado de
+\[
+E_{146}=hs-qb.
+\]
+Logo, não se pode deduzir \(E_{146}<0\) a partir de \(E_{247}<0\).
+
+**Contraexemplo racional exato:** a testemunha de assinatura
+\[
+(E_{135},E_{136},E_{137},E_{146},E_{147},E_{157},E_{246},E_{247},E_{257},E_{357})
+=(+,-,-,+,+,-,-,-,-,-)
+\]
+tem os 25 termos orientados das cadeias estritamente positivos e os sinais externos indicados. Nela \(E_{247}<0\), \(E_{146}>0\) e \(R_{247}<c<U_4\), portanto a configuração satisfaz simultaneamente o sinal externo e o limite da cadeia. Isso refuta a implicação sem depender de arredondamentos.
+
+### Recontagem após a correção
+
+O verificador agora contém onze regras necessárias válidas: as oito regras iniciais, a antiga regra 10, e as antigas regras 11 e 12. A antiga regra 9 foi removida. A enumeração cumulativa dos 1.024 vetores passa a ser:
+
+| Regras válidas aplicadas | Assinaturas restantes |
+|---:|---:|
+| 1 | 640 |
+| 1–2 | 512 |
+| 1–3 | 384 |
+| 1–4 | 288 |
+| 1–5 | 240 |
+| 1–6 | 215 |
+| 1–7 | 185 |
+| 1–8 | 157 |
+| 1–9 | 137 |
+| 1–10 | 125 |
+| 1–11 | **97** |
+
+A enumeração exata encontrou testemunhas racionais para 63 dessas 97 assinaturas; as 34 restantes não foram eliminadas nem certificadas como realizáveis nesta etapa. As 63 testemunhas satisfazem exatamente as 25 desigualdades orientadas das cadeias e os dez sinais externos, por substituição racional na definição dos determinantes.
+
+**Status corrigido:** 97 assinaturas passam pelo filtro de onze implicações necessárias; 63 delas já têm testemunhas racionais exatas. Nenhuma dessas contagens, isoladamente, classifica componentes globais ou substitui a auditoria completa da admissibilidade geométrica.

@@ -197,4 +197,4 @@ A demonstração geral foi reescrita para usar exclusivamente a família cúbica
 
 ## Refinamento de coordenadas inteiras — 10/12/2026
 
-A construção combinatória universal foi refinada sem alterar a prova de cruzamentos próprios e distintos. Escolha n=ceil(5 M^(5/2)) e lambda=1/n. A estimativa |D2|<=16 M^5 implica |lambda^2 D2|<=16/25<1 no caso D0!=0; no caso D0=0, a identidade positiva anterior vale para todo lambda>0. As coordenadas inteiras são X_k=nk, Y_k=nk^2+k^3, com crescimento máximo O(M^(9/2), melhor que O(M^5). Não há alegação de optimalidade. Demonstração: M3_M30_construcoes_maximas/refinamento_coordenadas_O_M_9_2.md.
+A construção combinatória universal foi refinada sem alterar a prova de cruzamentos próprios e distintos. Escolha n=ceil(5 M^(5/2)) e lambda=1/n. A estimativa |D2|<=16 M^5 implica |lambda^2 D2|<=16/25<1 no caso D0!=0; no caso D0=0, a identidade positiva anterior vale para todo lambda>0. As coordenadas inteiras são X_k=nk, Y_k=nk^2+k^3, com crescimento máximo O(M^(9/2)), melhor que O(M^5). Não há alegação de optimalidade. Demonstração: M3_M30_construcoes_maximas/refinamento_coordenadas_O_M_9_2.md.

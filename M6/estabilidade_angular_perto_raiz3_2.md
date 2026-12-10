@@ -24,7 +24,7 @@ Aqui \(d_\pi\) é a distância angular projetiva em radianos, com valores em \([
 
 Se três pontos no círculo \(\mathbb R/\pi\mathbb Z\) têm distância projetiva entre quaisquer dois pelo menos \(\alpha>\pi/4\), então, fixados dois pontos, qualquer terceira posição que satisfaça as mesmas duas restrições está contida em um único arco de comprimento no máximo \(\pi-3\alpha\).
 
-**Prova.** Seja \(d\) a distância projetiva entre os dois pontos fixados. Como os três pontos têm separações pelo menos \(\alpha\), os três intervalos entre pontos consecutivos no círculo têm comprimentos pelo menos \(\alpha\). Daí
+**Prova.** Seja \(d\) a distância projetiva entre os dois pontos fixados. Como os três pontos têm separações projetivas pelo menos \(\alpha\), cada um dos três arcos consecutivos entre eles tem comprimento pelo menos \(\alpha\). Como \(\alpha>\pi/4\), a soma de quaisquer dois desses arcos é maior que \(\pi/2\). Portanto, o arco menor entre os dois pontos fixados é necessariamente um único arco consecutivo, de comprimento \(d\); o arco complementar é a soma dos outros dois. Assim,
 \[
 \alpha\leq d\leq\pi-2\alpha.
 \]

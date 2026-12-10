@@ -14,6 +14,7 @@ A documentação separa:
 ## Documento central
 
 - [Documento mestre](DOCUMENTO_MESTRE.md)
+- [Relatório completo de recuperação e continuidade — 10/12/2026](RELATORIO_RECUPERACAO_CONTINUIDADE_2026-12-10.md)
 - [Auditoria e pendências](problemas_abertos/AUDITORIA_E_PENDENCIAS.md)
 
 ## Estrutura

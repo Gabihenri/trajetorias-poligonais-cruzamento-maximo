@@ -177,3 +177,10 @@ Todos esses pares se cruzam propriamente e seus pontos são distintos. A constru
 - **Evidência computacional auxiliar:** o verificador com Fraction reportou aprovação para M=3,...,150. Essa auditoria finita é complementar, não é a base da prova universal.
 - **Separação de temas:** nada nesta demonstração prova ou implica uma fórmula para o funcional angular a(P) ou A_M.
 - A prova genérica por perturbações racionais foi substituída como argumento principal por esta construção explícita; não é necessária para o teorema aqui demonstrado.
+
+
+## 9. Corolário: redução do crescimento das coordenadas — 10/12/2026
+
+A escolha λ=1/(10M³) não é necessária para a prova. Mantendo a estimativa já demonstrada |D₂|≤16M⁵, escolha n=ceil(5M^(5/2)) e λ=1/n. Então |λ²D₂|≤16/25<1, enquanto, se D₀≠0, |D₀(1+λS)|≥1. O caso D₀=0 continua dando D₂>0 para qualquer λ>0. Logo toda a prova de não concorrência permanece válida.
+
+Após multiplicar por n, as coordenadas inteiras são X_k=nk e Y_k=nk²+k³. Como n=O(M^(5/2)), o máximo é Y_M=nM²+M³=O(M^(9/2)). Portanto, o teorema combinatório admite construção inteira com crescimento máximo O(M^(9/2)), em substituição ao limite O(M⁵) da escolha anterior. Não se afirma optimalidade dessa ordem. Derivação completa: refinamento_coordenadas_O_M_9_2.md.

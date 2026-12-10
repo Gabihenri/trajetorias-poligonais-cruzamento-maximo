@@ -122,3 +122,21 @@ Novo arquivo: [construcao_explicita_cubica.py](construcao_explicita_cubica.py). 
 **Estado matemático:** a convexidade estrita é imediata, pois a segunda diferença de (k^2+k^3/(10M^3)) é positiva. A alternância dos extremos continua garantida pelo lema anterior. A pendência essencial é provar que, para todo M, não ocorre concorrência de três retas-suporte das cordas envolvidas (nem outra coincidência de cruzamentos). A família é, portanto, uma construção explícita inteira com certificação computacional até M=150, mas ainda não substitui a prova genérica de existência para todo M.
 
 A escala das coordenadas é (10M^3), e os valores absolutos das ordenadas escaladas são (O(M^5)). Isso fornece crescimento polinomial para a família candidata, independentemente da pendência de não concorrência global.
+
+
+## Redução algébrica da concorrência tripla para a família cúbica
+
+Para a curva parametrizada (C(t)=(t,t^2+\lambda t^3)), a reta-suporte que liga (C(u)) a (C(v)) tem vetor de coeficientes
+[
+L_{u,v}(\lambda)=
+\bigl(u^2-v^2+\lambda(u^3-v^3),\ v-u,\ uv(v-u)[1+\lambda(u+v)]\bigr).
+]
+Cada linha é da forma (L^{(0)}+\lambda L^{(1)}), e a segunda componente de (L^{(1)}) é zero. Logo, para três retas, o determinante de concorrência é um polinômio
+[
+D(\lambda)=D_0+\lambda D_1+\lambda^2D_2,
+]
+sem termo cúbico. Para a construção inteira deste diretório, (\lambda=1/(10M^3)).
+
+Essa identidade reduz a prova universal a mostrar que (D_0+ D_1/(10M^3)+D_2/(100M^6)\ne0) para toda tripla de arestas da permutação par/ímpar com seis extremos distintos. Os coeficientes são inteiros explícitos em seis índices.
+
+**Status:** redução simbólica estabelecida; ainda não foi demonstrada uma desigualdade uniforme que exclua o zero para todas as triplas e todo M. As verificações computacionais finitas anteriores até M=150 permanecem evidência, não substituem essa prova. Não declarar a família cúbica universalmente livre de concorrências triplas antes de fechar essa desigualdade.

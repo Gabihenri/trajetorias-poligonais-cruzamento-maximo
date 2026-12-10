@@ -518,3 +518,37 @@ R_{147}-U_6
 pois \(h>0\) e \(v>q>1\). Assim \(R_{147}<U_6\) sempre. Quando \(E_{147}>0\), temos \(c<R_{147}<U_6\), de modo que a condição \(c<U_6\) fica automaticamente satisfeita. Quando \(E_{147}<0\), essa comparação não elimina a assinatura por si só.
 
 **Resultado desta auditoria:** confirmação algébrica independente das comparações com \(U_1,U_3,U_4,U_6\); nenhuma nova redução no número de assinaturas além da implicação já registrada \(E_{147}<0\Rightarrow E_{146}<0\). A contagem combinatória permanece em 80 sob o conjunto de regras acumuladas.
+
+
+
+## Auditoria de R157 e R357 contra U1 e U7
+
+As condições constantes das cadeias já impõem
+\[
+C_{1:156}=br-as>0,\qquad
+C_{3:356}=b(r-1)-a(s-1)>0.
+\]
+Comparando as raízes externas com os limites superiores, obtemos as identidades exatas
+\[
+R_{157}-U_1
+=-\frac{v}{rs}(br-as)<0,
+\]
+\[
+R_{157}-U_7
+=-\frac{v-r}{r(s-r)}(br-as)<0,
+\]
+\[
+R_{357}-U_7
+=-\frac{v-r}{(r-1)(s-r)}
+\bigl[b(r-1)-a(s-1)\bigr]<0.
+\]
+Todos os denominadores e fatores \(v-r\), \(r\), \(r-1\), \(s-r\), \(r\), \(s\) são positivos pela ordem \(1<r<s<v\).
+
+Portanto,
+\[
+\boxed{R_{157}<U_1,\quad R_{157}<U_7,\quad R_{357}<U_7.}
+\]
+
+Essas ordens não eliminam novas assinaturas por si só. Elas identificam limites superiores que ficam automaticamente satisfeitos quando a condição externa correspondente exige \(c<R_{157}\) ou \(c<R_{357}\). Se a condição externa exige \(c\) acima da raiz, os limites continuam ativos e precisam ser comparados com os demais limites inferiores.
+
+**Resultado:** três comparações algébricas verificadas e registradas; nenhuma nova implicação entre sinais externos e nenhuma redução adicional da contagem combinatória de 80. A próxima comparação deve considerar \(R_{157}\) e \(R_{357}\) contra \(L_1,L_2,U_2,U_3,U_4,U_5,U_6\), sem presumir sinais não derivados.

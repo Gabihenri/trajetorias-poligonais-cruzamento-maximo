@@ -323,3 +323,8 @@ X_k=10M^3k,\qquad Y_k=10M^3k^2+k^3.
 A prova combina convexidade estrita, alternância das extremidades e exclusão exata da concorrência tripla. No determinante normalizado, os casos D₀=0 e D₀≠0 são tratados, respectivamente, por identidade racional positiva nos gaps dos extremos e pela estimativa |D₂|≤16M⁵. A demonstração integral está em M3_M30_construcoes_maximas/demonstracao_geral_existencia_M_todo.md.
 
 **Escopo:** esse teorema resolve a existência combinatória explícita com coordenadas de tamanho O(M⁵). Não resolve nem implica a fórmula angular A_M da Seção 2; as duas otimizações permanecem problemas distintos.
+
+
+## 12. Refinamento da construção combinatória — coordenadas O(M^(9/2)) (2026-12-10)
+
+A construção explícita da Seção 11 admite parâmetro mais econômico. Tomando n=ceil(5M^(5/2)) e lambda=1/n, a estimativa |D2|<=16M^5 implica |lambda^2 D2|<=16/25<1, impedindo o cancelamento do termo principal quando D0!=0. Para D0=0, permanece a identidade D2>0 válida para todo lambda>0. As coordenadas inteiras são X_k=nk, Y_k=nk^2+k^3, e crescem no máximo como O(M^(9/2)). Isso melhora o limite O(M^5) da Seção 11, sem provar optimalidade. Demonstração detalhada: M3_M30_construcoes_maximas/refinamento_coordenadas_O_M_9_2.md.

@@ -30,3 +30,16 @@ Ver [auditoria do candidato](auditoria_candidato_086598.md). Foram recuperados a
 O arquivo recuperado em outro chat tem tamanho de 328.330 bytes e SHA-256 idêntico ao artefato histórico já registrado acima. Uma auditoria independente com `fractions.Fraction` reconstituiu os parâmetros de cada cruzamento e verificou interioridade estrita, pares não consecutivos, coordenadas racionais exatas, ausência de pontos repetidos e consistência das contagens em todos os 1.000 registros. Resultado: 1.000/1.000 trajetórias aprovadas e 2.370 interseções próprias verificadas. Relatório: [auditoria_revalidacao_csv_1000_2026-12-10.md](auditoria_revalidacao_csv_1000_2026-12-10.md).
 
 A revalidação confirma a integridade do experimento, mas não determina (A_6). O CSV bruto ainda precisa ser incorporado ao Git; o relatório não substitui o arquivo de dados.
+
+
+## Novo limite superior angular universal — 10/12/2026
+
+Foi demonstrado, sem hipóteses sobre coordenadas ou construção específica, que
+\[
+A_6\le\frac{\sqrt3}{2}.
+\]
+A prova considera o trio de segmentos não consecutivos \(S_1,S_3,S_5\): três direções projetivas no círculo de comprimento angular \(\pi\) possuem algum par a distância angular no máximo \(\pi/3\), cujo seno absoluto é no máximo \(\sqrt3/2\). O mesmo raciocínio aplicado a \(S_2,S_4,S_6\) fornece condição necessária adicional para igualdade: os três segmentos ímpares e os três pares devem, separadamente, ter direções equiespaçadas módulo \(\pi\).
+
+Demonstração e escopo: [limite_superior_A6_raiz3_2.md](limite_superior_A6_raiz3_2.md).
+
+**Classificação:** limite superior universal demonstrado. Não prova atingibilidade, não prova que \(A_6\) seja igual ao limite e não valida o candidato histórico reportado como 0,86598. Permanecem em aberto a compatibilidade geométrica das condições de igualdade e a recuperação das coordenadas originais desse candidato.

@@ -278,3 +278,20 @@ Cada resultado deve ser classificado como:
 - **Pendente de auditoria:** fórmulas ou inferências que precisam ser recalculadas.
 
 Não apagar resultados antigos sem registrar a razão, a versão anterior e a correção.
+
+## 9. Estado de auditoria da fórmula geral — 2026-12-10
+
+A fórmula acima permanece registrada como resultado histórico da pesquisa. Entretanto, a auditoria documental da versão atual do repositório identificou que a prova do limite superior é recuperável, mas a demonstração geral da admissibilidade da construção tangencial não está expandida em todos os casos de sinais e intervalos. A prova de não atingimento no caso par também não está desenvolvida integralmente no texto atual.
+
+Por integridade científica, **não considerar a prova geral integralmente auditada apenas com base neste documento**. A afirmação não foi apagada nem substituída por conjectura; seu estado documental foi qualificado até que os lemas faltantes sejam escritos e verificados.
+
+Relatório detalhado: [Auditoria matemática da fórmula geral para A_M](demonstracoes/auditoria_formula_geral_AM.md).
+
+Pendências centrais:
+- derivar e conferir todas as fórmulas de interseção e seus sinais;
+- provar a ordenação estrita dos cruzamentos em cada segmento finito;
+- demonstrar a admissibilidade completa da construção tangencial;
+- verificar todas as diferenças angulares no caso par;
+- provar a não atingibilidade no caso par.
+
+Esta nota preserva a afirmação e o histórico do documento, mas prevalece como qualificação do estado de auditoria até a conclusão das tarefas acima.

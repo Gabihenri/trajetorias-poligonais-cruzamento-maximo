@@ -304,3 +304,22 @@ Esta nota preserva a afirmação e o histórico do documento, mas prevalece como
 - M6: experimento de 1.000 trajetórias inteiras e auditoria separada do candidato reportado com a(P)=0.86598: M6/experimento_1000_trajetorias_2026-12-06.md e M6/auditoria_candidato_086598.md. O experimento de 1.000 não prova A6; o candidato 0.86598 aguarda recuperação das coordenadas não arredondadas.
 
 Esses registros não substituem os estudos anteriores; acrescentam proveniência, detalhes de verificação e classificação epistemológica. Ver também os READMEs locais de M4, M5 e M6.
+
+
+## 11. Teorema combinatório geral — construção explícita cúbica (2026-12-10)
+
+Separadamente do problema angular definido na Seção 1, está provado que, para todo M≥3, existe uma trajetória inteira com o número máximo combinatório de cruzamentos próprios distintos:
+\[
+Q(M)=\frac{(M-1)(M-2)}2.
+\]
+A construção usa os pontos
+\[
+C_k=\left(k,k^2+\frac{k^3}{10M^3}\right),\quad k=0,\ldots,M,
+\]
+visitados na ordem dos índices pares seguida dos ímpares. Após escala, as coordenadas inteiras são
+\[
+X_k=10M^3k,\qquad Y_k=10M^3k^2+k^3.
+\]
+A prova combina convexidade estrita, alternância das extremidades e exclusão exata da concorrência tripla. No determinante normalizado, os casos D₀=0 e D₀≠0 são tratados, respectivamente, por identidade racional positiva nos gaps dos extremos e pela estimativa |D₂|≤16M⁵. A demonstração integral está em M3_M30_construcoes_maximas/demonstracao_geral_existencia_M_todo.md.
+
+**Escopo:** esse teorema resolve a existência combinatória explícita com coordenadas de tamanho O(M⁵). Não resolve nem implica a fórmula angular A_M da Seção 2; as duas otimizações permanecem problemas distintos.

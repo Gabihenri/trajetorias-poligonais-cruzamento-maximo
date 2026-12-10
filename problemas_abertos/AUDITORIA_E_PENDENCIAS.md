@@ -31,7 +31,7 @@ Arquivos centrais:
 - [ ] Executar os arquivos verificadores diretamente na raiz do repositório e integrar sua saída ao registro reprodutível.
 - [x] Otimizar o gerador por pré-computação dos termos, coeficientes e partes constantes.
 - [x] Alterar o teste para chamar diretamente as funções do gerador versionado.
-- [ ] Executar o pytest no ambiente do repositório; a reprodução local em sessão SymPy não substitui essa execução.
+- [ ] Executar o pytest no ambiente do repositório; a reprodução local em sessão SymPy não substitui essa execução.\n- [x] Corrigir no teste a comparação dos coeficientes externos para reutilizar os símbolos SymPy importados (evita objetos Symbol incompatíveis por hipóteses distintas).\n- [x] Reproduzir em sessão SymPy a conferência dos seis coeficientes, dos 16 termos constantes, dos quatro externos independentes e da enumeração estrutural.
 - [ ] Determinar a satisfatibilidade conjunta das condições de cada assinatura e obter certificados de viabilidade/inviabilidade.
 - [ ] Eliminar ou parametrizar os oito parâmetros restantes sob as desigualdades.
 - [ ] Classificar quais assinaturas dos dez determinantes externos são realizáveis.

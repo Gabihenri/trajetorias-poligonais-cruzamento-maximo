@@ -203,3 +203,8 @@ A construção combinatória universal foi refinada sem alterar a prova de cruza
 ## 10/12/2026 — constante refinada na estimativa do determinante
 
 Usando q=u²+uv+v²<=3M² e ps=uv(u+v)<=2M³, obtém-se |D2|<=12M^5, em vez de 16M^5. Portanto n=ceil(4M^(5/2)) é suficiente e mantém a construção inteira de crescimento O(M^(9/2)). A redução do expoente permanece em aberto. Detalhes em M3_M30_construcoes_maximas/refinamento_coordenadas_O_M_9_2.md.
+
+
+## 10/12/2026 — auditoria de uma possível cota condicional para D₂
+
+A tentativa de melhorar o expoente das coordenadas por uma cota universal \(|D_2|\le C M^2|D_0|\) foi refutada por uma família exata de cinco gaps positivos. Para \((x,y,z,w,v)=(1,t,t+1,1,2t^2+3t+1)\), temos \(D_0=-1\), \(D_2=(2t+3)(4t^5+18t^4+32t^3+25t^2+t-8)\) e \(M=2t^2+5t+4\); logo \(|D_2|/(M^2|D_0|)\to\infty\). Isso não altera a construção universal com coordenadas O(M^(9/2)); apenas mostra que a hipótese de cruzamento mútuo das três cordas, sozinha, não fornece a cota quadrática desejada. Documento: M3_M30_construcoes_maximas/contraexemplo_cota_condicional_D2_M2.md.

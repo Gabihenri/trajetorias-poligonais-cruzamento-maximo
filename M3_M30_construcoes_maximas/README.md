@@ -53,3 +53,14 @@ A prova separa três ingredientes:
 3. uma escolha racional genérica que exclui colinearidades triplas e concorrências de três retas-suporte, assegurando a distinção dos cruzamentos.
 
 A busca computacional M3–M30 fornece exemplos reproduzíveis; a prova geral não depende desses 28 exemplos. Uma fórmula explícita simples para as coordenadas inteiras e limites quantitativos para seu tamanho continuam em aberto. Este resultado é exclusivamente combinatório e não resolve A_M.
+
+
+### Verificação computacional auxiliar do lema
+
+O script `verificar_lema_alternancia.py` testa a alternância dos extremos para todos os pares de arestas não consecutivas até um M configurável:
+
+```bash
+python verificar_lema_alternancia.py --max-M 500
+```
+
+A verificação finita é uma checagem auxiliar. A validade para todo M decorre do lema e dos quatro casos de paridade demonstrados no documento de prova.

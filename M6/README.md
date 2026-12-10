@@ -52,3 +52,12 @@ Foi demonstrado por contradição que nenhuma trajetória admissível de seis se
 Demonstração: [nao_atingibilidade_limite_raiz3_2.md](nao_atingibilidade_limite_raiz3_2.md).
 
 **Conclusão precisa:** \(A_6\le\sqrt3/2\), e nenhum elemento admissível atinge esse limite. Isso não decide se o supremo é igual ao limite ou estritamente menor. A prova depende da regra de admissibilidade que proíbe sobreposição colinear também para segmentos consecutivos; essa hipótese deve permanecer explícita na definição formal.
+
+
+## Estabilidade angular perto do limite — 10/12/2026
+
+Provado que, se \(a(P)\ge\sqrt3/2-\varepsilon\), com \(0\le\varepsilon<(\sqrt3-\sqrt2)/2\), então os três pares consecutivos satisfazem
+\[
+d_\pi(\theta_1,\theta_2),\ d_\pi(\theta_3,\theta_4),\ d_\pi(\theta_5,\theta_6)\le6\varepsilon.
+\]
+A prova usa um lema de estabilidade para três direções no círculo projetivo e a estimativa \(\pi-3\arcsin(\sqrt3/2-\varepsilon)\le6\varepsilon\). A constante 6 é explícita, mas não se afirma que seja ótima. Trata-se de condição necessária; não constrói uma família admissível nem determina \(A_6\). Ver [estabilidade_angular_perto_raiz3_2.md](estabilidade_angular_perto_raiz3_2.md).

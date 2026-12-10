@@ -173,7 +173,7 @@ D_1=(s_1+s_2+s_3)D_0,
 \]
 
 \[
-D_2=-(q_2-q_1)(p_3s_3-p_1s_1)+(q_3-q_1)(p_2s_2-p_1s_1).
+D_2=(q_2-q_1)(p_3s_3-p_1s_1)-(q_3-q_1)(p_2s_2-p_1s_1).
 \]
 
 Em particular, a expressão assume a forma compacta

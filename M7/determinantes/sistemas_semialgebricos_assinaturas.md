@@ -684,3 +684,47 @@ por \(r-ap>0\). Portanto \(R_{257}<U_5\).
 - \(E_{257}<0\Rightarrow c>R_{257}>L_1\); o limite inferior \(L_1\) é automático.
 
 As comparações \(R_{247}-L_2\), \(R_{247}-U_2\), \(R_{247}-U_4\), \(R_{257}-L_2\), \(R_{257}-U_3\), \(R_{257}-U_4\) e \(R_{257}-U_6\) não recebem sinal universal a partir das condições usadas nesta seção. Não se conclui nova eliminação de assinaturas. A contagem de 80 continua sendo apenas a contagem combinatória após as implicações necessárias já registradas, não uma contagem de sistemas semialgebricamente viáveis.
+
+
+
+## Continuação: R247 e R257 contra L2 e U4
+
+Duas comparações restantes com o limite inferior \(L_2\) têm sinal determinado pelas próprias cadeias:
+
+\[
+R_{247}-L_2
+=-\frac{(q-v)(aq-hr)}{q(q-r)}>0,
+\]
+pois \(q-v<0\), \(aq-hr<0\) pela condição \(C_{1:145}=hr-aq>0\), e \(q(q-r)<0\). Portanto,
+\[
+\boxed{L_2<R_{247}.}
+\]
+
+Também,
+\[
+R_{257}-L_2
+=-\frac{(r-v)C_{2:245}}{(p-r)(q-r)}>0,
+\]
+onde
+\[
+C_{2:245}=h(r-p)-a(q-p)-(r-q)>0.
+\]
+Aqui \(r-v<0\), enquanto \(p-r<0\) e \(q-r<0\), de modo que o denominador é positivo e o numerador também. Logo,
+\[
+\boxed{L_2<R_{257}.}
+\]
+
+Para \(R_{247}\) e \(U_4\), a diferença não tem sinal fixo, mas sua dependência é exatamente controlada por \(E_{146}\):
+\[
+R_{247}-U_4
+=\frac{q-v}{q(q-s)}E_{146}.
+\]
+Como \((q-v)/(q(q-s))>0\), concluímos
+\[
+\operatorname{sgn}(R_{247}-U_4)=\operatorname{sgn}(E_{146}).
+\]
+Isso não elimina uma assinatura isoladamente, mas informa a ordem entre a raiz \(R_{247}\) e o limite \(U_4\) sem introduzir uma nova variável ou hipótese.
+
+### Estado das comparações
+
+Foram estabelecidas \(L_2<R_{247}\), \(L_2<R_{257}\) e a identidade de sinal entre \(R_{247}-U_4\) e \(E_{146}\). As comparações restantes de \(R_{247}\) com \(U_2,U_3\) e de \(R_{257}\) com \(U_3,U_4,U_6\) continuam sem sinal universal demonstrado. A contagem combinatória de 80 não muda; ainda não é uma contagem de sistemas semialgebricamente viáveis.

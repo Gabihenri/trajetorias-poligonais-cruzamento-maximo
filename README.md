@@ -25,6 +25,14 @@ A documentação separa:
 - `problemas_abertos/`: questões não resolvidas e auditorias.
 - `diario_de_pesquisa/`: histórico datado das decisões e avanços.
 
+## Política obrigatória de documentação das demonstrações
+
+Toda demonstração matemática deve ser salva no repositório, no diretório temático correspondente. Não basta registrar apenas o resultado final. Cada arquivo de prova deve preservar: enunciado; hipóteses e definições; estratégia; lemas; desenvolvimento algébrico ou geométrico linha a linha; justificativas de cada implicação; casos-limite; dependências de resultados anteriores; conclusão; e status de revisão.
+
+Código, dados e certificados computacionais devem ficar em diretórios próprios e ser vinculados à demonstração correspondente. Diferenciar explicitamente: (i) prova matemática concluída e auditada; (ii) derivação simbólica conferida na sessão; (iii) script salvo, mas ainda não executado; (iv) teste efetivamente executado, com saída registrada; (v) conjectura ou questão em aberto.
+
+Nenhuma etapa intermediária deve ser descartada quando uma versão posterior for corrigida. Registrar a correção e manter o histórico no Git.
+
 ## Regra de integridade científica
 
 Nenhuma fórmula ou conclusão pendente de verificação deve ser promovida a resultado demonstrado. Toda afirmação computacional deve, sempre que possível, vir acompanhada de um verificador independente.

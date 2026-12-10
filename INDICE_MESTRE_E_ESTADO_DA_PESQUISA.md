@@ -227,3 +227,5 @@ Foi incorporada uma identidade exata para a distância entre as interseções de
 ## M=6 — obstrução compacta a sequências quase ótimas (10/12/2026)
 
 Foi demonstrado um resultado condicional por compactação: nenhuma sequência normalizada com funcional tendendo a \(\sqrt3/2\) pode manter simultaneamente todos os comprimentos de segmentos uniformemente positivos e os cruzamentos selecionados uniformemente interiores. Se uma sequência quase ótima existir, terá de degenerar em comprimento de segmento ou posição de cruzamento. Documento: `M6/obstrucao_compacta_sequencias_quase_otimas.md`. O resultado não exclui sequências degenerantes e não determina \(A_6\).
+
+**Refinamento M6:** foi explicitado o corolário \(\liminf\rho_n=0\), onde \(\rho_n\) é o mínimo entre o menor comprimento de segmento e a menor margem de extremidade dos cruzamentos selecionados. Qualquer sequência quase ótima precisa perder pelo menos uma dessas uniformidades ao longo de uma subsequência. Não se determina qual mecanismo ocorre.

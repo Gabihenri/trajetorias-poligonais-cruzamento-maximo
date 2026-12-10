@@ -936,3 +936,43 @@ A correção de \(R_{247}-U_2\) acima não deve ser usada como regra de reduçã
 - 1.024 assinaturas estruturais geradas pelo código;
 - 80 candidatas reportadas pela enumeração manual anterior, ainda pendentes de reprodução independente após a auditoria das regras;
 - nenhuma dessas contagens é uma classificação de viabilidade semialgébrica.
+
+
+
+## Reconstrução explícita das implicações necessárias entre sinais
+
+Foi criado M7/verificadores/reconstruir_regras_sinais_externos.py para codificar, em ordem fixa, as oito implicações necessárias que já tinham demonstrações algébricas registradas. A enumeração percorre os 1.024 vetores de sinais na ordem
+\[
+(E_{135},E_{136},E_{137},E_{146},E_{147},
+E_{157},E_{246},E_{247},E_{257},E_{357}).
+\]
+
+As regras codificadas são:
+
+1. \(E_{136}>0\Rightarrow E_{135}>0\) e \(E_{146}>0\).
+2. \(E_{146}<0\Rightarrow E_{246}<0\).
+3. \(E_{147}<0\Rightarrow E_{247}<0\).
+4. \(E_{157}<0\Rightarrow E_{257}<0\).
+5. \(E_{137}>0\Rightarrow E_{147}>0\).
+6. \(E_{135}>0\) e \(E_{357}>0\Rightarrow E_{157}>0\).
+7. \(E_{135}<0\) e \(E_{157}>0\Rightarrow E_{357}>0\).
+8. \(E_{147}<0\Rightarrow E_{146}<0\).
+
+A enumeração cumulativa independente dessas oito regras produz:
+
+| Regras aplicadas | Assinaturas sobreviventes |
+|---:|---:|
+| 1 | 640 |
+| 1–2 | 512 |
+| 1–3 | 384 |
+| 1–4 | 288 |
+| 1–5 | 240 |
+| 1–6 | 215 |
+| 1–7 | 185 |
+| 1–8 | **157** |
+
+O resultado reproduzível deste conjunto explícito de regras é, portanto, **157**, não 80. A contagem 80 mencionada em registros anteriores não foi reconstruída por este conjunto de oito implicações e fica suspensa até que sejam identificadas e demonstradas as regras adicionais que supostamente a produziam. Não se deve usar 80 como resultado auditado.
+
+O script verifica os totais cumulativos por asserções. A enumeração foi reproduzida independentemente em Python nesta etapa; o arquivo versionado foi criado e relido no GitHub, mas não foi executado em um checkout local do repositório. A validação direta de execução/pytest permanece pendente.
+
+**Limite lógico:** 157 é apenas o número de vetores que não contradizem essas oito implicações necessárias. Não é o número de assinaturas geometricamente realizáveis nem a solução da viabilidade semialgébrica.

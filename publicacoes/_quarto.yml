@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "artigos/*.qmd"
+
+lang: pt-BR
+
+website:
+  title: "Trajetórias Poligonais de Cruzamento Máximo"
+  description: "Pesquisa matemática sobre cruzamentos próprios e otimização angular em trajetórias poligonais."
+  site-url: ""
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+      - href: artigos/estado-da-pesquisa.qmd
+        text: Manuscrito de pesquisa
+    right:
+      - text: Repositório
+        href: https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-copy: true
+    link-external-newwindow: true
+
+execute:
+  freeze: auto

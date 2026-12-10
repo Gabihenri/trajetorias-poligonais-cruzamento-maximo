@@ -179,9 +179,24 @@ D_2=(q_2-q_1)(p_3s_3-p_1s_1)-(q_3-q_1)(p_2s_2-p_1s_1).
 Em particular, a expressão assume a forma compacta
 
 \[
-\boxed{D(\lambda)=D_0[1-\lambda(s_1+s_2+s_3)]+\lambda^2D_2.}
+\boxed{D(\lambda)=D_0[1+\lambda(s_1+s_2+s_3)]+\lambda^2D_2.}
 \]
 
 Essa identidade foi obtida por expansão simbólica e conferida por substituição exata em um caso racional. Ela melhora a redução anterior: o termo linear não é independente do termo constante. Para a escolha (\lambda=1/(10M^3)), a condição de não concorrência finita continua sendo (D(\lambda)\ne0).
 
 **Consequência para a estratégia de prova:** separar os casos (D_0\ne0) e (D_0=0). No segundo caso, o determinante reduz a (\lambda^2D_2), de modo que basta provar (D_2\ne0). No primeiro, ainda é necessário excluir o cancelamento entre (D_0[1-\lambda\sum s_i]) e (\lambda^2D_2). A identidade, por si só, não fecha nenhum desses casos universalmente; não altera o status de candidato validado finitamente até M=150.
+
+
+## Auditoria estrutural do caso degenerado — 10/12/2026
+
+A expressão reduzida foi conferida novamente por expansão simbólica. O sinal correto do termo linear é **positivo**:
+\[
+D(\lambda)=D_0[1+\lambda(s_1+s_2+s_3)]+\lambda^2D_2.
+\]
+A versão anterior deste README continha uma caixa-resumo com sinal negativo, em contradição com a expansão imediatamente anterior; esta correção elimina a inconsistência.
+
+Uma observação útil: para três cordas arbitrárias com seis extremos distintos, a condição simultânea \(D_0=D_2=0\) pode ocorrer. Exemplo de emparelhamento dos extremos \((0,5),(1,4),(2,3)\). Portanto, não é válido tentar provar a não concorrência cúbica para todas as triplas de cordas arbitrárias; é essencial explorar a estrutura particular das arestas da trajetória par/ímpar.
+
+Para as arestas da permutação par/ímpar, foi feita uma busca exata por triplas de arestas com seis extremos distintos, para cada M=3,...,79. Não foi encontrada nenhuma tripla com \(D_0=D_2=0\). Esta é evidência computacional finita, não uma demonstração para todo M. Uma tentativa ampliada até M=200 foi interrompida por limite de execução e não produziu resultado aproveitável.
+
+**Próxima redução:** caracterizar algebricamente os pares de índices das arestas da permutação par/ímpar e provar que a configuração de três cordas não pode realizar a degenerescência simultânea. Depois, tratar separadamente o caso \(D_0\ne0\), no qual ainda pode haver cancelamento em \(\lambda=1/(10M^3)\).

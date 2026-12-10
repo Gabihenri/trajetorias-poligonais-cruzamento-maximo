@@ -1,0 +1,63 @@
+# Índice operacional e estado consolidado da pesquisa
+
+Atualizado em 10/12/2026. Este repositório é a fonte oficial do projeto. Conversas, mensagens e memórias não são fontes primárias nem devem ser necessárias para reproduzir resultados.
+
+## Como retomar o trabalho
+
+1. Leia este arquivo e `DOCUMENTO_MESTRE.md`.
+2. Leia `RELATORIO_RECUPERACAO_CONTINUIDADE_2026-12-10.md`.
+3. Consulte `problemas_abertos/AUDITORIA_E_PENDENCIAS.md`.
+4. Para cada caso M, leia o README local antes de executar qualquer experimento.
+5. Execute os verificadores indicados; registre ambiente, comando, saída e hash dos artefatos.
+
+## Estado matemático por caso
+
+| Caso | Estado registrado | Limite da afirmação |
+|---|---|---|
+| M=4 | A4=1; supremo não atingido | Demonstração e verificador em M4/ |
+| M=5 | A5=√3/2; atingido | Construção exata e verificador em M5/ |
+| M=6 | A6 em aberto | Experimento aleatório maximiza contagem de cruzamentos, não o funcional angular; candidato 0,86598 ainda sem dados exatos suficientes |
+| M=7 | A7=√2/2 registrado como atingido | Há verificações exatas em seções e normalizações específicas; não confundir esses certificados com classificação global completa |
+| Fórmula geral | Fórmula registrada como resultado de trabalho | Auditoria ainda aponta lacunas na admissibilidade e na não atingibilidade para M par |
+
+## Artefatos recuperados e integridade
+
+### M=6 — CSV de 1.000 trajetórias
+
+- Arquivo: `resultados_M6_1000_trajetorias.csv` (recuperado localmente; incorporação binária/textual ao Git ainda pendente).
+- Tamanho: 328.330 bytes.
+- SHA-256: `7cb63684989253c337503ccf341bd9ab28c3dd3529c6297207132b03a8e0ade2`.
+- Estrutura: 1.000 linhas de dados + cabeçalho; 5 colunas.
+- Duas cópias independentes comparadas: hashes idênticos.
+- Script: SHA-256 `b7caa5feece9d8c9e0eea23629c57df6afac82e4818f3173668679a6d47e518d`.
+- Relatório JSON: SHA-256 `e550ab2091dff1ff137dbee79868733a3d95386ed829411cc26a2633708d394d`.
+- Resultado: tentativa 912 com 10 cruzamentos próprios; média 2,37. Isso não determina A6.
+
+### M=7 — seção simétrica de direções fixas
+
+- Arquivo-fonte ZIP recuperado: 8.372 bytes.
+- SHA-256: `311a11f64c3ea7c708565c66ece8b820badca8f44a9d77266df544e8eb38783d`.
+- Integridade ZIP: aprovada.
+- Conteúdo: 63 testemunhas racionais, 961 certificados de Gordan e verificador SymPy.
+- Verificador executado em 10/12/2026: aprovado; 1.024 assinaturas classificadas sem lacunas.
+- Verificador SHA-256: `8a4cf8e3486d16c4884248972c7c2d0409b72ddea2826344b030ec7e9e455f86`.
+- Dados JSON SHA-256: `39ea55cabe3c3fb3ccb5307c9f531d9da0377f292febff7b4bcad7ccda9b2ef4`.
+- Escopo: apenas a seção simétrica com direções fixas theta_i=(i-1)pi/8, c1=c3=0. Não é classificação global de M7.
+
+## Pendências prioritárias
+
+1. Versionar os arquivos brutos recuperados de M6 e M7 junto de seus hashes e instruções de reprodução. Não substituir os originais por transcrições.
+2. Recuperar o pacote original e o verificador independente do lote de 230 certificados de M7 com gaps variáveis. É um conjunto distinto da seção simétrica acima.
+3. Comparar formalmente o lote de 230 com as 72 chaves já versionadas; não presumir que existam 158 certificados novos antes da comparação.
+4. Prosseguir a classificação global de M7 somente após fechar a cadeia de proveniência e a auditoria dos certificados.
+5. Retomar M6 angular a partir das coordenadas exatas originais; não usar coordenadas arredondadas como se fossem exatas.
+6. Completar auditoria da fórmula geral A_M, em especial construção admissível e caso par.
+
+## Regras permanentes
+
+- Não refazer resultados já concluídos sem motivo documentado.
+- Não elevar evidência numérica a prova.
+- Preservar versões anteriores e registrar correções por commits.
+- Todo resultado computacional deve ter fonte, comando, dependências, saída e hash.
+- Toda prova deve listar hipóteses, lemas, passos, casos-limite e dependências.
+- A branch de integração não deve ser mesclada em `main` sem autorização explícita.

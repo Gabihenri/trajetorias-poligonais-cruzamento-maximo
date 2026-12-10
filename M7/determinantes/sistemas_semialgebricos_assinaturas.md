@@ -869,3 +869,59 @@ R_{257}<U_6\quad\text{sempre}.
 A justificativa agora fica completa, sem omitir o termo que surge da definição de \(R_{257}\).
 
 Nenhuma dessas relações acrescenta, por si só, uma nova implicação entre sinais externos além das já contabilizadas. A enumeração de 80 continua sendo combinatória, não uma classificação de viabilidade.
+
+
+
+## Correção: identidade de R247-U2 e contraexemplo exato
+
+**Retificação necessária:** a identidade registrada na seção anterior para \(R_{247}-U_2\),
+\[
+\frac{E_{146}(v-p)+(q-hp)(v-s)}{q(s-p)},
+\]
+não é correta. A simplificação direta das definições
+\[
+R_{247}=1+\frac{(v-p)(h-1)}{q-p},\qquad
+U_2=\frac{b(v-p)+s-v}{s-p}
+\]
+fornece a identidade correta:
+\[
+\boxed{
+R_{247}-U_2
+=\frac{p-v}{s-p}
+\left(b-\frac{h(s-p)+q-s}{q-p}\right).
+}
+\]
+Consequentemente, a conclusão anterior \(E_{146}\ge0\Rightarrow R_{247}>U_2\) não está demonstrada e, de fato, é falsa sob as 16 condições constantes das cadeias.
+
+Contraexemplo racional exato:
+\[
+(p,q,r,s,v,h,a,b)=
+\left(\frac13,\frac74,\frac52,3,\frac{15}{4},\frac32,-1,2\right).
+\]
+Os 16 termos constantes das cadeias, na ordem já fixada neste documento, assumem os valores
+\[
+\left(
+1,\frac32,\frac{11}{2},8,\frac54,\frac74,\frac{47}{12},
+\frac{15}{2},\frac{17}{6},\frac56,3,5,\frac73,\frac{10}{3},
+\frac32,\frac72
+\right),
+\]
+todos estritamente positivos. Além disso,
+\[
+E_{146}=hs-qb=1>0,
+\]
+mas
+\[
+R_{247}-U_2=-\frac{41}{544}<0,
+\quad
+R_{247}=\frac{75}{34},\quad U_2=\frac{73}{32}.
+\]
+Portanto, a implicação anteriormente afirmada é refutada mesmo sob todas as 16 condições constantes e \(E_{146}>0\). O exemplo não é apresentado como testemunha de viabilidade global: os demais determinantes externos e a interseção completa dos intervalos em \(c\) não foram verificados aqui.
+
+A condição correta para \(R_{247}<U_2\), dada a ordem \(0<p<1<q<s<v\), é
+\[
+b>\frac{h(s-p)+q-s}{q-p},
+\]
+e para \(R_{247}>U_2\) a desigualdade é invertida. Essa condição envolve \(b,h,p,q,s\), não sendo determinada pelo sinal isolado de \(E_{146}=hs-qb\).
+
+**Impacto:** retirar a suposta implicação baseada em \(E_{146}\) da lista de regras válidas. A contagem de 80 assinaturas deve ser revalidada caso essa regra tenha sido incluída no código de enumeração; não se afirma aqui uma nova contagem.

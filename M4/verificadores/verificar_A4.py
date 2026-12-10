@@ -22,7 +22,7 @@ expected_parameters = [
 ]
 expected_points = [
     sp.Matrix([1, -d]),
-    sp.Matrix([3*(2-d**2)/(6-d**2), 3*d*(2-d**2)/(6-d**2)]),
+    sp.Matrix([3*(2-d**2)/(6-d**2), -3*d*(2-d**2)/(6-d**2)]),
     sp.Matrix([3*(2-d**2)/(6+d**2), 3*d*(2-d**2)/(6+d**2)]),
 ]
 
@@ -41,8 +41,8 @@ for (i, j), (ue, ve), point_expected in zip(
 x13 = sp.Integer(1)
 x14 = 3*(2-d**2)/(6-d**2)
 x24 = 3*(2-d**2)/(6+d**2)
-assert sp.factor(x14 - x24) == 6*d**2*(2-d**2)/((6-d**2)*(6+d**2))
-assert sp.factor(1 - x14) == 2*d**2/(6-d**2)
+assert sp.simplify(x14 - x24 - 6*d**2*(2-d**2)/((6-d**2)*(6+d**2))) == 0
+assert sp.simplify(1 - x14 - 2*d**2/(6-d**2)) == 0
 assert sp.factor(x24) == x24
 
 # Exact sine expressions for the three nonconsecutive pairs.

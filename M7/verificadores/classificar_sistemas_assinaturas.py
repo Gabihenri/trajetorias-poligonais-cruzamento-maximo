@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
 """Enumera estruturalmente os 1024 sistemas de sinais externos M=7.
 
-Não decide a viabilidade nos oito parâmetros restantes. As expressões
-lineares e raízes são construídas uma única vez para evitar fatorações
-repetidas durante a enumeração.
+Pré-computa expressões, coeficientes em c e partes constantes uma única vez.
+Não decide a viabilidade nos oito parâmetros restantes.
 """
 from itertools import product
 from collections import Counter
 import sympy as sp
 from intersecao_intervalos_c import EXTERNAL, signed_chain_terms, determinant, c
 
-# Pré-computa os 25 termos orientados e os dez determinantes externos.
 CHAIN_TERMS = signed_chain_terms()
 EXTERNAL_TERMS = {t: determinant(*t) for t in EXTERNAL}
+CHAIN_COEFFS = {label: sp.diff(expr, c) for label, expr in CHAIN_TERMS.items()}
+CHAIN_CONSTANTS = {label: expr.subs(c, 0) for label, expr in CHAIN_TERMS.items()}
 EXTERNAL_COEFFS = {t: sp.diff(expr, c) for t, expr in EXTERNAL_TERMS.items()}
+EXTERNAL_CONSTANTS = {t: expr.subs(c, 0) for t, expr in EXTERNAL_TERMS.items()}
 
 CHAIN_COEFFICIENT_SIGNS = {
     "C1:167": -1, "C2:267": -1, "C3:367": -1,
@@ -27,30 +28,30 @@ def all_signatures():
 
 def build_system(signs):
     lower, upper, constant = [], [], []
-    expressions = list(CHAIN_TERMS.items())
-    coefficient_signs = dict(CHAIN_COEFFICIENT_SIGNS)
+    for label in CHAIN_TERMS:
+        coeff = CHAIN_COEFFS[label]
+        base = CHAIN_CONSTANTS[label]
+        if coeff == 0:
+            constant.append((label, base))
+        else:
+            root = -base / coeff
+            item = (label, root)
+            (lower if CHAIN_COEFFICIENT_SIGNS[label] > 0 else upper).append(item)
 
     for triple in EXTERNAL:
         label = "E" + "".join(map(str, triple))
-        expressions.append((label, signs[triple] * EXTERNAL_TERMS[triple]))
-        coeff = EXTERNAL_COEFFS[triple]
-        if coeff != 0:
-            # Os seis coeficientes originais são negativos sob a ordem.
-            coefficient_signs[label] = -signs[triple]
-
-    for label, expr in expressions:
-        coeff = sp.diff(expr, c)
-        base = sp.factor(expr.subs(c, 0))
+        sigma = signs[triple]
+        coeff = sigma * EXTERNAL_COEFFS[triple]
+        base = sigma * EXTERNAL_CONSTANTS[triple]
         if coeff == 0:
             constant.append((label, base))
-            continue
-        sign = coefficient_signs[label]
-        root = sp.cancel(-base / coeff)
-        item = (label, root)
-        (lower if sign > 0 else upper).append(item)
+        else:
+            root = -base / coeff
+            item = (label, root)
+            # Todos os seis coeficientes originais são negativos
+            # sob 0<p<1<q<r<s<v.
+            (lower if -sigma > 0 else upper).append(item)
 
-    # Comparações não fatoradas: preservam as identidades exatas e evitam
-    # uma fatoração multivariada cara repetida para cada assinatura.
     comparisons = [
         (llabel, ulabel, uvalue-lvalue)
         for llabel, lvalue in lower
@@ -71,7 +72,14 @@ def main():
         total += 1
         total_pairs += len(comparisons)
 
+    expected = {
+        (2,13,26):16, (3,12,36):96, (4,11,44):240,
+        (5,10,50):320, (6,9,54):240, (7,8,56):96,
+        (8,7,56):16,
+    }
     assert total == 1024
+    assert dict(distribution) == expected
+    assert total_pairs == 49664
     print(f"Assinaturas enumeradas: {total}")
     print("Condições independentes de c por assinatura: 20")
     print("Limites dependentes de c por assinatura: 15")

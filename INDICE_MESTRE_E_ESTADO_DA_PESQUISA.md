@@ -28,7 +28,7 @@ Atualizado em 10/12/2026. Este repositório é a fonte oficial do projeto. Conve
 - Tamanho: 328.330 bytes.
 - SHA-256: `7cb63684989253c337503ccf341bd9ab28c3dd3529c6297207132b03a8e0ade2`.
 - Estrutura: 1.000 linhas de dados + cabeçalho; 5 colunas.
-- Duas cópias independentes comparadas: hashes idênticos. Uma cópia está preservada na Biblioteca de arquivos em `/Pesquisa_Trajetorias_Poligonais/M6/resultados_M6_1000_trajetorias.csv`.
+- Duas cópias independentes comparadas: hashes idênticos. Uma cópia está preservada na Biblioteca de arquivos como `resultados_M6_1000_trajetorias(1)(1).csv`.
 - Script: SHA-256 `b7caa5feece9d8c9e0eea23629c57df6afac82e4818f3173668679a6d47e518d`.
 - Relatório JSON: SHA-256 `e550ab2091dff1ff137dbee79868733a3d95386ed829411cc26a2633708d394d`.
 - Resultado: tentativa 912 com 10 cruzamentos próprios; média 2,37. Isso não determina A6.

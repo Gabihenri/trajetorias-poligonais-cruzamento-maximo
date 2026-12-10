@@ -291,4 +291,4 @@ A família C_k=(k,k²+k³/(10M³)), visitada na ordem par/ímpar, tem convexidad
 
 ## Refinamento da escala das coordenadas — 10/12/2026
 
-A constante lambda=1/(10M^3) da primeira versão não é essencial. A estimativa universal |D2|<=16M^5 permite escolher n=ceil(5M^(5/2)) e lambda=1/n, pois |lambda^2 D2|<=16/25<1. Para D0=0, a identidade positiva de D2 vale para todo lambda>0. As coordenadas inteiras passam a X_k=nk, Y_k=nk^2+k^3, com máximo O(M^(9/2), em vez de O(M^5). A prova detalhada está em refinamento_coordenadas_O_M_9_2.md. Não se afirma que o expoente 9/2 seja ótimo.
+A constante lambda=1/(10M^3) da primeira versão não é essencial. A estimativa universal |D2|<=16M^5 permite escolher n=ceil(5M^(5/2)) e lambda=1/n, pois |lambda^2 D2|<=16/25<1. Para D0=0, a identidade positiva de D2 vale para todo lambda>0. As coordenadas inteiras passam a X_k=nk, Y_k=nk^2+k^3, com máximo O(M^(9/2)), em vez de O(M^5). A prova detalhada está em refinamento_coordenadas_O_M_9_2.md. Não se afirma que o expoente 9/2 seja ótimo.

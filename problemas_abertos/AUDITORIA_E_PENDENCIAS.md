@@ -126,3 +126,17 @@ Pendências atualizadas:
 - [ ] Executar pytest em ambiente limpo.
 - [ ] Derivar formalmente a correspondência entre as cinco cadeias e a interioridade de cada segmento S2,...,S6, incluindo o segmento ainda não explicitamente coberto.
 - [ ] Verificar a cobertura da normalização e a classificação global de componentes.
+
+
+## Atualização — interioridade geométrica M=7 — 2026-12-10
+
+- [x] Avaliar exatamente as 20 condições de interioridade por testemunha, para os segmentos internos S2,...,S6.
+- [x] Resultado independente: 1.260/1.260 condições estritas satisfeitas pelas 63 testemunhas racionais.
+- [x] Criado verificadores/verificar_interioridade_63.py com fractions.Fraction.
+- [x] Registrada a demonstração da dualidade ponto-reta e da escolha dos extremos livres em M7/demonstracoes/interioridade_geometrica_63_testemunhas.md.
+- [ ] Executar o verificador no checkout do repositório e registrar a saída.
+- [ ] Executar pytest em ambiente limpo.
+- [ ] Demonstrar cobertura global da normalização por tipos de ordem.
+- [ ] Investigar a conectividade/componentes do espaço geométrico; 63 assinaturas não implicam 63 componentes.
+
+**Conclusão local:** cada uma das 63 testemunhas é geometricamente realizável sob a dualidade declarada; a exaustividade global e a classificação de componentes continuam abertas.

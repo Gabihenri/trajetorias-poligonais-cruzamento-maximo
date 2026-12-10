@@ -23,7 +23,7 @@ Hashes do pacote recuperado:
 
 ## Verificação já executada
 
-O verificador foi executado com o JSON original recuperado em 10/12/2026 e retornou:
+O ZIP passou no teste de integridade (`ZipFile.testzip()` retornou `None`) e contém exatamente os três arquivos listados acima. O verificador original foi executado no diretório do pacote, com o JSON original ao lado, em 10/12/2026 e retornou:
 
 ```text
 AUDITORIA EXATA APROVADA

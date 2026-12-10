@@ -64,3 +64,18 @@ python verificar_lema_alternancia.py --max-M 500
 ```
 
 A verificação finita é uma checagem auxiliar. A validade para todo M decorre do lema e dos quatro casos de paridade demonstrados no documento de prova.
+
+
+## Construção determinística por enumeração racional
+
+Foi adicionado `construcao_deterministica_racional.py`. Dado M≥3, o algoritmo enumera, em ordem determinística, grades racionais cada vez mais finas no cubo |ε_k|<1/4, define y_k=k²+ε_k, aplica a permutação par/ímpar e testa exatamente todos os cruzamentos com `Fraction`. Quando encontra uma escolha válida, multiplica por um denominador comum e devolve vértices inteiros.
+
+Uso:
+
+```bash
+python construcao_deterministica_racional.py 8
+```
+
+Opcionalmente, `--max-denominator N` limita a busca; sem esse parâmetro, a enumeração prossegue sem limite. A prova de existência no documento geral garante que a busca ilimitada termina: as escolhas válidas contêm um aberto não vazio e a união das grades racionais é densa.
+
+**Limitação computacional:** a enumeração percorre um produto cartesiano de dimensão M+1 e não tem garantia de tempo prático ou complexidade polinomial. O algoritmo é determinístico e teoricamente terminante, mas não é uma fórmula fechada eficiente. O parâmetro `--max-denominator` pode fazer uma execução limitada parar sem encontrar solução; isso não contradiz o teorema.

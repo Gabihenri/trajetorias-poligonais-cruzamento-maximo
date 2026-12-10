@@ -54,3 +54,29 @@ Também permanecem fora desta redução as 20 condições de interioridade dos s
 3. Usar as 20 condições constantes e as comparações de limites para eliminar assinaturas impossíveis com certificados.
 4. Para as candidatas restantes, obter testemunhas racionais ou provas de existência.
 5. Incorporar as condições de interioridade e verificar a geometria dos segmentos.
+
+
+## Resultado da enumeração estrutural — auditoria complementar
+
+A lógica de construção foi executada com SymPy após pré-computar os determinantes, evitando fatorações repetidas. Foram percorridas as 1024 assinaturas e confirmados, em cada uma:
+- 20 condições independentes de c;
+- 15 limites lineares dependentes de c;
+- número de comparações igual ao produto entre a quantidade de limites inferiores e superiores.
+
+Distribuição observada:
+
+| Limites inferiores | Limites superiores | Comparações por assinatura | Assinaturas |
+|---:|---:|---:|---:|
+| 2 | 13 | 26 | 16 |
+| 3 | 12 | 36 | 96 |
+| 4 | 11 | 44 | 240 |
+| 5 | 10 | 50 | 320 |
+| 6 | 9 | 54 | 240 |
+| 7 | 8 | 56 | 96 |
+| 8 | 7 | 56 | 16 |
+
+Total: **49.664 comparações cruzadas** geradas estruturalmente.
+
+Foram também reproduzidas as autoverificações estruturais do construtor: 25 termos de cadeia, 2 limites inferiores e 7 superiores das cadeias, 10 determinantes externos, 6 coeficientes externos não nulos e duas assinaturas extremas com contagens (2,13,20) e (8,7,20).
+
+**Limite de execução:** a primeira implementação do gerador mostrou custo excessivo por refatorar repetidamente determinantes e diferenças. Ela foi otimizada para pré-computar expressões e não fatorar todas as comparações durante a enumeração. A lógica otimizada foi executada em sessão SymPy e passou nos testes estruturais; a execução do arquivo Python diretamente no ambiente do repositório ainda deve ser repetida. Esses números não são contagens de assinaturas viáveis: são apenas a distribuição combinatória de limites e comparações.

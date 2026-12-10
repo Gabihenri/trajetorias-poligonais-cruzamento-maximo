@@ -173,3 +173,44 @@ Em sessão SymPy independente, foram reconstruídos os determinantes a partir da
 - a enumeração estrutural das 1.024 assinaturas, com 20 condições constantes, 15 limites por assinatura e 49.664 comparações cruzadas.
 
 **Escopo da validação:** esta reprodução executou a lógica simbólica em sessão Python/SymPy; não equivale à execução do arquivo versionado nem do `pytest` no ambiente do repositório. A viabilidade semialgébrica das assinaturas continua sem decisão.
+
+
+## Eliminação global imediata de sinais para a e b
+
+As condições constantes C3:356 e C1:156 exigem, respectivamente,
+
+\[
+b(r-1)-a(s-1)>0,\qquad br-as>0.
+\]
+
+Como a ordem da normalização impõe \(1<r<s\), temos \(r-1>0\), \(s-1>0\), \(r>0\), \(s>0\).
+
+Se \(a>0\) e \(b<0\), então
+\[
+b(r-1)-a(s-1)<0,
+\]
+contradizendo C3:356. Logo, a combinação \((a>0,b<0)\) é impossível.
+
+Como os determinantes externos E135=-a e E136=-b têm sinal estrito, nem a nem b podem ser zero. Portanto, das quatro combinações de sinais de (a,b), resta eliminar exatamente uma:
+\[
+(a,b)\in(-,+),\quad(-,-),\quad(+,+).
+\]
+Em termos dos sinais externos, isso elimina toda assinatura com
+\[
+(\operatorname{sgn}E_{135},\operatorname{sgn}E_{136})=(-,+).
+\]
+Consequentemente, o número de assinaturas que sobrevivem a esta condição necessária cai de 1.024 para, no máximo, **768**. Isso não significa que as 768 restantes sejam realizáveis.
+
+Há ainda uma consequência quantitativa no setor \(a>0,b>0\). De C3:356,
+\[
+b(r-1)>a(s-1)
+\quad\Longrightarrow\quad
+\frac ba>\frac{s-1}{r-1}>1,
+\]
+pois \(s>r>1\). Assim, nesse setor necessariamente \(b>a>0\). A condição C1:156 fornece também \(b/a>s/r\), mas é mais fraca, pois
+\[
+\frac{s-1}{r-1}-\frac sr
+=\frac{s-r}{r(r-1)}>0.
+\]
+
+**Classificação lógica:** eliminação necessária e rigorosa de 256 assinaturas pelo par de sinais (E135,E136); redução adicional a \(b>a\) no setor positivo. Nenhuma afirmação de suficiência ou viabilidade das demais assinaturas é feita aqui.

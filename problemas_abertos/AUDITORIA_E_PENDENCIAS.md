@@ -106,3 +106,23 @@ que prova \(E_{247}<0\Rightarrow E_{246}<0\). O contraexemplo racional e a corre
 - executar os scripts e pytest diretamente em checkout do repositório.
 
 Portanto, **63 é a classificação completa de assinaturas na normalização estudada**, não uma afirmação de que existam exatamente 63 componentes globais de trajetórias admissíveis.
+
+
+## Auditoria das 63 testemunhas racionais — 2026-12-10
+
+Foi criado o verificador M7/verificadores/verificar_63_testemunhas.py, que lê o CSV e verifica com fractions.Fraction:
+- a ordem estrita \(0<p<1<q<r<s<v\);
+- os 25 termos orientados das cinco cadeias;
+- os dez sinais externos declarados em cada assinatura;
+- ausência de assinaturas externas repetidas.
+
+Na conferência independente dos dados atuais do CSV, as 63 linhas têm IDs e assinaturas distintos, satisfazem a ordem estrita e os 35 determinantes (25 termos de cadeia e dez externos) têm exatamente os sinais declarados, sem zeros.
+
+**Escopo estrito:** isto valida as testemunhas no sistema algébrico de determinantes da normalização. Não prova que as 25 desigualdades correspondam, sem hipótese adicional, a todas as condições de interioridade dos segmentos finitos; essa correspondência geométrica precisa ser explicitada e demonstrada. Também não prova que a normalização cubra todos os tipos de ordem, nem que as 63 assinaturas sejam a classificação global de componentes.
+
+Pendências atualizadas:
+- [x] Conferir exatamente as 63 linhas do CSV contra os 35 determinantes.
+- [ ] Executar o verificador verificar_63_testemunhas.py no ambiente do repositório.
+- [ ] Executar pytest em ambiente limpo.
+- [ ] Derivar formalmente a correspondência entre as cinco cadeias e a interioridade de cada segmento S2,...,S6, incluindo o segmento ainda não explicitamente coberto.
+- [ ] Verificar a cobertura da normalização e a classificação global de componentes.

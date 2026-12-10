@@ -597,3 +597,36 @@ pela condição \(C_{3:345}>0\) e \(v>1,q>1,r>1\). Portanto,
 - Se \(E_{357}<0\), então \(c>R_{357}>L_2\); a condição \(c>L_2\) fica automaticamente satisfeita.
 
 As quatro conclusões identificam redundâncias condicionais de limites, mas não impõem novas relações entre sinais externos. Portanto, a contagem combinatória permanece em 80; o ganho é simplificar a lista de comparações efetivamente necessárias em cada assinatura.
+
+
+
+## Comparações adicionais de R157 e R357 com L1, U2, U3 e U4
+
+A comparação com \(U_3\) para a raiz \(R_{357}\) é determinada por uma condição constante já necessária:
+\[
+R_{357}-U_3
+=-\frac{v-1}{(r-1)(s-1)}
+\big[b(r-1)-a(s-1)\big]<0.
+\]
+Logo,
+\[
+\boxed{R_{357}<U_3.}
+\]
+Assim, \(E_{357}>0\), que exige \(c<R_{357}\), implica simultaneamente \(c<U_3\) e \(c<U_6\).
+
+Para \(L_1\), as diferenças exatas são
+\[
+R_{157}-L_1=
+\frac{av(1-p)+r(v-1)}{r(1-p)},
+\]
+\[
+R_{357}-L_1=
+\frac{a(1-p)+(r-1)}{(1-p)(r-1)}(v-1).
+\]
+Como \(a\) não tem sinal fixado pelas condições já demonstradas, essas expressões não têm sinal universal conhecido. Não se pode declarar \(L_1<R_{157}\) ou \(L_1<R_{357}\) sem uma hipótese adicional.
+
+As diferenças \(R_{157}-U_2\), \(R_{357}-U_2\), \(R_{157}-U_4\) e \(R_{357}-U_4\) também não foram reduzidas, até aqui, a múltiplos de uma condição constante de sinal conhecido. Permanecem comparações abertas; não serão classificadas como positivas ou negativas sem prova.
+
+### Efeito sobre a análise
+
+A nova relação \(R_{357}<U_3\) simplifica a interseção em \(c\), mas não produz nova implicação entre sinais externos. A contagem combinatória permanece em 80 candidatas segundo as regras necessárias já enumeradas. A viabilidade semialgébrica dessas candidatas continua em aberto.

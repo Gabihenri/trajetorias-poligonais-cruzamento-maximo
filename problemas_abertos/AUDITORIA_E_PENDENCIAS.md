@@ -68,3 +68,41 @@ Arquivos centrais:
 
 Qualquer correção deve preservar o histórico: registrar a fórmula anterior, a fórmula corrigida, a causa do erro e o teste que detectou a divergência. Toda demonstração completa e toda derivação intermediária devem ser versionadas no diretório temático correspondente.
 
+
+
+## Atualização — normalização geral M=7: classificação dos 35 sinais
+
+Em 2026-12-10, foi concluída uma redução algébrica mais forte para a normalização
+\(0<p<1<q<r<s<v\).
+
+- O verificador M7/verificadores/reconstruir_regras_sinais_externos.py contém 15 implicações necessárias, com enumeração cumulativa:
+  \(1024\to640\to512\to384\to288\to240\to215\to185\to157\to137\to125\to97\to80\to69\to68\to63\).
+- As três últimas regras usam as identidades de ordenação de raízes:
+\[
+R_{247}-R_{257}=\frac{v-p}{(q-p)(r-p)}C_{2:245}>0,
+\]
+\[
+R_{147}-R_{157}=\frac{v}{qr}C_{1:145}>0,
+\]
+\[
+R_{257}-R_{357}=\frac{r-v}{(r-p)(r-1)}C_{3:235}<0.
+\]
+- Foram arquivadas 63 testemunhas racionais em M7/63_assinaturas_racionais.csv. Cada linha foi validada com aritmética exata: as 25 expressões orientadas das cadeias são positivas e os dez determinantes externos têm a assinatura indicada. A conferência do CSV versionado confirmou 63/63 linhas.
+- As 63 assinaturas testemunhadas coincidem exatamente com os 63 vetores que sobrevivem às 15 regras. Assim, a classificação dos padrões de sinais dos 35 determinantes está completa **dentro desta normalização**.
+
+### Errata preservada
+
+A antiga implicação \(E_{247}<0\Rightarrow E_{146}<0\), derivada incorretamente de \(R_{247}-U_4\), é falsa e foi removida do verificador. A relação correta é
+\[
+R_{247}-U_2=\frac{v-p}{(q-p)(s-p)}E_{246},
+\]
+que prova \(E_{247}<0\Rightarrow E_{246}<0\). O contraexemplo racional e a correção estão registrados em M7/determinantes/sistemas_semialgebricos_assinaturas.md.
+
+### Pendências que permanecem
+
+- provar que a normalização \(0<p<1<q<r<s<v\) cobre todos os tipos de ordem globais relevantes;
+- integrar as 20 condições de interioridade dos segmentos internos e provar a equivalência com cruzamentos próprios nos segmentos finitos;
+- classificar regiões semialgébricas e componentes conexas, não apenas assinaturas;
+- executar os scripts e pytest diretamente em checkout do repositório.
+
+Portanto, **63 é a classificação completa de assinaturas na normalização estudada**, não uma afirmação de que existam exatamente 63 componentes globais de trajetórias admissíveis.

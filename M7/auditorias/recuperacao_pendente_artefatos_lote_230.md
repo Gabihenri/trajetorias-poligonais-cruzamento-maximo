@@ -1,0 +1,48 @@
+# Recuperação pendente — lote de 230 certificados de Gordan (M=7)
+
+Data da auditoria: 10/12/2026.
+
+## O que foi recuperado
+
+O registro técnico existente `M7/auditorias/certificados_gordan_variaveis_gaps_lote_230.md` descreve o lote de 230 candidatos racionalizados e suas identidades polinomiais verificadas simbolicamente. O resultado comunicado é: 230 certificados válidos; 213 com suporte 4; 17 com suporte 6; 93 dos 323 sistemas não certificados por esse procedimento.
+
+O lote anterior de 72 está integralmente no repositório:
+- `M7/certificados_gordan_universais_gaps_72.csv`;
+- `M7/verificadores/verificar_gordan_universais_gaps_72.py`;
+- `M7/auditorias/certificados_gordan_universais_gaps_72.md`.
+
+O CSV antigo tem as colunas `signature,bits,support_rows`; contém 72 chaves assinatura–orientação, cada uma com suporte e pesos iguais (1/4). O verificador antigo reconstrói as 50 linhas, aplica escalas polinomiais positivas e confere 504 identidades exatas.
+
+## O que não foi localizado
+
+A busca na Biblioteca e na branch `integracao/quarto-publicacoes` não encontrou o conteúdo bruto do lote 230 nem o arquivo ZIP anteriormente mencionado como `auditoria_M7_M7.zip`. Especificamente, ainda não foram recuperados:
+
+1. CSV/JSON integral dos 230 vetores duais racionais, com as chaves (assinatura, bits), pesos e suportes;
+2. script gerador ou exportador do lote;
+3. verificador independente específico dos 230;
+4. relatório de execução e hashes dos arquivos de entrada/saída;
+5. o ZIP original mencionado em registros anteriores.
+
+O repositório contém o relatório descritivo do lote, mas isso não substitui os dados brutos nem permite reconstituir os pesos ausentes.
+
+## Comparação 230 versus 72
+
+A comparação formal não pode ser executada sem o CSV/JSON do lote 230. O CSV de 72 foi inspecionado e sua chave é `(signature,bits)). Quando o lote bruto for recuperado, a comparação deve:
+- validar unicidade das 230 chaves;
+- verificar se todas as 72 chaves antigas pertencem ao conjunto de 230;
+- calcular a diferença de conjuntos nos dois sentidos;
+- comparar pesos e suportes, não apenas as chaves;
+- reexecutar as 230 identidades polinomiais em ambiente independente.
+
+Até essa execução, a alegação de que o lote 230 contém os 72 anteriores e, portanto, acrescenta 158 casos permanece **não auditada**.
+
+## Limites epistemológicos preservados
+
+- Os 93 casos restantes não estão classificados como viáveis.
+- A ausência do arquivo bruto não invalida o relatório histórico, mas impede a reprodução independente do lote.
+- Não gerar certificados substitutos a partir do resumo, nem preencher pesos por inferência.
+- Preservar intactos o CSV e o verificador anteriores de 72 certificados.
+
+## Próximo passo técnico
+
+Recuperar o arquivo original de dados/ZIP da conversa ou do ambiente em que a execução foi realizada. Depois, incorporar os arquivos sem sobrescrever os artefatos de 72, calcular hashes e executar o comparador e o verificador independente.

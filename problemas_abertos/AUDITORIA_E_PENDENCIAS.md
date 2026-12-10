@@ -151,3 +151,8 @@ Pendências atualizadas:
 - [ ] Cobrir as classes restantes e só então discutir exaustividade global das assinaturas.
 
 Detalhamento em `M7/demonstracoes/cobertura_ordens_inclinacoes_252.md`. O número 252 é combinatório, não uma afirmação de que todas as ordens sejam geometricamente realizáveis.
+
+
+## Correção de contagem — 2026-12-10
+
+A contagem anterior de 252 ordens estava errada por um fator 10. O número correto é \(7!/2=5040/2=2520\). A condição \(t_1<t_3\) seleciona metade das 7! permutações. Portanto, são 2.520 classes de ordem após fixar a orientação e normalizar \(t_1=0,t_3=1\). Esta correção substitui toda ocorrência de 252 como contagem global.

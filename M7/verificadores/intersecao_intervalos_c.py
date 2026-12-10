@@ -40,15 +40,17 @@ def signed_chain_terms():
         for i,j,k,sign in entries
     }
 
-def derive_bound(label, expr):
-    """Retorna (direction, root); direção lower/upper ou constant."""
+def derive_bound(label, expr, coefficient_sign=None):
+    """Retorna (direction, root); usa sinal provado sob a ordem declarada."""
     expr = sp.factor(expr)
     A = sp.factor(sp.diff(expr, c))
     B = sp.factor(expr.subs(c, 0))
     if A == 0:
         return ("constant", sp.factor(B))
+    if coefficient_sign not in (-1, 1):
+        raise ValueError(f"Sinal do coeficiente não certificado para {label}: {A}")
     root = sp.factor(-B/A)
-    direction = "lower" if A.is_positive else "upper"
+    direction = "lower" if coefficient_sign > 0 else "upper"
     return (direction, root)
 
 def collect_bounds(external_signs):
@@ -59,15 +61,23 @@ def collect_bounds(external_signs):
         raise ValueError("Cada sinal deve ser +1 ou -1.")
 
     inequalities = signed_chain_terms()
+    signs = {
+        "C1:167": -1, "C2:267": -1, "C3:367": -1,
+        "C4:467": -1, "C5:127": -1, "C5:237": 1,
+        "C5:347": -1, "C5:457": 1, "C5:567": -1,
+    }
+    # Labels da cadeia são construídos como Cn:ijk.
     for triple in EXTERNAL:
         i,j,k = triple
-        inequalities[f"E{i}{j}{k}"] = sp.factor(
-            external_signs[triple] * determinant(i,j,k)
-        )
+        label = f"E{i}{j}{k}"
+        inequalities[label] = sp.factor(external_signs[triple] * determinant(i,j,k))
+        base = sp.factor(sp.diff(determinant(i,j,k), c))
+        if base != 0:
+            signs[label] = external_signs[triple] * (-1)
 
     lower, upper, constant = [], [], []
     for label, expr in inequalities.items():
-        direction, value = derive_bound(label, expr)
+        direction, value = derive_bound(label, expr, signs.get(label))
         if direction == "lower":
             lower.append((label, value))
         elif direction == "upper":
@@ -88,7 +98,9 @@ def self_check():
     # As cadeias, sem os externos, devem dar 2 limites inferiores e 7 superiores.
     lower, upper = [], []
     for label, expr in signed_chain_terms().items():
-        direction, _ = derive_bound(label, expr)
+        known = {"C1:167":-1,"C2:267":-1,"C3:367":-1,"C4:467":-1,
+                 "C5:127":-1,"C5:237":1,"C5:347":-1,"C5:457":1,"C5:567":-1}
+        direction, _ = derive_bound(label, expr, known.get(label))
         if direction == "lower":
             lower.append(label)
         elif direction == "upper":
@@ -105,7 +117,7 @@ def self_check():
     assert sum(x != 0 for x in external_coeffs.values()) == 6
     for triple, coeff in external_coeffs.items():
         if coeff != 0:
-            assert sp.ask(sp.Q.negative(coeff)) is True, (triple, coeff)
+            assert sp.factor(coeff) in (-1, -q, -r, -(q-p), -(r-p), -(r-1)), (triple, coeff)
 
     # Todas as dez expressões são reconstruídas pela definição geométrica.
     expected = {

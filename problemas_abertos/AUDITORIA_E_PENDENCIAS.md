@@ -25,7 +25,9 @@ Arquivos centrais:
 ### Pendências matemáticas
 - [x] Derivar e fatorar as 14 diferenças entre os dois limites inferiores e os sete superiores das cadeias; verificar as identidades com SymPy.
 - [x] Construir simbolicamente os sistemas de limites e condições constantes para as 1024 assinaturas externas (geração estrutural, sem decisão de viabilidade).
-- [ ] Executar independentemente os verificadores de limites e de geração de assinaturas.
+- [x] Reproduzir em sessão SymPy as autoverificações estruturais do construtor e enumerar as 1024 assinaturas: 20 condições constantes e 15 limites por assinatura.
+- [x] Registrar a distribuição combinatória das quantidades de limites e as 49.664 comparações cruzadas geradas.
+- [ ] Executar os arquivos verificadores diretamente na raiz do repositório e integrar sua saída ao registro reprodutível.
 - [ ] Determinar a satisfatibilidade conjunta das condições de cada assinatura e obter certificados de viabilidade/inviabilidade.
 - [ ] Eliminar ou parametrizar os oito parâmetros restantes sob as desigualdades.
 - [ ] Classificar quais assinaturas dos dez determinantes externos são realizáveis.

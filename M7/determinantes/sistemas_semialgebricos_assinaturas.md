@@ -1011,3 +1011,35 @@ A nona regra foi acrescentada ao verificador \`M7/verificadores/reconstruir_regr
 | 1–9 | **101** |
 
 A contagem 101 é um teto combinatório após nove condições necessárias. Não é uma contagem de sistemas semialgebricamente viáveis, pois as demais comparações de limites, as condições constantes completas e a interioridade geométrica ainda precisam ser satisfeitas.
+
+
+## Décima implicação necessária: E137 negativo força E136 negativo
+
+O determinante externo é
+\[
+E_{137}=-c.
+\]
+Logo, \(E_{137}<0\) equivale a \(c>0\).
+
+A primeira cadeia fornece o limite superior
+\[
+c<U_1,\qquad U_1=\frac{bv}{s}.
+\]
+Se \(c>0\) e \(c<U_1\), necessariamente \(U_1>0\). Como \(v>s>0\), isso implica \(b>0\). Mas \(E_{136}=-b\), portanto
+\[
+\boxed{E_{137}<0\Longrightarrow E_{136}<0.}
+\]
+
+Esta implicação decorre da interseção entre o sinal de \(E_{137}\) e um limite obrigatório da cadeia; não depende de estimativa numérica.
+
+### Atualização da enumeração
+
+A décima regra foi acrescentada ao verificador \`M7/verificadores/reconstruir_regras_sinais_externos.py\`. A enumeração exata dos 1.024 vetores, aplicando cumulativamente as dez regras, fornece:
+
+| Regras aplicadas | Assinaturas sobreviventes |
+|---:|---:|
+| 1–8 | 157 |
+| 1–9 | 101 |
+| 1–10 | **91** |
+
+O número 91 é somente um limite superior combinatório para as assinaturas ainda não contraditas pelas dez implicações necessárias. Não é uma classificação de viabilidade semialgébrica nem uma prova de que qualquer uma dessas assinaturas seja realizável.

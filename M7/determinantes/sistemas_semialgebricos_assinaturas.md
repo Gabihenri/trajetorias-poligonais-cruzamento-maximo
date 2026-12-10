@@ -552,3 +552,48 @@ Portanto,
 Essas ordens não eliminam novas assinaturas por si só. Elas identificam limites superiores que ficam automaticamente satisfeitos quando a condição externa correspondente exige \(c<R_{157}\) ou \(c<R_{357}\). Se a condição externa exige \(c\) acima da raiz, os limites continuam ativos e precisam ser comparados com os demais limites inferiores.
 
 **Resultado:** três comparações algébricas verificadas e registradas; nenhuma nova implicação entre sinais externos e nenhuma redução adicional da contagem combinatória de 80. A próxima comparação deve considerar \(R_{157}\) e \(R_{357}\) contra \(L_1,L_2,U_2,U_3,U_4,U_5,U_6\), sem presumir sinais não derivados.
+
+
+
+## Comparações de R157 e R357 com L2, U5 e U6
+
+As duas desigualdades constantes
+\[
+C_{1:145}=hr-aq>0,\qquad C_{3:345}=h(r-1)-a(q-1)>0
+\]
+fornecem comparações estritas das raízes com o limite inferior \(L_2\):
+\[
+R_{157}-L_2
+=-\frac{(r-v)(aq-hr)}{r(q-r)}>0,
+\]
+\[
+R_{357}-L_2
+=-\frac{(r-v)\,[a(q-1)-h(r-1)]}{(q-r)(r-1)}>0.
+\]
+Os sinais seguem de \(r-v<0\), \(q-r<0\), \(r>1\), juntamente com as duas condições constantes indicadas. Logo,
+\[
+\boxed{L_2<R_{157},\qquad L_2<R_{357}.}
+\]
+
+Há também duas comparações com limites superiores:
+\[
+R_{157}-U_5=\frac{v(ap-r)}{pr}<0,
+\]
+pois \(C_{3:125}=r-ap>0\) e \(p,r,v>0\); e
+\[
+R_{357}-U_6
+=\frac{(v-1)[a(q-1)-h(r-1)]}{(q-1)(r-1)}<0,
+\]
+pela condição \(C_{3:345}>0\) e \(v>1,q>1,r>1\). Portanto,
+\[
+\boxed{R_{157}<U_5,\qquad R_{357}<U_6.}
+\]
+
+### Consequências unilaterais para a interseção em c
+
+- Se \(E_{157}>0\), então \(c<R_{157}<U_5\); a condição \(c<U_5\) fica automaticamente satisfeita.
+- Se \(E_{357}>0\), então \(c<R_{357}<U_6\); a condição \(c<U_6\) fica automaticamente satisfeita.
+- Se \(E_{157}<0\), então \(c>R_{157}>L_2\); a condição \(c>L_2\) fica automaticamente satisfeita.
+- Se \(E_{357}<0\), então \(c>R_{357}>L_2\); a condição \(c>L_2\) fica automaticamente satisfeita.
+
+As quatro conclusões identificam redundâncias condicionais de limites, mas não impõem novas relações entre sinais externos. Portanto, a contagem combinatória permanece em 80; o ganho é simplificar a lista de comparações efetivamente necessárias em cada assinatura.

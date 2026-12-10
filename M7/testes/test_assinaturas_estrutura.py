@@ -33,10 +33,7 @@ def test_six_external_coefficients_are_negative_before_sign_choice():
     nonzero = [sp.factor(sp.diff(e,c)) for e in external.values()
                if sp.diff(e,c) != 0]
     assert len(nonzero) == 6
-    assert set(nonzero) == {-1, -sp.Symbol("q"), -sp.Symbol("r"),
-                            sp.Symbol("p")-sp.Symbol("q"),
-                            sp.Symbol("p")-sp.Symbol("r"),
-                            1-sp.Symbol("r")}
+    assert set(nonzero) == {-1, -q, -r, p-q, p-r, 1-r}
 
 
 def test_all_20_constant_expressions_match_direct_determinants():

@@ -1,0 +1,21 @@
+---
+title: "Publicações e manuscritos"
+subtitle: "Trajetórias Poligonais de Cruzamento Máximo"
+---
+
+Este espaço reúne versões editoriais da pesquisa, com foco em textos matemáticos reproduzíveis, demonstrações auditáveis e resultados computacionais acompanhados de seus verificadores.
+
+::: {.callout-note}
+**Estado editorial:** ambiente de publicação em preparação. Os textos aqui disponibilizados devem passar por revisão matemática e editorial antes de serem apresentados como artigos finais.
+:::
+
+## Manuscrito em preparação
+
+[Estado da pesquisa e formulação do problema](artigos/estado-da-pesquisa.qmd)
+
+## Política de publicação
+
+- Resultados demonstrados serão distinguidos de evidências numéricas e conjecturas.
+- Afirmações computacionais serão acompanhadas de código, dados e certificados quando aplicável.
+- Correções serão registradas no histórico do repositório.
+- A versão publicada deverá ser reproduzível a partir dos arquivos-fonte.

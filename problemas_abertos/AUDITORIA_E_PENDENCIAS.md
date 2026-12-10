@@ -175,3 +175,14 @@ Registro detalhado: [M7/auditorias/certificados_gordan_variaveis_gaps_lote_230.m
 - [ ] Atualizar o inventário dos 323 pares com estado individual: certificado universal, testemunha, ou ainda não classificado.
 
 **Nota epistemológica:** os 93 pares sem certificado não são, por isso, classificados como viáveis. O resultado dos 230 só cobre os pares efetivamente presentes no conjunto de dados original da execução.
+
+
+## 2026-12-10 — redução do crescimento das coordenadas da construção combinatória
+
+- [x] Substituir lambda=1/(10M^3) por lambda=1/ceil(5M^(5/2)), mantendo a exclusão de concorrência nos casos D0=0 e D0!=0.
+- [x] Obter coordenadas inteiras X_k=nk, Y_k=nk^2+k^3, com n=ceil(5M^(5/2)).
+- [x] Demonstrar crescimento máximo O(M^(9/2)), melhor que O(M^5).
+- [ ] Investigar se o limite de |D2| pode ser reduzido usando a estrutura das cordas mutuamente cruzantes.
+- [ ] Investigar se é possível obter expoente menor que 9/2 ou provar uma cota inferior para o tamanho das coordenadas.
+
+A melhoria é um corolário demonstrado, não uma alegação de optimalidade. Ver refinamento_coordenadas_O_M_9_2.md.

@@ -149,3 +149,14 @@ D₀=-(s₁-s₂)(p₃-p₁)+(s₁-s₃)(p₂-p₁),
 D₂=(q₂-q₁)(p₃s₃-p₁s₁)-(q₃-q₁)(p₂s₂-p₁s₁).
 
 Logo, o coeficiente linear é exatamente +(s₁+s₂+s₃)D₀, não um termo independente. Isso sugere a divisão da prova em D₀=0 e D₀≠0. Se D₀=0, basta excluir D₂=0; se D₀≠0, ainda é necessário excluir cancelamento com o termo quadrático. Identidade simbólica obtida e conferida por substituição racional exata; prova universal ainda não concluída. Detalhes no README de M3_M30_construcoes_maximas/.
+
+
+## Correção de sinal e auditoria estrutural da família cúbica — 10/12/2026
+
+Correção editorial: na forma compacta do determinante cúbico, o sinal correto do termo linear é positivo:
+\[
+D(\lambda)=D_0[1+\lambda(s_1+s_2+s_3)]+\lambda^2D_2.
+\]
+Uma caixa-resumo anterior no README de M3–M30 apresentava sinal negativo por erro de transcrição; foi corrigida.
+
+A condição \(D_0=D_2=0\) é possível para três cordas arbitrárias com seis extremos distintos (exemplo: (0,5), (1,4), (2,3)). Logo, a prova precisa usar a estrutura especial das arestas par/ímpar. Busca exata finita nessa estrutura, para M=3,...,79, não encontrou triplas disjuntas com \(D_0=D_2=0\). Tentativa ampliada até M=200 interrompida por limite de execução, sem resultado. Não há prova universal ainda.

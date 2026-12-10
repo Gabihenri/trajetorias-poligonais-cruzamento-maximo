@@ -193,3 +193,20 @@ A melhoria é um corolário demonstrado, não uma alegação de optimalidade. Ve
 - [x] Melhorar a estimativa universal para |D2|<=12M^5 usando 0<=q<=3M² e 0<=ps<=2M³.
 - [x] Reduzir n de ceil(5M^(5/2)) para ceil(4M^(5/2)); a razão do termo quadrático fica <=3/4.
 - [ ] Encontrar uma estimativa condicional de |D2| em função de |D0| que reduza o expoente das coordenadas.
+
+
+## 2026-12-10 — contraexemplo a uma cota condicional quadrática para D₂
+
+Foi encontrada uma família exata de gaps positivos para três cordas mutuamente cruzantes, com extremos distintos:
+\[
+(x,y,z,w,v)=(1,t,t+1,1,2t^2+3t+1),\quad t\ge1.
+\]
+Nela, \(D_0=-1\), \(D_2=(2t+3)(4t^5+18t^4+32t^3+25t^2+t-8)\), e o comprimento do intervalo é \(M=2t^2+5t+4\). Portanto \(|D_2|/(M^2|D_0|)\to\infty\). Isso refuta uma cota universal \(|D_2|\le C M^2|D_0|\) para todas as triplas mutuamente cruzantes, sem hipóteses adicionais.
+
+- [x] Construir família integral com \(|D_0|=1\).
+- [x] Calcular exatamente \(D_2\) e o comprimento M.
+- [x] Demonstrar que a razão normalizada cresce sem limite.
+- [ ] Buscar cotas condicionais com hipóteses específicas das arestas da permutação par/ímpar.
+- [ ] Investigar outras ordens de crescimento para \(|D_2|\) em função de M e \(|D_0|\).
+
+**Limite da conclusão:** não foi provada uma cota alternativa, nem a optimalidade do expoente 9/2 das coordenadas. O contraexemplo limita a estratégia de usar apenas cruzamento mútuo das três cordas. Detalhes e fórmula fechada em M3_M30_construcoes_maximas/contraexemplo_cota_condicional_D2_M2.md.

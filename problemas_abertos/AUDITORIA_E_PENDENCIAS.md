@@ -186,3 +186,10 @@ Registro detalhado: [M7/auditorias/certificados_gordan_variaveis_gaps_lote_230.m
 - [ ] Investigar se é possível obter expoente menor que 9/2 ou provar uma cota inferior para o tamanho das coordenadas.
 
 A melhoria é um corolário demonstrado, não uma alegação de optimalidade. Ver refinamento_coordenadas_O_M_9_2.md.
+
+
+## 2026-12-10 — refinamento da constante de D2
+
+- [x] Melhorar a estimativa universal para |D2|<=12M^5 usando 0<=q<=3M² e 0<=ps<=2M³.
+- [x] Reduzir n de ceil(5M^(5/2)) para ceil(4M^(5/2)); a razão do termo quadrático fica <=3/4.
+- [ ] Encontrar uma estimativa condicional de |D2| em função de |D0| que reduza o expoente das coordenadas.

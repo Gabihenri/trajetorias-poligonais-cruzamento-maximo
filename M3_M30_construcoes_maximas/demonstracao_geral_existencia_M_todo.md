@@ -27,7 +27,7 @@ Uma propriedade elementar da convexidade estrita é: para quaisquer índices
 \[
 a<b<c<d,
 \]
-os segmentos (C_aC_c) e (C_bC_d) se intersectam em um único ponto interior a ambos. De fato, os quatro pontos formam um quadrilátero estritamente convexo na ordem (C_a,C_b,C_d,C_c) ao longo do contorno; os segmentos (C_aC_c) e (C_bC_d) são suas diagonais. Equivalentemente, as extremidades dos dois segmentos alternam na ordem dos pontos.
+os segmentos (C_aC_c) e (C_bC_d) se intersectam em um único ponto interior a ambos. De fato, os quatro pontos formam um quadrilátero estritamente convexo na ordem (C_a,C_b,C_c,C_d) ao longo do contorno; os segmentos (C_aC_c) e (C_bC_d) são suas diagonais. Equivalentemente, as extremidades dos dois segmentos alternam na ordem dos pontos.
 
 ## 2. Permutação dos vértices da trajetória
 

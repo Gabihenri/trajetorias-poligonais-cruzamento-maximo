@@ -7,11 +7,11 @@ algébricas explicitamente codificadas. Não decide viabilidade semialgébrica.
 from itertools import product
 
 ORDER = (135, 136, 137, 146, 147, 157, 246, 247, 257, 357)
-EXPECTED_CUMULATIVE = (640, 512, 384, 288, 240, 215, 185, 157, 101, 91)
+EXPECTED_CUMULATIVE = (640, 512, 384, 288, 240, 215, 185, 157, 101, 91, 83, 63)
 
 
 def implications(s):
-    """Retorna as dez regras necessárias, na ordem documentada."""
+    """Retorna as doze regras necessárias, na ordem documentada."""
     return (
         not (s[136] > 0 and (s[135] < 0 or s[146] < 0)),
         not (s[146] < 0 and s[246] > 0),
@@ -23,6 +23,8 @@ def implications(s):
         not (s[147] < 0 and s[146] > 0),
         not (s[247] < 0 and s[146] > 0),
         not (s[137] < 0 and s[136] > 0),
+        not (s[137] > 0 and s[135] < 0 and (s[157] < 0 or s[357] < 0)),
+        not (s[137] < 0 and s[135] > 0 and (s[157] > 0 or s[357] > 0)),
     )
 
 
@@ -37,14 +39,14 @@ def main():
     rows = enumerate_signatures()
     assert len(rows) == 1024
     cumulative = []
-    for k in range(1, 11):
+    for k in range(1, 13):
         count = sum(all(implications(s)[:k]) for s in rows)
         cumulative.append(count)
     assert tuple(cumulative) == EXPECTED_CUMULATIVE
     print("Ordem dos sinais:", ORDER)
     print("Assinaturas iniciais:", len(rows))
     print("Sobreviventes cumulativos:", tuple(cumulative))
-    print("Após as dez regras:", cumulative[-1])
+    print("Após as doze regras:", cumulative[-1])
     print("Status: filtro necessário de sinais; não é teste de viabilidade.")
 
 if __name__ == "__main__":

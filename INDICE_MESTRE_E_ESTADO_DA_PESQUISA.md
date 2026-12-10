@@ -198,3 +198,8 @@ A demonstração geral foi reescrita para usar exclusivamente a família cúbica
 ## Refinamento de coordenadas inteiras — 10/12/2026
 
 A construção combinatória universal foi refinada sem alterar a prova de cruzamentos próprios e distintos. Escolha n=ceil(5 M^(5/2)) e lambda=1/n. A estimativa |D2|<=16 M^5 implica |lambda^2 D2|<=16/25<1 no caso D0!=0; no caso D0=0, a identidade positiva anterior vale para todo lambda>0. As coordenadas inteiras são X_k=nk, Y_k=nk^2+k^3, com crescimento máximo O(M^(9/2)), melhor que O(M^5). Não há alegação de optimalidade. Demonstração: M3_M30_construcoes_maximas/refinamento_coordenadas_O_M_9_2.md.
+
+
+## 10/12/2026 — constante refinada na estimativa do determinante
+
+Usando q=u²+uv+v²<=3M² e ps=uv(u+v)<=2M³, obtém-se |D2|<=12M^5, em vez de 16M^5. Portanto n=ceil(4M^(5/2)) é suficiente e mantém a construção inteira de crescimento O(M^(9/2)). A redução do expoente permanece em aberto. Detalhes em M3_M30_construcoes_maximas/refinamento_coordenadas_O_M_9_2.md.

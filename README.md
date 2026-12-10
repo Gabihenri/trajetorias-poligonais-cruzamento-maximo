@@ -36,3 +36,9 @@ Nenhuma etapa intermediária deve ser descartada quando uma versão posterior fo
 ## Regra de integridade científica
 
 Nenhuma fórmula ou conclusão pendente de verificação deve ser promovida a resultado demonstrado. Toda afirmação computacional deve, sempre que possível, vir acompanhada de um verificador independente.
+
+
+## Auditorias matemáticas recentes
+
+- [Auditoria da fórmula geral para A_M](demonstracoes/auditoria_formula_geral_AM.md): separa o limite superior já justificável das lacunas na admissibilidade da construção e na não atingibilidade para M par.
+- [Registro técnico do lote de 230 certificados universais com gaps variáveis em M=7](M7/auditorias/certificados_gordan_variaveis_gaps_lote_230.md): resultado algébrico documentado, com artefatos de reprodução ainda pendentes.

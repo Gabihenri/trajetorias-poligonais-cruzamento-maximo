@@ -107,3 +107,54 @@ Foram também reproduzidas as autoverificações estruturais do construtor: 25 t
 O gerador foi revisado para pré-computar, uma única vez, os 25 termos das cadeias, os dez determinantes externos, seus coeficientes em c e suas partes constantes. A enumeração não executa mais fatorações dentro do laço das 1024 assinaturas. O programa também passou a verificar internamente a distribuição esperada e o total de 49.664 comparações.
 
 O teste de regressão foi ajustado para importar e chamar diretamente `all_signatures()` e `build_system()` do gerador versionado, em vez de duplicar sua lógica. A mesma lógica otimizada foi reproduzida em sessão SymPy e confirmou os números acima. **Ainda falta executar o arquivo versionado e o pytest no ambiente do repositório**; portanto, a validação de execução independente permanece aberta.
+
+
+## Nova redução algébrica: as 20 condições independentes de c
+
+Antes de comparar limites, cada assinatura precisa satisfazer 20 desigualdades que não dependem de c. Recalculando diretamente os determinantes normalizados, os 16 termos constantes das cinco cadeias são:
+
+| Termo orientado | Expressão que deve ser positiva |
+|---|---|
+| C1:123 | 1 |
+| C1:134 | h |
+| C1:145 | hr-aq |
+| C1:156 | br-as |
+| C2:124 | q-hp |
+| C2:234 | q-1+h(1-p) |
+| C2:245 | h(r-p)-a(q-p)-(r-q) |
+| C2:256 | b(r-p)-a(s-p)+(s-r) |
+| C3:125 | r-ap |
+| C3:235 | a(1-p)+r-1 |
+| C3:345 | h(r-1)-a(q-1) |
+| C3:356 | b(r-1)-a(s-1) |
+| C4:126 | s-bp |
+| C4:236 | b(1-p)+s-1 |
+| C4:346 | h(s-1)-b(q-1) |
+| C4:456 | a(q-s)+b(r-q)+h(s-r) |
+
+Os quatro determinantes externos independentes de c são:
+
+| Determinante | Expressão |
+|---|---|
+| E135 | -a |
+| E136 | -b |
+| E146 | hs-bq |
+| E246 | h(s-p)-b(q-p)-(s-q) |
+
+Assim, cada assinatura impõe quatro condições externas de sinal além das 16 condições fixas das cadeias. A expressão de E246 foi reescrita por agrupamento, sem alterar seu valor.
+
+### Consequências imediatas e limites desta redução
+
+Como as cadeias exigem positividade de seus termos, obtemos necessariamente:
+[
+h>0,quad q>hp,quad r>ap,quad s>bp,
+]
+[
+h(r-1)>a(q-1),quad b(r-1)>a(s-1),quad
+h(s-1)>b(q-1).
+]
+Essas desigualdades são condições necessárias, não uma solução completa. Em particular, ainda não eliminam por si só todas as escolhas dos sinais externos, nem substituem as comparações entre os limites de c.
+
+O sinal escolhido para E135 e E136 força, respectivamente, o sinal de -a e -b. Portanto, qualquer uso posterior de hipóteses adicionais sobre a e b deve ser deduzido do próprio sistema, e não presumido.
+
+**Status desta etapa:** expressões constantes derivadas e registradas; ainda não foi feita a eliminação completa das assinaturas nem provada a suficiência dessas condições para a geometria dos segmentos finitos.

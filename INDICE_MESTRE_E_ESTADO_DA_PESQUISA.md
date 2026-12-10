@@ -129,3 +129,10 @@ A trajetória usa a permutação par/ímpar já provada. Multiplicando por (10M^
 **Evidência:** auditoria exata com `Fraction` para todos os M=3,...,150: todos os pares não consecutivos cruzam propriamente e todos os pontos de cruzamento são distintos. A família evita a enumeração cartesiana e tem fórmula explícita.
 
 **Limite lógico:** ainda falta provar para todo M a não concorrência tripla das retas-suporte dessa família. Portanto, até essa prova, o resultado é uma construção candidata com validação finita até M=150, não um novo teorema universal. A prova genérica de existência anterior continua sendo a garantia universal de existência, sem o limite polinomial explícito.
+
+
+## Redução simbólica da pendência da família cúbica
+
+A concorrência tripla para (C(t)=(t,t^2+\lambda t^3)) foi reduzida ao determinante quadrático (D_0+\lambda D_1+\lambda^2D_2), com coeficientes inteiros explícitos nas seis extremidades das três cordas. Para a família inteira, (\lambda=1/(10M^3)). O termo cúbico desaparece estruturalmente. Ver a derivação e o estado da pendência em `M3_M30_construcoes_maximas/README.md`.
+
+**Pendente:** provar que (100M^6D_0+10M^3D_1+D_2\ne0) para toda tripla de arestas relevantes com seis extremos distintos. A redução não é, por si só, uma prova de não concorrência.

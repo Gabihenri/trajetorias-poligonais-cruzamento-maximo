@@ -116,9 +116,9 @@ Novo arquivo: [construcao_explicita_cubica.py](construcao_explicita_cubica.py). 
 
 **Auditoria computacional:** a fórmula foi testada com aritmética racional exata para cada M=3,...,150; todos os pares não consecutivos cruzaram propriamente e todos os pontos foram distintos. Essa checagem é finita e não prova a propriedade para todo M.
 
-**Estado matemático:** a convexidade estrita é imediata, pois a segunda diferença de (k^2+k^3/(10M^3)) é positiva. A alternância dos extremos continua garantida pelo lema anterior. A pendência essencial é provar que, para todo M, não ocorre concorrência de três retas-suporte das cordas envolvidas (nem outra coincidência de cruzamentos). A família é, portanto, uma construção explícita inteira com certificação computacional até M=150, mas ainda não substitui a prova genérica de existência para todo M.
+**Registro histórico — superado em 10/12/2026:** neste estágio inicial, a não concorrência universal ainda era uma pendência. Ela foi posteriormente provada nos casos D₀=0 e D₀≠0; ver as Seções “Prova do caso degenerado D₀=0” e “Prova do caso não degenerado D₀≠0” abaixo e a demonstração completa em demonstracao_geral_existencia_M_todo.md. A família cúbica agora é a construção explícita universal, não apenas um candidato.
 
-A escala das coordenadas é (10M^3), e os valores absolutos das ordenadas escaladas são (O(M^5)). Isso fornece crescimento polinomial para a família candidata, independentemente da pendência de não concorrência global.
+A escala das coordenadas é (10M^3), e os valores absolutos das ordenadas escaladas são O(M^5). Após a prova universal de não concorrência, esse crescimento polinomial pertence a uma construção explícita válida para todo M≥3.
 
 
 ## Redução algébrica da concorrência tripla para a família cúbica
@@ -136,7 +136,7 @@ sem termo cúbico. Para a construção inteira deste diretório, (\lambda=1/(10M
 
 Essa identidade reduz a prova universal a mostrar que (D_0+ D_1/(10M^3)+D_2/(100M^6)\ne0) para toda tripla de arestas da permutação par/ímpar com seis extremos distintos. Os coeficientes são inteiros explícitos em seis índices.
 
-**Status:** redução simbólica estabelecida; ainda não foi demonstrada uma desigualdade uniforme que exclua o zero para todas as triplas e todo M. As verificações computacionais finitas anteriores até M=150 permanecem evidência, não substituem essa prova. Não declarar a família cúbica universalmente livre de concorrências triplas antes de fechar essa desigualdade.
+**Status histórico — superado em 10/12/2026:** a redução simbólica foi completada pela estimativa |D₂|≤16M⁵ no caso D₀≠0 e pela identidade positiva em gaps no caso D₀=0. A demonstração universal está registrada abaixo e no arquivo demonstracao_geral_existencia_M_todo.md.
 
 
 ## Simplificação adicional do determinante cúbico — 10/12/2026
@@ -181,7 +181,7 @@ Em particular, a expressão assume a forma compacta
 
 Essa identidade foi obtida por expansão simbólica e conferida por substituição exata em um caso racional. Ela melhora a redução anterior: o termo linear não é independente do termo constante. Para a escolha (\lambda=1/(10M^3)), a condição de não concorrência finita continua sendo (D(\lambda)\ne0).
 
-**Consequência para a estratégia de prova:** separar os casos (D_0\ne0) e (D_0=0). No segundo caso, o determinante reduz a (\lambda^2D_2), de modo que basta provar (D_2\ne0). No primeiro, ainda é necessário excluir o cancelamento entre (D_0[1-\lambda\sum s_i]) e (\lambda^2D_2). A identidade, por si só, não fecha nenhum desses casos universalmente; não altera o status de candidato validado finitamente até M=150.
+**Registro histórico — superado:** a identidade compacta foi seguida pela prova dos dois casos. O sinal correto do termo linear é positivo: D(λ)=D₀[1+λ(s₁+s₂+s₃)]+λ²D₂. Ver a prova completa nas seções finais deste README.
 
 
 ## Auditoria estrutural do caso degenerado — 10/12/2026
@@ -243,7 +243,7 @@ A derivação foi obtida por substituição algébrica simbólica nas variáveis
 \[
 D_0[1+\lambda(s_1+s_2+s_3)]+\lambda^2D_2=0
 \]
-para \(\lambda=1/(10M^3)\). Portanto, a ausência universal de concorrência tripla ainda não está provada.
+para λ=1/(10M³). A prova subsequente demonstra que não há concorrência para todo M≥3.
 
 **Correção de escopo de uma observação anterior:** o emparelhamento \((0,5),(1,4),(2,3)\), citado anteriormente como exemplo de degenerescência para cordas arbitrárias, é aninhado e não representa três cordas que se cruzam duas a duas. Ele não é um contraexemplo relevante para esta prova. A análise atual usa explicitamente a alternância par a par.
 

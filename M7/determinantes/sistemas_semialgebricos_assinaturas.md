@@ -1209,3 +1209,63 @@ Com as onze regras válidas anteriores e esta nova implicação, a enumeração 
 | 1–12 | **80** |
 
 As 63 testemunhas racionais exatas encontradas anteriormente pertencem a esse conjunto de 80. Restam 17 assinaturas sem testemunha nesta busca; isso não é certificado de inviabilidade. O filtro de 80 é combinatório e necessário, não uma classificação semialgébrica completa.
+
+
+## Décima terceira à décima quinta implicações: ordenação adicional das seis raízes
+
+As três relações abaixo usam condições constantes estritamente positivas das cadeias. Como os seis determinantes externos dependentes de \(c\) têm coeficiente negativo, \(E_{ijk}>0\iff c<R_{ijk}\) e \(E_{ijk}<0\iff c>R_{ijk}\).
+
+### Regra 13 — \(E_{247}<0\Rightarrow E_{257}<0\)
+
+A comparação exata é
+\[
+R_{247}-R_{257}
+=\frac{v-p}{(q-p)(r-p)}\,C_{2:245},
+\]
+onde
+\[
+C_{2:245}=h(r-p)-a(q-p)-(r-q)>0.
+\]
+Todos os fatores do quociente são positivos, logo \(R_{247}>R_{257}\). Se \(E_{247}<0\), então \(c>R_{247}>R_{257}\), portanto \(E_{257}<0\).
+
+### Regra 14 — \(E_{147}<0\Rightarrow E_{157}<0\)
+
+Temos
+\[
+R_{147}-R_{157}
+=\frac{v}{qr}(hr-aq)
+=\frac{v}{qr}C_{1:145}>0,
+\]
+pois \(C_{1:145}=hr-aq>0\). Assim, \(E_{147}<0\) implica \(c>R_{147}>R_{157}\), logo \(E_{157}<0\).
+
+### Regra 15 — \(E_{257}>0\Rightarrow E_{357}>0\)
+
+A identidade é
+\[
+R_{257}-R_{357}
+=\frac{r-v}{(r-p)(r-1)}\,C_{3:235},
+\]
+com
+\[
+C_{3:235}=a(1-p)+r-1>0.
+\]
+Como \(r-v<0\) e os denominadores são positivos, \(R_{257}<R_{357}\). Se \(E_{257}>0\), então \(c<R_{257}<R_{357}\), portanto \(E_{357}>0\).
+
+### Enumeração após quinze implicações
+
+A enumeração exata dos 1.024 vetores, aplicando as quinze regras em ordem, resulta em:
+
+| Regras aplicadas | Assinaturas restantes |
+|---:|---:|
+| 1–8 | 157 |
+| 1–9 | 137 |
+| 1–10 | 125 |
+| 1–11 | 97 |
+| 1–12 | 80 |
+| 1–13 | 69 |
+| 1–14 | 68 |
+| 1–15 | **63** |
+
+A busca racional independente encontrou testemunhas para exatamente essas 63 assinaturas: cada testemunha foi convertida em frações e verificada por substituição exata nos 25 termos orientados das cadeias e nos dez determinantes externos. Assim, no problema algébrico de sinais desta normalização, as 63 assinaturas sobreviventes têm testemunhas racionais; as outras 961 são excluídas pelas quinze implicações necessárias.
+
+**Escopo:** este resultado classifica os padrões de sinais dos 35 determinantes sob a normalização e as cadeias fixadas. A conclusão não substitui a prova separada de que essa normalização cobre todos os tipos de ordem geométricos relevantes, nem a auditoria de interioridade dos cruzamentos nos segmentos finitos da trajetória.

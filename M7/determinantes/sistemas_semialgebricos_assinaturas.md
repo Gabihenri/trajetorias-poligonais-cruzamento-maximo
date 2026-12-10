@@ -925,3 +925,14 @@ b>\frac{h(s-p)+q-s}{q-p},
 e para \(R_{247}>U_2\) a desigualdade é invertida. Essa condição envolve \(b,h,p,q,s\), não sendo determinada pelo sinal isolado de \(E_{146}=hs-qb\).
 
 **Impacto:** retirar a suposta implicação baseada em \(E_{146}\) da lista de regras válidas. A contagem de 80 assinaturas deve ser revalidada caso essa regra tenha sido incluída no código de enumeração; não se afirma aqui uma nova contagem.
+
+
+
+## Escopo da contagem: 1.024 versus 80
+
+A rotina `classificar_sistemas_assinaturas.py` enumera estruturalmente os 1.024 vetores de sinais e constrói seus limites; ela não aplica as implicações algébricas manuais para produzir a contagem 80. Portanto, a execução/teste estrutural desse arquivo não valida, por si só, o número 80.
+
+A correção de \(R_{247}-U_2\) acima não deve ser usada como regra de redução. A contagem 80 permanece registrada como resultado de uma enumeração manual anterior das implicações necessárias, mas precisa ser reconstruída em um verificador explícito, com cada regra identificada e testada, antes de ser tratada como resultado auditado. Até essa reconstrução, o status rigoroso é:
+- 1.024 assinaturas estruturais geradas pelo código;
+- 80 candidatas reportadas pela enumeração manual anterior, ainda pendentes de reprodução independente após a auditoria das regras;
+- nenhuma dessas contagens é uma classificação de viabilidade semialgébrica.

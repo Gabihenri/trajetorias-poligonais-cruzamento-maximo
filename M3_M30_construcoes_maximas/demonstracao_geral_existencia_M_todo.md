@@ -181,6 +181,6 @@ Todos esses pares se cruzam propriamente e seus pontos são distintos. A constru
 
 ## 9. Corolário: redução do crescimento das coordenadas — 10/12/2026
 
-A escolha λ=1/(10M³) não é necessária para a prova. Mantendo a estimativa já demonstrada |D₂|≤16M⁵, escolha n=ceil(5M^(5/2)) e λ=1/n. Então |λ²D₂|≤16/25<1, enquanto, se D₀≠0, |D₀(1+λS)|≥1. O caso D₀=0 continua dando D₂>0 para qualquer λ>0. Logo toda a prova de não concorrência permanece válida.
+A escolha λ=1/(10M³) não é necessária para a prova. Com a estimativa refinada |D₂|≤12M⁵, escolha n=ceil(4M^(5/2)) e λ=1/n. Então |λ²D₂|≤12/16=3/4<1, enquanto, se D₀≠0, |D₀(1+λS)|≥1. O caso D₀=0 continua dando D₂>0 para qualquer λ>0. Logo toda a prova de não concorrência permanece válida.
 
 Após multiplicar por n, as coordenadas inteiras são X_k=nk e Y_k=nk²+k³. Como n=O(M^(5/2)), o máximo é Y_M=nM²+M³=O(M^(9/2)). Portanto, o teorema combinatório admite construção inteira com crescimento máximo O(M^(9/2)), em substituição ao limite O(M⁵) da escolha anterior. Não se afirma optimalidade dessa ordem. Derivação completa: refinamento_coordenadas_O_M_9_2.md.

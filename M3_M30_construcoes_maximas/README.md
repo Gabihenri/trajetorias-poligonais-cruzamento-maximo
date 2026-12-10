@@ -249,3 +249,44 @@ D_0[1+\lambda(s_1+s_2+s_3)]+\lambda^2D_2=0
 para \(\lambda=1/(10M^3)\). Portanto, a ausência universal de concorrência tripla ainda não está provada.
 
 **Correção de escopo de uma observação anterior:** o emparelhamento \((0,5),(1,4),(2,3)\), citado anteriormente como exemplo de degenerescência para cordas arbitrárias, é aninhado e não representa três cordas que se cruzam duas a duas. Ele não é um contraexemplo relevante para esta prova. A análise atual usa explicitamente a alternância par a par.
+
+
+## Prova do caso não degenerado `D₀≠0` — 10/12/2026
+
+O caso restante da prova de não concorrência tripla também está fechado. Para três cordas mutuamente cruzantes com seis extremos distintos, sejam seus extremos inteiros u_i,v_i∈{0,...,M}, e defina s_i=u_i+v_i, p_i=u_iv_i, q_i=s_i²−p_i. O determinante normalizado é
+
+\[
+D(λ)=D₀(1+λS)+λ²D₂,\qquad S=s₁+s₂+s₃,
+\]
+
+\[
+D₂=(q₂−q₁)(p₃s₃−p₁s₁)−(q₃−q₁)(p₂s₂−p₁s₁).
+\]
+
+Como 0≤s_i≤2M, 0≤q_i≤4M² e 0≤p_is_i≤2M³, seguem
+
+\[
+|q_j−q_i|≤4M²,\qquad |p_js_j−p_is_i|≤2M³.
+\]
+
+Cada um dos dois produtos que compõem D₂ tem módulo no máximo 8M⁵; pela desigualdade triangular,
+
+\[
+\boxed{|D₂|≤16M⁵.}
+\]
+
+Além disso, D₀ é inteiro. Se D₀≠0, então |D₀|≥1. Para λ=1/(10M³),
+
+\[
+|λ²D₂|≤\frac{16M⁵}{100M⁶}=\frac{4}{25M}<1,
+\]
+
+enquanto S≥0 implica |D₀(1+λS)|≥1. Portanto, o termo quadrático não pode cancelar o termo principal e D(λ)≠0.
+
+Combinando este argumento com a identidade estritamente positiva do caso D₀=0, conclui-se que **nenhuma tripla de cordas mutuamente cruzantes, com seis extremos distintos, é concorrente para λ=1/(10M³)**. A prova vale para todo M≥3 e é mais forte que a necessidade específica das arestas da permutação par/ímpar.
+
+### Conclusão para a família cúbica
+
+A família C_k=(k,k²+k³/(10M³)), visitada na ordem par/ímpar, tem convexidade estrita e alternância das extremidades. A prova acima exclui concorrências triplas entre quaisquer três cordas mutuamente cruzantes com seis índices distintos. Assim, todos os cruzamentos entre pares de arestas não consecutivas são distintos: se dois cruzamentos coincidissem, as três retas-suporte correspondentes seriam concorrentes; no caso de duas arestas compartilharem um extremo, a convexidade estrita impede que as duas retas distintas passem pelo mesmo vértice da curva. Logo, a família cúbica é uma construção explícita inteira que realiza Q(M)=(M−1)(M−2)/2 cruzamentos próprios distintos para todo M≥3.
+
+**Classificação:** prova matemática universal da construção explícita cúbica; não apenas auditoria finita até M=150. As coordenadas inteiras são X_k=10M³k e Y_k=10M³k²+k³, com crescimento máximo O(M⁵). Resultado exclusivamente combinatório; não implica qualquer conclusão sobre o funcional angular A_M.

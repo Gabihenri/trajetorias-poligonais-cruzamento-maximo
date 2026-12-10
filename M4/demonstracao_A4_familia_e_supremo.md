@@ -221,20 +221,19 @@ Logo A_4≤1. A família admissível da Seção 2–4 satisfaz a(P_d)→1, porta
 
 ## 6. Não atingimento do supremo
 
-Suponha que uma trajetória admissível de quatro segmentos atingisse a(P)=1. Então todos os pares não consecutivos teriam seno absoluto igual a 1; em particular,
-\[
-|\sin(\theta_1-\theta_3)|=1,
-\]
-de modo que S_1 e S_3 seriam perpendiculares.
+Suponha, por contradição, que uma trajetória admissível de quatro segmentos satisfaça a(P)=1. Como o funcional é o mínimo dos três senos absolutos dos pares não consecutivos, necessariamente
+\\[
+|\\sin(\\theta_1-\\theta_3)|=
+|\\sin(\\theta_1-\\theta_4)|=
+|\\sin(\\theta_2-\\theta_4)|=1.
+\\]
+Logo S_1 é perpendicular a S_3 e a S_4; além disso, S_2 é perpendicular a S_4. Portanto, S_1 e S_2 são paralelos entre si.
 
-A admissibilidade também exige que S_1 cruze propriamente S_3 e S_4, e que S_2 cruze propriamente S_4. O registro atual da pesquisa não contém uma prova independente de que essas três condições excluam a igualdade simultânea dos três senos em 1. A família acima mostra apenas que seu próprio funcional é estritamente menor que 1; isso, isoladamente, não prova não atingimento por qualquer outra trajetória.
+Como S_1 e S_2 compartilham o vértice P_1 e são não degenerados, suas retas suportes coincidem. Em particular, P_2 pertence à reta suporte de S_1. Mas P_2 é o ponto inicial de S_3. Como S_3 é perpendicular a S_1, as retas suportes de S_1 e S_3 se intersectam unicamente em P_2. Assim, o único ponto de interseção de S_1 e S_3 é P_2, que é uma extremidade de S_3.
 
-**Portanto, a afirmação “o supremo não é atingido” ainda não está demonstrada por este arquivo.** O resultado rigorosamente estabelecido aqui é:
-- A_4=1;
-- existe família admissível com a(P_d)→1;
-- nenhum membro desta família atinge 1.
+Isso contradiz a admissibilidade, que exige que S_1 e S_3 se cruzem propriamente, isto é, em um ponto interior de ambos os segmentos. Portanto, nenhuma trajetória admissível de quatro segmentos pode ter a(P)=1.
 
-A prova global de não atingimento deve ser adicionada quando for obtida; não se deve inferi-la da propriedade particular da família.
+Combinando esse fato com A_4=1 demonstrado acima, concluímos que o supremo não é atingido.
 
 ## 7. Reprodução computacional
 
@@ -248,5 +247,5 @@ As soluções dos parâmetros e as expressões dos pontos podem ser conferidas s
 | Os três pontos de cruzamento são distintos | Demonstrado neste arquivo |
 | a(P_d)→1 | Demonstrado neste arquivo |
 | A_4=1 | Demonstrado neste arquivo |
-| O supremo A_4 não é atingido por nenhuma trajetória | Ainda não demonstrado neste arquivo |
+| O supremo A_4 não é atingido por nenhuma trajetória | Demonstrado neste arquivo, Seção 6 |
 

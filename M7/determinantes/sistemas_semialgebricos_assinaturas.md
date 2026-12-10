@@ -780,3 +780,54 @@ Sob a ordem \(0<p<1<q<r<s<v\), os sinais dos denominadores são conhecidos. Entr
 A comparação \(R_{247}-U_4\) já está resolvida pela identidade proporcional a \(E_{146}\) registrada acima. Esta seção documenta somente as cinco comparações ainda pendentes e suas expressões exatas, evitando substituir uma prova de sinal por inspeção numérica.
 
 **Estado:** nenhuma nova regra de implicação entre sinais foi acrescentada; a contagem combinatória permanece em 80 candidatas, sem conclusão sobre a viabilidade semialgébrica global.
+
+
+
+## Novas reduções condicionais para R247 e R257
+
+As comparações restantes podem ser parcialmente controladas por condições já conhecidas, sem supor sinal adicional para \(a\) ou \(b\).
+
+### 1. \(R_{257}\) contra \(U_6\): desigualdade universal
+
+A diferença pode ser reescrita como
+\[
+R_{257}-U_6
+=\frac{-v\,[h(r-1)-a(q-1)]+h(r-v)}
+{r(q-1)}.
+\]
+A cadeia \(C_{3:345}\) exige \(h(r-1)-a(q-1)>0\), e \(C_{1:134}\) exige \(h>0\). Além disso, \(r-v<0\), \(r>0\) e \(q-1>0\). Os dois termos do numerador são estritamente negativos. Portanto,
+\[
+\boxed{R_{257}<U_6.}
+\]
+Consequentemente, \(E_{257}>0\Rightarrow c<R_{257}<U_6\), e o limite superior \(U_6\) é redundante nesse setor.
+
+### 2. \(R_{247}\) contra \(U_3\): controle pelo sinal de \(E_{146}\)
+
+Temos a identidade
+\[
+R_{247}-U_3
+=\frac{(v-1)E_{146}+h(s-v)}{q(s-1)}.
+\]
+Como \(h>0\), \(s-v<0\), e o denominador é positivo, segue que
+\[
+E_{146}\le0\quad\Longrightarrow\quad R_{247}<U_3.
+\]
+Assim, no setor \(E_{146}<0\), a condição \(E_{247}>0\) torna \(c<U_3\) automaticamente satisfeita. Para \(E_{146}>0\), esta identidade não determina o sinal da diferença.
+
+### 3. \(R_{257}\) contra \(U_3\): controle parcial pelo sinal de \(b\)
+
+A identidade
+\[
+R_{257}-U_3
+=\frac{-v\,[b(r-1)-a(s-1)]+b(r-v)}
+{r(s-1)}
+\]
+usa a condição \(C_{3:356}=b(r-1)-a(s-1)>0\). Se \(b\ge0\), ambos os termos do numerador são não positivos e o primeiro é estritamente negativo. Logo,
+\[
+b\ge0\quad\Longrightarrow\quad R_{257}<U_3.
+\]
+Em particular, isso vale no setor \(E_{136}<0\), pois \(E_{136}=-b\). Para \(b<0\), a identidade não fixa o sinal.
+
+### Efeito sobre a enumeração
+
+A primeira relação é universal; as outras duas são condicionais a sinais já presentes na enumeração. Elas removem comparações de limites em setores específicos, mas não acrescentam, por si só, uma nova implicação entre sinais externos. A contagem combinatória permanece em 80 candidatas; ainda não foi feita a decisão de viabilidade semialgébrica de cada sistema.

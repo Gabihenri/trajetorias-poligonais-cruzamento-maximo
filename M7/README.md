@@ -21,7 +21,12 @@ A investigação algébrica na normalização \(0<p<1<q<r<s<v\) chegou a uma cla
 
 Isso ainda não classifica componentes globais nem substitui a auditoria das condições de interioridade e da cobertura de todos os tipos de ordem.
 
-
 ## Interioridade geométrica das 63 testemunhas
 
 A dualidade Q_i=(t_i,z_i) ↔ L_i: y=t_i x-z_i permite testar diretamente se cada cruzamento não consecutivo cai dentro dos segmentos finitos. Para cada segmento interno i=2,...,6 foram verificadas as quatro interseções com retas não adjacentes: 20 condições estritas por testemunha, 1.260 no total, todas satisfeitas por aritmética racional exata. O verificador está em verificadores/verificar_interioridade_63.py e a demonstração em demonstracoes/interioridade_geometrica_63_testemunhas.md. Os extremos livres dos segmentos L_1 e L_7 podem ser escolhidos além dos cruzamentos finitos. As 63 testemunhas são, portanto, geometricamente realizáveis. Isso não prova exaustividade global nem que existam 63 componentes conexas.
+
+## Certificados universais com gaps variáveis — 10/12/2026
+
+Foi registrado o lote local de 230 certificados racionais para sistemas de 50 desigualdades (40 de interioridade e 10 de determinantes externos), com inclinações parametrizadas por seis gaps positivos. As 230 identidades polinomiais foram comunicadas como verificadas simbolicamente de forma exata; 213 certificados têm suporte 4 e 17 têm suporte 6. Restam 93 dos 323 pares originalmente triados sem certificado por esse procedimento.
+
+Ver [registro técnico detalhado do lote de 230](auditorias/certificados_gordan_variaveis_gaps_lote_230.md). Atenção: o CSV e o verificador completos do lote ainda precisam ser incorporados. A inclusão dos 72 certificados antigos no lote de 230 ainda precisa de comparação formal das chaves; portanto, a contagem de 158 novos não está confirmada neste registro.

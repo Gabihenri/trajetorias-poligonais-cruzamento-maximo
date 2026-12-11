@@ -299,3 +299,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — certificado racional de admissibilidade (11/12/2026):** trajetória racional explícita com seis segmentos, todos os dez pares não consecutivos cruzando propriamente e dez pontos de cruzamento distintos. O funcional vale aproximadamente 0,15548756. A ordem de inclinações corrigida no regime analisado é m4<m2<m3<m0<m1. Documento: M6/certificado_racional_admissibilidade_dez_cruzamentos.md. A construção certifica admissibilidade e máximo combinatório, não resolve o ótimo angular.
+
+
+**Complemento M6 (11/12/2026):** o certificado racional dos dez cruzamentos foi reforçado com os parâmetros afins exatos de cada interseção; todos os parâmetros dos dois segmentos pertencem a (0,1). Assim, a propriedade de cruzamento próprio está explicitamente certificada também pela localização interior.

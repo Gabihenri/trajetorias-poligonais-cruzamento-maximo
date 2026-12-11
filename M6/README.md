@@ -102,3 +102,8 @@ No padrão \(S_1,S_3,S_5\to0\), os cruzamentos entre os ímpares convergem a C. 
 ## Propagação pelos vértices no padrão {1,3,5} — 10/12/2026
 
 Se S1,S3,S5→0 e os seis primeiros vértices P0,...,P5 convergem a C, então os segmentos intermediários S2=P1P2 e S4=P3P4 também tendem a zero. Assim, S1,...,S5 degeneram. Pela normalização por diâmetro, S6 é o único segmento macroscópico (seu comprimento tende a 1, após subsequência). Os quatro cruzamentos obrigatórios de S6 com S1,...,S4 convergem a P5, de modo que seus parâmetros ao longo de S6 tendem a zero, embora permaneçam interiores em cada trajetória. Isso não é contradição: parâmetros estritamente positivos podem tender a zero. Documento: [propagacao_pelos_vertices_padrao_135.md](propagacao_pelos_vertices_padrao_135.md).
+
+
+## Sinais orientados da cadeia curta em relação a S6 — 10/12/2026
+
+Ao tomar a reta-suporte de S6 como eixo horizontal e P5 como origem, os cruzamentos próprios S_i∩S6 (i=1,...,4) impõem a alternância de semiplanos P0:+, P1:-, P2:+, P3:-, P4:+, P5:0. Os quatro cruzamentos com S6 têm abscissas distintas em cada trajetória, embora possam convergir no limite. A quase paralelidade de S5 e S6 implica que P4 se aproxima relativamente do eixo, mas não elimina o sinal estrito de y4 em cada configuração finita. A alternância não determina a ordem dos cruzamentos nem produz contradição. Ver [sinais_orientados_cadeia_curta_reta_S6.md](sinais_orientados_cadeia_curta_reta_S6.md).

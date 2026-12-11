@@ -239,3 +239,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — configuração-limite do padrão {1,3,5}:** sob \(S_1,S_3,S_5\to0\), os cruzamentos entre os ímpares convergem a C; os segmentos pares e seus cruzamentos mútuos também se aproximam de C. Todos os segmentos contêm C na configuração-limite, mas isso não contradiz a admissibilidade das trajetórias finitas. A análise de ordem zero não basta; o próximo alvo são taxas e sinais orientados dos determinantes de interseção. Documento: M6/analise_primeira_ordem_configuracao_limite.md. A6 permanece em aberto.
+
+
+**M6 — propagação pelos vértices no padrão {1,3,5}:** se S1,S3,S5 degeneram em C, então P0,...,P5→C e, consequentemente, S2 e S4 também degeneram. Os cinco primeiros segmentos tendem a zero; após normalização, S6 carrega o diâmetro e os parâmetros dos quatro cruzamentos S6∩Si (i=1,...,4) tendem a zero. Isso não contradiz a interioridade estrita em cada trajetória finita. Documento: M6/propagacao_pelos_vertices_padrao_135.md. A6 permanece em aberto.

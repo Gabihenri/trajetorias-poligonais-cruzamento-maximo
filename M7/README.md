@@ -36,5 +36,3 @@ A recuperação dos artefatos brutos ainda está pendente. O relatório de recup
 ## Auditoria complementar das condições extremas — 11/12/2026
 
 A verificação das 63 testemunhas foi ampliada para incluir as duas retas extremas. Uma avaliação exata com inteiros racionais confirmou, em todas as linhas do CSV, que os cinco cruzamentos exigidos em L1 estão no mesmo semieixo a partir de L1∩L2 e que os cinco cruzamentos exigidos em L7 estão no mesmo semieixo a partir de L7∩L6. Resultado: 63/63 testemunhas aprovadas nas 10 condições extremas adicionais (630 desigualdades), além das 1.260 condições internas já registradas. O script reproduzível foi atualizado; sua execução direta em Python ainda deve ser feita para registrar a saída do próprio arquivo.
-
-**Correção algébrica associada:** a identidade de diferenças de abscissas no lema de interioridade tinha sinal global invertido. Foi corrigida para x_ij−x_ik=−D_ijk/((t_i−t_j)(t_i−t_k)). A condição de interioridade, que usa o produto de duas diferenças, permanece inalterada; as condições de semieixo absorvem o sinal global na escolha de ε.

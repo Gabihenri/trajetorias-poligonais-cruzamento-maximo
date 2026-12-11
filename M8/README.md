@@ -115,3 +115,8 @@ No caso excepcional P4*=P2*=O, o lema anterior força S5*=S6*={O}. Se S7* não d
 A versão anterior deste resultado foi corrigida: a rigidez angular de M8 faz coalescer apenas os pares consecutivos (S1,S2), (S3,S4), (S5,S6) e (S7,S8). Os pares intermediários têm separação angular limite de 45 graus e não produzem coalescência por essa estimativa.
 
 O teorema corrigido estabelece **18 incidências de coalescência**: 5 para (S1,S2), 4 para (S3,S4), 4 para (S5,S6) e 5 para (S7,S8). A demonstração e o inventário completo estão em `coalescencia_universal_pares_consecutivos.md`. Não se conclui que os 18 limites sejam um único ponto ou que haja contradição com a admissibilidade finita.
+
+
+## Grafo das coalescências: seis componentes
+
+As 18 coalescências corrigidas cobrem todos os 21 cruzamentos obrigatórios. O grafo de incidências é uma floresta com seis componentes conexas, de tamanhos 3, 4, 4, 3, 4 e 3. Em qualquer limite subsequencial de uma sequência quase ótima normalizada, os cruzamentos de cada componente convergem ao mesmo ponto. Assim, os 21 cruzamentos se organizam em no máximo seis grupos de concentração. Documento: `grafo_coalescencias_21_cruzamentos_seis_componentes.md`.

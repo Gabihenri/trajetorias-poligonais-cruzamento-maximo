@@ -29,24 +29,22 @@ jobs:
       - name: Instalar dependencias das figuras
         run: |
           python -m pip install --upgrade pip
-          python -m pip install matplotlib
+          python -m pip install matplotlib sympy
 
       - name: Gerar figuras
         run: python publicacoes/figuras/gerar_figuras.py
 
       - name: Auditar admissibilidade da família M6
-        run: |
-          python -m pip install sympy
-          python M6/verificar_familia_interpolante.py
+        run: python M6/verificar_familia_interpolante.py
 
-      - name: Auditar testemunhas racionais M7
+      - name: Auditar testemunhas e certificados M7
         run: |
           python M7/verificadores/verificar_63_testemunhas.py
           python M7/verificadores/verificar_interioridade_63.py
           python M7/verificadores/verificar_69_testemunhas_segmentos_finitos.py
           python M7/verificadores/verificar_gordan_universais_gaps_72.py
-      - name: Auditar simetria dos 72 certificados universais M7
-        run: python M7/verificadores/auditar_simetria_certificados72.py
+          python M7/verificadores/auditar_simetria_certificados72.py
+          python M7/verificadores/mapear_orientacoes_certificadas72.py
           python M7/verificadores/enumerar_padroes_sinais_ordens.py
           python M7/verificadores/verificar_32_orientacoes_ordem_crescente.py
           python M7/verificadores/verificar_67_testemunhas_t_crescente.py

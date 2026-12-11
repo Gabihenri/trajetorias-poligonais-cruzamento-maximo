@@ -18,7 +18,7 @@ A trajetória primal é formada pelos segmentos das retas \(L_i\), na ordem \(i=
 \max(x_{i,i-1},x_{i,i+1}).
 \]
 
-As retas extremas \(L_1,L_7\) não impõem condições análogas entre duas interseções consecutivas: os extremos livres \(P_0,P_7\) podem ser escolhidos depois, suficientemente além de todos os cruzamentos finitos relevantes.
+As retas extremas \(L_1,L_7\) têm um único vértice prescrito, respectivamente \(P_1=L_1\cap L_2\) e \(P_6=L_6\cap L_7\). Seus extremos livres não eliminam todas as condições: os cruzamentos exigidos em cada reta extrema precisam estar no mesmo semieixo a partir do vértice prescrito. Isso será formalizado na Seção 4.
 
 ## 2. Determinante orientado
 
@@ -72,9 +72,31 @@ A redução é útil porque separa:
 
 A ordem, sozinha, não decide a viabilidade. Ela apenas fixa o fator de sinal que aparece em cada desigualdade.
 
-## 4. Cuidado com a interpretação
+## 4. Condições adicionais nas duas retas extremas
 
-As vinte desigualdades acima garantem que, para cada segmento interno, todos os cruzamentos com retas não adjacentes estejam estritamente entre seus dois vértices consecutivos. Isso trata a interioridade no segmento que contém o cruzamento.
+Na reta extrema \(L_1\), os cruzamentos requeridos com \(L_j\), \(j=3,4,5,6,7\), devem todos ficar no mesmo lado de \(P_1=L_1\cap L_2\). Como o outro extremo \(P_0\) é livre, isso é também suficiente para escolher um segmento \(S_1\) que contenha todos esses pontos: basta colocar \(P_0\) além do mais distante deles, no semieixo oposto a partir de \(P_1\).
+
+Algebricamente, deve existir um sinal \(\varepsilon_1\in\{-1,+1\}\) tal que
+\[
+\varepsilon_1(x_{1j}-x_{12})>0
+\quad(j=3,4,5,6,7).
+\]
+Analogamente, na reta \(L_7\), deve existir \(\varepsilon_7\in\{-1,+1\}\) tal que
+\[
+\varepsilon_7(x_{7j}-x_{76})>0
+\quad(j=1,2,3,4,5).
+\]
+Essas são dez desigualdades adicionais, agrupadas em dois sinais comuns. Como
+\[
+x_{ij}-x_{ik}=\frac{D_{ijk}}{(t_i-t_j)(t_i-t_k)},
+\]
+elas também podem ser expressas exatamente por sinais de determinantes e diferenças de inclinações.
+
+Portanto, a redução completa da interioridade exige vinte condições para as cinco retas internas **e** as dez condições de semieixo para as duas retas extremas. A contagem de trinta condições é uma contagem de incidências ordenadas (cada cruzamento é verificado em cada reta que o contém), não de trinta cruzamentos distintos.
+
+## 5. Cuidado com a interpretação
+
+As vinte desigualdades internas e as dez condições de semieixo extremas garantem a interioridade de todos os cruzamentos nos sete segmentos, depois de escolher os extremos livres. Isso trata a interioridade no segmento que contém o cruzamento.
 
 Para concluir a admissibilidade completa, ainda é necessário verificar:
 - que os cruzamentos são próprios e não degenerados;
@@ -85,7 +107,7 @@ Para concluir a admissibilidade completa, ainda é necessário verificar:
 
 As desigualdades estritas de interioridade, por si sós, não substituem essas verificações.
 
-## 5. Consequência metodológica
+## 6. Consequência metodológica
 
 O primeiro filtro para uma ordem \(\pi\) não deve ser uma amostra numérica arbitrária de inclinações. Deve ser a lista exata dos cinco sinais
 \[
@@ -96,4 +118,4 @@ seguida da imposição das vinte desigualdades \(I_{ij}\).
 
 Uma futura enumeração pode agrupar ordens que produzam o mesmo vetor desses cinco sinais. Esse agrupamento é apenas um pré-filtro: ordens no mesmo grupo ainda podem diferir nas magnitudes relativas das inclinações e, portanto, na viabilidade das desigualdades completas.
 
-**Status:** identidade algébrica demonstrada. Nenhuma das 2.520 ordens foi eliminada nesta etapa; não há ainda resultado de contagem de ordens geometricamente realizáveis.
+**Status:** identidade algébrica demonstrada e condições das retas extremas explicitadas. Nenhuma das 2.520 ordens foi eliminada nesta etapa; não há ainda resultado de contagem de ordens geometricamente realizáveis.

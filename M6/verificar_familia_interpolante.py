@@ -43,6 +43,24 @@ def roots_in_open_unit_interval(poly):
         at_one += 1
     return sp.polys.polytools.count_roots(r, 0, 1)
 
+# Verificações adicionais da admissibilidade completa:
+# segmentos não degenerados e pares consecutivos não colineares.
+V = [sp.simplify(X[i+1]-X[i]) for i in range(6)]
+for i, v in enumerate(V):
+    norm2 = sp.factor(v.dot(v))
+    assert norm2.subs(e,0) > 0 and norm2.subs(e,1) > 0
+    assert roots_in_open_unit_interval(norm2) == 0
+    assert norm2.subs(e,sp.Rational(1,2)) > 0
+print("6 segmentos não degenerados em todo 0<=e<=1")
+
+for i in range(5):
+    consecutive_det = sp.factor(sp.det(sp.Matrix.hstack(V[i],V[i+1])))
+    assert consecutive_det != 0
+    assert consecutive_det.subs(e,1) != 0
+    assert roots_in_open_unit_interval(consecutive_det) == 0
+    assert consecutive_det.subs(e,sp.Rational(1,2)) != 0
+print("5 pares consecutivos não colineares em 0<e<=1")
+
 pairs = [(i,j) for i in range(6) for j in range(i+1,6) if j>=i+2]
 for i,j in pairs:
     A,B,C,D = X[i],X[i+1],X[j],X[j+1]
@@ -50,6 +68,7 @@ for i,j in pairs:
     signs = [sp.sign(d.subs(e,sp.Rational(1,2))) for d in ds]
     assert signs[0]*signs[1] < 0 and signs[2]*signs[3] < 0
     assert all(roots_in_open_unit_interval(d)==0 for d in ds)
+    assert all(d.subs(e,1) != 0 for d in ds)
     print("cross",i+1,j+1,signs)
 
 def line(i):
@@ -62,4 +81,5 @@ for tri in itertools.combinations(range(6),3):
     T = sp.factor(sp.Matrix([line(i) for i in tri]).det())
     assert T != 0
     assert roots_in_open_unit_interval(T)==0
-print("20 triple-concurrency determinants: no roots in (0,1)")
+    assert T.subs(e,1) != 0
+print("20 triple-concurrency determinants: no roots in (0,1]")

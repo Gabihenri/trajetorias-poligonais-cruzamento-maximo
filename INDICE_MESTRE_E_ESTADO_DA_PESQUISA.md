@@ -254,3 +254,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **Correção de auditoria M6 — ordem entre cruzamentos em S5 e S6:** retirada a alegação de preservação de ordem por projeção central de centro P5, pois P5 pertence às duas retas e a projeção é degenerada. Permanecem demonstradas a estimativa relativa |X_i−Y_i|/|P5Y_i|→0 e a orientação oposta u6·u5→−1. Relações de ordem ainda precisam ser provadas por determinantes. Documento corrigido: M6/orientacao_oposta_S5_S6_padrao_135.md.
+
+
+**M6 — sistema determinantal do padrão {1,3,5}:** com P5=(0,0) e S6 eixo horizontal, os cruzamentos de S1,...,S4 com S6 impõem sinais alternados y0>0,y1<0,y2>0,y3<0,y4>0. Os seis cruzamentos internos da cadeia curta equivalem a doze desigualdades estritas de determinantes orientados. Os quatro interceptos em S6 são expressos por xi_i=(x_{i−1}y_i−x_i y_{i−1})/(y_i−y_{i−1}) e devem ser distintos. A formulação é exata, mas sua inviabilidade assintótica ainda não foi provada. Documento: M6/sistema_determinantes_cruzamentos_padrao_135.md. A6 permanece em aberto.

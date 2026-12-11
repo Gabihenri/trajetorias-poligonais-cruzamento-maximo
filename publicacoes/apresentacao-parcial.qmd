@@ -3,6 +3,8 @@ title: "Trajetórias Poligonais de Cruzamento Máximo"
 subtitle: "Formulação do problema e resultados parciais"
 author: "Leandro Sabino dos Santos"
 lang: pt-BR
+bibliography: artigos/referencias.bib
+csl: https://www.zotero.org/styles/apa
 format:
   revealjs:
     theme: simple
@@ -207,6 +209,27 @@ Após homotetia, as coordenadas são inteiras. A prova exclui concorrências tri
 **Escopo:** este teorema é combinatório; não determina \(A_M\).
 
 <small>Prova: M3_M30_construcoes_maximas/demonstracao_geral_existencia_M_todo.md.</small>
+
+
+---
+
+## Literatura relacionada e delimitação
+
+A literatura sobre cruzamentos em grafos geométricos oferece antecedentes importantes. Álvarez-Rebollar et al. estudam famílias de grafos geométricos cruzantes e problemas de interseção em conjuntos de pontos [@alvarezrebollar2024].
+
+Eppstein, Goodrich e Strash investigam algoritmos para grafos geométricos com número sublinear de cruzamentos e técnicas relacionadas à planarização de cadeias poligonais auto-intersectantes [@eppstein2010].
+
+Esses trabalhos contextualizam o tema, mas **não resolvem diretamente** o problema aqui definido: uma única trajetória com ordem fixa dos segmentos, cruzamento próprio obrigatório entre todo par não consecutivo e maximização do menor seno angular.
+
+As referências identificadas até aqui não bastam para afirmar prioridade ou ineditismo. A revisão bibliográfica permanece aberta.
+
+---
+
+## Referências bibliográficas
+
+As referências completas são geradas a partir do arquivo BibTeX compartilhado com o manuscrito: `artigos/referencias.bib`.
+
+# Referências
 
 ---
 

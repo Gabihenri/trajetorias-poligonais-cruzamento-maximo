@@ -40,6 +40,9 @@ jobs:
       - name: Auditar admissibilidade da família M6
         run: python M6/verificar_familia_interpolante.py
 
+      - name: Verificar sintaxe do auditor de 230 certificados M7
+        run: python -m py_compile M7/verificadores/verificar_gordan_variaveis_gaps_230.py
+
       - name: Auditar testemunhas e certificados M7
         run: |
           python M7/verificadores/verificar_63_testemunhas.py

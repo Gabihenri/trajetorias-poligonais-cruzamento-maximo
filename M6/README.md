@@ -172,3 +172,6 @@ w>v+p_1,quad w>p_2-p_3,quad w>a_3-a_1,
 v<a_0+a_3,quad u>p_2-p_1,quad u>v+p_3.
 ]
 A identidade de Plücker é uw=p1p3+p2v. Não se conclui que u,w ou v tenham sinal absoluto fixo; portanto, ainda não há contradição. Documento: [reducao_sinais_sistema_interno_plucker_padrao_135.md](reducao_sinais_sistema_interno_plucker_padrao_135.md).
+
+
+Refinamento: no regime v≥0, a identidade de Plücker e as cotas u>v+p3, w>v+p1 implicam v(p2−v−p1−p3)>0. Portanto v=0 é impossível e v>0 exige p2>v+p1+p3. O regime v<0 permanece sem classificação.

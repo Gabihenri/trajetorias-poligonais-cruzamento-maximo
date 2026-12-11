@@ -192,9 +192,9 @@ A prova é analítica e não depende de computação. Como verificação adicion
 
 ### Lema 2 (três direções no círculo projetivo)
 
-Sejam \(\alpha_1,\alpha_2,\alpha_3\) três direções não orientadas distintas, consideradas módulo \(\pi\). Então existe um par cuja distância angular projetiva é no máximo \(\pi/3\).
+Sejam \(\alpha_1,\alpha_2,\alpha_3\) três direções não orientadas, não necessariamente distintas, consideradas módulo \(\pi\). Então existe um par cuja distância angular projetiva é no máximo \(\pi/3\).
 
-**Demonstração.** Representamos as direções por três pontos no círculo projetivo, cuja circunferência tem comprimento angular \(\pi\). Ordenando os pontos ciclicamente, os três intervalos consecutivos têm comprimentos não negativos e soma \(\pi\). Portanto, pelo menos um desses intervalos tem comprimento \(\delta\leq\pi/3\). As extremidades desse intervalo representam duas das direções e sua distância angular projetiva é \(\delta\). \(\square\)
+**Demonstração.** Se duas direções coincidem, a distância angular projetiva desse par é zero e a afirmação é imediata. Caso contrário, representamos as três direções por três pontos distintos no círculo projetivo, cuja circunferência tem comprimento angular \(\pi\). Ordenando os pontos ciclicamente, os três intervalos consecutivos têm comprimentos positivos e soma \(\pi\). Portanto, pelo menos um desses intervalos tem comprimento \(\delta\leq\pi/3\). As extremidades desse intervalo representam duas das direções e sua distância angular projetiva é \(\delta\). \(\square\)
 
 ### Corolário 2.1 (limite superior para cinco segmentos)
 

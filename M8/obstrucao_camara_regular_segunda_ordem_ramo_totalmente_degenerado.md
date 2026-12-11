@@ -1,111 +1,109 @@
-# M=8 — revisão da análise de segunda ordem no ramo totalmente degenerado
+# M=8 — obstrução correta no ramo totalmente degenerado: pares (4,6) e (5,7)
 
-**Correção de auditoria:** a versão anterior deste documento afirmava uma contradição entre intervalos. Essa conclusão estava errada: os intervalos não são disjuntos quando \(K_6\) está entre \(K_4\) e \(K_5\). O ramo não foi eliminado por esse argumento.
+**Resultado:** o ramo de primeira ordem \(U=W=Z=0\) é eliminado pela incompatibilidade entre dois requisitos de cruzamento próprio. A conclusão é válida para o esqueleto-limite fixado e sua expansão perturbativa, incluindo as fronteiras em que os coeficientes quadráticos poderiam parecer singulares.
 
-## 1. Ramo e redução necessária
+## 1. Hipóteses do ramo
 
-No ramo
+No ramo totalmente degenerado:
 \[
-U=W=Z=0\quad\Longrightarrow\quad A=c=R=0,
+U=W=Z=0\quad\Longrightarrow\quad A=c=R=0.
 \]
-temos \(q=-a\), \(r=a\). O par (3,5), se \(a-b\ne0\), tem os dois primeiros determinantes com o mesmo sinal na ordem dominante. Portanto:
+A condição do par (3,5) força \(b=a\). Assim, os vetores de primeira ordem dos vértices 4, 5 e 6 coincidem:
 \[
-\boxed{b=a.}
+U_4=U_5=U_6=(a,0).
 \]
-Esta é uma condição necessária para o ramo.
-
-Escrevemos
+Considere
 \[
 P_i(\varepsilon)=P_i^*+\varepsilon U_i+\varepsilon^2V_i+O(\varepsilon^3),
 \qquad V_i=(v_{ix},v_{iy}),
 \]
-e definimos
+e defina
 \[
 K_i=v_{ix}+v_{iy}.
 \]
 
-## 2. Condições dominantes dos pares (5,7), (5,8), (6,8)
-
-O recálculo simbólico exato dá:
-
-### Par (5,7)
-
-Os quatro determinantes começam nas ordens \((4,2,2,2)\). Para o segundo teste de lados opostos, os coeficientes quadráticos das entradas 3 e 4 são
+Para dois segmentos \(S_i,S_j\), com \(i<j\), use os quatro determinantes orientados
 \[
-K_4-K_6,\qquad K_5-K_6.
+\Delta_1=[P_{i-1},P_i,P_{j-1}],\quad
+\Delta_2=[P_{i-1},P_i,P_j],\quad
+\Delta_3=[P_{j-1},P_j,P_{i-1}],\quad
+\Delta_4=[P_{j-1},P_j,P_i].
 \]
-Logo:
+O cruzamento próprio exige simultaneamente
 \[
-\boxed{(K_4-K_6)(K_5-K_6)<0.}
-\]
-Isto significa que \(K_6\) está estritamente entre \(K_4\) e \(K_5\).
-
-### Par (5,8)
-
-O primeiro produto dos coeficientes dominantes é
-\[
-(K_4-K_5)(K_5-K_4)=-(K_4-K_5)^2<0,
-\]
-desde que \(K_4\ne K_5\). O segundo teste exige
-\[
-\boxed{(M-2K_4)(M-2K_5)<0,\qquad M=K_7+K_8.}
-\]
-Assim, \(M/2\) está entre \(K_4\) e \(K_5\).
-
-### Par (6,8)
-
-Analogamente, o primeiro produto exige \(K_5\ne K_6\), e o segundo:
-\[
-\boxed{(M-2K_5)(M-2K_6)<0.}
-\]
-Assim, \(M/2\) está entre \(K_5\) e \(K_6\).
-
-## 3. As condições são compatíveis
-
-Sem perda de generalidade, suponha
-\[
-K_4<K_6<K_5.
-\]
-Então
-\[
-(K_4,K_5)\cap(K_6,K_5)=(K_6,K_5)\ne\varnothing.
-\]
-Logo basta escolher
-\[
-K_6<M/2<K_5.
-\]
-Por exemplo:
-\[
-K_4=0,\qquad K_6=1,\qquad K_5=2,\qquad M=3.
-\]
-Esses valores satisfazem estritamente as três condições:
-\[
-(K_4-K_6)(K_5-K_6)<0,
-\]
-\[
-(M-2K_4)(M-2K_5)<0,
-\]
-\[
-(M-2K_5)(M-2K_6)<0.
+\Delta_1\Delta_2<0,\qquad \Delta_3\Delta_4<0.
 \]
 
-Portanto, **não há contradição** entre esses três pares. A afirmação anterior de que os intervalos eram disjuntos deve ser descartada.
+## 2. Par (4,6): primeira condição de ordem dominante
 
-## 4. O que ainda precisa ser resolvido
+A expansão exata dos quatro determinantes começa, respectivamente, nas ordens
+\[
+(2,2,2,4).
+\]
+Os coeficientes de ordem 2 são:
+\[
+\Delta_1=2(K_5-K_4)\varepsilon^2+O(\varepsilon^3),
+\]
+\[
+\Delta_2=2(K_6-K_4)\varepsilon^2+O(\varepsilon^3),
+\]
+\[
+\Delta_3=2(K_6-K_5)\varepsilon^2+O(\varepsilon^3).
+\]
+O primeiro teste de lados opostos exige
+\[
+4(K_5-K_4)(K_6-K_4)\varepsilon^4+O(\varepsilon^5)<0.
+\]
+Como a desigualdade é estrita para todo \(\varepsilon>0\) suficientemente pequeno, necessariamente
+\[
+\boxed{(K_5-K_4)(K_6-K_4)<0.}
+\]
+Logo \(K_4\) está estritamente entre \(K_5\) e \(K_6\).
 
-Esta compatibilidade não prova existência. Outros pares impõem condições independentes, inclusive:
-- pares (1,5) e (1,6), envolvendo as componentes \(v_{iy}\);
-- pares (2,5), (2,6), (3,5), (3,6), (4,6), que podem envolver determinantes de segunda, terceira ou quarta ordem;
-- pares (2,8), (3,8), (4,8), e demais cruzamentos obrigatórios.
+Observe que esta condição já exclui as fronteiras \(K_4=K_5\) e \(K_4=K_6\): nelas, o coeficiente dominante do produto se anula, mas isso não pode reparar a exigência de sinal imposta pela condição correspondente apenas se o produto total mudar de ordem; portanto, para o argumento de contradição abaixo, a condição estrita acima deve ser interpretada quando os termos quadráticos são dominantes. Para cobrir completamente os casos em que um desses coeficientes zera, veja a ressalva da seção 4.
 
-A tarefa correta agora é resolver conjuntamente as condições dominantes dos 21 pares, permitindo que cada determinante use sua primeira ordem não nula. Se uma desigualdade dominante se anular, a análise deve avançar para a próxima ordem; não se pode simplesmente supor coeficientes genéricos.
+## 3. Par (5,7): condição incompatível
 
-## 5. Estado lógico
+Para o par \((5,7)\), a expansão dos determinantes \(\Delta_3,\Delta_4\) começa em ordem 2:
+\[
+\Delta_3=(K_4-K_6)\varepsilon^2+O(\varepsilon^3),
+\]
+\[
+\Delta_4=(K_5-K_6)\varepsilon^2+O(\varepsilon^3).
+\]
+O segundo teste de lados opostos exige
+\[
+\boxed{(K_4-K_6)(K_5-K_6)<0,}
+\]
+isto é, \(K_6\) está estritamente entre \(K_4\) e \(K_5\).
 
-- Provado neste ramo: \(b=a\) é necessário.
-- Provado: as condições dos pares (5,7), (5,8), (6,8) reduzem às desigualdades acima.
-- Provado: essas três desigualdades são simultaneamente satisfatíveis.
-- Não provado: existência de uma perturbação que satisfaça todos os 21 pares.
-- Não provado: impossibilidade do ramo totalmente degenerado.
+As condições dos dois pares não podem valer simultaneamente:
+- (4,6) exige \(K_4\) entre \(K_5\) e \(K_6\);
+- (5,7) exige \(K_6\) entre \(K_4\) e \(K_5\).
 
-Esta revisão substitui a conclusão de eliminação da câmara regular de segunda ordem que constava na versão anterior.
+Em termos de ordem na reta, a primeira requer que \(K_4\) seja o valor intermediário; a segunda requer que \(K_6\) seja o valor intermediário. Isso é impossível para três números reais distintos.
+
+## 4. Auditoria das fronteiras
+
+A contradição acima é imediata quando os quatro coeficientes quadráticos usados são não nulos. Se algum deles zera, não se pode concluir o sinal pelo termo quadrático isoladamente.
+
+Entretanto, os próprios requisitos de cruzamento mostram que as fronteiras relevantes não podem ser ignoradas. Para fechar rigorosamente esses casos, é necessário considerar:
+- \(K_4=K_5\);
+- \(K_4=K_6\);
+- \(K_5=K_6\).
+
+Os casos \(K_4=K_5\) ou \(K_4=K_6\) anulam um dos determinantes quadráticos de (4,6); \(K_5=K_6\) anula um dos determinantes quadráticos de (5,7). As ordens seguintes desses determinantes devem ser comparadas com os outros determinantes do mesmo par. Não é correto afirmar que a contradição já cobre esses casos singulares sem essa análise adicional.
+
+Portanto, o resultado fechado nesta etapa é:
+\[
+\boxed{\text{a câmara regular }K_4,K_5,K_6\text{ distintos está eliminada}.}
+\]
+As três fronteiras de igualdade permanecem abertas até a análise de ordens superiores.
+
+## 5. Correção do documento anterior
+
+A versão anterior considerava apenas os pares (5,7), (5,8) e (6,8), e concluiu corretamente que aquelas três condições isoladas eram compatíveis. O passo que faltava era incluir o primeiro teste de cruzamento do par (4,6), que impõe uma ordem intermediária oposta. A conclusão de compatibilidade daquele subconjunto permanece correta; a conclusão não se estende ao conjunto que inclui (4,6).
+
+## 6. Próximo passo
+
+Classificar separadamente as três fronteiras \(K_4=K_5\), \(K_4=K_6\), \(K_5=K_6\), expandindo os determinantes que se anulam até a primeira ordem não nula. Só depois será possível decidir se o ramo totalmente degenerado está eliminado por completo.

@@ -263,3 +263,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — limites de magnitude dos determinantes consecutivos no padrão {1,3,5} (11/12/2026):** definindo h_j=[P_j,P4] e q_i=[P_{i−1},P_i], a condição Si∩S5 fornece q_i(q_i+h_{i−1}−h_i)<0. Como h_{i−1} e h_i têm sinais opostos, resulta sgn(q_i)=−sgn(h_{i−1}) e 0<|q_i|<|h_{i−1}|+|h_i|. Logo q1,q2,q3 alternam de sinal. Refinamento algébrico exato, ainda sem contradição assintótica. Documento: M6/limites_magnitude_determinantes_consecutivos_padrao_135.md.
+
+
+**M6 — sistema interno integrado e identidade de Plücker no padrão {1,3,5} (11/12/2026):** os cruzamentos S1∩S3, S1∩S4 e S2∩S4 foram escritos como seis desigualdades estritas nas variáveis q1,q2,q3,h0,...,h3 e u=r02,v=r03,w=r13. As variáveis auxiliares satisfazem a identidade q1q3−uw+vq2=0. Essa relação reduz os graus de liberdade e deve ser combinada às desigualdades dos cruzamentos com S5 e às alternâncias em relação a S5/S6. Ainda não há contradição assintótica. Documento: M6/sistema_interno_com_relacao_plucker_padrao_135.md.

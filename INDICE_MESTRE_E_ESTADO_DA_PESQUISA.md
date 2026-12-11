@@ -266,3 +266,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — sistema interno integrado e identidade de Plücker no padrão {1,3,5} (11/12/2026):** os cruzamentos S1∩S3, S1∩S4 e S2∩S4 foram escritos como seis desigualdades estritas nas variáveis q1,q2,q3,h0,...,h3 e u=r02,v=r03,w=r13. As variáveis auxiliares satisfazem a identidade q1q3−uw+vq2=0. Essa relação reduz os graus de liberdade e deve ser combinada às desigualdades dos cruzamentos com S5 e às alternâncias em relação a S5/S6. Ainda não há contradição assintótica. Documento: M6/sistema_interno_com_relacao_plucker_padrao_135.md.
+
+
+**M6 — redução de sinais com Plücker no padrão {1,3,5} (11/12/2026):** com h=(a0,−a1,a2,−a3), q=(−p1,p2,−p3), todos a_j,p_i>0, as condições dos cruzamentos internos implicam w>v+p1, w>p2−p3, w>a3−a1, v<a0+a3, u>p2−p1 e u>v+p3. A identidade de Plücker fica uw=p1p3+p2v. Como os sinais absolutos de u,v,w não estão determinados, isso ainda não prova contradição. Documento: M6/reducao_sinais_sistema_interno_plucker_padrao_135.md.

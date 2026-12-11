@@ -1,10 +1,6 @@
 # Caso M=7
 
-Resultado do funcional:
-\[
-A_7=\frac{\sqrt2}{2},
-\]
-com máximo atingido.
+**Estado atual: investigação em andamento; o valor global de \(A_7\) ainda não está estabelecido como teorema.** A expressão \(\sqrt2/2\) aparece como limite-alvo na análise e como valor conjecturado em registros anteriores, mas a cobertura de todos os tipos de ordem e a demonstração global de atingimento ainda não foram concluídas. Portanto, este README não afirma \(A_7=\sqrt2/2\).
 
 Linhas de investigação:
 - determinantes de concorrência;

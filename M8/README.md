@@ -125,3 +125,8 @@ As 18 coalescências corrigidas cobrem todos os 21 cruzamentos obrigatórios. O 
 ## Perfil local dos cruzamentos por segmento
 
 A partição dos 21 cruzamentos em seis componentes induz um perfil local: cada um dos oito segmentos tem cruzamentos incidentes em exatamente três componentes. Em qualquer limite subsequencial quase ótimo normalizado, os cruzamentos de cada componente convergem ao mesmo ponto; portanto, cada segmento tem no máximo três posições-limite de cruzamento. A ordem dos três blocos não foi determinada e blocos diferentes podem ainda coincidir no limite. Ver `perfil_local_cruzamentos_por_segmento.md`.
+
+
+## Ordem orientada dos cruzamentos
+
+Foi acrescentado o critério determinantal exato para comparar dois cruzamentos no mesmo segmento. As diferenças dos parâmetros orientados são quocientes de expressões polinomiais nos vértices; seu sinal, incluindo o sinal dos denominadores, codifica a ordem estrita. A análise ainda não eliminou as ordens candidatas e precisa separar segmentos que colapsam no limite. Ver `criterio_determinantal_ordem_dos_cruzamentos.md`.

@@ -9,17 +9,11 @@ Para
 [
 P_i=(x_i,y_i)=(y_i m_i,y_i),
 ]
-e convenção
-[
-[P_i,P_j]=x_i y_j-y_i x_j,
-]
-temos
+e convenção ([P_i,P_j]=x_i y_j-y_i x_j), temos
 [
 oxed{[P_i,P_j]=y_i y_j(m_i-m_j).}
 ]
-A versão usada nos documentos anteriores, (y_i y_j(m_j-m_i)), tem sinal invertido.
-
-Logo, todas as fórmulas de q1,q2,q3,u,v,w,h0,...,h3 nos documentos recentes de parametrização precisam ser interpretadas como tendo sinal invertido. As ordenações de inclinação inferidas a partir delas também não são válidas.
+A fórmula usada anteriormente, (y_i y_j(m_j-m_i)), tem sinal invertido.
 
 ## 2. Reparametrização correta
 
@@ -43,49 +37,54 @@ h_3&=DE(m_4-m_3).
 end{aligned}
 ]
 
-Do sistema de sinais já estabelecido para o padrão {1,3,5}, temos
+Do sistema de sinais já estabelecido:
 [
 (h_0,h_1,h_2,h_3)=(+,-,+,-),
 quad(q_1,q_2,q_3)=(-,+,-).
 ]
-As quatro primeiras condições dão:
+Concluímos:
 [
-m_0>m_4,quad m_1>m_4,quad m_2>m_4,quad m_3>m_4.
+m_0>m_4,quad m_1>m_4,quad m_2>m_4,quad m_3>m_4,
 ]
-E os sinais de q_i implicam:
 [
-m_1<m_0,quad m_2<m_1,quad m_3<m_2.
+m_1<m_0,quad m_2>m_1,quad m_3<m_2.
 ]
-Portanto:
+No regime v<0, como (v=AD(m_3-m_0)), também temos
 [
-oxed{m_4<m_3<m_2<m_1<m_0.}
+m_3<m_0.
 ]
-Além disso, v=AD(m3−m0)<0 é automaticamente compatível com essa ordem.
+Portanto, as restrições estritas corretas são:
+[
+oxed{m_4<m_i (i=0,1,2,3),quad m_1<m_0,quad m_3<m_2,quad m_3<m_0.}
+]
 
-## 3. Normalização afim correta
+## 3. Normalização afim e cinco ordens
 
 Como (m_0>m_4), a transformação
 [
 mmapstorac{m-m_4}{m_0-m_4}
 ]
-preserva a ordem e permite normalizar
-[
-m_4=0,qquad m_0=1.
-]
-A única câmara estrita restante é:
-[
-oxed{0<m_3<m_2<m_1<1.}
-]
-Assim, as quatro câmaras A–D registradas na parametrização anterior não são a classificação correta. Devem ser descartadas.
+preserva a ordem e permite normalizar (m_4=0,m_0=1). As outras três inclinações ficam em (0,1), com restrições (m_1<1), (m_3<m_2), (m_3<1).
+
+Há exatamente cinco ordens estritas compatíveis:
+1. (m_1<m_3<m_0<m_2);
+2. (m_1<m_3<m_2<m_0);
+3. (m_3<m_1<m_0<m_2);
+4. (m_3<m_1<m_2<m_0);
+5. (m_3<m_2<m_1<m_0).
+
+A lista resulta da enumeração das extensões lineares das três relações (m_1<m_0), (m_3<m_2), (m_3<m_0). Igualdades entre inclinações formam fronteiras adicionais e devem ser analisadas separadamente em sequências assintóticas.
 
 ## 4. Estado lógico e cautelas
 
-Esta correção é uma consequência direta dos determinantes e dos sinais previamente deduzidos. Ela reduz a ordenação de inclinações, mas **não prova** a existência de uma trajetória admissível nem resolve a questão de A6.
+A fórmula anterior de determinante tinha sinal invertido, invalidando as quatro câmaras e a normalização m0=0,m4=1. Uma dedução intermediária também inverteu o sinal de q2; a afirmação temporária de uma única ordem foi retirada.
 
-As condições de cruzamento devem ser reescritas integralmente com as fórmulas corrigidas antes de qualquer busca numérica ou conclusão de viabilidade. Em particular:
-- não reutilizar os testemunhos ou testes associados às câmaras antigas;
-- não tratar a antiga normalização m0=0,m4=1 como válida;
-- recalcular todos os fatores determinantes originais;
-- verificar separadamente os cruzamentos com S6, os parâmetros interiores, a distinção dos pontos e a ausência de concorrência tripla.
+A normalização correta é (m_4=0,m_0=1), com cinco ordens acima. Isso é apenas uma redução combinatória das inclinações, não prova viabilidade nem inviabilidade.
 
-**Conclusão:** a classificação anterior das quatro câmaras v<0 está invalidada. A ordenação correta deduzida é (m_4<m_3<m_2<m_1<m_0). A6 permanece em aberto.
+Antes de qualquer busca ou conclusão:
+- reescrever todas as condições de cruzamento com as fórmulas corrigidas;
+- verificar os parâmetros interiores dos cruzamentos com S6;
+- verificar distinção dos pontos e ausência de concorrência tripla;
+- não reutilizar testemunhos, testes ou conclusões das câmaras antigas.
+
+**Conclusão:** a classificação correta no regime v<0 contém cinco ordens estritas, não quatro nem uma. A6 permanece em aberto.

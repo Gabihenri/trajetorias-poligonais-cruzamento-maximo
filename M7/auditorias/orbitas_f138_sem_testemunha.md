@@ -2,7 +2,7 @@
 
 Data: 2026-12-10  
 Base: `M7/verificadores/verificar_limite_138_assinaturas.py`,  
-`M7/63_assinaturas_racionais.csv` e a involução de simetria global.
+`M7/67_testemunhas_t_crescente.csv` e a involução de simetria global.
 
 ## Objetivo
 
@@ -16,9 +16,9 @@ O filtro F138 é definido pelas oito implicações codificadas em
 - `|F138| = 138`;
 - fecho por simetria `F138 ∪ T(F138)`: 196 padrões;
 - órbitas no fecho: 103;
-- assinaturas no CSV: 63, todas em F138 e fechadas sob T;
-- órbitas cobertas pelo CSV: 36;
-- órbitas do fecho sem representante no conjunto das 63 testemunhas: **67**.
+- assinaturas no CSV atualizado: 67, pertencentes ao fecho simétrico de F138 e fechadas sob T;
+- órbitas cobertas pelo CSV atualizado: 38;
+- órbitas do fecho sem representante no conjunto das 67 testemunhas: **65**.
 
 A involução é aplicada sem inverter sinais:
 [
@@ -26,7 +26,7 @@ T(E_{ijk})=E_{8-k,8-j,8-i}.
 ]
 Cada órbita tem tamanho um ou dois. Os representantes abaixo são o menor elemento lexicográfico de cada par, usando a codificação textual `-` e `+`.
 
-## Os 67 representantes ainda não cobertos
+## Os 65 representantes ainda não cobertos
 
 ```text
 +++++++++-
@@ -113,8 +113,8 @@ O filtro F138 também é unilateral: seu fecho simétrico é uma organização d
 O novo script `M7/verificadores/orbitas_f138_sem_testemunha.py`:
 1. enumera os 1024 padrões e reconstrói F138 pelas oito implicações;
 2. calcula o fecho e as órbitas pela involução;
-3. lê o CSV e confere 63 assinaturas distintas, pertencentes a F138 e fechadas por simetria;
-4. produz os 67 representantes restantes.
+3. lê o CSV e confere 67 assinaturas distintas, pertencentes a F138 ou à sua imagem pela involução, e fechadas por simetria;
+4. produz os 65 representantes restantes.
 
 A enumeração independente usada para preparar esta tabela foi executada em JavaScript nesta sessão, com strings de sinais e transformação explícita da involução. O script Python foi criado para reprodução, mas **não foi executado nesta sessão**. Não houve busca de novas coordenadas, otimização, certificado de inviabilidade ou repetição da triagem LP global.
 

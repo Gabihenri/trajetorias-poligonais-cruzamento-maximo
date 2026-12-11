@@ -122,3 +122,8 @@ A lei dos senos fornece a estimativa relativa exata |X_i-Y_i|/|P5Y_i| = |sin ang
 ## Correção de auditoria — ordem dos cruzamentos S5/S6 — 11/12/2026
 
 Foi retirada a afirmação de que a correspondência Y_i=S_i∩S5 ↔ X_i=S_i∩S6 preserva a ordem por projeção central de centro P5. Como P5 pertence às duas retas-suporte, essa projeção é degenerada. A estimativa relativa |X_i−Y_i|/|P5Y_i|→0 e a orientação oposta dos vetores P4→P5 e P5→P6 permanecem válidas. Qualquer relação de ordem deverá ser demonstrada diretamente por determinantes. Ver [orientacao_oposta_S5_S6_padrao_135.md](orientacao_oposta_S5_S6_padrao_135.md).
+
+
+## Sistema determinantal do padrão {1,3,5} — 11/12/2026
+
+Fixando P5=(0,0) e S6 como eixo horizontal, os cruzamentos S1,...,S4 com S6 impõem y0>0, y1<0, y2>0, y3<0, y4>0. Os seis cruzamentos internos da cadeia curta são expressos por doze desigualdades estritas usando D(A,B,C)=det(B−A,C−A), com critério de sinais opostos em cada par de extremos. Os quatro interceptos com S6 têm abscissas xi_i=(x_{i−1}y_i−x_i y_{i−1})/(y_i−y_{i−1}), distintas dois a dois. Essa é uma formulação algébrica exata, ainda sem prova de inconsistência. Ver [sistema_determinantes_cruzamentos_padrao_135.md](sistema_determinantes_cruzamentos_padrao_135.md).

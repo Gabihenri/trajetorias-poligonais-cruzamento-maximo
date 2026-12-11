@@ -137,3 +137,17 @@ D(P_{i-1},P_i,P_4)[P_{i-1},P_i]<0,qquad
 [P_{i-1},P_4][P_i,P_4]<0.
 ]
 Definindo h_j=[P_j,P4], a segunda família implica h0,h1,h2,h3 não nulos e alternados em sinal. Assim, P0,P1,P2,P3 alternam os semiplanos da reta-suporte de S5, além da alternância dos semiplanos da reta S6 já conhecida. A primeira família de desigualdades continua essencial e não foi eliminada. É uma redução exata de sinais, não uma contradição assintótica; A6 permanece em aberto. Ver [reducao_sinais_cruzamentos_com_S5_padrao_135.md](reducao_sinais_cruzamentos_com_S5_padrao_135.md).
+
+
+## Limites de magnitude dos determinantes consecutivos — padrão {1,3,5} (11/12/2026)
+
+Com h_j=[P_j,P4] e q_i=[P_{i−1},P_i], a condição de cruzamento próprio Si∩S5 fornece exatamente
+[
+q_i(q_i+h_{i-1}-h_i)<0,quad i=1,2,3.
+]
+Como h_{i−1}h_i<0, segue
+[
+operatorname{sgn}(q_i)=-operatorname{sgn}(h_{i-1}),qquad
+0<|q_i|<|h_{i-1}|+|h_i|.
+]
+Assim q1,q2,q3 também alternam de sinal. A desigualdade é exata, mas não dá cota uniforme isolada porque os h_j podem degenerar em taxas distintas. Ver [limites_magnitude_determinantes_consecutivos_padrao_135.md](limites_magnitude_determinantes_consecutivos_padrao_135.md). Não há contradição assintótica; A6 segue em aberto.

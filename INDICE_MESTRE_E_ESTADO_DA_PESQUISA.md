@@ -17,7 +17,7 @@ Atualizado em 11/12/2026. Este repositório é a fonte oficial do projeto. Conve
 | M=4 | A4=1; supremo não atingido | Demonstração e verificador em M4/ |
 | M=5 | A5=√3/2; atingido | Construção exata e verificador em M5/ |
 | M=6 | (A_6=\sqrt3/2); supremo não atingido | Prova construtiva por família interpolante admissível e transformação linear exata; ver M6/prova_A6_raiz3_sobre_2_por_transformacao_linear.md |
-| M=7 | A7=√2/2 registrado como atingido | Há verificações exatas em seções e normalizações específicas; não confundir esses certificados com classificação global completa |\n| M=8 | (A_8\le\sqrt2/2) | Limite superior e rigidez direcional da igualdade demonstrados; limite inferior e atingibilidade em aberto; ver M8/ |
+| M=7 | A7=√2/2 registrado como atingido | Há verificações exatas em seções e normalizações específicas; não confundir esses certificados com classificação global completa |\n| M=8 | (A_8\le\sqrt2/2); limite não atingido | Limite superior e rigidez direcional demonstrados; igualdade impossível pela incidência de S4 com S1,S2; supremo ainda em aberto; ver M8/ |
 | Fórmula geral | Fórmula registrada como resultado de trabalho | Auditoria ainda aponta lacunas na admissibilidade e na não atingibilidade para M par |
 
 ## Artefatos recuperados e integridade

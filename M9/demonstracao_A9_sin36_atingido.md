@@ -28,7 +28,7 @@ com offsets racionais
 Defina \(P_i=L_i\cap L_{i+1}\), para \(i=1,\ldots,8\), e os extremos
 \[
 P_0=P_1-10(1,0),\qquad
-P_9=P_8+10(-\cos(\pi/10),\sin(\pi/10)).
+P_9=P_8+10(-\cos(\pi/5),\sin(\pi/5)).
 \]
 Então \(S_i=P_{i-1}P_i\subset L_i\).
 

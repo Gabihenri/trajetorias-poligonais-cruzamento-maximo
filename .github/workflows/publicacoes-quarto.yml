@@ -50,6 +50,9 @@ jobs:
           python M7/verificadores/verificar_67_testemunhas_t_crescente.py
           python M7/verificadores/orbitas_f138_sem_testemunha.py
 
+      - name: Auditar construção exata M9
+        run: python M9/verificadores/verificar_A9.py
+
       - name: Verificar arquivos vetoriais
         run: |
           test -s publicacoes/figuras/M4_familia_d_1_5.svg

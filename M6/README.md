@@ -243,3 +243,10 @@ Isso melhora o candidato histórico 0,86598 e fornece um limite inferior rigoros
 - Limite: (0.8660253749169021\ldots\le A_6\le\sqrt3/2).
 - Diagnóstico geométrico: `estrutura_assintotica_testemunha_quase_otima.md`. Os vetores agrupam-se em três classes de direção separadas por 60°, com pares consecutivos quase paralelos módulo 180°; além disso (P_2\) e (P_4\) distam aproximadamente (1.07\times10^{-6}).
 - O modelo de três direções e retorno (S_3+S_4\to0) é apenas um ansatz-limite não admissível; a família perturbativa ainda precisa ser construída e provada.
+
+
+## Família interpolante admissível — 11/12/2026
+
+Foi construída uma família explícita (P(e)), com coordenadas racionais afins em (e), que recupera a testemunha em (e=1) e converge a uma configuração degenerada em (e\to0^+). Os 10 pares não consecutivos cruzam propriamente em todo (0<e\le1), e os 20 determinantes de concorrência tripla não têm raízes em ((0,1)), verificados simbolicamente. Documentos: `familia_interpolante_admissivel_limite_funcional.md`; verificador: `verificar_familia_interpolante.py`.
+
+A família melhora o limite inferior para (A_6\ge0.8660253749169611\ldots), ainda abaixo de (sqrt3/2) por cerca de (2.88675\times10^{-8}). Ela não prova a igualdade. O limite angular da família é determinado pelas três direções racionais fixas (S_1,S_3,S_5), que não são exatamente equiespaçadas.

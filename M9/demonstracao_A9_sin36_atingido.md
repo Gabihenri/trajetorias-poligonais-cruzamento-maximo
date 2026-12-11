@@ -70,6 +70,6 @@ Com a cota superior, conclui-se \(A_9=\sin36^\circ\), com máximo atingido.
 
 ## Reprodutibilidade e escopo
 
-O verificador M9/verificadores/verificar_A9.py usa SymPy e expressões algébricas exatas para testar as 91 margens internas, as 28 margens dos segmentos extremos e os 84 determinantes triplos. A conclusão depende da execução desse verificador com SymPy; não se afirma que tenha sido executado em CI.
+O verificador M9/verificadores/verificar_A9.py usa SymPy e expressões algébricas exatas para testar as 91 margens internas, as 28 margens dos segmentos extremos e os 84 determinantes triplos. A execução em checkout limpo do GitHub Actions foi aprovada em 11/12/2026, no run [48875885405](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/48875885405). O workflow executou o verificador com SymPy, incluindo os testes de alinhamento dos dois extremos.
 
 A construção prova o caso \(M=9\). Não prova, por si só, uma fórmula geral para \(A_M\).

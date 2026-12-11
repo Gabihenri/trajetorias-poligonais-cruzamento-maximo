@@ -86,3 +86,8 @@ Se além de \(S_5^\ast=0\), os segmentos-limite \(S_3^\ast,S_4^\ast,S_7^\ast\) f
 ## Ramo S5*=0: condição de ordem dos cruzamentos (1,3) e (2,7)
 
 A auditoria corrigiu uma conclusão anterior: não há contradição automática. O cruzamento (1,3) força \(P_2^\ast\in S_1^\ast\), logo \(S_2^\ast\subseteq S_1^\ast\). O cruzamento (2,7), em coordenadas \(P_2^\ast=(0,0)\), \(P_4^\ast=(d,d)\), força \(T=(2d,0)\in S_2^\ast\). Escrevendo \(P_1^\ast=(p,0)\), isso equivale a \(pd>0\) e \(|p|\ge2|d|\), condições que podem ser compatíveis. Portanto o ramo S5*=0 não está excluído por esses pares. Documento corrigido: `ramo_S5_zero_cruzamentos_1_3_e_2_7.md`.
+
+
+## Auditoria dos cruzamentos adicionais no ramo S5*=0
+
+Foram examinados os pares (1,7), (1,8), (2,8), (4,6), (4,7) e (4,8). Sob as hipóteses de não degenerescência indicadas no documento, os três primeiros convergem ao ponto T=(2d,0), já pertencente a S2* e S1*; os três últimos convergem a P4*, que já pertence aos segmentos-limite envolvidos. Portanto, esses pares não produzem contradição adicional nem nova desigualdade. Isso é apenas compatibilidade das incidências-limite, não prova de realizabilidade da sequência. Documento: `auditoria_cruzamentos_adicionais_ramo_S5_zero.md`.

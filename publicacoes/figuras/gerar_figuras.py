@@ -46,14 +46,17 @@ def intersections(points):
     return found
 
 
-def draw(name, points, title, note):
+def draw(name, points, title, note, label_offsets=None):
     fig, ax = plt.subplots(figsize=(8.4, 6.2), constrained_layout=True)
     xs, ys = zip(*points)
     ax.plot(xs, ys, marker="o", linewidth=1.8, markersize=5)
     ax.scatter(xs, ys, zorder=4)
+    label_offsets = label_offsets or {}
     for k, (x, y) in enumerate(points):
-        ax.annotate(f"$P_{k}$", (x, y), xytext=(5, 6),
-                    textcoords="offset points", fontsize=9)
+        offset = label_offsets.get(k, (5, 6))
+        ax.annotate(f"$P_{k}$", (x, y), xytext=offset,
+                    textcoords="offset points", fontsize=9,
+                    bbox={"boxstyle": "round,pad=0.12", "fc": "white", "ec": "none", "alpha": 0.78})
     hits = intersections(points)
     if hits:
         hx, hy = zip(*hits)
@@ -93,7 +96,9 @@ def main():
           (4.627182022399, -2.657719482800),
           (-7.841832470785, -3.179373169416)]
     draw("M6_testemunha_racional", m6, "M=6 — testemunha racional admissível",
-         "Testemunha inferior certificada, com a(P)≈0,8660253749; não é a família-limite transformada.")
+         "Testemunha inferior certificada, com a(P)≈0,8660253749; não é a família-limite transformada.",
+         label_offsets={0: (-12, -15), 1: (-28, 10), 2: (-30, 15),
+                        3: (8, -17), 4: (12, -18), 5: (9, 8), 6: (-28, 8)})
 
 
 if __name__ == "__main__":

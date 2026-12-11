@@ -97,3 +97,8 @@ Se \(S_1\to0\), a propagação exige que pelo menos um de \(S_3,S_4\) e pelo men
 ## Análise de primeira ordem da configuração-limite — 10/12/2026
 
 No padrão \(S_1,S_3,S_5\to0\), os cruzamentos entre os ímpares convergem a C. Como S2 cruza S5, S4 cruza S1 e S6 cruza S1, os três segmentos pares também se aproximam de C. Seus cruzamentos mútuos convergem a C, pois suas direções-limite são distintas. Assim, todos os segmentos contêm C em seus limites (nos pares, possivelmente como extremidade). A compactação de ordem zero não gera contradição: a concorrência é apenas limite, e pontos distintos podem convergir ao mesmo ponto. O próximo passo é comparar taxas e sinais orientados via determinantes. Documento: [analise_primeira_ordem_configuracao_limite.md](analise_primeira_ordem_configuracao_limite.md).
+
+
+## Propagação pelos vértices no padrão {1,3,5} — 10/12/2026
+
+Se S1,S3,S5→0 e os seis primeiros vértices P0,...,P5 convergem a C, então os segmentos intermediários S2=P1P2 e S4=P3P4 também tendem a zero. Assim, S1,...,S5 degeneram. Pela normalização por diâmetro, S6 é o único segmento macroscópico (seu comprimento tende a 1, após subsequência). Os quatro cruzamentos obrigatórios de S6 com S1,...,S4 convergem a P5, de modo que seus parâmetros ao longo de S6 tendem a zero, embora permaneçam interiores em cada trajetória. Isso não é contradição: parâmetros estritamente positivos podem tender a zero. Documento: [propagacao_pelos_vertices_padrao_135.md](propagacao_pelos_vertices_padrao_135.md).

@@ -272,3 +272,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **Refinamento M6:** no regime v≥0, Plücker com u>v+p3 e w>v+p1 implica v(p2−v−p1−p3)>0. Assim v=0 é impossível e v>0 requer p2>v+p1+p3. O regime v<0 continua aberto.
+
+
+**M6 — regime v<0 por inclinações radiais (11/12/2026):** com m_i=x_i/y_i, obtém-se m_i<m4 para i=0,...,3, m1>m0, m1>m2, m3>m2 e, como v<0, m3>m0. Escrevendo t=−v, Plücker fornece uw=p1p3−p2t, com três regimes conforme t compare com p1p3/p2. Não há contradição concluída. Documento: M6/regime_v_negativo_ordenacao_inclinacoes_padrao_135.md.

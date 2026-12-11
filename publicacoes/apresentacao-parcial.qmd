@@ -110,6 +110,8 @@ Os três pares não consecutivos cruzam propriamente, com pontos distintos. O fu
 
 <small>Prova e verificador: M4/demonstracao_A4_familia_e_supremo.md.</small>
 
+![Membro da família admissível para $d=1/5$.](figuras/M4_familia_d_1_5.svg){fig-alt="Trajetória de quatro segmentos com três cruzamentos próprios destacados."}
+
 ---
 
 ## Caso \(M=5\): máximo atingido
@@ -127,6 +129,8 @@ A construção exata possui direções, módulo \(\pi\),
 Os seis pares não consecutivos cruzam propriamente em seis pontos distintos. Os senos absolutos relevantes são \(\sqrt3/2\) ou 1; portanto, o mínimo é \(\sqrt3/2\).
 
 <small>Coordenadas, parâmetros de interseção e prova: M5/demonstracao_A5_construcao_exata.md.</small>
+
+![Construção exata de cinco segmentos.](figuras/M5_construcao_exata.svg){fig-alt="Trajetória de cinco segmentos com seis cruzamentos próprios destacados."}
 
 ---
 
@@ -146,6 +150,10 @@ A prova combina:
 - prova de que nenhuma trajetória admissível finita atinge o limite.
 
 <small>Prova: M6/prova_A6_raiz3_sobre_2_por_transformacao_linear.md. Auditoria: M6/auditoria_independente_prova_A6_raiz3_sobre_2.md.</small>
+
+![Testemunha racional admissível de seis segmentos.](figuras/M6_testemunha_racional.svg){fig-alt="Trajetória de seis segmentos com dez cruzamentos próprios destacados."}
+
+<small>Figura da testemunha racional certificada; não representa a família transformada usada no argumento de limite.</small>
 
 ---
 

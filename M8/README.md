@@ -110,14 +110,8 @@ Com S5*={P2*}, o cruzamento obrigatório (5,7) implica P2*∈S7*. Como S6* come�
 No caso excepcional P4*=P2*=O, o lema anterior força S5*=S6*={O}. Se S7* não degenera, os pares (5,7) e (5,8) dão O∈S7*∩S8*. Como S7*,S8* são paralelos e compartilham P7*, segue S7*⊆S8*. Se S7* degenera, P7*=O e S8* começa em O. Sob não degenerescência de S1*–S4*, os suportes dos dois primeiros são horizontais e os dois seguintes têm inclinação +1, ambos passando por O. Os cruzamentos com S7*,S8* podem então convergir todos a O, já pertencente a S1*–S4*. O limite é compatível com as incidências, mas isso não constrói uma sequência admissível: falta analisar os sinais dos determinantes e a possibilidade de perturbar simultaneamente todos os cruzamentos. Documento: `esqueleto_limite_colapso_S5_S8.md`.
 
 
-## Coalescência universal para todos os pares consecutivos
+## Coalescência universal nos quatro pares consecutivos rígidos
 
-A análise das cinco coalescências relativas a \((S_1,S_2)\) foi generalizada para cada par consecutivo \((S_k,S_{k+1})\). Para toda sequência quase ótima normalizada pelo maior segmento, cada segmento que cruza obrigatoriamente ambos contém dois pontos de cruzamento cuja distância tende a zero. Para M=8, são **30 incidências de coalescência** no total, listadas no documento `coalescencia_universal_pares_consecutivos.md`.
+A versão anterior deste resultado foi corrigida: a rigidez angular de M8 faz coalescer apenas os pares consecutivos (S1,S2), (S3,S4), (S5,S6) e (S7,S8). Os pares intermediários têm separação angular limite de 45 graus e não produzem coalescência por essa estimativa.
 
-O resultado é quantitativo e uniforme:
-\[
-|X_{j,k}-X_{j,k+1}|\le
-\frac{8\sin d_\pi(\theta_k,\theta_{k+1})}{a(P)^2}
-\longrightarrow0.
-\]
-Isso é uma condição necessária para qualquer sequência quase ótima, não uma contradição: as incidências podem coalescer apenas no limite. Próxima tarefa: cruzar o grafo dessas 30 incidências com a ordem dos cruzamentos entre segmentos transversais.
+O teorema corrigido estabelece **18 incidências de coalescência**: 5 para (S1,S2), 4 para (S3,S4), 4 para (S5,S6) e 5 para (S7,S8). A demonstração e o inventário completo estão em `coalescencia_universal_pares_consecutivos.md`. Não se conclui que os 18 limites sejam um único ponto ou que haja contradição com a admissibilidade finita.

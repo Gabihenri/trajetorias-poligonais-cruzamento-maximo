@@ -152,3 +152,8 @@ Foi fixada uma configuração-limite representativa e calculadas as expansões d
 ## Correção e avanço na análise de sinais do ramo S5*=S6*=0
 
 A linearização foi refinada para respeitar a restrição angular: como S5 e S6 colapsam com direção-limite vertical, os deslocamentos horizontais de primeira ordem de P4,P5,P6 coincidem. Sob essa restrição, os determinantes antes considerados de segunda ordem têm coeficientes quadráticos `(x2-a)(y4-y5)` e `(x2-a)(y5-y6)`. Foi encontrada uma escolha racional que satisfaz os sinais de cruzamento próprio nos quatro pares (1,5), (1,6), (2,5), (2,6). Isso afasta uma obstrução local nesses quatro pares, mas não prova compatibilidade global nem existência de trajetória admissível. Documento corrigido: `linearizacao_primeira_ordem_esqueleto_S5_S6_zero.md`.
+
+
+## Obstrução de ordem no ramo S5*=S6*=0
+
+Na configuração-limite representativa e no regime em que os deslocamentos verticais dominantes de P4,P5,P6 aparecem na mesma escala e são distintos, os cruzamentos próprios (4,6) e (5,7) exigem simultaneamente que v4 esteja entre v5 e v6 e que v6 esteja entre v4 e v5. Isso é impossível em uma reta. A obstrução exclui esse regime regular de primeira escala, mas não os casos com coeficientes dominantes coincidentes ou escalas hierárquicas de colapso. Documento: `obstrucao_ordem_vertical_S4_S6_S5_S7.md`.

@@ -23,7 +23,7 @@ format:
 
 - Considere uma trajetória poligonal no plano.
 - Exigimos que **todo par de segmentos não consecutivos se cruze propriamente**.
-- Entre todas as trajetórias admissíveis com (M) segmentos, queremos maximizar o menor seno do ângulo entre essas direções.
+- Entre todas as trajetórias admissíveis com \(M\) segmentos, queremos maximizar o menor seno do ângulo entre essas direções.
 
 **Pergunta:** quão bem separados angularmente podem ficar todos os pares de segmentos que precisam se cruzar?
 

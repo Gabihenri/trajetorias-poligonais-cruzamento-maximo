@@ -287,3 +287,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **Correção crítica M6 (11/12/2026):** a parametrização dos menores em A,...,E é bilinear, não linear. A proposta de programação linear e os testes amostrais descritos como lineares ficam invalidados. Normalização válida m0=0,m4=1 reduz as câmaras v<0 a A: 0<y<x<z<1; B: 0<y<z<x<1; C: y<0<x<z<1; D: y<0<z<x<1. Duas condições internas (F2,F3) são automáticas. Ver M6/correcao_parametrizacao_bilinear_camaras_v_negativo.md.
+
+
+**Correção crítica M6 — sinal do determinante radial (11/12/2026):** para P_i=(y_i m_i,y_i), [P_i,P_j]=y_i y_j(m_i−m_j). A fórmula anterior estava com sinal invertido, invalidando as quatro câmaras v<0 e a normalização recente. Dos sinais já estabelecidos resulta m4<m3<m2<m1<m0; normalizando m4=0,m0=1, a única ordem é 0<m3<m2<m1<1. Ver M6/correcao_critica_sinal_determinante_parametrizacao_radial.md. Nenhuma conclusão sobre A6 foi alterada.

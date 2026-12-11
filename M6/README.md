@@ -87,3 +87,8 @@ Refinamento do teorema de compactação: se uma sequência M6 normalizada satisf
 ## Propagação da degeneração — 10/12/2026
 
 Se \(S_1\to0\) numa sequência quase ótima M6, os quatro cruzamentos de \(S_1\) com \(S_3,S_4,S_5,S_6\) ficam mutuamente próximos. Aplicando a obstrução local aos pares consecutivos \((S_3,S_4)\) e \((S_5,S_6)\), ambos cruzados por \(S_1\), segue que \(\min(|S_3|,|S_4|)\to0\) e \(\min(|S_5|,|S_6|)\to0\). É uma propagação necessária, não uma contradição. Ver [propagacao_degeneracao_segmento_curto.md](propagacao_degeneracao_segmento_curto.md).
+
+
+## Classificação inicial dos padrões de degeneração — 10/12/2026
+
+Se \(S_1\to0\), a propagação exige que pelo menos um de \(S_3,S_4\) e pelo menos um de \(S_5,S_6\) também tendam a zero. Os quatro padrões mínimos são \(\{1,3,5\},\{1,3,6\},\{1,4,5\},\{1,4,6\}\), sem afirmar que os demais comprimentos permaneçam positivos. No padrão especial em que \(S_1,S_3,S_5\to0\), os cruzamentos entre os ímpares convergem a um ponto comum C; os segmentos pares passam a distância tendendo a zero de C e seus cruzamentos mútuos também convergem a C. Isso descreve uma configuração-limite singular, mas não contradiz a admissibilidade dos termos finitos. Documento: [classificacao_inicial_padroes_degeneracao.md](classificacao_inicial_padroes_degeneracao.md). A6 continua em aberto.

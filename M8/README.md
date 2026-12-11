@@ -31,3 +31,8 @@ Isso não determina o supremo: (A_8) ainda pode ser (\sqrt2/2) não atingido.
 ## Degeneração em sequências quase ótimas
 
 Foi registrada uma fórmula exata para a distância, ao longo da reta de S4, entre suas interseções com as retas-suporte de S1 e S2. Sob limitação de \(\|P_3-P_1\|\) e afastamento angular uniforme dos denominadores, essa distância tende a zero quando as direções de S1 e S2 coalescem. A admissibilidade finita permite cruzamentos distintos arbitrariamente próximos; portanto, o lema identifica uma degeneração necessária, não uma contradição. Ver `coalescencia_cruzamentos_quase_otimos.md`.
+
+
+## Cinco coalescências simultâneas
+
+Para uma sequência quase ótima com normalização limitada e afastamento transversal uniforme, cada um dos segmentos \(S_4,\ldots,S_8\) cruza \(S_1\) e \(S_2\) em dois pontos cuja distância tende a zero. O resultado é condicional: não implica concorrência exata nem contradição com a admissibilidade finita. Documento: `cinco_coalescencias_simultaneas.md`.

@@ -1,6 +1,6 @@
 # Caso M=6
 
-O valor ótimo A_6 permanece em aberto.
+O valor ótimo A_6 permanece em aberto. Há agora uma testemunha racional admissível com dez cruzamentos e funcional 0.8660253749169021..., dando o limite inferior certificado indicado abaixo.
 
 ## Experimento de 1.000 trajetórias inteiras — 06/12/2026
 
@@ -234,3 +234,12 @@ Foi recuperada a geometria próxima do candidato histórico e realizada nova oti
 a(P)^2=\frac{108542578294292417667828239826768947045851365051001}{144723447373960613168090197484072760772692640918850},\quad a(P)\approx0.8660253749169021.
 \]
 Isso melhora o candidato histórico 0,86598 e fornece um limite inferior rigoroso para A6. A busca numérica com margens decrescentes é apenas evidência exploratória; não prova A6=√3/2. Documento completo: [testemunha_racional_quase_otima_086602537.md](testemunha_racional_quase_otima_086602537.md).
+
+
+## Testemunha racional quase ótima e estrutura assintótica — 11/12/2026
+
+- Certificado exato: `testemunha_racional_quase_otima_086602537.md`.
+- Funcional: (a(P)=0.8660253749169021\ldots), com dez cruzamentos próprios distintos e verificação racional exata.
+- Limite: (0.8660253749169021\ldots\le A_6\le\sqrt3/2).
+- Diagnóstico geométrico: `estrutura_assintotica_testemunha_quase_otima.md`. Os vetores agrupam-se em três classes de direção separadas por 60°, com pares consecutivos quase paralelos módulo 180°; além disso (P_2\) e (P_4\) distam aproximadamente (1.07\times10^{-6}).
+- O modelo de três direções e retorno (S_3+S_4\to0) é apenas um ansatz-limite não admissível; a família perturbativa ainda precisa ser construída e provada.

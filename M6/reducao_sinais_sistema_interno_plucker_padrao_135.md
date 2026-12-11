@@ -1,3 +1,5 @@
+> **SUPERADO — não usar as conclusões de sinais/ordenação deste documento.** A relação correta é sgn(q_i)=sgn(h_{i-1}), e no regime v<0 resulta m4<m2<m3<m0<m1. Ver `M6/correcao_critica_sinal_determinante_parametrizacao_radial.md` e `M6/certificado_racional_admissibilidade_dez_cruzamentos.md`.
+
 # Redução de sinais do sistema interno via Plücker — padrão {1,3,5}, M6
 
 **Data:** 11/12/2026  

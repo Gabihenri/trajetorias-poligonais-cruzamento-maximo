@@ -16,7 +16,7 @@ Atualizado em 11/12/2026. Este repositório é a fonte oficial do projeto. Conve
 |---|---|---|
 | M=4 | A4=1; supremo não atingido | Demonstração e verificador em M4/ |
 | M=5 | A5=√3/2; atingido | Construção exata e verificador em M5/ |
-| M=6 | A6 em aberto; intervalo certificado (0.8660253749169021...\le A_6\le\sqrt3/2) | Testemunha racional exata com dez cruzamentos; estrutura assintótica em análise, família ótima ainda não provada |
+| M=6 | (A_6=\sqrt3/2); supremo não atingido | Prova construtiva por família interpolante admissível e transformação linear exata; ver M6/prova_A6_raiz3_sobre_2_por_transformacao_linear.md |
 | M=7 | A7=√2/2 registrado como atingido | Há verificações exatas em seções e normalizações específicas; não confundir esses certificados com classificação global completa |
 | Fórmula geral | Fórmula registrada como resultado de trabalho | Auditoria ainda aponta lacunas na admissibilidade e na não atingibilidade para M par |
 
@@ -315,3 +315,8 @@ A testemunha racional quase ótima está certificada em `M6/testemunha_racional_
 ## Avanço adicional M6 — família interpolante
 
 Família explícita racional (P(e)) admissível para todo (0<e\le1), com dez cruzamentos próprios e ausência de concorrência tripla provadas por determinantes polinomiais e contagem exata de raízes. Ver `M6/familia_interpolante_admissivel_limite_funcional.md` e script `M6/verificar_familia_interpolante.py`. Novo limite inferior (A_6\ge0.8660253749169611\ldots). A lacuna até (sqrt3/2) persiste; as direções-limite ainda não são exatamente equiespaçadas.
+
+
+## Conclusão de M6 — 11/12/2026
+
+**Teorema:** (A_6=\sqrt3/2), supremo não atingido. A família interpolante racional é admissível em todo (e\in(0,1]), conforme verificador simbólico; transformação linear invertível em (\mathbb Q(\sqrt3)) leva as três direções-limite a (0°,60°,120°), logo o funcional tende a (\sqrt3/2). Prova detalhada: `M6/prova_A6_raiz3_sobre_2_por_transformacao_linear.md`.

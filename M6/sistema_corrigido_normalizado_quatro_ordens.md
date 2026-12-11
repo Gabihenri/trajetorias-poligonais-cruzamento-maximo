@@ -1,3 +1,5 @@
+> **SUPERADO — não usar como fonte de sinais.** A leitura dos sinais de q_i foi invertida. A redução correta é registrada em `M6/certificado_racional_admissibilidade_dez_cruzamentos.md`: (m_4<m_2<m_3<m_0<m_1), e após normalização (0<m_2<m_3<m_0<m_1=1). As condições automáticas e a lista de cinco desigualdades deste documento também não são válidas como classificação final.
+
 # Sistema determinantal corrigido e quatro ordens normalizadas — M6, padrão {1,3,5}
 
 **Data:** 11/12/2026  

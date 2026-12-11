@@ -157,3 +157,8 @@ A linearização foi refinada para respeitar a restrição angular: como S5 e S6
 ## Obstrução de ordem no ramo S5*=S6*=0
 
 Na configuração-limite representativa e no regime em que os deslocamentos verticais dominantes de P4,P5,P6 aparecem na mesma escala e são distintos, os cruzamentos próprios (4,6) e (5,7) exigem simultaneamente que v4 esteja entre v5 e v6 e que v6 esteja entre v4 e v5. Isso é impossível em uma reta. A obstrução exclui esse regime regular de primeira escala, mas não os casos com coeficientes dominantes coincidentes ou escalas hierárquicas de colapso. Documento: `obstrucao_ordem_vertical_S4_S6_S5_S7.md`.
+
+
+## Sistema de segunda ordem para o ramo S5*=S6*=0
+
+A análise conjunta dos pares (S4,S6) e (S5,S7) foi refeita mantendo o termo de área de ordem quatro do triângulo formado pelos vértices que colapsam. As quatro desigualdades dominantes são compatíveis: há testemunha racional para os vetores de segunda ordem U4=(-1,-5), U5=(4,-2), U6=(-2,1). Isso não verifica os outros 17 pares nem estabelece admissibilidade global. Documento: `sistema_segunda_ordem_ramo_S5_S6_zero.md`.

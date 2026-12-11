@@ -38,3 +38,28 @@ A recuperação dos artefatos brutos ainda está pendente. O relatório de recup
 ## Auditoria complementar das condições extremas — 11/12/2026
 
 A verificação das 63 testemunhas foi ampliada para incluir as duas retas extremas. Uma avaliação exata com inteiros racionais confirmou, em todas as linhas do CSV, que os cinco cruzamentos exigidos em L1 estão no mesmo semieixo a partir de L1∩L2 e que os cinco cruzamentos exigidos em L7 estão no mesmo semieixo a partir de L7∩L6. Resultado: 63/63 testemunhas aprovadas nas 10 condições extremas adicionais (630 desigualdades), além das 1.260 condições internas já registradas. O script reproduzível foi atualizado e sua execução foi confirmada em CI, em checkout limpo do GitHub Actions (run 48827472520).
+
+## Consolidação da auditoria de certificados — 11/12/2026
+
+A auditoria do repositório confirmou que existem dois conjuntos com escopos diferentes, que não devem ser somados sem comparação de chaves:
+
+1. **323 certificados para inclinações fixas**: o registro descreve sistemas em t=(0,1,2,3,4,5,6). Cada certificado exclui somente o sistema correspondente nessa configuração fixa. O script de extração está versionado, mas o JSON de saída certificados_gordan_fixos_323.json não está versionado no diretório M7.
+2. **72 certificados universais para gaps positivos**: CSV e verificador estão versionados. O verificador reconstrói as 50 linhas e confere 504 identidades polinomiais exatas. Este conjunto prova inviabilidade universal para seus 72 pares assinatura–orientação.
+3. **Lote relatado de 230 certificados universais**: há relatório descritivo, mas não foram localizados CSV/JSON bruto, pesos racionais, script específico ou verificador. A comparação de chaves entre 230 e 72 permanece bloqueada. Portanto, não se afirma que os 72 estejam contidos nos 230 nem que existam 158 novos casos auditados.
+
+A ausência de certificado para os demais casos não prova viabilidade. Tampouco se deve confundir os 69 sistemas viáveis numericamente no estudo de inclinações fixas com testemunhas válidas para todos os gaps.
+
+### Integração contínua dos 72 certificados universais
+
+O workflow Validar publicacoes Quarto passou a executar também M7/verificadores/verificar_gordan_universais_gaps_72.py. A execução do novo commit está registrada em [run 48828813287](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/48828813287); consultar o estado final antes de declarar a validação concluída.
+
+### Próximo critério de avanço
+
+A prioridade não é produzir mais certificados por busca numérica. É recuperar os artefatos brutos do lote de 230 e executar um verificador independente que:
+- valide não negatividade e normalização dos pesos;
+- reconstrua as 50 linhas e as escalas polinomiais positivas;
+- confira as sete identidades polinomiais por certificado;
+- compare as 230 chaves com as 72 chaves publicadas;
+- produza a diferença exata dos conjuntos e hashes dos arquivos.
+
+Até lá, a conclusão universal documentada e reproduzível permanece restrita aos 72 certificados publicados.

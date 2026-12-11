@@ -2,6 +2,23 @@
 
 **Resultado atualizado (11/12/2026):** (A_6=\sqrt3/2), supremo não atingido. Prova construtiva em `prova_A6_raiz3_sobre_2_por_transformacao_linear.md`. Há agora uma testemunha racional admissível com dez cruzamentos e funcional 0.8660253749169021..., dando o limite inferior certificado indicado abaixo.
 
+## Estado consolidado após a prova por transformação linear — 11/12/2026
+
+**Resultado vigente:** sob a definição de admissibilidade que proíbe sobreposição colinear também entre segmentos consecutivos,
+\[
+A_6=\frac{\sqrt3}{2},
+\qquad\text{o supremo não é atingido.}
+\]
+
+A prova combina o limite superior angular universal, a família interpolante racional admissível e uma transformação linear invertível que leva as três direções-limite às classes projetivas \(0,\pi/3,2\pi/3\). A auditoria independente reproduziu os 40 determinantes de cruzamento e os 20 determinantes de concorrência tripla; também verificou não degeneração dos segmentos e não colinearidade dos pares consecutivos.
+
+- Prova consolidada: [prova_A6_raiz3_sobre_2_por_transformacao_linear.md](prova_A6_raiz3_sobre_2_por_transformacao_linear.md).
+- Auditoria independente: [auditoria_independente_prova_A6_raiz3_sobre_2.md](auditoria_independente_prova_A6_raiz3_sobre_2.md).
+- Família e construção: [familia_interpolante_admissivel_limite_funcional.md](familia_interpolante_admissivel_limite_funcional.md).
+- Verificador ampliado: [verificar_familia_interpolante.py](verificar_familia_interpolante.py).
+
+**Nota histórica:** as entradas posteriores neste README que dizem que a igualdade ou a existência de sequência quase ótima permanecia em aberto registram corretamente o estado anterior à prova de 11/12/2026. Devem ser lidas como histórico de investigação, não como classificação atual. A execução da versão ampliada do verificador em checkout limpo ainda está pendente.
+
 ## Experimento de 1.000 trajetórias inteiras — 06/12/2026
 
 O código e o relatório JSON estão versionados em [experimentos](experimentos/README.md). O CSV bruto foi recuperado e auditado localmente, mas sua incorporação como artefato bruto ao Git ainda precisa ser concluída; não considerar a cópia local como preservação permanente no repositório.

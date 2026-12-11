@@ -20,7 +20,7 @@ x_{i,i+1}<x_{i,i-1}.
 ]
 Escolha um bit (b_iin{0,1}) para cada um dos cinco segmentos. Isso produz (2^5=32) orientações.
 
-Fixada uma orientação, as 20 condições de interioridade são estritamente lineares nas sete variáveis (z_1,...,z_7), pois
+Fixada uma orientação, as 40 desigualdades de interioridade são estritamente lineares nas sete variáveis (z_1,...,z_7), pois
 [
 x_{ij}=rac{z_i-z_j}{t_i-t_j}
 ]
@@ -33,7 +33,7 @@ x_{i,i+1}-x_{ij}>0.
 ]
 Se (b_i=1), invertem-se as duas desigualdades.
 
-Portanto, para cada permutação, a existência de uma configuração que satisfaça a interioridade dos segmentos internos equivale à viabilidade de pelo menos um dos 32 sistemas homogêneos estritos.
+Portanto, para cada permutação, a existência de uma configuração que satisfaça a interioridade dos segmentos internos equivale à viabilidade de pelo menos um dos 32 sistemas homogêneos estritos, cada um com 40 desigualdades.
 
 ## 3. Conversão de desigualdades estritas em LP com margem
 
@@ -50,7 +50,7 @@ com coeficientes racionais. O sistema estrito é viável se, e somente se, o seg
 end{array}
 ]
 
-**Prova da equivalência.** Se existe (z) com todas as formas lineares positivas, subtraia a média das coordenadas (as formas são invariantes por translação vertical (z_imapsto z_i+c)) e multiplique (z) por um fator positivo suficientemente pequeno para obter (|z_i|leq1). Como há um número finito de desigualdades, o mínimo das 20 formas lineares continua estritamente positivo; pode-se tomar esse mínimo como (delta>0). Reciprocamente, uma solução com (delta>0) satisfaz todas as desigualdades estritamente.
+**Prova da equivalência.** Se existe (z) com todas as formas lineares positivas, subtraia a média das coordenadas (as formas são invariantes por translação vertical (z_imapsto z_i+c)) e multiplique (z) por um fator positivo suficientemente pequeno para obter (|z_i|leq1). Como há um número finito de desigualdades, o mínimo das 40 formas lineares continua estritamente positivo; pode-se tomar esse mínimo como (delta>0). Reciprocamente, uma solução com (delta>0) satisfaz todas as desigualdades estritamente.
 
 A normalização (|z_i|leq1) não elimina soluções, e o máximo existe porque o domínio em (z) é compacto. O problema é um LP com dados racionais.
 
@@ -65,9 +65,9 @@ A decisão matemática exata pode ser feita com aritmética racional e certifica
 
 ## 5. Escopo e estado
 
-Esta redução é uma equivalência matemática, não uma conjectura. Ela reduz a busca global a, no máximo, (2.520\times32=80.640) sistemas de 20 desigualdades lineares em sete variáveis.
+Esta redução é uma equivalência matemática, não uma conjectura. Ela reduz a busca global a, no máximo, (2.520\times32=80.640) sistemas de 20 desigualdades lineares em seis variáveis livres após fixar a translação comum z_1=0, mais a variável de margem \\(\\delta\\).
 
-**Ainda não foi executada a enumeração completa**, nem foram obtidos certificados exatos para as ordens eliminadas. Portanto, não se afirma aqui quantas ordens sobrevivem. O resultado deste documento é o método completo para realizar a filtragem sem confundir ausência de testemunha numérica com impossibilidade.
+**Ainda não foi executada a enumeração completa**, nem foram obtidos certificados exatos para as ordens eliminadas. Uma triagem preliminar com solver numérico foi interrompida e não produziu classificação utilizável; nenhum resultado dessa tentativa é tratado como prova. Portanto, não se afirma aqui quantas ordens sobrevivem. O resultado deste documento é o método completo para realizar a filtragem sem confundir ausência de testemunha numérica com impossibilidade.
 
 ## 6. Próxima etapa
 
@@ -75,3 +75,8 @@ Implementar a enumeração, registrar para cada par (permutação, orientação)
 1. testemunhas racionais para os sistemas viáveis;
 2. certificados duais racionais para os sistemas inviáveis;
 3. uma tabela de ordens sobreviventes, sem ainda chamá-las de configurações geométricas admissíveis.
+
+
+## Errata de contagem — 2026-12-11
+
+Cada um dos cinco segmentos internos tem quatro cruzamentos não adjacentes. Fixada a orientação dos dois vértices extremos, cada cruzamento exige duas desigualdades: estar depois do extremo inferior e antes do extremo superior. Logo são **40 desigualdades estritas**, não 20. O número de sistemas permanece 80.640 (2.520 ordens × 32 orientações), mas cada LP tem 40 restrições de margem. Esta errata substitui as contagens anteriores neste documento.

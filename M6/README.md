@@ -107,3 +107,8 @@ Se S1,S3,S5→0 e os seis primeiros vértices P0,...,P5 convergem a C, então os
 ## Sinais orientados da cadeia curta em relação a S6 — 10/12/2026
 
 Ao tomar a reta-suporte de S6 como eixo horizontal e P5 como origem, os cruzamentos próprios S_i∩S6 (i=1,...,4) impõem a alternância de semiplanos P0:+, P1:-, P2:+, P3:-, P4:+, P5:0. Os quatro cruzamentos com S6 têm abscissas distintas em cada trajetória, embora possam convergir no limite. A quase paralelidade de S5 e S6 implica que P4 se aproxima relativamente do eixo, mas não elimina o sinal estrito de y4 em cada configuração finita. A alternância não determina a ordem dos cruzamentos nem produz contradição. Ver [sinais_orientados_cadeia_curta_reta_S6.md](sinais_orientados_cadeia_curta_reta_S6.md).
+
+
+## Orientação relativa de S5 e S6 no padrão {1,3,5} — 11/12/2026
+
+Os cruzamentos próprios de S1,S2,S3 com ambos S5 e S6, junto à estabilidade angular (S_i separados angularmente de S5/S6) e à convergência das direções de S5,S6, impõem que os vetores orientados P4→P5 e P5→P6 se tornem opostos. De fato, os dois cruzamentos de cada S_i distam o(|S5|), e o cruzamento em S6 está na semirreta positiva P5→P6 enquanto o cruzamento em S5 está na semirreta P5→P4. Restrição necessária, não contradição. Ver [orientacao_oposta_S5_S6_padrao_135.md](orientacao_oposta_S5_S6_padrao_135.md).

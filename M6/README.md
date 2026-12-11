@@ -112,3 +112,8 @@ Ao tomar a reta-suporte de S6 como eixo horizontal e P5 como origem, os cruzamen
 ## Orientação relativa de S5 e S6 no padrão {1,3,5} — 11/12/2026
 
 Os cruzamentos próprios de S1,S2,S3 com ambos S5 e S6, junto à estabilidade angular (S_i separados angularmente de S5/S6) e à convergência das direções de S5,S6, impõem que os vetores orientados P4→P5 e P5→P6 se tornem opostos. De fato, os dois cruzamentos de cada S_i distam o(|S5|), e o cruzamento em S6 está na semirreta positiva P5→P6 enquanto o cruzamento em S5 está na semirreta P5→P4. Restrição necessária, não contradição. Ver [orientacao_oposta_S5_S6_padrao_135.md](orientacao_oposta_S5_S6_padrao_135.md).
+
+
+### Correção/fortalecimento da estimativa S5-S6 — 11/12/2026
+
+A lei dos senos fornece a estimativa relativa exata |X_i-Y_i|/|P5Y_i| = |sin angle(S5,S6)|/|sin angle(S_i,S6)| → 0 para i=1,2,3. Assim, a orientação oposta dos vetores P4→P5 e P5→P6 segue mesmo se os cruzamentos em S5 se aproximarem de P5 em escala arbitrariamente pequena. A projeção central de centro P5 preserva a ordem dos pontos correspondentes nos dois segmentos; isso não fixa, por si só, a ordem dos índices. Documento atualizado: [orientacao_oposta_S5_S6_padrao_135.md](orientacao_oposta_S5_S6_padrao_135.md).

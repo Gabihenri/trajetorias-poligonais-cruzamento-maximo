@@ -9,6 +9,12 @@ Este espaço reúne versões editoriais da pesquisa, com foco em textos matemát
 **Estado editorial:** ambiente de publicação em preparação. Os textos aqui disponibilizados devem passar por revisão matemática e editorial antes de serem apresentados como artigos finais.
 :::
 
+## Apresentação parcial
+
+[Apresentação científica em Quarto Reveal.js](apresentacao-parcial.qmd)
+
+Rascunho editorial que separa resultados demonstrados, resultados parciais e questões abertas. As figuras matemáticas reproduzíveis e a revisão final ainda serão incorporadas.
+
 ## Manuscrito em preparação
 
 [Estado da pesquisa e formulação do problema](artigos/estado-da-pesquisa.qmd)

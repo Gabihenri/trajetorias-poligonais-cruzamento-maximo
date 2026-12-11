@@ -43,6 +43,7 @@ jobs:
         run: |
           python M7/verificadores/verificar_63_testemunhas.py
           python M7/verificadores/verificar_interioridade_63.py
+          python M7/verificadores/verificar_69_testemunhas_segmentos_finitos.py
           python M7/verificadores/enumerar_padroes_sinais_ordens.py
 
       - name: Verificar arquivos vetoriais

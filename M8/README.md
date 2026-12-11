@@ -40,7 +40,7 @@ Auditoria/correção: M8/auditoria_independente_correcao_direcao_S2.md.
 
 Foi demonstrado que nenhuma trajetória admissível atinge (\sqrt2/2). Na igualdade angular, (S_1,S_2) são colineares consecutivos sem sobreposição, enquanto (S_4) teria de cruzar propriamente ambos; uma única transversal não pode intersectar a reta-suporte comum em dois pontos interiores distintos. Prova: `nao_atingibilidade_limite_sqrt2_2.md`.
 
-Isso não determina o supremo: (A_8) ainda pode ser (\sqrt2/2) não atingido.
+A cota inferior foi posteriormente fechada pela família racional corrigida descrita em `construcao_limite_A8_raiz2_sobre_2_nao_atingido.md`. Portanto, em conjunto com a cota superior, o resultado atual é `A_8=√2/2`, sem atingimento. A ressalva histórica acima deve ser lida como estado anterior à construção.
 
 
 ## Degeneração em sequências quase ótimas

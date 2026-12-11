@@ -107,3 +107,20 @@ A versão anterior considerava apenas os pares (5,7), (5,8) e (6,8), e concluiu 
 ## 6. Próximo passo
 
 Classificar separadamente as três fronteiras \(K_4=K_5\), \(K_4=K_6\), \(K_5=K_6\), expandindo os determinantes que se anulam até a primeira ordem não nula. Só depois será possível decidir se o ramo totalmente degenerado está eliminado por completo.
+
+
+## 7. Refinamento das igualdades entre K4, K5 e K6
+
+A comparação dos coeficientes dominantes já elimina dois dos três tipos de igualdade não total:
+
+- Se \(K_4=K_5\ne K_6\), então no par (5,7) os coeficientes de \(\Delta_3\) e \(\Delta_4\) são ambos \(K_4-K_6=K_5-K_6\). Seu produto é positivo, contrariando o segundo teste de cruzamento. Portanto esse caso está eliminado.
+- Se \(K_5=K_6\ne K_4\), então no par (4,6) os coeficientes de \(\Delta_1\) e \(\Delta_2\) são ambos \(K_5-K_4=K_6-K_4\). Seu produto é positivo, contrariando o primeiro teste. Portanto esse caso está eliminado.
+- Se \(K_4=K_6\ne K_5\), os determinantes \(\Delta_2\) de (4,6) e \(\Delta_3\) de (5,7) têm coeficiente quadrático nulo. Esse caso exige ordens superiores e permanece aberto.
+- Se \(K_4=K_5=K_6\), os quatro coeficientes usados na contradição se anulam. Esse caso também permanece aberto.
+
+Assim, após esta redução, as únicas fronteiras que ainda precisam de expansão adicional são:
+\[
+\boxed{K_4=K_6\ne K_5}
+\qquad\text{ou}\qquad
+\boxed{K_4=K_5=K_6.}
+\]

@@ -127,3 +127,34 @@ junto às cotas p_i<a_{i-1}+a_i e às condições de cruzamento restantes (inclu
 As desigualdades obtidas não produzem ainda contradição: v pode ser negativo, e não há sinal fixado para uw. A próxima etapa deve separar os regimes v≥0 e v<0, sem dividir por u ou w antes de provar seus sinais.
 
 **Conclusão:** redução de sinais registrada; nenhuma conclusão sobre A6 foi alterada.
+
+
+## 6. Regime v≥0: consequência adicional
+
+Se v≥0, então (VI) dá u>v+p3>0. Pela identidade (P), uw=p1p3+p2v>0, logo w>0. Podemos então multiplicar as cotas positivas (I) e (VI):
+[
+uw>(v+p_3)(v+p_1).
+]
+Substituindo (P):
+[
+p_1p_3+p_2v>(v+p_3)(v+p_1),
+]
+isto é,
+[
+vigl(p_2-v-p_1-p_3igr)>0.
+]
+Consequentemente:
+- v=0 é impossível;
+- se v>0, necessariamente
+[
+oxed{p_2>v+p_1+p_3.}
+]
+Em particular, nesse regime p2>p1+p3.
+
+Para v<0, escrevendo t=−v>0, as relações ficam
+[
+uw=p_1p_3-p_2t,quad u>p_3-t,quad w>p_1-t.
+]
+Os sinais de u,w não são determinados por essas cotas quando t pode exceder p1 ou p3. O regime v<0 permanece aberto e exige análise separada.
+
+Essa separação é rigorosa e não usa divisão por variáveis de sinal desconhecido.

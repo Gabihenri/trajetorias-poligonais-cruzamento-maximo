@@ -142,3 +142,8 @@ A normalização permite extrair limites dos oito vetores, com pelo menos um vet
 Os quatro pares rígidos foram codificados como tipos A=(S1,S2), B=(S3,S4), C=(S5,S6), D=(S7,S8). Se ao menos um segmento de um tipo colapsa, ele identifica uma tripla específica dos seis grupos. A enumeração exata mostra: um tipo marcado identifica três grupos; dois tipos distintos identificam cinco; quaisquer três identificam todos os seis. São 15 padrões não vazios de tipos marcados, ainda a refinar conforme qual membro de cada par colapsa. Ver `tabela_exata_identificacoes_por_pares_com_colapso.md`.
 
 **Correção de auditoria:** no perfil local, a linha de S5 foi corrigida: seus cruzamentos em C4 são apenas {35}; o cruzamento 36 incide em S6, não em S5. Ver `perfil_local_cruzamentos_por_segmento.md`.
+
+
+## Linearização inicial do esqueleto S5*=S6*=0
+
+Foi fixada uma configuração-limite representativa e calculadas as expansões de primeira ordem dos determinantes de cruzamento. O resultado metodológico importante é que, nos pares (2,5) e (2,6), um dos quatro determinantes tem termo constante e coeficiente linear identicamente nulos. Logo, uma análise apenas linear não decide a transversalidade desses pares; é necessário avançar à segunda ordem ou tratar escalas distintas de colapso. O cálculo não fornece certificado de inviabilidade nem prova de realizabilidade. Documento: `linearizacao_primeira_ordem_esqueleto_S5_S6_zero.md`.

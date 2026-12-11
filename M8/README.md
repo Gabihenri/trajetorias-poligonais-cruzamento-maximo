@@ -130,3 +130,8 @@ A partição dos 21 cruzamentos em seis componentes induz um perfil local: cada 
 ## Ordem orientada dos cruzamentos
 
 Foi acrescentado o critério determinantal exato para comparar dois cruzamentos no mesmo segmento. As diferenças dos parâmetros orientados são quocientes de expressões polinomiais nos vértices; seu sinal, incluindo o sinal dos denominadores, codifica a ordem estrita. A análise ainda não eliminou as ordens candidatas e precisa separar segmentos que colapsam no limite. Ver `criterio_determinantal_ordem_dos_cruzamentos.md`.
+
+
+## Ramos com segmentos colapsando no limite
+
+A normalização permite extrair limites dos oito vetores, com pelo menos um vetor-limite não nulo. Se algum segmento colapsa, todos os seus cruzamentos obrigatórios convergem ao mesmo ponto; isso identifica os três grupos de concentração incidentes ao segmento. Para segmentos não colapsados, o padrão angular rígido fornece retas-suporte-limite e alinhamentos adicionais entre os pontos dos grupos. O documento separa corretamente os ramos com colapso e sem colapso, sem tratar coincidências no limite como violações da admissibilidade finita. Ver `ramo_colapso_segmentos_e_identificacao_de_grupos.md`.

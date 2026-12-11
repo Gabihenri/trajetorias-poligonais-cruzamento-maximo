@@ -92,3 +92,8 @@ Se \(S_1\to0\) numa sequência quase ótima M6, os quatro cruzamentos de \(S_1\)
 ## Classificação inicial dos padrões de degeneração — 10/12/2026
 
 Se \(S_1\to0\), a propagação exige que pelo menos um de \(S_3,S_4\) e pelo menos um de \(S_5,S_6\) também tendam a zero. Os quatro padrões mínimos são \(\{1,3,5\},\{1,3,6\},\{1,4,5\},\{1,4,6\}\), sem afirmar que os demais comprimentos permaneçam positivos. No padrão especial em que \(S_1,S_3,S_5\to0\), os cruzamentos entre os ímpares convergem a um ponto comum C; os segmentos pares passam a distância tendendo a zero de C e seus cruzamentos mútuos também convergem a C. Isso descreve uma configuração-limite singular, mas não contradiz a admissibilidade dos termos finitos. Documento: [classificacao_inicial_padroes_degeneracao.md](classificacao_inicial_padroes_degeneracao.md). A6 continua em aberto.
+
+
+## Análise de primeira ordem da configuração-limite — 10/12/2026
+
+No padrão \(S_1,S_3,S_5\to0\), os cruzamentos entre os ímpares convergem a C. Como S2 cruza S5, S4 cruza S1 e S6 cruza S1, os três segmentos pares também se aproximam de C. Seus cruzamentos mútuos convergem a C, pois suas direções-limite são distintas. Assim, todos os segmentos contêm C em seus limites (nos pares, possivelmente como extremidade). A compactação de ordem zero não gera contradição: a concorrência é apenas limite, e pontos distintos podem convergir ao mesmo ponto. O próximo passo é comparar taxas e sinais orientados via determinantes. Documento: [analise_primeira_ordem_configuracao_limite.md](analise_primeira_ordem_configuracao_limite.md).

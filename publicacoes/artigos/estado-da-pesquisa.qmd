@@ -90,9 +90,9 @@ O certificado algébrico verifica 91 margens de interioridade nos sete segmentos
 \[
 \boxed{A_9=\sin36^\circ, \quad\text{com máximo atingido}.}
 \]
-O script M9/verificadores/verificar_A9.py está integrado à validação contínua. Sua execução em checkout limpo e a renderização do manuscrito foram aprovadas no run 48875885405, associado ao commit dcaa2386952537129369217139972b880fe4c35b.
+O script M9/verificadores/verificar_A9.py está integrado à validação contínua. Sua execução em checkout limpo foi aprovada no workflow de publicações, run 48879803833.
 
-### 2.3 Resultado combinatório geral
+### 2.5 Resultado combinatório geral
 
 O número de pares de segmentos não consecutivos é
 
@@ -102,7 +102,7 @@ Q(M)=\binom{M}{2}-(M-1)=\frac{(M-1)(M-2)}{2}.
 
 Há uma construção inteira explícita, documentada no repositório, que realiza simultaneamente cruzamentos próprios entre todos esses pares para todo \(M\geq3\), respeitando as condições de distinção dos cruzamentos e ausência de concorrência tripla. Esse resultado é combinatório: **não determina** o valor de \(A_M\).
 
-### 2.4 Convenção de admissibilidade
+### 2.6 Convenção de admissibilidade
 
 A condição de ausência de sobreposição colinear é aplicada a quaisquer segmentos distintos, inclusive consecutivos. Essa convenção é relevante para a demonstração de não atingibilidade no caso \(M=6\) e deve ser mantida em todas as versões do artigo.
 
@@ -454,7 +454,7 @@ Concluímos que \(A_6=\sqrt3/2\), mas o supremo não é máximo.
 
 ### 6.6. Verificação e escopo computacional
 
-A família racional, seus determinantes e a transformação exata estão documentados em M6/. O script M6/verificar_familia_interpolante.py foi ampliado para testar também a não degeneração dos seis segmentos e a não colinearidade dos pares consecutivos, além dos dez cruzamentos e dos vinte determinantes de concorrência tripla. A auditoria independente registrada em M6/auditoria_independente_prova_A6_raiz3_sobre_2.md reproduziu os testes simbólicos. A execução da versão ampliada do script em checkout limpo ainda deve ser registrada como etapa de reprodutibilidade.
+A família racional, seus determinantes e a transformação exata estão documentados em M6/. O script M6/verificar_familia_interpolante.py testa também a não degeneração dos seis segmentos e a não colinearidade dos pares consecutivos, além dos dez cruzamentos e dos vinte determinantes de concorrência tripla. A auditoria independente registrada em M6/auditoria_independente_prova_A6_raiz3_sobre_2.md reproduziu os testes simbólicos. A execução em checkout limpo foi aprovada no workflow de publicações, run 48879803833.
 
 ## 7. Contexto bibliográfico e delimitação do problema
 

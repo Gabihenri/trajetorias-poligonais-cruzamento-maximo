@@ -1,73 +1,70 @@
-# Auditoria independente da família-limite de M8 — correção necessária
+# Auditoria independente da família-limite de M8 — correção e fechamento
 
-**Status: certificado de admissibilidade aprovado; conclusão angular originalmente anunciada não validada.**
+**Status:** família corrigida; certificado simbólico aprovado.
 
-## 1. Execução do verificador
+## 1. Erro identificado e corrigido
 
-O arquivo `M8/verificadores/verificar_familia_limite_A8.py` foi executado com SymPy e aritmética racional exata. Todas as asserções passaram:
-
-- 21 pares não consecutivos e 42 produtos estritos de separação lateral;
-- 210 comparações para distinguir os 21 pontos de cruzamento;
-- 126 testes de não incidência de uma terceira reta-suporte em um ponto de cruzamento;
-- 7 determinantes de direções consecutivas não identicamente nulos;
-- 8 segmentos não degenerados para todo epsilon suficientemente pequeno e positivo.
-
-A lógica de uniformização é válida: há um número finito de polinômios; cada condição estrita tem primeiro coeficiente não nulo com sinal apropriado, e cada condição de não incidência/distinção tem numerador não identicamente nulo. Portanto pode-se escolher um epsilon_0 positivo comum, menor que todas as raízes positivas relevantes suficientemente próximas de zero.
-
-**Conclusão válida:** a família define trajetórias admissíveis para todo epsilon positivo suficientemente pequeno.
-
-## 2. Erro na conclusão sobre o limite angular
-
-O segmento (S_2) colapsa na configuração-base. Para epsilon positivo, seu vetor é
+Na versão anterior, a diferença vertical dos vetores de perturbação era
 [
-P_2(e)-P_1(e)=e(U_2-U_1).
+U_{2,y}-U_{1,y}=0.614555-0.606672=0.007883.
 ]
-Logo sua direção não é determinada pelo vetor-base nulo, mas por (U_2-U_1).
+Como (S_2) colapsa na configuração-base, sua direção-limite é determinada por (U_2-U_1), não pelo segmento-base degenerado. A inclinação residual impedia que a família anterior alcançasse (sqrt2/2).
 
-Com os dados publicados:
+## 2. Correção exata
+
+Foi alterado o segundo componente de (U_2), impondo
 [
-U_2-U_1=
-left(\frac{249103}{62500},\frac{7883}{1000000}\right)
-=\frac1{10^6}(3985648,7883).
+U_{2,y}=U_{1,y}=rac{37917}{62500}.
 ]
-Assim, a direção-limite de (S_2), módulo pi, é
+Assim,
 [
-\alpha=\arctan\left(\frac{7883}{3985648}\right)
-\approx0.11332210997^\circ,
+U_2-U_1=left(rac{3985648}{10^6},0ight),
+qquad
+S_2(arepsilon)=left(rac{3985648}{10^6}arepsilon,0ight).
 ]
-e não zero.
+Logo (S_2) é exatamente horizontal para todo (arepsilon>0).
 
-As demais direções-limite são:
+## 3. Auditoria simbólica exata da família corrigida
+
+O verificador atualizado usa aritmética racional/SymPy. Execução independente concluída com sucesso:
+
+- 21 pares não consecutivos;
+- 42/42 produtos de separação lateral têm primeiro coeficiente não nulo negativo;
+- 210/210 comparações certificam que os 21 pontos de cruzamento são dois a dois distintos;
+- 126/126 determinantes excluem que uma terceira reta-suporte passe por qualquer cruzamento;
+- 7/7 determinantes excluem colinearidade de segmentos consecutivos;
+- os oito segmentos são não degenerados para todo (arepsilon>0) suficientemente pequeno;
+- a identidade exata de (S_2) foi verificada.
+
+Como há apenas um número finito de polinômios envolvidos, os sinais e não anulamentos valem simultaneamente em algum intervalo (0<arepsilon<arepsilon_0).
+
+## 4. Consequência angular
+
+As oito direções-limite, módulo (pi), são exatamente
 [
-(0,\alpha,\pi/4,\pi/4,\pi/2,\pi/2,3\pi/4,3\pi/4)
-\pmod\pi.
+(0,0,pi/4,pi/4,pi/2,pi/2,3pi/4,3pi/4).
 ]
-O menor afastamento angular entre pares não consecutivos é, portanto, (\pi/4-\alpha), ocorrido entre (S_2) e (S_4) (também (S_2) e (S_8), módulo pi). Consequentemente,
+Cada classe aparece somente em um par consecutivo. Todo par não consecutivo tem separação angular-limite (pi/4) ou (pi/2). Portanto
 [
-\lim_{e\to0^+}a(P(e))
-=\sin\left(\frac\pi4-\alpha\right)
-\approx0.7057068521870622,
+lim_{arepsilon	o0^+}a(P(arepsilon))
+=min{sin(pi/4),sin(pi/2)}
+=rac{sqrt2}{2}.
 ]
-que é estritamente menor que
-[
-\frac{\sqrt2}{2}\approx0.7071067811865476.
-]
+Isso prova (A_8gesqrt2/2). Com a cota superior angular anteriormente registrada (A_8lesqrt2/2), segue (A_8=sqrt2/2).
 
-## 3. Correção do estado matemático
+A não atingibilidade decorre do argumento em `M8/nao_atingibilidade_limite_sqrt2_2.md), sob a convenção que proíbe sobreposição colinear de segmentos consecutivos.
 
-A família publicada **não** prova (A_8\ge\sqrt2/2). Ela prova a existência de uma família admissível com limite funcional
-[
-\sin\left(\frac\pi4-\arctan\frac{7883}{3985648}\right).
-]
-Portanto o enunciado (A_8=\sqrt2/2), assim como a afirmação de que a construção fecha a cota inferior, deve ser suspenso até encontrar uma perturbação cuja direção do segmento colapsado esteja exatamente alinhada com a classe angular desejada, ou uma nova família com outro limite.
+## 5. Classificação e ressalvas
 
-A cota superior angular (A_8\le\sqrt2/2) é uma questão separada e não é invalidada por esta correção. A não atingibilidade também deve permanecer sob auditoria independente da rigidez angular usada no argumento.
+- Família admissível: **provada por certificado polinomial exato**.
+- Limite inferior angular: **provado**.
+- Igualdade (A_8=sqrt2/2): **segue da cota superior anterior**.
+- Não atingibilidade: **segue do argumento geométrico anterior**, cuja hipótese sobre segmentos consecutivos deve ser mantida explicitamente.
+- Esta auditoria não substitui uma revisão independente da prova da cota superior angular; essa demonstração permanece como próxima verificação lógica antes de submissão científica.
 
-## 4. Próxima tarefa
+## 6. Arquivos atualizados
 
-Resolver as restrições de primeira ordem com a condição adicional exata
-[
-\det(U_2-U_1,(1,0))=0
-]
-(ou a orientação equivalente após rotação), preservando simultaneamente os 42 sinais estritos, as distinções dos cruzamentos e as exclusões de terceira reta. Não arredondar uma direção que precisa ser exatamente limite.
+- `M8/verificadores/verificar_familia_limite_A8.py`
+- `M8/construcao_limite_A8_raiz2_sobre_2_nao_atingido.md`
 
+A versão anterior com inclinação residual em (S_2) foi substituída. A correção é essencial e não altera os outros vetores de perturbação.

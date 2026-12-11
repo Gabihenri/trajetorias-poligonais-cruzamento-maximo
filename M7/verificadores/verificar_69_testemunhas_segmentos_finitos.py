@@ -91,7 +91,7 @@ def main():
     print("69/69 pares assinatura-orientacao verificados exatamente.")
     print("Por par: 40 desigualdades internas, 10 condicoes extremas,")
     print("35 determinantes nao nulos e 10 sinais externos conferidos.")
-    print("Total: 2.760 desigualdades estritas verificadas exatamente.")
+    print("Total: 3.450 desigualdades estritas verificadas exatamente.")
 
 
 if __name__ == "__main__":

@@ -160,3 +160,15 @@ Foram expressos os cruzamentos S1∩S3, S1∩S4 e S2∩S4 por seis desigualdades
 q_1q_3-u w+v q_2=0.
 ]
 A identidade mostra que u,v,w não são independentes e deve ser combinada às desigualdades de cruzamento, aos limites de magnitude dos q_i e às duas alternâncias de semiplanos. Ainda não foi demonstrada incompatibilidade assintótica. Documento: [sistema_interno_com_relacao_plucker_padrao_135.md](sistema_interno_com_relacao_plucker_padrao_135.md). A6 permanece em aberto.
+
+
+## Redução de sinais com Plücker — padrão {1,3,5} (11/12/2026)
+
+Fixando h0>0, escrevemos h=(a0,−a1,a2,−a3) e q=(−p1,p2,−p3), com todos positivos. As condições internas dão:
+[
+w>v+p_1,quad w>p_2-p_3,quad w>a_3-a_1,
+]
+[
+v<a_0+a_3,quad u>p_2-p_1,quad u>v+p_3.
+]
+A identidade de Plücker é uw=p1p3+p2v. Não se conclui que u,w ou v tenham sinal absoluto fixo; portanto, ainda não há contradição. Documento: [reducao_sinais_sistema_interno_plucker_padrao_135.md](reducao_sinais_sistema_interno_plucker_padrao_135.md).

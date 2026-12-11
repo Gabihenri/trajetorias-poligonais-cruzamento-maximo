@@ -46,6 +46,8 @@ jobs:
           python M7/verificadores/verificar_69_testemunhas_segmentos_finitos.py
           python M7/verificadores/verificar_gordan_universais_gaps_72.py
           python M7/verificadores/enumerar_padroes_sinais_ordens.py
+          python M7/verificadores/verificar_32_orientacoes_ordem_crescente.py
+          python M7/verificadores/orbitas_f138_sem_testemunha.py
 
       - name: Verificar arquivos vetoriais
         run: |

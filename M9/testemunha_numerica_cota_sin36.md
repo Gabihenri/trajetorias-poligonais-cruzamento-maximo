@@ -1,5 +1,7 @@
 # M9 — testemunha numérica para a cota angular
 
+> **Nota de estado:** este documento registra a etapa exploratória numérica. A construção foi posteriormente substituída pela construção algébrica exata em [demonstracao_A9_sin36_atingido.md](demonstracao_A9_sin36_atingido.md), cujo verificador passou em CI. Os dados abaixo são preservados como histórico, não como fundamento final do teorema.
+
 ## Objetivo
 
 Investigar se a cota universal

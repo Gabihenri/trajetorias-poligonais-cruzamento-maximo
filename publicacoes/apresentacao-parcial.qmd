@@ -243,9 +243,9 @@ As referências completas são geradas a partir do arquivo BibTeX compartilhado 
 
 ## O que ainda não está concluído
 
-- A fórmula geral conjecturada para \(A_M\) ainda requer fechamento da construção admissível e da não atingibilidade nos casos pertinentes.
-- Em \(M=7\), a cobertura global dos tipos de ordem e a classificação completa da geometria permanecem pendentes.
-- Os casos \(M\geq8\) precisam ser apresentados individualmente, conforme o nível de prova disponível.
+- A fórmula geral conjecturada Aₘ = sin(π/⌈M/2⌉) ainda requer fechamento da construção admissível e da não atingibilidade nos casos pertinentes.
+- Em M = 7, a cobertura global dos tipos de ordem e a classificação completa da geometria permanecem pendentes.
+- Os casos M ≥ 8 precisam ser apresentados individualmente, conforme o nível de prova disponível.
 - A revisão bibliográfica ainda não autoriza uma afirmação de ineditismo.
 
 A apresentação não transforma evidência numérica em teorema nem extrapola resultados particulares.
@@ -254,13 +254,15 @@ A apresentação não transforma evidência numérica em teorema nem extrapola r
 
 ## Síntese dos resultados apresentados
 
-| Caso | Conclusão editorial |
-|---|---|
-| \(M=4\) | \(A_4=1\), supremo não atingido — demonstrado |
-| \(M=5\) | \(A_5=\sqrt3/2\), máximo atingido — demonstrado |
-| \(M=6\) | \(A_6=\sqrt3/2\), supremo não atingido — prova e auditoria registradas |
-| \(M=7\) | investigação parcial; igualdade não promovida aqui a teorema global |
-| Todo \(M\geq3\) | máximo combinatório \(Q(M)\) — demonstrado |
+**M = 4:** A₄ = 1; supremo não atingido — demonstrado.
+
+**M = 5:** A₅ = √3/2; máximo atingido — demonstrado.
+
+**M = 6:** A₆ = √3/2; supremo não atingido — prova e auditoria registradas.
+
+**M = 7:** investigação parcial; a igualdade não é promovida aqui a teorema global.
+
+**Todo M ≥ 3:** máximo combinatório Q(M) = (M−1)(M−2)/2 — demonstrado.
 
 ---
 

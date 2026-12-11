@@ -175,3 +175,8 @@ A identidade de Plücker é uw=p1p3+p2v. Não se conclui que u,w ou v tenham sin
 
 
 Refinamento: no regime v≥0, a identidade de Plücker e as cotas u>v+p3, w>v+p1 implicam v(p2−v−p1−p3)>0. Portanto v=0 é impossível e v>0 exige p2>v+p1+p3. O regime v<0 permanece sem classificação.
+
+
+## Regime v<0: inclinações radiais e partição de Plücker (11/12/2026)
+
+Com m_i=x_i/y_i, as alternâncias dos y_i e h_i implicam m_i<m4 para i=0,1,2,3. Os sinais q1<0,q2>0,q3<0 dão m1>m0, m1>m2 e m3>m2. Além disso, v<0 equivale a m3>m0. Escrevendo t=−v>0, Plücker dá uw=p1p3−p2t, separando três regimes: u,w com mesmo sinal, produto zero ou sinais opostos, conforme t seja menor, igual ou maior que p1p3/p2. Ainda não há contradição. Documento: [regime_v_negativo_ordenacao_inclinacoes_padrao_135.md](regime_v_negativo_ordenacao_inclinacoes_padrao_135.md).

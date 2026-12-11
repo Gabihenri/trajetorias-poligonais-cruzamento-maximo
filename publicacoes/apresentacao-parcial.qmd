@@ -177,17 +177,17 @@ A separação entre experimento e demonstração é parte do resultado científi
 
 ---
 
-## Caso \\(M=7\\): classificação global ainda em aberto
+## Caso \(M=7\): classificação global ainda em aberto
 
 O valor
-\\[
-A_7=\\frac{\\sqrt2}{2}
-\\]
+\[
+A_7=\frac{\sqrt2}{2}
+\]
 aparece em registros anteriores como candidato, mas **não está demonstrado como resultado global**. Não o apresentamos como máximo nem como supremo estabelecido.
 
 Resultados parciais efetivamente certificados:
 
-- classificação de 63 padrões de sinais dos 35 determinantes na normalização \\(0<p<1<q<r<s<v\\);
+- classificação de 63 padrões de sinais dos 35 determinantes na normalização \(0<p<1<q<r<s<v\);
 - 63 testemunhas racionais, com as condições de interioridade verificadas;
 - certificados de inviabilidade para subconjuntos específicos de assinaturas e orientações;
 - verificações exatas de simetria e de direções fixas.
@@ -196,41 +196,41 @@ Resultados parciais efetivamente certificados:
 
 ---
 
-## Caso \\(M=8\\): limite superior e não atingibilidade
+## Caso \(M=8\): limite superior e não atingibilidade
 
 **Resultados demonstrados**
-\\[
-A_8\\leq\\frac{\\sqrt2}{2},
-\\qquad
-a(P)<\\frac{\\sqrt2}{2}
-\\quad\\text{para toda trajetória admissível.}
-\\]
+\[
+A_8\leq\frac{\sqrt2}{2},
+\qquad
+a(P)<\frac{\sqrt2}{2}
+\quad\text{para toda trajetória admissível.}
+\]
 
 O limite superior decorre do empacotamento das quatro direções ímpares e das quatro pares no círculo projetivo. A hipótese de igualdade força um padrão rígido de direções, com pares consecutivos colineares.
 
 Esse padrão é incompatível com a exigência de cruzamentos próprios: um mesmo segmento teria de cruzar dois segmentos consecutivos de mesma reta-suporte, cujos interiores são disjuntos.
 
-**O que ainda não se conclui:** a não atingibilidade não implica que o supremo seja menor que \\(\\sqrt2/2\\). Continua em aberto se existe uma família admissível quase ótima.
+**O que ainda não se conclui:** a não atingibilidade não implica que o supremo seja menor que \(\sqrt2/2\). Continua em aberto se existe uma família admissível quase ótima.
 
 <small>Provas: M8/limite_superior_rigidez_direcional.md e M8/nao_atingibilidade_limite_sqrt2_2.md.</small>
 
 ---
 
-## Caso \\(M=9\\): máximo atingido
+## Caso \(M=9\): máximo atingido
 
 **Teorema demonstrado**
-\\[
-\\boxed{A_9=\\sin(36^\\circ)=\\sin(\\pi/5),\\qquad
-\\text{máximo atingido}.}
-\\]
+\[
+\boxed{A_9=\sin(36^\circ)=\sin(\pi/5),\qquad
+\text{máximo atingido}.}
+\]
 
-A cota superior vem dos cinco segmentos ímpares, cujas direções são dois a dois não consecutivas. Como os cinco gaps no círculo projetivo somam \\(\\pi\\), algum deles não excede \\(\\pi/5\\).
+A cota superior vem dos cinco segmentos ímpares, cujas direções são dois a dois não consecutivas. Como os cinco gaps no círculo projetivo somam \(\pi\), algum deles não excede \(\pi/5\).
 
 A construção usa nove retas com direções
-\\[
-0^\\circ,18^\\circ,36^\\circ,54^\\circ,72^\\circ,
-90^\\circ,108^\\circ,126^\\circ,144^\\circ.
-\\]
+\[
+0^\circ,18^\circ,36^\circ,54^\circ,72^\circ,
+90^\circ,108^\circ,126^\circ,144^\circ.
+\]
 Offsets racionais determinam os vértices consecutivos; os extremos são escolhidos de modo a conter todos os cruzamentos obrigatórios.
 
 A certificação algébrica verifica:
@@ -240,7 +240,7 @@ A certificação algébrica verifica:
 - 84 determinantes de triplas não nulos, garantindo a distinção dos cruzamentos;
 - ausência de segmentos degenerados e de pares consecutivos colineares.
 
-Assim, os 28 pares não consecutivos cruzam propriamente em pontos distintos e o funcional vale exatamente \\(\\sin36^\\circ\\).
+Assim, os 28 pares não consecutivos cruzam propriamente em pontos distintos e o funcional vale exatamente \(\sin36^\circ\).
 
 <small>Demonstração: M9/demonstracao_A9_sin36_atingido.md. Verificador: M9/verificadores/verificar_A9.py. A execução documentada é local, não em CI.</small>
 
@@ -298,7 +298,8 @@ As referências completas são geradas a partir do arquivo BibTeX compartilhado 
 
 - A fórmula geral conjecturada Aₘ = sin(π/⌈M/2⌉) ainda requer fechamento da construção admissível e da não atingibilidade nos casos pertinentes.
 - Em M = 7, a cobertura global dos tipos de ordem e a classificação completa da geometria permanecem pendentes.
-- Em M = 8, o limite superior e a não atingibilidade estão provados, mas o valor do supremo permanece aberto.\n- Em M = 9, o máximo \\(A_9=\\sin36^\\circ\\) está demonstrado e atingido.
+- Em M = 8, o limite superior e a não atingibilidade estão provados, mas o valor do supremo permanece aberto.
+- Em M = 9, o máximo \(A_9=\sin36^\circ\) está demonstrado e atingido.
 - A revisão bibliográfica ainda não autoriza uma afirmação de ineditismo.
 
 A apresentação não transforma evidência numérica em teorema nem extrapola resultados particulares.
@@ -313,9 +314,13 @@ A apresentação não transforma evidência numérica em teorema nem extrapola r
 
 **M = 6:** A₆ = √3/2; supremo não atingido — prova e auditoria registradas.
 
-**M = 7:** investigação parcial; a igualdade não é promovida aqui a teorema global.
+**M = 7:** classificação parcial de sinais na normalização estudada; resultado angular global em aberto.
 
-**Todo M ≥ 3:** máximo combinatório Q(M) = (M−1)(M−2)/2 — demonstrado.
+**M = 8:** \(A_8\leq\sqrt2/2\); limite não atingido, supremo em aberto.
+
+**M = 9:** \(A_9=\sin36^\circ\); máximo atingido — demonstrado.
+
+**Todo M ≥ 3:** máximo combinatório \(Q(M)=(M−1)(M−2)/2\) — demonstrado.
 
 ---
 
@@ -324,8 +329,10 @@ A apresentação não transforma evidência numérica em teorema nem extrapola r
 1. Reproduzir as figuras diretamente das coordenadas exatas e dos verificadores.
 2. Executar os verificadores em checkout limpo e registrar ambiente, comando e saída.
 3. Consolidar a auditoria bibliográfica e a terminologia relacionada.
-4. Fechar as pendências globais de \(M=7\).
-5. Avançar nos casos seguintes sem extrapolar a fórmula conjecturada.
+4. Fechar as pendências globais de \(M=7\), especialmente a cobertura das normalizações e a classificação semialgébrica.
+5. Investigar se o limite superior de \(M=8\) pode ser aproximado por trajetórias admissíveis.
+6. Executar o verificador de \(M=9\) em checkout limpo e integrá-lo ao CI.
+7. Avançar nos demais casos sem extrapolar a fórmula conjecturada.
 
 ---
 

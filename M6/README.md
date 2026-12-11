@@ -185,3 +185,8 @@ Com m_i=x_i/y_i, as alternâncias dos y_i e h_i implicam m_i<m4 para i=0,1,2,3. 
 ## Classificação das ordens de inclinações no regime v<0 (11/12/2026)
 
 As restrições m1>m0, m1>m2, m3>m2 e m3>m0 deixam duas comparações livres: m2 versus m0 e m3 versus m1. Resultam quatro ordens: (A) m0<m2<m1<m3, (B) m0<m2<m3<m1, (C) m2<m0<m1<m3, (D) m2<m0<m3<m1. A e D dão uw>0 e exigem t=−v<p1p3/p2; B e C dão uw<0 e exigem t>p1p3/p2. Nenhum caso foi eliminado. Ver [classificacao_ordens_inclinacoes_regime_v_negativo.md](classificacao_ordens_inclinacoes_regime_v_negativo.md).
+
+
+## Parametrização dos fatores geométricos nas câmaras v<0 (11/12/2026)
+
+Com (y=(A,-B,C,-D,E)), A,...,E>0, cada menor é (r_{ij}=y_i y_j(m_j-m_i)). As expressões q1,q2,q3,u,v,w,h0,...,h3 foram escritas explicitamente em inclinações e módulos. Para inclinações fixadas, todos os fatores das condições internas são lineares em A,...,E, permitindo testar viabilidade estrita por programação linear. Busca aleatória encontrou testemunhos numéricos para as câmaras A e C, mas não B e D; isso não prova inviabilidade dessas últimas nem certifica admissibilidade completa. Documento: [fatores_geometricos_ordens_inclinacoes_regime_v_negativo.md](fatores_geometricos_ordens_inclinacoes_regime_v_negativo.md).

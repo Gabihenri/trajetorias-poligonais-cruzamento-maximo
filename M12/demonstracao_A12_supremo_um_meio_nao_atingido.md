@@ -32,6 +32,6 @@ Para epsilon positivo suficientemente pequeno, a menor separação projetiva ent
 \[
 a(P_\varepsilon)=\sin(\pi/6-\varepsilon)\to1/2.
 \]
-Com a cota superior, conclui-se \(A_{12}=1/2\), desde que todas as desigualdades da família sejam satisfeitas para um mesmo intervalo \(0<\varepsilon<\varepsilon_0\). A atingibilidade permanece em aberto; não se afirma aqui que o supremo não é atingido.
+Com a cota superior, conclui-se \(A_{12}=1/2\), desde que todas as desigualdades da família sejam satisfeitas para um mesmo intervalo \(0<\varepsilon<\varepsilon_0\). A igualdade não é atingida por nenhuma trajetória admissível, conforme a obstrução geométrica independente em `obstrucao_nao_atingibilidade_um_meio.md`.
 
 O verificador associado confirma os sinais dos coeficientes dominantes. A finitude das listas de desigualdades fornece um epsilon_0 comum; o script não otimiza uma estimativa numérica para esse limiar.

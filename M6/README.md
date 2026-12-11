@@ -17,7 +17,7 @@ A prova combina o limite superior angular universal, a família interpolante rac
 - Família e construção: [familia_interpolante_admissivel_limite_funcional.md](familia_interpolante_admissivel_limite_funcional.md).
 - Verificador ampliado: [verificar_familia_interpolante.py](verificar_familia_interpolante.py).
 
-**Nota histórica:** as entradas posteriores neste README que dizem que a igualdade ou a existência de sequência quase ótima permanecia em aberto registram corretamente o estado anterior à prova de 11/12/2026. Devem ser lidas como histórico de investigação, não como classificação atual. A execução da versão ampliada do verificador em checkout limpo ainda está pendente.
+**Nota histórica:** as entradas posteriores neste README que dizem que a igualdade ou a existência de sequência quase ótima permanecia em aberto registram corretamente o estado anterior à prova de 11/12/2026. Devem ser lidas como histórico de investigação, não como classificação atual. A versão ampliada foi recuperada diretamente deste branch e executada localmente em ambiente Python com SymPy; todas as verificações adicionais passaram. O teste não foi realizado em checkout Git limpo, portanto essa condição específica não é reivindicada.
 
 ## Experimento de 1.000 trajetórias inteiras — 06/12/2026
 
@@ -281,3 +281,15 @@ Foi construída uma transformação linear invertível (T) que leva as três dir
 ## Auditoria independente — 11/12/2026
 
 A família interpolante e a transformação linear foram reproduzidas independentemente em SymPy: 40 determinantes de cruzamento sem raízes em (0<e<1), 20 determinantes de concorrência tripla sem raízes, seis segmentos não degenerados e pares consecutivos não colineares para (e>0). Relatório: `auditoria_independente_prova_A6_raiz3_sobre_2.md`. A conclusão (A_6=\sqrt3/2), supremo não atingido, usa a definição geral que proíbe sobreposição colinear também entre segmentos consecutivos.
+
+
+## Execução reproduzida do verificador ampliado — 11/12/2026
+
+O conteúdo de `verificar_familia_interpolante.py` foi obtido do branch `integracao/quarto-publicacoes` e executado localmente com Python 3 e SymPy. Resultado: aprovado.
+
+- 6 segmentos não degenerados em todo \(0\le e\le1\).
+- 5 pares consecutivos não colineares em \(0<e\le1\).
+- 10 pares não consecutivos com sinais orientados opostos nos dois pares de extremos, sem zeros em \(0<e\le1\).
+- 20 determinantes de concorrência tripla não nulos, sem raízes em \(0<e\le1\).
+
+A execução confirma a admissibilidade da família interpolante no intervalo afirmado. **Limitação de ambiente:** o arquivo foi executado isoladamente após recuperação do conteúdo do branch; não foi feito checkout Git limpo. Nenhuma alteração na prova matemática foi necessária.

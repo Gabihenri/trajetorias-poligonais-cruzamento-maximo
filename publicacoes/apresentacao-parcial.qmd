@@ -171,7 +171,7 @@ A auditoria independente reproduziu os testes geométricos. Além disso, a vers�
 - 10 pares não consecutivos com cruzamento próprio;
 - 20 determinantes de concorrência tripla sem raízes em \\(0<e\\leq1\\).
 
-O teste local não equivale ainda a uma execução em checkout Git limpo.
+A execução em checkout limpo foi aprovada no workflow de publicações, run 48879803833.
 
 A separação entre experimento e demonstração é parte do resultado científico.
 
@@ -196,23 +196,25 @@ Resultados parciais efetivamente certificados:
 
 ---
 
-## Caso \(M=8\): limite superior e não atingibilidade
+## Caso \(M=8\): supremo determinado, não atingido
 
-**Resultados demonstrados**
+**Teorema demonstrado**
 \[
-A_8\leq\frac{\sqrt2}{2},
-\qquad
-a(P)<\frac{\sqrt2}{2}
-\quad\text{para toda trajetória admissível.}
+\boxed{A_8=\frac{\sqrt2}{2},\qquad\text{supremo não atingido}.}
 \]
 
-O limite superior decorre do empacotamento das quatro direções ímpares e das quatro pares no círculo projetivo. A hipótese de igualdade força um padrão rígido de direções, com pares consecutivos colineares.
+A cota superior decorre do empacotamento das quatro direções ímpares e das quatro pares no círculo projetivo. A hipótese de igualdade força pares consecutivos de segmentos a terem a mesma reta-suporte, com interiores disjuntos. Esse padrão é incompatível com os cruzamentos próprios obrigatórios, provando a não atingibilidade.
 
-Esse padrão é incompatível com a exigência de cruzamentos próprios: um mesmo segmento teria de cruzar dois segmentos consecutivos de mesma reta-suporte, cujos interiores são disjuntos.
+A cota inferior é fechada por uma família racional explícita
+\[
+P_i(\varepsilon)=P_i^*+\varepsilon U_i,
+\qquad a(P(\varepsilon))\longrightarrow\frac{\sqrt2}{2}.
+\]
+O segmento \(S_2(\varepsilon)=(3985648\varepsilon/10^6,0)\) é exatamente horizontal. O verificador simbólico exato certifica os 21 cruzamentos próprios, a distinção dos pontos, a ausência de concorrências triplas, a não colinearidade consecutiva e a não degenerescência dos segmentos.
 
-**O que ainda não se conclui:** a não atingibilidade não implica que o supremo seja menor que \(\sqrt2/2\). Continua em aberto se existe uma família admissível quase ótima.
+A auditoria independente e a execução em checkout limpo no GitHub Actions foram aprovadas no run 48879803833.
 
-<small>Provas: M8/limite_superior_rigidez_direcional.md e M8/nao_atingibilidade_limite_sqrt2_2.md.</small>
+<small>Construção: M8/construcao_limite_A8_raiz2_sobre_2_nao_atingido.md. Verificador: M8/verificadores/verificar_familia_limite_A8.py. Auditoria: M8/auditorias/auditoria_independente_familia_limite_A8.md.</small>
 
 ---
 
@@ -242,7 +244,7 @@ A certificação algébrica verifica:
 
 Assim, os 28 pares não consecutivos cruzam propriamente em pontos distintos e o funcional vale exatamente \(\sin36^\circ\).
 
-<small>Demonstração: M9/demonstracao_A9_sin36_atingido.md. Verificador: M9/verificadores/verificar_A9.py. A execução em checkout limpo do GitHub Actions foi aprovada no run 48875885405.</small>
+<small>Demonstração: M9/demonstracao_A9_sin36_atingido.md. Verificador: M9/verificadores/verificar_A9.py. A execução em checkout limpo do GitHub Actions foi aprovada no workflow de publicações, run 48879803833.</small>
 
 ---
 
@@ -298,7 +300,7 @@ As referências completas são geradas a partir do arquivo BibTeX compartilhado 
 
 - A fórmula geral conjecturada Aₘ = sin(π/⌈M/2⌉) ainda requer fechamento da construção admissível e da não atingibilidade nos casos pertinentes.
 - Em M = 7, a cobertura global dos tipos de ordem e a classificação completa da geometria permanecem pendentes.
-- Em M = 8, o limite superior e a não atingibilidade estão provados, mas o valor do supremo permanece aberto.
+- Em M = 8, \(A_8=\sqrt2/2\); o supremo está determinado e não é atingido.
 - Em M = 9, o máximo \(A_9=\sin36^\circ\) está demonstrado e atingido.
 - A revisão bibliográfica ainda não autoriza uma afirmação de ineditismo.
 
@@ -316,7 +318,7 @@ A apresentação não transforma evidência numérica em teorema nem extrapola r
 
 **M = 7:** classificação parcial de sinais na normalização estudada; resultado angular global em aberto.
 
-**M = 8:** \(A_8\leq\sqrt2/2\); limite não atingido, supremo em aberto.
+**M = 8:** \(A_8=\sqrt2/2\); supremo não atingido — demonstrado.
 
 **M = 9:** \(A_9=\sin36^\circ\); máximo atingido — demonstrado.
 

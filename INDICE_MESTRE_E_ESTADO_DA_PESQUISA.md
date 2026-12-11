@@ -293,3 +293,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **Retificação M6 (11/12/2026):** a correção do sinal radial também exigiu corrigir a leitura de q2. No regime v<0, as relações são m1<m0, m2>m1, m3<m2, m3<m0, com todos mi>m4. Após m4=0,m0=1, há cinco ordens estritas compatíveis, não uma. Ver M6/correcao_critica_sinal_determinante_parametrizacao_radial.md.
+
+
+**M6 — sistema determinantal corrigido (11/12/2026):** normalizando m4=0,m0=1, temos 0<x=m1<1, 0<z=m3<1 e y=m2>x,z. Existem quatro ordens estritas (duas posições relativas x/z e dois regimes y<1 ou y>1). Quatro das nove condições internas distintas são automáticas; restam cinco desigualdades bilineares. Ver M6/sistema_corrigido_normalizado_quatro_ordens.md. A6 segue em aberto.

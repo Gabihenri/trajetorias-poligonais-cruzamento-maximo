@@ -96,11 +96,7 @@ Não se deve inferir que um ramo é impossível apenas porque vários cruzamento
 
 ## 6. Próximo teste
 
-Para cada um dos quatro pares rígidos, marcar o estado do comprimento-limite:
-\[
-\ell_{12},\ell_{34},\ell_{56},\ell_{78},
-\]
-onde \(\ell_{12}\) indica se os segmentos \(S_1,S_2\) colapsam (e analogamente para os outros pares). Examinar as 16 combinações binárias, descartando apenas as incompatíveis com \(\max_i|v_i^\ast|=1\), e derivar para cada padrão:
+Para cada um dos quatro pares rígidos, registrar separadamente os dois comprimentos-limite. Há quatro estados possíveis por par: nenhum colapsa, apenas o primeiro colapsa, apenas o segundo colapsa, ou ambos colapsam. Para uma primeira classificação das identificações entre grupos, basta marcar um bit por par indicando se pelo menos um dos dois segmentos colapsa; isso produz 16 padrões de incidência. Depois, cada padrão deve ser refinado para distinguir qual membro colapsa (até 256 padrões detalhados). O padrão em que os oito segmentos colapsam é excluído por \(\max_i|v_i^\ast|=1\). Derivar para cada padrão:
 - as identificações entre \(R_1,\ldots,R_6\);
 - as retas-suporte-limite dos pares não colapsados;
 - as incidências entre pontos \(R_r\) nessas retas.

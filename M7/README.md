@@ -2,6 +2,12 @@
 
 **Estado atual: investigação em andamento; o valor global de \(A_7\) ainda não está estabelecido como teorema.** A expressão \(\sqrt2/2\) aparece como limite-alvo na análise e como valor conjecturado em registros anteriores, mas a cobertura de todos os tipos de ordem e a demonstração global de atingimento ainda não foram concluídas. Portanto, este README não afirma \(A_7=\sqrt2/2\).
 
+## Atingibilidade de A7 — testemunha algébrica exata
+
+Foi construída uma trajetória admissível com direções (0°, 11,25°, 45°, 67,5°, 90°, 112,5°, 135°). Para os 15 pares não consecutivos, os 30 parâmetros de interseção satisfazem exatamente 1/1000 < u < 999/1000. Os 35 determinantes de triplas de retas são não nulos (15 positivos e 20 negativos), garantindo ausência de concorrência tripla e distinção dos cruzamentos. O verificador simbólico passou localmente: verificadores/verificar_atingibilidade_A7.py.
+
+Demonstração: [atingibilidade_A7_testemunha_algebrica_exata.md](demonstracoes/atingibilidade_A7_testemunha_algebrica_exata.md). A execução local do verificador confirmou as 30 desigualdades, os 35 determinantes e a não degenerescência. Ainda falta registrar a execução em CI.
+
 Linhas de investigação:
 - determinantes de concorrência;
 - identidades de Plücker;

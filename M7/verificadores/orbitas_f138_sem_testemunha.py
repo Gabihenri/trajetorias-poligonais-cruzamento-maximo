@@ -45,7 +45,8 @@ def load_witnesses():
         "signature"
     ]) for row in rows]
     assert len(rows) == 67 and len(set(signatures)) == 67
-    assert all(allowed_f138(s) for s in signatures)
+    # A tabela contém representantes de F138 e também imagens pela involução.
+    assert all(allowed_f138(s) or allowed_f138(transform(s)) for s in signatures)
     assert all(transform(s) in set(signatures) for s in signatures)
     return set(signatures)
 

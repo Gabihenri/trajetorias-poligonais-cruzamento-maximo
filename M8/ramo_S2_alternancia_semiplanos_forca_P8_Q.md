@@ -2,21 +2,21 @@
 
 ## Hipóteses
 
-Considere uma sequência de trajetórias admissíveis de oito segmentos no ramo em que somente \(S_2\) colapsa, no regime angular rígido já estudado. Use a parametrização limite, com \(Q=(0,0)\):
+Considere uma sequência de trajetórias admissíveis de oito segmentos no ramo em que somente S2 colapsa, no regime angular rígido já estudado. Use a parametrização limite, com Q=(0,0):
 \[
 \begin{aligned}
-P_0^*&=(\alpha,0),&P_1^*&=P_2^*&=(0,0),\\
+P_0^*&=(\alpha,0),&P_1^*&=P_2^*=(0,0),\\
 P_3^*&=(\beta,\beta),&P_4^*&=(0,0),&
 P_5^*&=(0,\gamma),\\
 P_6^*&=(0,0),&P_7^*&=(\delta,-\delta),&
 P_8^*&=(\eta,-\eta),
 \end{aligned}
 \]
-onde \(\alpha,\beta,\gamma,\delta\ne0\). O segmento \(S_1^*\) é não degenerado, portanto \(\alpha\ne0\).
+onde alpha,beta,gamma,delta são não nulos.
 
 ## Lema — alternância de lados
 
-Em cada trajetória finita, a reta-suporte de \(S_1\) separa estritamente os extremos de cada segmento \(S_j\), para todo \(j=3,4,5,6,7,8\), pois todos esses pares são não consecutivos a \(S_1\) e devem cruzar propriamente.
+Em cada trajetória finita, a reta-suporte de S1 separa estritamente os extremos de cada segmento Sj, para j=3,4,5,6,7,8, pois todos esses pares são não consecutivos a S1 e devem cruzar propriamente.
 
 Defina
 \[
@@ -27,71 +27,63 @@ Então
 \sigma_n(P_{j-1}^{(n)})=-\sigma_n(P_j^{(n)})
 \quad(j=3,4,5,6,7,8).
 \]
-Logo os sinais dos vértices de índices 2,4,6,8 são iguais entre si, e os sinais dos vértices de índices 3,5,7 são iguais entre si, sempre que considerados em cada trajetória finita.
+Consequentemente, os sinais dos vértices P3,P5,P7 são iguais entre si em cada trajetória finita; os sinais de P4,P6,P8 também são iguais entre si.
 
 ## Corolário — restrições estritas nos parâmetros-limite
 
-Os determinantes-limite dos vértices 3, 5 e 7 em relação à reta-suporte de \(S_1^*\) são:
+Os determinantes-limite dos vértices 3, 5 e 7 em relação à reta-suporte de S1* são:
 \[
 \begin{aligned}
-\det(P_1^*-P_0^*,P_3^*-P_0^*)&=-\alpha\beta,\\
-\det(P_1^*-P_0^*,P_5^*-P_0^*)&=-\alpha\gamma,\\
-\det(P_1^*-P_0^*,P_7^*-P_0^*)&=\alpha\delta.
+d_3&=\det(P_1^*-P_0^*,P_3^*-P_0^*)=-\alpha\beta,\\
+d_5&=\det(P_1^*-P_0^*,P_5^*-P_0^*)=-\alpha\gamma,\\
+d_7&=\det(P_1^*-P_0^*,P_7^*-P_0^*)=\alpha\delta.
 \end{aligned}
 \]
-Como \(\alpha,\beta,\gamma,\delta\) são não nulos, esses sinais são estáveis para n suficientemente grande. A alternância anterior força os três determinantes a terem o mesmo sinal. Portanto:
+Como esses três valores são não nulos, seus sinais são estáveis para n suficientemente grande. A alternância força os três a terem o mesmo sinal. Portanto:
 \[
-\boxed{\operatorname{sgn}(\beta)
-=\operatorname{sgn}(\gamma)
+\boxed{\operatorname{sgn}(\beta)=\operatorname{sgn}(\gamma)
 =-\operatorname{sgn}(\delta).}
 \]
 Em particular,
 \[
-\boxed{\beta\gamma>0,\qquad \gamma\delta<0,\qquad \beta\delta<0.}
+\boxed{\beta\gamma>0,\quad \gamma\delta<0,\quad \beta\delta<0.}
 \]
-\(\square\)
 
-## Restrição adicional para P8
+## Restrição para P8
 
-Se \(\eta\ne0\), o mesmo argumento inclui o vértice \(P_8^*\), cujo determinante-limite é \(\alpha\eta\). Seu sinal deve ser oposto ao dos vértices 3, 5 e 7. Isso dá
+Se eta é não nulo, o determinante-limite de P8 é
 \[
-\operatorname{sgn}(\eta)=-\operatorname{sgn}(\beta),
+d_8=\det(P_1^*-P_0^*,P_8^*-P_0^*)=\alpha\eta.
 \]
-equivalentemente \(\delta\eta>0\) usando a relação já obtida? Não: como \(\operatorname{sgn}(\delta)=-\operatorname{sgn}(\beta)\), resulta \(\operatorname{sgn}(\eta)=\operatorname{sgn}(\delta)\), portanto
+Como P8 tem paridade oposta a P7, d8 tem sinal oposto a d7. Logo
 \[
-\boxed{\delta\eta>0\quad(\eta\ne0).}
+\operatorname{sgn}(\eta)=-\operatorname{sgn}(\delta),
 \]
-Esse sinal é compatível com a condição de que \(Q\in[P_7^*,P_8^*]\) somente se os parâmetros \(\delta,\eta\) tiverem sinais opostos. Assim, para \(\eta\ne0\), as duas condições são incompatíveis. Consequentemente,
+isto é,
 \[
-\boxed{\eta=0.}
+\boxed{\delta\eta<0\quad(\eta\ne0).}
 \]
+Mas a inclusão já demonstrada Q em S8*=[P7*,P8*] também exige delta eta <= 0. Portanto, para eta não nulo, as condições são compatíveis; não há contradição e não se pode concluir que eta=0.
 
-## Teorema — o extremo P8 também é forçado a Q
-
-Sob as hipóteses do ramo, necessariamente
-\[
-\boxed{P_8^*=Q.}
-\]
-
-### Prova
-
-Já sabemos que \(Q\in S_8^*=[P_7^*,P_8^*]\), o que, na parametrização sobre a reta de direção \((1,-1)\), exige \(\delta\eta\le0\). Se \(\eta\ne0\), a alternância de lados em relação a \(S_1\) exige \(\delta\eta>0\), contradição. Logo \(\eta=0\), isto é, \(P_8^*=Q\). \(\square\)
+Se eta=0, o determinante-limite d8 é zero e a alternância de lados de P8 precisa ser decidida por termos de ordem superior.
 
 ## Consequência
 
-O esqueleto do ramo S2 fica ainda mais rígido:
+A única restrição nova obtida por esse argumento é
 \[
-P_1^*=P_2^*=P_4^*=P_6^*=P_8^*=Q,
+\boxed{\operatorname{sgn}(\beta)=\operatorname{sgn}(\gamma)
+=-\operatorname{sgn}(\delta),}
 \]
-com
+e, se eta não nulo,
 \[
-S_3^*=S_4^*,\qquad S_5^*=S_6^*,\qquad S_7^*=[Q,P_7^*],\quad S_8^*=[P_7^*,Q].
+\boxed{\delta\eta<0.}
 \]
-Assim, também \(S_7^*=S_8^*\): o último par consecutivo retraceia o mesmo segmento.
+A segunda coincide com a condição de inclusão de Q em S8*. O argumento não força P8*=Q.
 
 ## Classificação lógica
 
-- Alternância de semiplanos para os cruzamentos de \(S_1\): **exata em cada trajetória finita**.
-- Relação de sinais \(\operatorname{sgn}(\beta)=\operatorname{sgn}(\gamma)=-\operatorname{sgn}(\delta)\): **provada**.
-- Necessidade de \(P_8^*=Q\): **provada**, combinando alternância e inclusão \(Q\in S_8^*\).
-- Existência/impossibilidade de perturbação admissível do esqueleto resultante: **em aberto**.
+- Alternância de semiplanos para os cruzamentos de S1: **exata em cada trajetória finita**.
+- Relação de sinais entre beta, gamma e delta: **provada**.
+- Condição delta eta<0 quando eta não nulo: **provada**.
+- Necessidade de eta=0: **não provada**.
+- Existência/impossibilidade de perturbação admissível do esqueleto: **em aberto**.

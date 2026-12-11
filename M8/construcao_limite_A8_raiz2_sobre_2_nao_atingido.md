@@ -38,7 +38,7 @@ O esqueleto-limite tem as quatro classes de direções:
 (0,0,\pi/4,\pi/4,\pi/2,\pi/2,3\pi/4,3\pi/4)
 \pmod\pi.
 \]
-O segmento S2 colapsa em Q=(0,0), enquanto os outros sete têm limites não degenerados.
+O segmento S2 colapsa em Q=(0,0), enquanto os outros sete têm limites não degenerados. A correção decisiva é \\(U_{2,y}=U_{1,y}\\), de modo que \\(S_2(\\varepsilon)=(3985648\\varepsilon/10^6,0)\\) é exatamente horizontal para todo \\(\\varepsilon>0\\).
 
 ## Certificado das 21 interseções próprias
 
@@ -107,12 +107,12 @@ Ele verifica simbolicamente:
 - 7 testes de não colinearidade de pares consecutivos;
 - não degenerescência dos segmentos.
 
-O verificador não depende de aproximações de ponto flutuante.
+O verificador não depende de aproximações de ponto flutuante. Ele também verifica explicitamente que \\(S_2\\) é exatamente horizontal. A versão anterior tinha uma pequena inclinação residual em \\(S_2\\), que reduzia o limite angular; essa versão corrigida substitui a anterior.
 
 ## Classificação
 
 - Cota superior \(A_8\le\sqrt2/2\): **provada anteriormente**.
 - Família admissível para todo epsilon suficientemente pequeno: **provada por certificado polinomial exato**.
-- Cota inferior \(A_8\ge\sqrt2/2\): **provada**.
+- Cota inferior \(A_8\ge\sqrt2/2\): **provada pela família corrigida**.
 - Valor \(A_8=\sqrt2/2\): **provado**.
 - Atingibilidade: **não atingido**, pela prova anterior.

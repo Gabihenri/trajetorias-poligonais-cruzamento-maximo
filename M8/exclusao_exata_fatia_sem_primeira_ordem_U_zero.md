@@ -101,3 +101,18 @@ Portanto, não existe perturbação que satisfaça simultaneamente os quatro cru
 A prova é algébrica, estrita e usa apenas quatro dos 21 pares. Ela não depende de busca numérica nem de hipóteses genéricas sobre os demais coeficientes.
 
 **Limitação:** se algum vetor de primeira ordem \(U_i\) não for nulo, os coeficientes dominantes mudam. Esse caso permanece aberto e é o próximo alvo. Também é necessário lembrar que a conclusão é local ao esqueleto-limite especificado, não uma prova global sobre todos os limites possíveis de M=8.
+
+
+## 7. Ampliação posterior do resultado
+
+A demonstração desta nota foi ampliada: a mesma cadeia de quatro cruzamentos permanece válida para a parametrização geral de primeira ordem do ramo totalmente degenerado, com
+\[
+U_4=U_5=U_6=(a,0),
+\]
+e os demais vetores \(U_i\) dados na nota M8/exclusao_ramo_totalmente_degenerado_quatro_cruzamentos.md. Portanto, a hipótese restritiva \(U_i=0\) não é necessária para eliminar esse ramo local.
+
+A referência principal e a verificação simbólica geral são, respectivamente:
+- M8/exclusao_ramo_totalmente_degenerado_quatro_cruzamentos.md
+- M8/verificar_cadeia_quatro_cruzamentos_ramo_degenerado.py
+
+A conclusão continua restrita ao esqueleto-limite indicado; não é uma classificação de todos os possíveis limites quase ótimos de M=8.

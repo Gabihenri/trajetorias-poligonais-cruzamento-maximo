@@ -103,3 +103,8 @@ Novo lema: sob S5*={P4*} e não degenerescência de S1*,S2*,S3*,S4*, o cruzament
 ## Caso excepcional P4*=P2* no ramo S5*=0
 
 Com S5*={P2*}, o cruzamento obrigatório (5,7) implica P2*∈S7*. Como S6* começa em P5*=P2* e tem direção vertical, enquanto P6*∈S7* e S7* tem direção-limite de inclinação -1, a interseção dos suportes força P6*=P2*. O mesmo vale se S7* degenerar, pois então S7*={P6*} e contém P2*. Portanto S6* necessariamente degenera. Se S7* não degenera, o cruzamento (5,8) ainda implica S7*⊆S8* como segmentos geométricos, produzindo sobreposição positiva no limite. O subcaso S6*=0 segue em aberto. Documento: `ramo_S5_S6_degeneram_no_caso_P4_P2.md`.
+
+
+## Esqueleto de incidências no colapso S5*=S6*={P2*}
+
+No caso excepcional P4*=P2*=O, o lema anterior força S5*=S6*={O}. Se S7* não degenera, os pares (5,7) e (5,8) dão O∈S7*∩S8*. Como S7*,S8* são paralelos e compartilham P7*, segue S7*⊆S8*. Se S7* degenera, P7*=O e S8* começa em O. Sob não degenerescência de S1*–S4*, os suportes dos dois primeiros são horizontais e os dois seguintes têm inclinação +1, ambos passando por O. Os cruzamentos com S7*,S8* podem então convergir todos a O, já pertencente a S1*–S4*. O limite é compatível com as incidências, mas isso não constrói uma sequência admissível: falta analisar os sinais dos determinantes e a possibilidade de perturbar simultaneamente todos os cruzamentos. Documento: `esqueleto_limite_colapso_S5_S8.md`.

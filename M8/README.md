@@ -56,3 +56,8 @@ Sob compactação e com \(S_3^\ast\) não degenerado, os cruzamentos obrigatóri
 ## Coalescência dos pares finais
 
 Se \(S_5^\ast,S_6^\ast,S_7^\ast,S_8^\ast\) forem não degenerados, a rigidez angular e os vértices compartilhados implicam suportes coincidentes para \(S_5^\ast,S_6^\ast\) e para \(S_7^\ast,S_8^\ast\). Logo \(Q_5=Q_6\) e \(Q_7=Q_8\). Os quatro cruzamentos obrigatórios entre os dois pares convergem ao único encontro dos dois suportes-limite. Isso é colapso no limite, não contradição com admissibilidade finita. Documento: `coalescencia_Q5_Q6_Q7_Q8.md`.
+
+
+## Ponto de colapso pertence aos quatro segmentos
+
+Sob compactação e não degenerescência de \(S_5^\ast,\ldots,S_8^\ast\), os quatro cruzamentos obrigatórios entre os pares \((5,7),(5,8),(6,7),(6,8)\) convergem à interseção única \(R\) dos dois suportes-limite. Pelo fechamento dos segmentos, \(R\) pertence simultaneamente a \(S_5^\ast,S_6^\ast,S_7^\ast,S_8^\ast\). Isso força sobreposição dos pares consecutivos no limite ou coincidência com seus vértices compartilhados. Documento: `ponto_colapso_pertence_aos_quatro_segmentos.md`.

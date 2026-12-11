@@ -117,3 +117,8 @@ Os cruzamentos próprios de S1,S2,S3 com ambos S5 e S6, junto à estabilidade an
 ### Correção/fortalecimento da estimativa S5-S6 — 11/12/2026
 
 A lei dos senos fornece a estimativa relativa exata |X_i-Y_i|/|P5Y_i| = |sin angle(S5,S6)|/|sin angle(S_i,S6)| → 0 para i=1,2,3. Assim, a orientação oposta dos vetores P4→P5 e P5→P6 segue mesmo se os cruzamentos em S5 se aproximarem de P5 em escala arbitrariamente pequena. A projeção central de centro P5 preserva a ordem dos pontos correspondentes nos dois segmentos; isso não fixa, por si só, a ordem dos índices. Documento atualizado: [orientacao_oposta_S5_S6_padrao_135.md](orientacao_oposta_S5_S6_padrao_135.md).
+
+
+## Correção de auditoria — ordem dos cruzamentos S5/S6 — 11/12/2026
+
+Foi retirada a afirmação de que a correspondência Y_i=S_i∩S5 ↔ X_i=S_i∩S6 preserva a ordem por projeção central de centro P5. Como P5 pertence às duas retas-suporte, essa projeção é degenerada. A estimativa relativa |X_i−Y_i|/|P5Y_i|→0 e a orientação oposta dos vetores P4→P5 e P5→P6 permanecem válidas. Qualquer relação de ordem deverá ser demonstrada diretamente por determinantes. Ver [orientacao_oposta_S5_S6_padrao_135.md](orientacao_oposta_S5_S6_padrao_135.md).

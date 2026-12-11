@@ -217,7 +217,7 @@ Após homotetia, as coordenadas são inteiras. A prova exclui concorrências tri
 
 A literatura sobre cruzamentos em grafos geométricos oferece antecedentes importantes. Furry e Kleitman estudam o máximo de cruzamentos retilíneos em ciclos [@furry1977], enquanto Álvarez-Rebollar et al. tratam de famílias de grafos geométricos cruzantes e do máximo de cruzamentos em ciclos hamiltonianos sobre conjuntos de pontos [@alvarezrebollar2024].
 
-Fulek e Suk investigam famílias disjuntas de cruzamentos em grafos geométricos [@fulek2011]. Aichholzer et al. estudam famílias de segmentos mutuamente cruzantes em conjuntos planares de pontos [@aichholzer2022]. Mais recentemente, Sakai apresenta limites para o número de cruzamentos em ciclos hamiltonianos sobre conjuntos dados de pontos [@sakai2025].
+Fulek e Suk investigam famílias disjuntas de cruzamentos em grafos geométricos [@fulek2011]. Aichholzer et al. estudam famílias de segmentos mutuamente cruzantes em conjuntos planares de pontos [@aichholzer2022]. Pach, Rubin e Tardos obtêm famílias grandes de segmentos dois a dois cruzantes em conjuntos de pontos [@pach2021]. Mais recentemente, Sakai apresenta limites para o número de cruzamentos em ciclos hamiltonianos sobre conjuntos dados de pontos [@sakai2025].
 
 Eppstein, Goodrich e Strash investigam algoritmos para grafos geométricos com número sublinear de cruzamentos e técnicas relacionadas à planarização de cadeias poligonais auto-intersectantes [@eppstein2010].
 

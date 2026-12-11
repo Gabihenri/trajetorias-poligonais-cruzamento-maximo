@@ -296,3 +296,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — sistema determinantal corrigido (11/12/2026):** normalizando m4=0,m0=1, temos 0<x=m1<1, 0<z=m3<1 e y=m2>x,z. Existem quatro ordens estritas (duas posições relativas x/z e dois regimes y<1 ou y>1). Quatro das nove condições internas distintas são automáticas; restam cinco desigualdades bilineares. Ver M6/sistema_corrigido_normalizado_quatro_ordens.md. A6 segue em aberto.
+
+
+**M6 — certificado racional de admissibilidade (11/12/2026):** trajetória racional explícita com seis segmentos, todos os dez pares não consecutivos cruzando propriamente e dez pontos de cruzamento distintos. O funcional vale aproximadamente 0,15548756. A ordem de inclinações corrigida no regime analisado é m4<m2<m3<m0<m1. Documento: M6/certificado_racional_admissibilidade_dez_cruzamentos.md. A construção certifica admissibilidade e máximo combinatório, não resolve o ótimo angular.

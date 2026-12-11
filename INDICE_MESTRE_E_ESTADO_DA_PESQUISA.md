@@ -278,3 +278,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — classificação das ordens de inclinações no regime v<0 (11/12/2026):** as restrições de ordem deixam duas comparações livres e produzem quatro casos: m0<m2<m1<m3, m0<m2<m3<m1, m2<m0<m1<m3 e m2<m0<m3<m1. Os casos com uw>0 exigem −v<p1p3/p2; os casos com uw<0 exigem −v>p1p3/p2. Nenhum caso foi excluído. Documento: M6/classificacao_ordens_inclinacoes_regime_v_negativo.md.
+
+
+**M6 — fatores geométricos nas câmaras de inclinação v<0 (11/12/2026):** com y=(A,−B,C,−D,E), A,...,E>0, os determinantes foram expressos como produtos de módulos e diferenças de inclinação. Para inclinações fixadas, os fatores das condições internas são lineares nos módulos, permitindo análise de viabilidade estrita. Busca aleatória encontrou testemunhos para as câmaras A e C, mas não B e D; ausência em amostra não é prova de inviabilidade. Documento: M6/fatores_geometricos_ordens_inclinacoes_regime_v_negativo.md.

@@ -245,3 +245,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — sinais orientados da cadeia curta em relação a S6:** no padrão {1,3,5}, a reta-suporte de S6 impõe alternância de semiplanos P0:+, P1:-, P2:+, P3:-, P4:+, P5:0. Os quatro cruzamentos S_i∩S6 (i=1,...,4) são distintos em cada trajetória, mas podem colapsar no limite. A quase paralelidade S5∥S6 torna P4 relativamente próximo da reta, sem anular seu sinal em configurações finitas. A alternância não fixa a ordem dos cruzamentos e não gera contradição. Documento: M6/sinais_orientados_cadeia_curta_reta_S6.md. A6 permanece em aberto.
+
+
+**M6 — orientação relativa S5/S6 no padrão {1,3,5}:** os cruzamentos de S1,S2,S3 com ambos S5 e S6, combinados com a estabilidade angular, obrigam os vetores orientados P4→P5 e P5→P6 a serem assintoticamente opostos. O cruzamento em S5 está no raio que parte de P5 para P4; o cruzamento em S6 está no raio P5→P6, e a distância entre esses dois pontos em cada S_i é o(|S5|). Restrição necessária, ainda sem contradição global. Documento: M6/orientacao_oposta_S5_S6_padrao_135.md. A6 permanece em aberto.

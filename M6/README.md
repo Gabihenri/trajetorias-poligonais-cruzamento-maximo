@@ -222,3 +222,6 @@ P0=(27/4,15/2), P1=(−27/2,−27/2), P2=(63/10,9), P3=(−17/600,−1/30), P4=(
 Os dez pares não consecutivos cruzam propriamente; os dez pontos de cruzamento são distintos, excluindo concorrência tripla. A parametrização normalizada é m4=0,m1=1 e 0<m2=7/10<m3=17/20<m0=9/10<1. O funcional desta construção é aproximadamente 0,15548756. Documento com todos os determinantes e pontos exatos: [certificado_racional_admissibilidade_dez_cruzamentos.md](certificado_racional_admissibilidade_dez_cruzamentos.md).
 
 **Retificação:** a dedução anterior dos sinais q_i estava invertida. No regime v<0, a ordem correta é m4<m2<m3<m0<m1. Os documentos de quatro câmaras e de cinco desigualdades foram marcados como superados.
+
+
+**Complemento do certificado (11/12/2026):** foram acrescentados os vinte parâmetros afins racionais (t,s) das dez interseções. Todos estão estritamente em (0,1), confirmando que os cruzamentos ocorrem no interior dos segmentos. Ver seção 6 de [certificado_racional_admissibilidade_dez_cruzamentos.md](certificado_racional_admissibilidade_dez_cruzamentos.md).

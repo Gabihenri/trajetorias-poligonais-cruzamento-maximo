@@ -205,3 +205,6 @@ A proposta anterior de programação linear direta estava errada: menores como q
 ## Correção crítica: sinal do determinante radial (11/12/2026)
 
 Para P_i=(y_i m_i,y_i), o determinante correto é [P_i,P_j]=y_i y_j(m_i−m_j), e não y_i y_j(m_j−m_i). A parametrização recente das câmaras v<0 e suas quatro ordens ficam invalidadas. Recalculando com os sinais previamente estabelecidos, resulta m4<m3<m2<m1<m0; normalizando m4=0,m0=1, resta a única ordem 0<m3<m2<m1<1. Nenhuma conclusão de viabilidade foi feita. Documento: [correcao_critica_sinal_determinante_parametrizacao_radial.md](correcao_critica_sinal_determinante_parametrizacao_radial.md).
+
+
+**Retificação da correção do sinal radial (11/12/2026):** além de corrigir [Pi,Pj]=yi yj(mi−mj), também foi corrigida a leitura de q2. As relações corretas são m1<m0, m2>m1, m3<m2, e v<0 implica m3<m0; com m4=0,m0=1 restam cinco ordens estritas, listadas em [correcao_critica_sinal_determinante_parametrizacao_radial.md](correcao_critica_sinal_determinante_parametrizacao_radial.md). A afirmação intermediária de uma única ordem foi retirada.

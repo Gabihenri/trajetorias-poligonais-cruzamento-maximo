@@ -76,3 +76,8 @@ Sob compactação e rigidez angular, se \(S_5^\ast,\ldots,S_8^\ast\) fossem todo
 ## Ramo degenerado S5*=0
 
 Se \(S_5^\ast=\{P_4^\ast\}\) e \(S_6^\ast,S_7^\ast,S_8^\ast\) forem não degenerados, os cruzamentos obrigatórios dos pares (5,7) e (5,8) implicam \(P_4^\ast\in S_7^\ast\cap S_8^\ast\). Como ambos também contêm \(P_7^\ast\), contêm o segmento \([P_4^\ast,P_7^\ast]\). O par (6,8) pode ter cruzamento-limite em \(P_4^\ast\), compatível com a incidência de extremidade. Não se obteve contradição neste ramo. Documento: `ramo_degenerado_S5_zero.md`.
+
+
+## Ramo S5*=0: cruzamento (3,7)
+
+Se além de \(S_5^\ast=0\), os segmentos-limite \(S_3^\ast,S_4^\ast,S_7^\ast\) forem não degenerados, os suportes de \(S_3^\ast,S_4^\ast\) coincidem. Como \(P_4^\ast\in S_7^\ast\), a interseção dos suportes diagonais distintos é \(P_4^\ast\). O cruzamento obrigatório (3,7) implica \(P_4^\ast\in S_3^\ast\), forçando sobreposição positiva de \(S_3^\ast,S_4^\ast\). Ainda não é contradição; subcasos degenerados de S3/S4 seguem abertos. Documento: `ramo_S5_zero_cruzamento_3_7.md`.

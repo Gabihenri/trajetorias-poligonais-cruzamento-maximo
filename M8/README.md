@@ -36,3 +36,8 @@ Foi registrada uma fórmula exata para a distância, ao longo da reta de S4, ent
 ## Cinco coalescências simultâneas
 
 Para uma sequência quase ótima com normalização limitada e afastamento transversal uniforme, cada um dos segmentos \(S_4,\ldots,S_8\) cruza \(S_1\) e \(S_2\) em dois pontos cuja distância tende a zero. O resultado é condicional: não implica concorrência exata nem contradição com a admissibilidade finita. Documento: `cinco_coalescencias_simultaneas.md`.
+
+
+## Degeneração obrigatória de S1 com S3
+
+Em qualquer sequência quase ótima cujos vértices convirjam e cujos segmentos-limite \(S_1,S_3\) sejam não degenerados, o cruzamento próprio obrigatório de \(S_1\) com \(S_3\) converge ao vértice \(P_2\), extremidade de \(S_3\). Logo não sobrevive como cruzamento próprio no limite. Isso exclui limites compactos não degenerados desse tipo, mas não sequências não compactas ou degeneradas. Documento: `degeneracao_cruzamento_S1_S3.md`.

@@ -1,30 +1,57 @@
-# Cruzamento entre os 72 certificados universais e as 67 testemunhas — M=7
+# Ação da simetria nos certificados universais e nas testemunhas — M=7
 
 Data: 11/12/2026
 
-## Verificação de conjuntos
+## Involução correta
 
-Foi feita uma comparação exata das chaves disponíveis nos dois CSVs:
+A reversão da ordem dos sete índices envia
+`E_ijk` para `E_(8-k,8-j,8-i)`, sem troca de sinal na convenção usada no projeto.
 
-- `certificados_gordan_universais_gaps_72.csv`: 72 pares assinatura–orientação distintos;
-- `67_testemunhas_t_crescente.csv`: 67 assinaturas–orientação distintas.
+Para as cinco escolhas internas, a reversão troca os dois vizinhos de cada segmento e também reverte a ordem dos segmentos. Portanto:
+[
+(b_2,b_3,b_4,b_5,b_6)\longmapsto
+(1-b_6,1-b_5,1-b_4,1-b_3,1-b_2).
+]
+Ou seja, `bits' = complemento(reverse(bits))`.
 
-Resultado da interseção literal das chaves `(signature,bits)`: **zero pares em comum**.
+A transformação é uma involução.
 
-O CSV dos certificados contém 36 assinaturas distintas. Essas 36 assinaturas são fechadas pela involução
-`E_ijk -> E_(8-k,8-j,8-i)`, formando 18 pares de assinaturas, sem pontos fixos. Cada assinatura aparece nas duas orientações internas registradas no CSV.
+## Resultado da auditoria dos 72 certificados
 
-## Interpretação
+Aplicando simultaneamente as duas transformações às chaves `(signature,bits)`:
 
-A ausência de interseção literal é coerente com os escopos declarados: os 72 certificados excluem sistemas para gaps arbitrários, enquanto as 67 linhas do outro CSV são testemunhas primais para a configuração fixa de inclinações unitárias. Não se deve, porém, inferir uma correspondência entre as orientações internas dos dois arquivos sem formalizar a ação da involução sobre o vetor `bits`.
+- 72 pares assinatura–orientação distintos;
+- 36 assinaturas distintas;
+- 18 órbitas de assinaturas;
+- os 72 pares são fechados sob a involução combinada;
+- todas as 36 assinaturas pertencem ao fecho simétrico do filtro necessário F138.
 
-A comparação também **não** prova que os 72 certificados cubram 18 das 65 órbitas sem testemunha. Para afirmar isso, seria necessário estabelecer a transformação completa de cada par assinatura–orientação e relacioná-la à enumeração F138, preservando a convenção de orientação.
+Cada assinatura tem certificados para os dois vetores de bits `01010` e `10101`. A simetria troca esses vetores.
 
-## Consequência para a próxima etapa
+Os 18 representantes de órbita estão, portanto, entre as 65 órbitas do fecho F138 sem testemunha racional no CSV das 67 testemunhas. Isso é uma correspondência combinatória exata de assinaturas.
 
-Manter separados:
-1. cobertura por testemunhas primais em `t=(0,1,2,3,4,5,6)`;
-2. exclusões duais universais para todos os gaps positivos;
-3. órbitas do fecho F138 sem testemunha documentada.
+## O que os certificados provam — e o que não provam
 
-Próximo avanço rigoroso: formalizar e verificar a ação da simetria nas cinco escolhas de orientação, para então cruzar as classes sem misturar convenções.
+Para cada um dos 18 tipos de assinatura, os certificados excluem universalmente, para todo conjunto de gaps positivos, as duas orientações internas `01010` e `10101`.
+
+Isso não exclui as outras 30 orientações internas. Logo, **não** prova que qualquer uma das 18 órbitas seja geometricamente inviável. Tampouco reduz as 65 órbitas sem testemunha a 47 órbitas impossíveis.
+
+A interseção literal entre as 72 chaves certificadas e as 67 testemunhas continua sendo zero. A comparação pela simetria também não encontra pares primais coincidentes; as testemunhas existentes ocupam outras assinaturas/orientações.
+
+## Reprodutibilidade
+
+Novo verificador: `M7/verificadores/auditar_simetria_certificados72.py`.
+
+Ele verifica:
+1. as 72 chaves distintas;
+2. a transformação de sinais dos determinantes;
+3. a transformação complementar e reversa dos bits;
+4. o fechamento do conjunto de certificados;
+5. a pertença das assinaturas ao fecho simétrico de F138;
+6. as 18 órbitas de assinaturas.
+
+O verificador foi incluído no workflow `.github/workflows/publicacoes-quarto.yml`. A validação remota depende da conclusão da execução de CI correspondente.
+
+## Próxima questão
+
+Para cada uma dessas 18 órbitas, investigar as 30 orientações internas restantes. Em paralelo, buscar certificados uniformes para outras assinaturas/orientações. Ausência de certificado não é prova de viabilidade; ausência de testemunha não é prova de inviabilidade.

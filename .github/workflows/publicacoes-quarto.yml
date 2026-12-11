@@ -56,6 +56,9 @@ jobs:
           python M7/verificadores/verificar_67_testemunhas_t_crescente.py
           python M7/verificadores/orbitas_f138_sem_testemunha.py
 
+      - name: Auditar família-limite exata M8
+        run: python M8/verificadores/verificar_familia_limite_A8.py
+
       - name: Auditar construção exata M9
         run: python M9/verificadores/verificar_A9.py
 

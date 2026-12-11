@@ -1,7 +1,7 @@
 # M=8 — limite superior angular e rigidez no caso de igualdade
 
 **Data:** 11/12/2026  
-**Classificação:** teorema de limite superior; condições necessárias para igualdade. Não há ainda construção inferior nem prova de atingibilidade/não atingibilidade.
+**Classificação:** teorema de limite superior, rigidez necessária na igualdade e teorema separado de não atingibilidade. O valor do supremo permanece em aberto.
 
 ## 1. Funcional
 
@@ -83,7 +83,7 @@ Se uma trajetória atingir esse valor, as direções terão exatamente o padrão
 **Não demonstrado:**
 1. existência de uma família admissível com (a(P)\to\sqrt2/2);
 2. se o supremo é atingido;
-3. se a igualdade angular for impossível sob as condições de cruzamento e não sobreposição;
+3. se existe uma família admissível quase ótima que mostre (A_8=\\sqrt2/2), ou se vale uma cota superior estritamente menor;
 4. qualquer fórmula geral para (A_M) baseada apenas nos casos anteriores.
 
-Próximo passo: formular o sistema de incidência para a configuração direcional rígida e procurar uma contradição geométrica ou uma família degenerada admissível.
+A não atingibilidade da igualdade está demonstrada em [nao_atingibilidade_limite_sqrt2_2.md](nao_atingibilidade_limite_sqrt2_2.md). Próximo passo: estudar a existência de famílias quase ótimas, permitindo degenerações e coalescência de cruzamentos no limite.

@@ -1,6 +1,6 @@
 # Índice operacional e estado consolidado da pesquisa
 
-Atualizado em 10/12/2026. Este repositório é a fonte oficial do projeto. Conversas, mensagens e memórias não são fontes primárias nem devem ser necessárias para reproduzir resultados.
+Atualizado em 11/12/2026. Este repositório é a fonte oficial do projeto. Conversas, mensagens e memórias não são fontes primárias nem devem ser necessárias para reproduzir resultados.
 
 ## Como retomar o trabalho
 
@@ -16,7 +16,7 @@ Atualizado em 10/12/2026. Este repositório é a fonte oficial do projeto. Conve
 |---|---|---|
 | M=4 | A4=1; supremo não atingido | Demonstração e verificador em M4/ |
 | M=5 | A5=√3/2; atingido | Construção exata e verificador em M5/ |
-| M=6 | A6 em aberto | Experimento aleatório maximiza contagem de cruzamentos, não o funcional angular; candidato 0,86598 ainda sem dados exatos suficientes |
+| M=6 | A6 em aberto; intervalo certificado (0.8660253749169021...\le A_6\le\sqrt3/2) | Testemunha racional exata com dez cruzamentos; estrutura assintótica em análise, família ótima ainda não provada |
 | M=7 | A7=√2/2 registrado como atingido | Há verificações exatas em seções e normalizações específicas; não confundir esses certificados com classificação global completa |
 | Fórmula geral | Fórmula registrada como resultado de trabalho | Auditoria ainda aponta lacunas na admissibilidade e na não atingibilidade para M par |
 
@@ -305,3 +305,8 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — testemunha racional quase ótima (11/12/2026):** nova trajetória com seis segmentos e dez cruzamentos próprios distintos, certificada por coordenadas racionais decimais, parâmetros afins exatos e comparação exata dos dez senos. a(P)=0.8660253749169021..., com a(P)^2 racional explicitado em M6/testemunha_racional_quase_otima_086602537.md. Atualiza o limite inferior rigoroso de A6; o limite superior √3/2 e a questão da igualdade do supremo permanecem como antes. A otimização numérica por margens decrescentes não é prova analítica de uma família maximizante.
+
+
+## Atualização M6 — 11/12/2026
+
+A testemunha racional quase ótima está certificada em `M6/testemunha_racional_quase_otima_086602537.md`. O diagnóstico da estrutura geométrica está em `M6/estrutura_assintotica_testemunha_quase_otima.md`. A testemunha dá limite inferior rigoroso 0.8660253749169021..., mas não prova a igualdade (A_6=\sqrt3/2). O modelo-limite identificado tem três classes de direção separadas por 60° e degeneração (P_4\to P_2); ainda falta construir uma família admissível perturbativa e provar todas as desigualdades.

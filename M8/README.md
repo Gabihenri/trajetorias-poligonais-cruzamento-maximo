@@ -91,3 +91,10 @@ A auditoria corrigiu uma conclusão anterior: não há contradição automática
 ## Auditoria dos cruzamentos adicionais no ramo S5*=0
 
 Foram examinados os pares (1,7), (1,8), (2,8), (4,6), (4,7) e (4,8). Sob as hipóteses de não degenerescência indicadas no documento, os três primeiros convergem ao ponto T=(2d,0), já pertencente a S2* e S1*; os três últimos convergem a P4*, que já pertence aos segmentos-limite envolvidos. Portanto, esses pares não produzem contradição adicional nem nova desigualdade. Isso é apenas compatibilidade das incidências-limite, não prova de realizabilidade da sequência. Documento: `auditoria_cruzamentos_adicionais_ramo_S5_zero.md`.
+
+
+## Ramo S5*=0: correção da hipótese d≠0 e novo lema (3,5)+(1,4)
+
+Foi corrigida uma hipótese indevida no documento sobre os pares (1,3) e (2,7): a não degenerescência de S3* e S4* não implica P4*≠P2*. A condição pd>0 e |p|≥2|d| vale apenas no subcaso adicional d≠0; se d=0, o ponto T=(2d,0) coincide com P2* e a incidência em S2* é automática. Documento corrigido: `ramo_S5_zero_cruzamentos_1_3_e_2_7.md`.
+
+Novo lema: sob S5*={P4*} e não degenerescência de S1*,S2*,S3*,S4*, o cruzamento (3,5) força P4*∈S3*. O cruzamento (1,4), pela coincidência dos suportes horizontais de S1*,S2* e dos suportes diagonais de S3*,S4*, força P2*∈S4*. As duas incidências só são compatíveis se P4*=P2*. Assim, o subcaso P4*≠P2* está excluído, e resta a sobreposição-limite completa S3*=S4* como segmentos geométricos percorridos em sentidos opostos. Documento: `ramo_S5_zero_cruzamento_1_4_forca_P4_igual_P2.md`.

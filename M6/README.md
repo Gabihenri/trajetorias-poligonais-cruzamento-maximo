@@ -195,3 +195,8 @@ Com (y=(A,-B,C,-D,E)), A,...,E>0, cada menor é (r_{ij}=y_i y_j(m_j-m_i)). As ex
 ## Auditoria de reprodutibilidade das câmaras v<0 (11/12/2026)
 
 Correção: os testemunhos numéricos A/C anunciados anteriormente não foram reproduzidos ao impor simultaneamente todos os sinais dos fatores lineares. A afirmação está retirada. Testes amostrais de viabilidade não produziram margem positiva nas amostras concluídas; a câmara D não foi concluída. Isso não prova inviabilidade geral de nenhuma câmara. Documento: [auditoria_reprodutibilidade_viabilidade_linear_camaras_v_negativo.md](auditoria_reprodutibilidade_viabilidade_linear_camaras_v_negativo.md).
+
+
+## Correção algébrica — sistema bilinear nas câmaras v<0 (11/12/2026)
+
+A proposta anterior de programação linear direta estava errada: menores como q1=−AB(m1−m0) e h0=AE(m4−m0) são bilineares nos módulos. Foi introduzida a normalização válida m0=0,m4=1, com câmaras A: 0<y<x<z<1; B: 0<y<z<x<1; C: y<0<x<z<1; D: y<0<z<x<1. As condições F2 e F3 do sistema interno são automáticas. Documento: [correcao_parametrizacao_bilinear_camaras_v_negativo.md](correcao_parametrizacao_bilinear_camaras_v_negativo.md). A alegação anterior de testes lineares fica invalidada.

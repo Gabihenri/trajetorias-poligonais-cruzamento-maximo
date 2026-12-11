@@ -71,3 +71,8 @@ Sob as hipóteses de compactação e não degenerescência de \(S_5^\ast,\ldots,
 ## Exclusão dos quatro segmentos finais não degenerados
 
 Sob compactação e rigidez angular, se \(S_5^\ast,\ldots,S_8^\ast\) fossem todos não degenerados, os lemas anteriores forçariam \(v_5,v_6\) a apontar no mesmo sentido vertical. Mas \(S_4^\ast\) e \(S_6^\ast\) têm suportes que se encontram em \(P_4^\ast\), enquanto \(P_4^\ast\notin S_6^\ast\) quando os dois vetores verticais são não nulos e do mesmo sentido. Isso contradiz o cruzamento obrigatório do par (4,6) e o fechamento dos segmentos na passagem ao limite. Portanto pelo menos um de \(S_5^\ast,\ldots,S_8^\ast\) deve degenerar em qualquer sequência quase ótima compacta. Documento: `exclusao_quatro_segmentos_finais_nao_degenerados.md`.
+
+
+## Ramo degenerado S5*=0
+
+Se \(S_5^\ast=\{P_4^\ast\}\) e \(S_6^\ast,S_7^\ast,S_8^\ast\) forem não degenerados, os cruzamentos obrigatórios dos pares (5,7) e (5,8) implicam \(P_4^\ast\in S_7^\ast\cap S_8^\ast\). Como ambos também contêm \(P_7^\ast\), contêm o segmento \([P_4^\ast,P_7^\ast]\). O par (6,8) pode ter cruzamento-limite em \(P_4^\ast\), compatível com a incidência de extremidade. Não se obteve contradição neste ramo. Documento: `ramo_degenerado_S5_zero.md`.

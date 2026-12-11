@@ -269,3 +269,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — redução de sinais com Plücker no padrão {1,3,5} (11/12/2026):** com h=(a0,−a1,a2,−a3), q=(−p1,p2,−p3), todos a_j,p_i>0, as condições dos cruzamentos internos implicam w>v+p1, w>p2−p3, w>a3−a1, v<a0+a3, u>p2−p1 e u>v+p3. A identidade de Plücker fica uw=p1p3+p2v. Como os sinais absolutos de u,v,w não estão determinados, isso ainda não prova contradição. Documento: M6/reducao_sinais_sistema_interno_plucker_padrao_135.md.
+
+
+**Refinamento M6:** no regime v≥0, Plücker com u>v+p3 e w>v+p1 implica v(p2−v−p1−p3)>0. Assim v=0 é impossível e v>0 requer p2>v+p1+p3. O regime v<0 continua aberto.

@@ -9,7 +9,7 @@ from itertools import product
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CSV = ROOT / "63_assinaturas_racionais.csv"
+CSV = ROOT / "67_testemunhas_t_crescente.csv"
 KEYS = (135, 136, 137, 146, 147, 157, 246, 247, 257, 357)
 TRIPLES = {k: tuple(map(int, str(k))) for k in KEYS}
 
@@ -42,9 +42,9 @@ def load_witnesses():
     with CSV.open(newline="", encoding="utf-8") as stream:
         rows = list(DictReader(stream))
     signatures = [tuple(1 if c == "+" else -1 for c in row[
-        "signature_E135_E136_E137_E146_E147_E157_E246_E247_E257_E357"
+        "signature"
     ]) for row in rows]
-    assert len(rows) == 63 and len(set(signatures)) == 63
+    assert len(rows) == 67 and len(set(signatures)) == 67
     assert all(allowed_f138(s) for s in signatures)
     assert all(transform(s) in set(signatures) for s in signatures)
     return set(signatures)
@@ -63,19 +63,19 @@ def main():
     assert len(representatives) == 103
     witnessed = load_witnesses()
     covered = witnessed | {transform(s) for s in witnessed}
-    assert len(covered) == 63
-    assert len({min(s, transform(s)) for s in covered}) == 36
+    assert len(covered) == 67
+    assert len({min(s, transform(s)) for s in covered}) == 38
 
     missing = sorted(representatives - {
         min(s, transform(s)) for s in covered
     })
-    assert len(missing) == 67
+    assert len(missing) == 65
     print("F138:", len(f138))
     print("Fecho simétrico:", len(closure))
     print("Órbitas no fecho:", len(representatives))
-    print("Assinaturas testemunhadas:", len(witnessed))
-    print("Órbitas com testemunha:", 36)
-    print("Órbitas sem testemunha no CSV:", len(missing))
+    print("Assinaturas racionais distintas:", len(witnessed))
+    print("Órbitas com testemunha:", 38)
+    print("Órbitas sem testemunha na tabela de 67:", len(missing))
     print("Representantes (ordem lexicográfica; '+' > '-' na codificação):")
     for s in missing:
         print("".join("+" if x == 1 else "-" for x in s))

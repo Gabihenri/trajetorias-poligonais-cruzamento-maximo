@@ -46,3 +46,8 @@ Em qualquer sequência quase ótima cujos vértices convirjam e cujos segmentos-
 ## Compactação e concentração de cruzamentos — ressalva lógica
 
 Normalizando o maior segmento para comprimento 1 e transladando \(P_0\) à origem, toda sequência possui subsequência convergente. O cruzamento obrigatório \(S_1\cap S_3\) converge a \(P_2^\ast\), extremidade de \(S_3^\ast\). **Isso não força, por si só, que \(S_1^\ast\) ou \(S_3^\ast\) tenha comprimento zero**: cruzamentos próprios finitos podem convergir a extremidades. Se \(S_1^\ast\) degenera, seis segmentos-limite \(S_3^\ast,\ldots,S_8^\ast\) contêm seu ponto; se \(S_3^\ast\) degenera, cinco segmentos-limite \(S_1^\ast,S_5^\ast,\ldots,S_8^\ast\) contêm seu ponto. Ver `compactacao_e_concentracao_de_cruzamentos.md`.
+
+
+## Ordem unilateral de Q5,...,Q8
+
+Sob compactação e com \(S_3^\ast\) não degenerado, os cruzamentos obrigatórios de \(S_3\) com \(S_5,S_6,S_7,S_8\) implicam que os quatro pontos-limite \(Q_5,Q_6,Q_7,Q_8\) pertencem à mesma semirreta fechada de \(L\), com origem em \(P_2^\ast\). Em coordenadas \(P_2^\ast=(0,0)\), \(L\) eixo x e \(S_3^\ast\subset y=x\), todos os parâmetros \(q_j\) pertencem ao intervalo entre 0 e a extremidade de \(S_3^\ast\). Documento: `ordem_unilateral_Q5_Q8.md`.

@@ -4,7 +4,7 @@ Resultado do funcional:
 \[
 A_7=\frac{\sqrt2}{2},
 \]
-com máximo atingido.
+atingibilidade ainda não decidida.
 
 Linhas de investigação:
 - determinantes de concorrência;
@@ -37,3 +37,8 @@ Para cada uma das 2.520 células de ordem e 32 orientações, o sistema contém 
 ## Redução por simetria — 2026-12-11
 
 A reversão da trajetória, acompanhada da normalização da orientação horizontal, induz uma involução nas 2.520 ordens de inclinação. O verificador registra 24 ordens fixas e 1.248 órbitas de tamanho dois, totalizando 1.272 órbitas. Isso reduz a enumeração por simetria sem substituir inclinações reais por posições inteiras. Ver demonstracao [reducao_simetria_reversao.md](demonstracoes/reducao_simetria_reversao.md) e script [simetria_reversao_ordens.py](verificadores/simetria_reversao_ordens.py). A redução não decide realizabilidade das órbitas.
+
+
+## Valor do supremo fechado — 2026-12-11
+
+A cota superior A_7 <= sqrt(2)/2 decorre dos quatro segmentos ímpares S_1,S_3,S_5,S_7, cujas direções são duas a duas não consecutivas no círculo projetivo. A cota inferior decorre da truncagem dos sete primeiros segmentos da família admissível de M=8: remover um segmento preserva a admissibilidade e o mínimo angular sobre um subconjunto de pares não pode diminuir. Assim, A_7=sqrt(2)/2. Esta prova não decide atingibilidade. Ver [demonstração por restrição da família M8](demonstracoes/valor_A7_por_restricao_de_M8.md).

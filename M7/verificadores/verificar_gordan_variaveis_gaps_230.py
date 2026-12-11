@@ -129,8 +129,11 @@ def main():
         if not any(mu[i] > 0 and scales[i] != 0 for i in range(50)):
             raise AssertionError(f"vetor dual nulo em {sig}/{bits}")
 
-    old = read_csv(OLD_DATA)
-    old_keys = {(sig, bits) for sig, bits, _, _ in old}
+    with OLD_DATA.open(newline="", encoding="utf-8") as f:
+        old_rows = list(csv.DictReader(f))
+    if len(old_rows) != 72:
+        raise AssertionError("o CSV histórico deve conter exatamente 72 registros")
+    old_keys = {(r["signature"], r["bits"]) for r in old_rows}
     new_keys = set(keys)
     missing_old = old_keys - new_keys
     additional = new_keys - old_keys

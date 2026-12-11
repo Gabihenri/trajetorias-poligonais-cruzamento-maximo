@@ -59,3 +59,23 @@ Em particular, o arquivo `relatorio_otimizacao_M7_M8.json` (5.908 bytes) contém
 Esse resultado combinatório foi documentado em `M7_M8_cruzamentos_maximos/` com verificador independente. **Não é certificado de Gordan, não trata gaps variáveis e não substitui o lote de 230.** A separação explícita foi registrada para impedir mistura de artefatos com nomes/escopos próximos.
 
 O arquivo bruto de 230 continua não localizado. A comparação formal com as 72 chaves permanece bloqueada; a contagem de 158 adicionais continua não confirmada. Não houve reconstrução inferida de pesos nem geração de certificados substitutos.
+
+
+## Preparação de auditoria — 11/12/2026
+
+Sem alterar os 72 certificados já publicados e sem fabricar dados ausentes, foi
+preparada a infraestrutura para receber o arquivo original:
+
+- `M7/verificadores/verificar_gordan_variaveis_gaps_230.py`: verificador exato
+  que reconstrói as 50 linhas, valida os vetores racionais e as identidades
+  polinomiais, confere a distribuição dos suportes e compara as chaves com o
+  lote antigo de 72;
+- `M7/auditorias/esquema_ingestao_lote_230.md`: esquema explícito do CSV,
+  convenção de preservação da fonte e protocolo de proveniência.
+
+O verificador espera `M7/dados/certificados_gordan_variaveis_gaps_230.csv`,
+com as colunas `signature,bits,support_rows,mu_rational_json`. Esse arquivo
+**ainda não foi recuperado**. Portanto, o verificador não foi adicionado ao CI
+e nenhuma contagem de 230/158 foi revalidada nesta etapa. A infraestrutura está
+preparada, mas a auditoria matemática dos 230 continua bloqueada até a chegada
+dos pesos racionais originais.

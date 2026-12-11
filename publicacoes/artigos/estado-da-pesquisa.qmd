@@ -75,7 +75,120 @@ Há uma construção inteira explícita, documentada no repositório, que realiz
 
 A condição de ausência de sobreposição colinear é aplicada a quaisquer segmentos distintos, inclusive consecutivos. Essa convenção é relevante para a demonstração de não atingibilidade no caso \(M=6\) e deve ser mantida em todas as versões do artigo.
 
-## 3. Contexto bibliográfico e delimitação do problema
+## 3. Demonstração completa do caso \(M=4\)
+
+### Teorema 1
+
+Para quatro segmentos, sob a definição de admissibilidade da Seção 1,
+\[
+A_4=1,
+\]
+e o supremo não é atingido.
+
+### 3.1. Família admissível
+
+Para \(0<d<1/3\), considere
+\[
+\begin{aligned}
+P_0&=(2,-2d),&P_1&=(0,0),\\
+P_2&=(1,d),&P_3&=(1,-3d),\\
+P_4&=(1-d^2,3d).
+\end{aligned}
+\]
+Os vetores diretores são
+\[
+\begin{aligned}
+w_1&=(-2,2d),&
+w_2&=(1,d),\\
+w_3&=(0,-4d),&
+w_4&=(-d^2,6d).
+\end{aligned}
+\]
+Todos são não nulos. Além disso,
+\[
+\det(w_1,w_2)=-4d,\quad
+\det(w_2,w_3)=-4d,\quad
+\det(w_3,w_4)=-4d^3,
+\]
+de modo que segmentos consecutivos não são colineares.
+
+Os pares não consecutivos são exatamente
+\((S_1,S_3),(S_1,S_4),(S_2,S_4)\).
+Escrevendo \(S_i(t)=P_{i-1}+tw_i\), a resolução das equações de interseção fornece:
+\[
+\begin{array}{c|cc}
+\text{par}&t\text{ em }S_i&u\text{ em }S_j\\ \hline
+(1,3)&1/2&1/2\\
+(1,4)&\dfrac{6+d^2}{2(6-d^2)}&\dfrac{2}{6-d^2}\\[4pt]
+(2,4)&\dfrac{3(2-d^2)}{6+d^2}&\dfrac{4}{6+d^2}
+\end{array}
+\]
+Para \(0<d<1/3\), temos \(0<d^2<1/9\). Todas as frações da tabela são estritamente positivas. As desigualdades superiores a 1 reduzem-se, respectivamente, a \(d^2<2\), \(d^2<4\), \(d>0\) e \(4<6+d^2\), todas verdadeiras no intervalo escolhido. Portanto, os três pares se cruzam propriamente.
+
+Os pontos de interseção são
+\[
+\begin{aligned}
+I_{13}&=(1,-d),\\
+I_{14}&=\left(\frac{3(2-d^2)}{6-d^2},
+-\frac{3d(2-d^2)}{6-d^2}\right),\\
+I_{24}&=\left(\frac{3(2-d^2)}{6+d^2},
+\frac{3d(2-d^2)}{6+d^2}\right).
+\end{aligned}
+\]
+Como
+\[
+\frac{3(2-d^2)}{6+d^2}
+<
+\frac{3(2-d^2)}{6-d^2}
+<1,
+\]
+suas abscissas são distintas. Assim, os três cruzamentos são distintos e não há concorrência tripla. Os determinantes dos três pares não consecutivos são não nulos, logo não há sobreposição colinear entre eles. Com a verificação dos pares consecutivos acima, a família satisfaz a convenção completa de admissibilidade.
+
+### 3.2. Valor-limite do funcional
+
+Para vetores não nulos \(u,v\),
+\[
+|\sin\angle(u,v)|=\frac{|\det(u,v)|}{\|u\|\,\|v\|}.
+\]
+Aplicando a identidade aos três pares não consecutivos, obtemos
+\[
+\begin{aligned}
+s_{13}(d)&=\frac{1}{\sqrt{1+d^2}},\\
+s_{14}(d)&=\frac{6-d^2}
+{\sqrt{1+d^2}\sqrt{d^2+36}},\\
+s_{24}(d)&=\frac{6+d^2}
+{\sqrt{1+d^2}\sqrt{d^2+36}}.
+\end{aligned}
+\]
+Cada expressão tende a \(1\) quando \(d\to0^+\). Logo
+\[
+a(P_d)=\min\{s_{13}(d),s_{14}(d),s_{24}(d)\}
+\longrightarrow1.
+\]
+Por outro lado, para toda trajetória admissível de quatro segmentos,
+\(a(P)\leq1\), pois cada seno absoluto é no máximo 1. A família mostra que
+\(A_4\geq1\), e o limite universal dá \(A_4\leq1\). Portanto,
+\[
+A_4=1.
+\]
+
+### 3.3. O supremo não é atingido
+
+Suponha que exista uma trajetória admissível com \(a(P)=1\). Então os três senos absolutos correspondentes aos pares não consecutivos teriam de ser iguais a 1:
+\[
+S_1\perp S_3,\qquad S_1\perp S_4,\qquad S_2\perp S_4.
+\]
+Consequentemente, \(S_1\) e \(S_2\) são paralelos. Como compartilham o vértice \(P_1\) e são não degenerados, suas retas-suporte coincidem; em particular, \(P_2\) pertence à reta-suporte de \(S_1\).
+
+Mas \(P_2\) é uma extremidade de \(S_3\), e a reta-suporte de \(S_3\) é perpendicular à de \(S_1\). A interseção dessas duas retas é, portanto, unicamente \(P_2\). Assim, \(S_1\) e \(S_3\) só poderiam se encontrar em \(P_2\), que não é interior de \(S_3\). Isso contradiz a exigência de cruzamento próprio. Logo nenhum elemento admissível atinge \(a(P)=1\).
+
+Concluímos que \(A_4=1\), mas o supremo não é máximo.
+
+### 3.4. Verificação computacional
+
+A prova é analítica e não depende de computação. Como verificação adicional, o script M4/verificadores/verificar_A4.py confere simbolicamente os sistemas de interseção, os parâmetros, os pontos, a distinção das interseções, as expressões angulares e seus limites. A reprodução em checkout limpo, com registro do ambiente e da saída, permanece como tarefa de reprodutibilidade.
+
+## 4. Contexto bibliográfico e delimitação do problema
 
 A literatura sobre cruzamentos em grafos geométricos fornece um contexto próximo, mas não deve ser confundida com o problema de otimização aqui formulado.
 
@@ -85,7 +198,7 @@ Eppstein, Goodrich e Strash tratam de algoritmos para grafos geométricos com n�
 
 Assim, essas referências são antecedentes em geometria combinatória e computacional relacionados a cruzamentos, não provas de prioridade nem demonstrações de que o problema presente seja inédito. Uma afirmação de novidade exige uma busca bibliográfica mais ampla, incluindo terminologia alternativa e literatura de arranjos de retas, sequências de cruzamentos e otimização de direções.
 
-## 4. Programa de verificação computacional
+## 5. Programa de verificação computacional
 
 A pesquisa mantém uma separação explícita entre:
 
@@ -97,11 +210,11 @@ A pesquisa mantém uma separação explícita entre:
 
 Os scripts e certificados devem ser citados a partir de seus caminhos no repositório, com identificação de versão ou commit quando a afirmação depender de uma execução específica.
 
-## 5. Reprodutibilidade e histórico
+## 6. Reprodutibilidade e histórico
 
 O material técnico e o histórico de correções permanecem no [repositório principal](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo). Este manuscrito é uma camada editorial: não substitui os arquivos de demonstração, os verificadores ou as auditorias técnicas.
 
-## 6. Etapas editoriais pendentes
+## 7. Etapas editoriais pendentes
 
 1. Consolidar a prova geral em formato de artigo, com todas as hipóteses e lemas explícitos.
 2. Revisar as construções de admissibilidade e os casos particulares.

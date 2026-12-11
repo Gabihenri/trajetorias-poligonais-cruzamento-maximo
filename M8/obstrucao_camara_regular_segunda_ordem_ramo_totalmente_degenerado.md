@@ -159,3 +159,56 @@ Como \(L_i\) e \(K_i\) são combinações lineares independentes das coordenadas
 A única conclusão segura permanece sendo a análise separada de cada família de condições: as restrições em \(L\) vindas do par (4,6), as restrições em \(K\) vindas de (5,7), (5,8), (6,8), e as condições envolvendo \(v_{iy}\) e determinantes de ordem superior. Não há, neste ponto, eliminação do ramo totalmente degenerado.
 
 A seção 7, que classificava igualdades entre \(K_4,K_5,K_6\) como fronteiras remanescentes de uma contradição com (4,6), também deve ser lida como superada: suas conclusões não decorrem do par (4,6).
+
+
+## 9. Expansão exata adicional do par (5,7) nas duas fronteiras restantes
+
+Fixando o ramo totalmente degenerado com \(a=b=0\), e escrevendo
+\[
+U_7=(x_7,-x_7),\qquad V_i=(v_{ix},v_{iy}),\qquad K_i=v_{ix}+v_{iy},
+\]
+a expansão simbólica exata do par (5,7) é:
+\[
+\begin{aligned}
+\Delta_1&=\varepsilon^4[ V_4,V_5,V_6],\\
+\Delta_2&=\varepsilon^2(K_4-K_5)
++\varepsilon^3x_7(K_4-K_5)
++\varepsilon^4[V_4,V_5,V_7],\\
+\Delta_3&=\varepsilon^2(K_4-K_6)
++\varepsilon^3x_7(K_4-K_6)
++\varepsilon^4[V_4,V_6,V_7],\\
+\Delta_4&=\varepsilon^2(K_5-K_6)
++\varepsilon^3x_7(K_5-K_6)
++\varepsilon^4[V_5,V_6,V_7],
+\end{aligned}
+\]
+onde \([V_i,V_j,V_k]=\det(V_j-V_i,V_k-V_i)\).
+
+### Caso \(K_4=K_6\ne K_5\)
+
+Aqui \(\Delta_3\) começa em ordem 4, enquanto
+\[
+\Delta_4=\varepsilon^2(K_5-K_6)+O(\varepsilon^3).
+\]
+O segundo teste de cruzamento do par (5,7) exige
+\[
+\boxed{[V_4,V_6,V_7](K_5-K_6)<0.}
+\]
+Essa condição não é, por si só, impossível. O primeiro teste exige também
+\[
+[V_4,V_5,V_6](K_4-K_5)<0.
+\]
+Portanto, este caso continua aberto, mas agora está reduzido a condições explícitas de orientação de triplas.
+
+### Caso \(K_4=K_5=K_6\)
+
+Todos os termos de ordem 2 e 3 de \(\Delta_2,\Delta_3,\Delta_4\) se anulam. O par (5,7) passa a exigir
+\[
+[V_4,V_5,V_6][V_4,V_5,V_7]<0,
+\]
+\[
+[V_4,V_6,V_7][V_5,V_6,V_7]<0.
+\]
+Essas são exatamente as condições de cruzamento próprio dos segmentos \(V_4V_5\) e \(V_6V_7\) no plano dos vetores de segunda ordem. Não há contradição puramente combinatória: dois segmentos podem cruzar propriamente nesse plano tangente.
+
+**Conclusão local:** a expansão do par (5,7), isoladamente, não elimina nenhuma das duas fronteiras. A próxima auditoria deve combinar essas condições com os pares (4,6), (5,8), (6,8) e os demais pares que também têm determinantes dominantes nulos.

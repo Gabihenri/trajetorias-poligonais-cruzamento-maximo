@@ -18,7 +18,16 @@ a menos de rotação/reflexão e reordenação de origem angular.
 
 Documento da prova: [limite_superior_rigidez_direcional.md](limite_superior_rigidez_direcional.md).
 
-**Em aberto:** limite inferior, existência de família quase ótima, atingibilidade e possível contradição geométrica para o padrão rígido. Não declarar \(A_8=\sqrt2/2\) ainda.
+## Fechamento do supremo — 11/12/2026
+
+Foi construída uma família racional explícita \(P_i(\varepsilon)=P_i^*+\varepsilon U_i\), admissível para todo \(0<\varepsilon<\varepsilon_0\) suficientemente pequeno, com \(a(P(\varepsilon))\to\sqrt2/2\). O certificado simbólico verifica os 21 cruzamentos próprios, a distinção dos 21 pontos, a ausência de concorrência tripla, a não colinearidade dos pares consecutivos e a não degenerescência dos segmentos. A correção decisiva mantém \(S_2(\varepsilon)=(3985648\varepsilon/10^6,0)\) exatamente horizontal.
+
+Em conjunto com a cota superior angular, conclui-se
+\[\boxed{A_8=\frac{\sqrt2}{2}.}\]
+
+O supremo não é atingido, pelo argumento geométrico da seção seguinte. Construção: `construcao_limite_A8_raiz2_sobre_2_nao_atingido.md`; verificador: `verificadores/verificar_familia_limite_A8.py`; auditoria independente: `auditorias/auditoria_independente_familia_limite_A8.md`.
+
+**Escopo da auditoria:** a reprodução exata valida a família e os predicados algébricos listados. A prova da cota superior e a prova de não atingibilidade permanecem argumentos matemáticos separados, documentados nos respectivos arquivos.
 
 
 ## Não atingibilidade — 11/12/2026

@@ -190,3 +190,8 @@ As restrições m1>m0, m1>m2, m3>m2 e m3>m0 deixam duas comparações livres: m2
 ## Parametrização dos fatores geométricos nas câmaras v<0 (11/12/2026)
 
 Com (y=(A,-B,C,-D,E)), A,...,E>0, cada menor é (r_{ij}=y_i y_j(m_j-m_i)). As expressões q1,q2,q3,u,v,w,h0,...,h3 foram escritas explicitamente em inclinações e módulos. Para inclinações fixadas, todos os fatores das condições internas são lineares em A,...,E, permitindo testar viabilidade estrita por programação linear. Busca aleatória encontrou testemunhos numéricos para as câmaras A e C, mas não B e D; isso não prova inviabilidade dessas últimas nem certifica admissibilidade completa. Documento: [fatores_geometricos_ordens_inclinacoes_regime_v_negativo.md](fatores_geometricos_ordens_inclinacoes_regime_v_negativo.md).
+
+
+## Auditoria de reprodutibilidade das câmaras v<0 (11/12/2026)
+
+Correção: os testemunhos numéricos A/C anunciados anteriormente não foram reproduzidos ao impor simultaneamente todos os sinais dos fatores lineares. A afirmação está retirada. Testes amostrais de viabilidade não produziram margem positiva nas amostras concluídas; a câmara D não foi concluída. Isso não prova inviabilidade geral de nenhuma câmara. Documento: [auditoria_reprodutibilidade_viabilidade_linear_camaras_v_negativo.md](auditoria_reprodutibilidade_viabilidade_linear_camaras_v_negativo.md).

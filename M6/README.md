@@ -225,3 +225,12 @@ Os dez pares não consecutivos cruzam propriamente; os dez pontos de cruzamento 
 
 
 **Complemento do certificado (11/12/2026):** foram acrescentados os vinte parâmetros afins racionais (t,s) das dez interseções. Todos estão estritamente em (0,1), confirmando que os cruzamentos ocorrem no interior dos segmentos. Ver seção 6 de [certificado_racional_admissibilidade_dez_cruzamentos.md](certificado_racional_admissibilidade_dez_cruzamentos.md).
+
+
+## Nova testemunha racional quase ótima — 11/12/2026
+
+Foi recuperada a geometria próxima do candidato histórico e realizada nova otimização com restrições de interioridade. Uma solução foi racionalizada em decimais finitos exatos e revalidada por frações: dez cruzamentos próprios, todos os parâmetros interiores, dez pontos distintos. O funcional certificado é
+\[
+a(P)^2=\frac{108542578294292417667828239826768947045851365051001}{144723447373960613168090197484072760772692640918850},\quad a(P)\approx0.8660253749169021.
+\]
+Isso melhora o candidato histórico 0,86598 e fornece um limite inferior rigoroso para A6. A busca numérica com margens decrescentes é apenas evidência exploratória; não prova A6=√3/2. Documento completo: [testemunha_racional_quase_otima_086602537.md](testemunha_racional_quase_otima_086602537.md).

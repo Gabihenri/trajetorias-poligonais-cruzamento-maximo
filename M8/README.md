@@ -66,3 +66,8 @@ Sob compactação e não degenerescência de \(S_5^\ast,\ldots,S_8^\ast\), os qu
 ## Sobreposição positiva obrigatória dos pares consecutivos
 
 Sob as hipóteses de compactação e não degenerescência de \(S_5^\ast,\ldots,S_8^\ast\), o ponto de colapso comum aos quatro segmentos não pode ser apenas \(P_5^\ast\): a coordenada vertical obrigaria o vetor de \(S_6^\ast\) a ser nulo. Tampouco pode ser apenas \(P_7^\ast\): a coordenada horizontal obrigaria o vetor de \(S_7^\ast\) a ser nulo. Portanto ambos os pares consecutivos têm sobreposição positiva no limite; seus vetores orientados apontam no mesmo sentido em cada par. Documento: `sobreposicao_positiva_S5_S6_S7_S8.md`.
+
+
+## Exclusão dos quatro segmentos finais não degenerados
+
+Sob compactação e rigidez angular, se \(S_5^\ast,\ldots,S_8^\ast\) fossem todos não degenerados, os lemas anteriores forçariam \(v_5,v_6\) a apontar no mesmo sentido vertical. Mas \(S_4^\ast\) e \(S_6^\ast\) têm suportes que se encontram em \(P_4^\ast\), enquanto \(P_4^\ast\notin S_6^\ast\) quando os dois vetores verticais são não nulos e do mesmo sentido. Isso contradiz o cruzamento obrigatório do par (4,6) e o fechamento dos segmentos na passagem ao limite. Portanto pelo menos um de \(S_5^\ast,\ldots,S_8^\ast\) deve degenerar em qualquer sequência quase ótima compacta. Documento: `exclusao_quatro_segmentos_finais_nao_degenerados.md`.

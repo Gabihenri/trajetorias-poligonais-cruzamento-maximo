@@ -135,3 +135,10 @@ Foi acrescentado o critério determinantal exato para comparar dois cruzamentos 
 ## Ramos com segmentos colapsando no limite
 
 A normalização permite extrair limites dos oito vetores, com pelo menos um vetor-limite não nulo. Se algum segmento colapsa, todos os seus cruzamentos obrigatórios convergem ao mesmo ponto; isso identifica os três grupos de concentração incidentes ao segmento. Para segmentos não colapsados, o padrão angular rígido fornece retas-suporte-limite e alinhamentos adicionais entre os pontos dos grupos. O documento separa corretamente os ramos com colapso e sem colapso, sem tratar coincidências no limite como violações da admissibilidade finita. Ver `ramo_colapso_segmentos_e_identificacao_de_grupos.md`.
+
+
+## Classificação combinatória dos padrões de colapso
+
+Os quatro pares rígidos foram codificados como tipos A=(S1,S2), B=(S3,S4), C=(S5,S6), D=(S7,S8). Se ao menos um segmento de um tipo colapsa, ele identifica uma tripla específica dos seis grupos. A enumeração exata mostra: um tipo marcado identifica três grupos; dois tipos distintos identificam cinco; quaisquer três identificam todos os seis. São 15 padrões não vazios de tipos marcados, ainda a refinar conforme qual membro de cada par colapsa. Ver `tabela_exata_identificacoes_por_pares_com_colapso.md`.
+
+**Correção de auditoria:** no perfil local, a linha de S5 foi corrigida: seus cruzamentos em C4 são apenas {35}; o cruzamento 36 incide em S6, não em S5. Ver `perfil_local_cruzamentos_por_segmento.md`.

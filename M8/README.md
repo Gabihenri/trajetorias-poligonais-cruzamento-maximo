@@ -147,3 +147,8 @@ Os quatro pares rígidos foram codificados como tipos A=(S1,S2), B=(S3,S4), C=(S
 ## Linearização inicial do esqueleto S5*=S6*=0
 
 Foi fixada uma configuração-limite representativa e calculadas as expansões de primeira ordem dos determinantes de cruzamento. O resultado metodológico importante é que, nos pares (2,5) e (2,6), um dos quatro determinantes tem termo constante e coeficiente linear identicamente nulos. Logo, uma análise apenas linear não decide a transversalidade desses pares; é necessário avançar à segunda ordem ou tratar escalas distintas de colapso. O cálculo não fornece certificado de inviabilidade nem prova de realizabilidade. Documento: `linearizacao_primeira_ordem_esqueleto_S5_S6_zero.md`.
+
+
+## Correção e avanço na análise de sinais do ramo S5*=S6*=0
+
+A linearização foi refinada para respeitar a restrição angular: como S5 e S6 colapsam com direção-limite vertical, os deslocamentos horizontais de primeira ordem de P4,P5,P6 coincidem. Sob essa restrição, os determinantes antes considerados de segunda ordem têm coeficientes quadráticos `(x2-a)(y4-y5)` e `(x2-a)(y5-y6)`. Foi encontrada uma escolha racional que satisfaz os sinais de cruzamento próprio nos quatro pares (1,5), (1,6), (2,5), (2,6). Isso afasta uma obstrução local nesses quatro pares, mas não prova compatibilidade global nem existência de trajetória admissível. Documento corrigido: `linearizacao_primeira_ordem_esqueleto_S5_S6_zero.md`.

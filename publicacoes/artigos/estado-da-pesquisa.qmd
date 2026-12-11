@@ -88,7 +88,7 @@ O certificado algébrico verifica 91 margens de interioridade nos sete segmentos
 \[
 \boxed{A_9=\sin36^\circ, \quad\text{com máximo atingido}.}
 \]
-O script M9/verificadores/verificar_A9.py está integrado à validação contínua; o resultado de execução correspondente deve ser preservado junto à versão do manuscrito.
+O script M9/verificadores/verificar_A9.py está integrado à validação contínua. Sua execução em checkout limpo e a renderização do manuscrito foram aprovadas no run 48875885405, associado ao commit dcaa2386952537129369217139972b880fe4c35b.
 
 ### 2.3 Resultado combinatório geral
 

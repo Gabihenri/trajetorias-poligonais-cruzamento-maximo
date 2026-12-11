@@ -302,3 +302,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **Complemento M6 (11/12/2026):** o certificado racional dos dez cruzamentos foi reforçado com os parâmetros afins exatos de cada interseção; todos os parâmetros dos dois segmentos pertencem a (0,1). Assim, a propriedade de cruzamento próprio está explicitamente certificada também pela localização interior.
+
+
+**M6 — testemunha racional quase ótima (11/12/2026):** nova trajetória com seis segmentos e dez cruzamentos próprios distintos, certificada por coordenadas racionais decimais, parâmetros afins exatos e comparação exata dos dez senos. a(P)=0.8660253749169021..., com a(P)^2 racional explicitado em M6/testemunha_racional_quase_otima_086602537.md. Atualiza o limite inferior rigoroso de A6; o limite superior √3/2 e a questão da igualdade do supremo permanecem como antes. A otimização numérica por margens decrescentes não é prova analítica de uma família maximizante.

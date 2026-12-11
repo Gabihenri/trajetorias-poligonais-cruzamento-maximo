@@ -27,20 +27,17 @@ Mas (S_1) e (S_2) têm a mesma reta-suporte. Como a direção de (S_4) difere da
 
 Contradição. Portanto a igualdade não é atingida.
 
-## Consequência e limite do resultado
+## Consequência
 
-Com o limite superior angular já provado:
-[
+Com o limite superior angular
+\[
 A_8\le\frac{\sqrt2}{2},
-]
-e a não atingibilidade:
-[
-a(P)<\frac{\sqrt2}{2}
-\quad\text{para toda trajetória admissível }P.
-]
+\]
+a família admissível construída em
+\`construcao_limite_A8_raiz2_sobre_2_nao_atingido.md\` prova a cota inferior oposta. Portanto
+\[
+\boxed{A_8=\frac{\sqrt2}{2}}.
+\]
+A contradição acima prova que nenhuma trajetória admissível atinge esse valor. Assim, o supremo é exato e não é máximo.
 
-**Atenção:** não atingibilidade não implica que o supremo seja estritamente menor. Ainda pode ocorrer
-[
-A_8=\frac{\sqrt2}{2}
-]
-sem que exista trajetória que atinja o valor. Falta construir uma família admissível quase ótima ou provar uma obstrução uniforme que reduza o limite superior.
+**Hipótese essencial:** a admissibilidade proíbe sobreposição colinear entre segmentos consecutivos. Se a definição do problema for alterada para permitir tal sobreposição, esta prova de não atingibilidade deixa de se aplicar.

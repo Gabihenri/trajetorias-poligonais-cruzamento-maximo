@@ -34,6 +34,25 @@ def check_row(row):
             raise AssertionError((row["id"], i, j, "retas paralelas"))
         return (z[i] - z[j]) / denominator
 
+    def same_strict_side(values):
+        signs = [1 if value > 0 else -1 if value < 0 else 0 for value in values]
+        return signs[0] != 0 and all(value == signs[0] for value in signs)
+
+    # As cinco interseções obrigatórias em L1 devem ficar no mesmo
+    # semieixo a partir do vértice L1∩L2; analogamente em L7.
+    left_extreme = [
+        intersection_x(1, j) - intersection_x(1, 2)
+        for j in range(3, 8)
+    ]
+    right_extreme = [
+        intersection_x(7, j) - intersection_x(7, 6)
+        for j in range(1, 6)
+    ]
+    if not same_strict_side(left_extreme):
+        raise AssertionError((row["id"], "cruzamentos em L1 não estão no mesmo semieixo"))
+    if not same_strict_side(right_extreme):
+        raise AssertionError((row["id"], "cruzamentos em L7 não estão no mesmo semieixo"))
+
     checks = 0
     for i in range(2, 7):
         left = intersection_x(i, i-1)
@@ -57,10 +76,10 @@ def main():
     total = sum(check_row(row) for row in rows)
     assert total == 63 * 20
     print(f"OK: {len(rows)} testemunhas verificadas.")
-    print(f"OK: {total} condições estritas de interioridade verificadas.")
+    print(f"OK: {total} condições estritas de interioridade nos cinco segmentos internos.")
+    print(f"OK: {len(rows) * 10} condições estritas de semieixo nas duas retas extremas.")
+    print("OK: os extremos livres podem ser escolhidos simultaneamente em L1 e L7.")
     print("Aritmética exata com fractions.Fraction; nenhuma tolerância numérica.")
-    print("Escopo: interioridade dos cruzamentos nos cinco segmentos internos,")
-    print("sob a representação primal L_i: y=t_i*x-z_i e a normalização adotada.")
 
 if __name__ == "__main__":
     main()

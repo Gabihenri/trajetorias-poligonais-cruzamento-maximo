@@ -242,7 +242,7 @@ A certificação algébrica verifica:
 
 Assim, os 28 pares não consecutivos cruzam propriamente em pontos distintos e o funcional vale exatamente \(\sin36^\circ\).
 
-<small>Demonstração: M9/demonstracao_A9_sin36_atingido.md. Verificador: M9/verificadores/verificar_A9.py. A execução documentada é local, não em CI.</small>
+<small>Demonstração: M9/demonstracao_A9_sin36_atingido.md. Verificador: M9/verificadores/verificar_A9.py. A execução em checkout limpo do GitHub Actions foi aprovada no run 48875885405.</small>
 
 ---
 

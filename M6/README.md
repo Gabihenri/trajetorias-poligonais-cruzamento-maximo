@@ -1,6 +1,6 @@
 # Caso M=6
 
-O valor ótimo A_6 permanece em aberto. Há agora uma testemunha racional admissível com dez cruzamentos e funcional 0.8660253749169021..., dando o limite inferior certificado indicado abaixo.
+**Resultado atualizado (11/12/2026):** (A_6=\sqrt3/2), supremo não atingido. Prova construtiva em `prova_A6_raiz3_sobre_2_por_transformacao_linear.md`. Há agora uma testemunha racional admissível com dez cruzamentos e funcional 0.8660253749169021..., dando o limite inferior certificado indicado abaixo.
 
 ## Experimento de 1.000 trajetórias inteiras — 06/12/2026
 
@@ -250,3 +250,12 @@ Isso melhora o candidato histórico 0,86598 e fornece um limite inferior rigoros
 Foi construída uma família explícita (P(e)), com coordenadas racionais afins em (e), que recupera a testemunha em (e=1) e converge a uma configuração degenerada em (e\to0^+). Os 10 pares não consecutivos cruzam propriamente em todo (0<e\le1), e os 20 determinantes de concorrência tripla não têm raízes em ((0,1)), verificados simbolicamente. Documentos: `familia_interpolante_admissivel_limite_funcional.md`; verificador: `verificar_familia_interpolante.py`.
 
 A família melhora o limite inferior para (A_6\ge0.8660253749169611\ldots), ainda abaixo de (sqrt3/2) por cerca de (2.88675\times10^{-8}). Ela não prova a igualdade. O limite angular da família é determinado pelas três direções racionais fixas (S_1,S_3,S_5), que não são exatamente equiespaçadas.
+
+
+## Teorema final de M6 — 11/12/2026
+
+Foi construída uma transformação linear invertível (T) que leva as três direções-limite da família interpolante às classes angulares (0°,60°,120°). Como (T) preserva cruzamentos próprios, distinção dos pontos e ausência de concorrência tripla, a família transformada permanece admissível e seu funcional tende a (\sqrt3/2). Com o limite superior já demonstrado, conclui-se (A_6=\sqrt3/2). O supremo não é atingido pelo teorema de não atingibilidade já registrado.
+
+- Prova: `prova_A6_raiz3_sobre_2_por_transformacao_linear.md`.
+- Família e verificador: `familia_interpolante_admissivel_limite_funcional.md`, `verificar_familia_interpolante.py`.
+- A transformação é exata em (\mathbb Q(\sqrt3)); (w=\alpha u+\beta v), (Tu=-2\beta(1,0)), (Tv=\alpha(1,\sqrt3)).

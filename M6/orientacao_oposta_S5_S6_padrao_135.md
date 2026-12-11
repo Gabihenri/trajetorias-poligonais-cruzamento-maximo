@@ -16,23 +16,28 @@ Todos esses cruzamentos são próprios e interiores. Os pares (S_i,S_5) e (S_i,S
 
 A estabilidade angular fornece que os ângulos entre S_i e S5/S6, para i=1,2,3, ficam uniformemente afastados de 0 módulo pi. Além disso, a direção projetiva de S5 e S6 converge à mesma direção.
 
-## 2. Os dois cruzamentos de cada S_i aproximam-se
+## 2. Estimativa relativa exata entre os cruzamentos
 
-Como Y_i pertence a S5 e X_i pertence a S6, e ambas as retas-suporte passam por P5 ou se aproximam de P5 com ângulo tendendo a zero, a distância entre as retas-suporte é zero (ambas passam exatamente por P5). Mais precisamente, os pontos Y_i e X_i estão na mesma reta S_i; a distância entre eles é controlada pela distância de Y_i à reta-suporte de S6 dividida pelo seno do ângulo entre S_i e S6.
+Como S5=P4P5 e S6=P5P6, suas retas-suporte passam exatamente por P5. Os pontos Y_i e X_i pertencem à mesma reta S_i. Aplicando a lei dos senos ao triângulo P5Y_iX_i, obtemos
+\[
+\frac{|X_i-Y_i|}{|P_5Y_i|}
+=
+\frac{|\sin\angle(S_5,S_6)|}
+{|\sin\angle(S_i,S_6)|}.
+\]
+A estabilidade angular garante que o denominador fica uniformemente afastado de zero, enquanto o ângulo agudo entre S5 e S6 tende a zero. Portanto
+\[
+|X_i-Y_i|=o(|P_5Y_i|),
+\]
+mesmo quando |P5Y_i|/|S5| tende a zero. Essa estimativa relativa é mais forte e mais precisa que a estimativa absoluta O(|S5| sin(delta_n)).
 
-Escrevendo Y_i=P5+\lambda_i(P4-P5), com 0<\lambda_i<1, e u5=(P5-P4)/|P5-P4|, temos
+Escrevendo
 \[
-\operatorname{dist}(Y_i,L_6)
-=|Y_i-P5|\,|\sin\angle(S5,S6)|
-\le |S5|\,\sin\delta_n,
+Y_i-P_5=-r_i u_5,\qquad X_i-P_5=t_i u_6,
 \]
-onde \delta_n\to0 é o ângulo agudo entre as retas-suporte. Como S_i faz ângulo uniformemente separado de zero com L6,
+com r_i=|P5Y_i|>0, t_i>0, u5=(P5-P4)/|S5| e u6=(P6-P5)/|S6|, segue
 \[
-|X_i-Y_i|\le C|S5|\sin\delta_n=o(|S5|).
-\]
-Consequentemente, X_i está a distância o(|S5|) de Y_i, enquanto
-\[
-Y_i-P5=-\lambda_i |S5|u5.
+t_i u_6=-r_i u_5+o(r_i).
 \]
 
 ## 3. Orientação necessária
@@ -55,7 +60,7 @@ A demonstração não exige que \lambda_i fique afastado de zero; a estimativa r
 
 ## 4. O que ainda não se conclui
 
-O resultado não fixa a ordem dos parâmetros t_i ao longo de S6. Tampouco exclui que todos os cruzamentos X_i se aproximem de P5 com parâmetros tendendo a zero. Portanto, não prova que o padrão {1,3,5} seja impossível e não determina A6.
+A projeção central de centro P5 entre as duas retas-suporte leva Y_i a X_i. Como os raios relevantes são assintoticamente coincidentes e todos os segmentos S_i são transversais, essa correspondência projetiva é estritamente monótona no intervalo considerado; portanto, preserva a ordem dos pontos Y_i e X_i. Essa preservação é uma correspondência geométrica, não uma restrição adicional sobre a ordem dos índices i. Tampouco exclui que todos os cruzamentos X_i se aproximem de P5 com parâmetros tendendo a zero. Portanto, não prova que o padrão {1,3,5} seja impossível e não determina A6.
 
 ## 5. Próxima consequência a testar
 

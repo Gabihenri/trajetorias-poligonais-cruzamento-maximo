@@ -236,3 +236,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — classificação inicial dos padrões de degeneração:** se \(S_1\to0\), a propagação exige degeneração de ao menos um segmento de cada par \((S_3,S_4)\) e \((S_5,S_6)\), reduzindo os padrões mínimos a quatro combinações. Para o padrão \(S_1,S_3,S_5\to0\), foi descrita a geometria-limite: os cruzamentos dos ímpares e, em seguida, os cruzamentos mútuos dos pares convergem a um ponto comum. Essa concorrência ocorre apenas no limite e não fornece contradição para as trajetórias admissíveis da sequência. Documento: M6/classificacao_inicial_padroes_degeneracao.md. Não altera o estado: A6 permanece em aberto.
+
+
+**M6 — configuração-limite do padrão {1,3,5}:** sob \(S_1,S_3,S_5\to0\), os cruzamentos entre os ímpares convergem a C; os segmentos pares e seus cruzamentos mútuos também se aproximam de C. Todos os segmentos contêm C na configuração-limite, mas isso não contradiz a admissibilidade das trajetórias finitas. A análise de ordem zero não basta; o próximo alvo são taxas e sinais orientados dos determinantes de interseção. Documento: M6/analise_primeira_ordem_configuracao_limite.md. A6 permanece em aberto.

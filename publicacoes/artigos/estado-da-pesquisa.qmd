@@ -300,7 +300,132 @@ Consequentemente, \(a(P)=\sqrt3/2\), de modo que \(A_5\geq\sqrt3/2\). Com o limi
 \]
 Isso conclui a demonstração. O verificador simbólico adicional está em \`M5/verificadores/verificar_A5.py\`; a prova acima não depende da execução do script.
 
-## 6. Contexto bibliográfico e delimitação do problema
+## 6. Demonstração do caso \(M=6\)
+
+### Teorema 4
+
+Sob a convenção de admissibilidade da Seção 1, que proíbe sobreposição colinear também entre segmentos consecutivos,
+\[
+A_6=\frac{\sqrt3}{2},
+\]
+mas o supremo não é atingido.
+
+A prova combina um limite superior angular, uma família admissível e uma transformação linear invertível que ajusta exatamente suas direções-limite.
+
+### 6.1. Limite superior
+
+Considere os segmentos \(S_1,S_3,S_5\). Seus três pares são não consecutivos e, portanto, todos entram na definição de \(a(P)\). As três direções correspondentes são pontos do círculo projetivo \(\mathbb R/\pi\mathbb Z\), de comprimento angular total \(\pi\). Entre os três arcos consecutivos determinados por esses pontos, algum tem comprimento \(\delta\leq\pi/3\). A distância angular projetiva desse par é no máximo \(\pi/3\), e seu seno absoluto é \(\sin\delta\leq\sqrt3/2\). Consequentemente,
+\[
+a(P)\leq\frac{\sqrt3}{2}
+\quad\text{para toda trajetória admissível, e}\quad
+A_6\leq\frac{\sqrt3}{2}.
+\]
+
+### 6.2. Família racional admissível
+
+Tomamos a testemunha racional exata documentada em M6/testemunha_racional_quase_otima_086602537.md. Suas coordenadas decimais finitas são interpretadas como racionais:
+\[
+\begin{aligned}
+P_0&=(0,0),\\
+P_1&=(-3.573300780639,-6.833823248873),\\
+P_2&=(-1.524245486478,-2.915069000709),\\
+P_3&=(1.777631895484,-8.118873954378),\\
+P_4&=(-1.524246387803,-2.915069572611),\\
+P_5&=(4.627182022399,-2.657719482800),\\
+P_6&=(-7.841832470785,-3.179373169416).
+\end{aligned}
+\]
+Sejam \(S_i=P_i-P_{i-1}\) seus vetores. Definimos
+\[
+L_1=S_1,\quad L_2=-\frac12S_1,\quad
+L_3=S_3,\quad L_4=-S_3,\quad
+L_5=S_5,\quad L_6=-2S_5.
+\]
+Ponha \(Q_0=P_0\), \(Q_i=P_0+\sum_{k=1}^{i}L_k\), e, para \(0<e\leq1\),
+\[
+P_i(e)=Q_i+e(P_i-Q_i).
+\]
+Assim, \(P_i(1)=P_i\), enquanto os vetores dos segmentos convergem, quando \(e\to0^+\), respectivamente a \(L_1,\ldots,L_6\). Em particular, os pares consecutivos \((1,2)\), \((3,4)\) e \((5,6)\) tornam-se paralelos ou antiparalelos no limite.
+
+A admissibilidade para \(e>0\) é verificada por determinantes. Para cada um dos dez pares não consecutivos
+\[
+(1,3),(1,4),(1,5),(1,6),(2,4),
+(2,5),(2,6),(3,5),(3,6),(4,6),
+\]
+os quatro determinantes de orientação têm sinais opostos em cada par de extremos, caracterizando cruzamento próprio. Depois de remover fatores de \(e\) e fatores de extremidade \(e-1\), os polinômios restantes não têm raízes em \((0,1)\). Os vinte determinantes homogêneos associados a trios de retas-suporte também não se anulam nesse intervalo, excluindo concorrências triplas e garantindo que os dez pontos de cruzamento sejam distintos. A auditoria independente ainda verificou que os seis segmentos não degeneram e que os cinco pares consecutivos não são colineares para \(e>0\). Portanto, a família é admissível em todo \(0<e\leq1\).
+
+### 6.3. Transformação linear das direções-limite
+
+Escreva
+\[
+u=S_1,\qquad v=S_3,\qquad w=S_5.
+\]
+Os vetores \(u,v\) são linearmente independentes e
+\[
+w=\alpha u+\beta v,
+\]
+onde, por cálculo racional exato,
+\[
+\alpha=-\frac{32860572073942219188320320}
+{41159206721018363334243317},
+\qquad
+\beta=\frac{41118185206597141918233117}
+{41159206721018363334243317}.
+\]
+Em particular, \(\alpha\beta\ne0\). Defina a transformação linear \(T\) pela sua ação na base \((u,v)\):
+\[
+Tu=-2\beta(1,0),\qquad
+Tv=\alpha(1,\sqrt3).
+\]
+Como \(u,v\) são independentes e \(Tu,Tv\) também, \(T\) é invertível. Além disso,
+\[
+Tw=\alpha Tu+\beta Tv
+=\alpha\beta(-1,\sqrt3).
+\]
+Logo as direções projetivas de \(Tu,Tv,Tw\), módulo \(\pi\), são \(0,\pi/3,2\pi/3\).
+
+Aplicamos \(T\) a todos os vértices da família: \(\widetilde P_i(e)=T(P_i(e))\). Uma transformação linear invertível preserva incidências, cruzamentos próprios, interioridade dos parâmetros, não degeneração, distinção dos pontos de cruzamento e ausência de concorrência tripla. Assim, a família transformada continua admissível para todo \(e\in(0,1]\).
+
+### 6.4. Limite inferior e igualdade do supremo
+
+Quando \(e\to0^+\), as seis direções transformadas convergem em três pares às direções de \(Tu,Tv,Tw\). Os pares que compartilham uma dessas direções são precisamente os pares consecutivos \((1,2)\), \((3,4)\) e \((5,6)\), que não entram na definição do funcional. Todo par não consecutivo compara duas das três classes distintas. Como essas classes estão separadas por ângulos projetivos de \(\pi/3\), segue que
+\[
+\lim_{e\to0^+}a(\widetilde P(e))
+=\frac{\sqrt3}{2}.
+\]
+Cada \(\widetilde P(e)\) é admissível; portanto,
+\[
+A_6\geq\frac{\sqrt3}{2}.
+\]
+Com o limite superior da Seção 6.1, obtemos
+\[
+\boxed{A_6=\frac{\sqrt3}{2}.}
+\]
+
+### 6.5. O supremo não é atingido
+
+Suponha, por contradição, que uma trajetória admissível satisfaça \(a(P)=\sqrt3/2\). Qualquer trio de segmentos dois a dois não consecutivos deve então ter suas três direções equiespaçadas no círculo projetivo: cada seno absoluto é pelo menos \(\sqrt3/2\), e o argumento dos três arcos força os três intervalos a serem exatamente \(\pi/3\).
+
+Aplicamos isso aos trios
+\[
+(1,3,5),\quad(1,3,6),\quad(1,4,6),\quad(2,4,6).
+\]
+A terceira direção de um trio equiespaçado fica unicamente determinada pelas outras duas. Comparando sucessivamente os trios que compartilham dois segmentos, concluímos
+\[
+\theta_5\equiv\theta_6,\qquad
+\theta_3\equiv\theta_4,\qquad
+\theta_1\equiv\theta_2
+\pmod\pi.
+\]
+Em particular, \(S_3\) e \(S_4\) são colineares e compartilham o vértice \(P_3\). Pela convenção de admissibilidade, seus interiores não podem se sobrepor. Entretanto, \(S_1\) deve cruzar propriamente ambos \(S_3\) e \(S_4\). Como a direção de \(S_1\) não é paralela à reta comum (o trio \((1,3,5)\) é equiespaçado), sua reta-suporte encontra essa reta comum em um único ponto. Esse ponto teria de pertencer simultaneamente aos interiores de \(S_3\) e \(S_4\), contradição. Logo nenhuma trajetória admissível atinge o valor \(\sqrt3/2\).
+
+Concluímos que \(A_6=\sqrt3/2\), mas o supremo não é máximo.
+
+### 6.6. Verificação e escopo computacional
+
+A família racional, seus determinantes e a transformação exata estão documentados em M6/. O script M6/verificar_familia_interpolante.py foi ampliado para testar também a não degeneração dos seis segmentos e a não colinearidade dos pares consecutivos, além dos dez cruzamentos e dos vinte determinantes de concorrência tripla. A auditoria independente registrada em M6/auditoria_independente_prova_A6_raiz3_sobre_2.md reproduziu os testes simbólicos. A execução da versão ampliada do script em checkout limpo ainda deve ser registrada como etapa de reprodutibilidade.
+
+## 7. Contexto bibliográfico e delimitação do problema
 
 A literatura sobre cruzamentos em grafos geométricos fornece um contexto próximo, mas não deve ser confundida com o problema de otimização aqui formulado.
 
@@ -310,7 +435,7 @@ Eppstein, Goodrich e Strash tratam de algoritmos para grafos geométricos com n�
 
 Assim, essas referências são antecedentes em geometria combinatória e computacional relacionados a cruzamentos, não provas de prioridade nem demonstrações de que o problema presente seja inédito. Uma afirmação de novidade exige uma busca bibliográfica mais ampla, incluindo terminologia alternativa e literatura de arranjos de retas, sequências de cruzamentos e otimização de direções.
 
-## 7. Programa de verificação computacional
+## 8. Programa de verificação computacional
 
 A pesquisa mantém uma separação explícita entre:
 
@@ -322,11 +447,11 @@ A pesquisa mantém uma separação explícita entre:
 
 Os scripts e certificados devem ser citados a partir de seus caminhos no repositório, com identificação de versão ou commit quando a afirmação depender de uma execução específica.
 
-## 8. Reprodutibilidade e histórico
+## 9. Reprodutibilidade e histórico
 
 O material técnico e o histórico de correções permanecem no [repositório principal](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo). Este manuscrito é uma camada editorial: não substitui os arquivos de demonstração, os verificadores ou as auditorias técnicas.
 
-## 9. Etapas editoriais pendentes
+## 10. Etapas editoriais pendentes
 
 1. Consolidar a prova geral em formato de artigo, com todas as hipóteses e lemas explícitos.
 2. Revisar as construções de admissibilidade e os casos particulares.

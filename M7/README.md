@@ -25,3 +25,10 @@ Isso ainda não classifica componentes globais nem substitui a auditoria das con
 ## Interioridade geométrica das 63 testemunhas
 
 A dualidade Q_i=(t_i,z_i) ↔ L_i: y=t_i x-z_i permite testar diretamente se cada cruzamento não consecutivo cai dentro dos segmentos finitos. Para cada segmento interno i=2,...,6 foram verificadas as quatro interseções com retas não adjacentes: 20 condições estritas por testemunha, 1.260 no total, todas satisfeitas por aritmética racional exata. O verificador está em verificadores/verificar_interioridade_63.py e a demonstração em demonstracoes/interioridade_geometrica_63_testemunhas.md. Os extremos livres dos segmentos L_1 e L_7 podem ser escolhidos além dos cruzamentos finitos. As 63 testemunhas são, portanto, geometricamente realizáveis. Isso não prova exaustividade global nem que existam 63 componentes conexas.
+
+
+## Formulação global corrigida — 2026-12-11
+
+A redução anterior que substituía cada inclinação por sua posição inteira não preservava os denominadores das abscissas de interseção e, portanto, não era um filtro global por ordem. Foi substituída pela formulação semialgébrica com inclinações reais variáveis em [formulacao_semialgebrica_global_inclinacoes.md](demonstracoes/formulacao_semialgebrica_global_inclinacoes.md).
+
+Para cada uma das 2.520 células de ordem e 32 orientações, o sistema contém 40 desigualdades bilineares estritas de interioridade e 35 condições de não concorrência. A formulação está estabelecida; sua decisão exaustiva ainda não foi executada. Os geradores que fixam as inclinações em posições inteiras são apenas testes de uma seção particular, não certificados de cobertura global.

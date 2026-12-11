@@ -1,0 +1,82 @@
+name: Validar publicacoes Quarto
+
+on:
+  push:
+    branches:
+      - integracao/quarto-publicacoes
+    paths:
+      - "publicacoes/**"
+      - "M6/**"
+      - "M7/**"
+      - ".github/workflows/publicacoes-quarto.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render-apresentacao:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias das figuras
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install matplotlib
+
+      - name: Gerar figuras
+        run: python publicacoes/figuras/gerar_figuras.py
+
+      - name: Auditar admissibilidade da família M6
+        run: |
+          python -m pip install sympy
+          python M6/verificar_familia_interpolante.py
+
+      - name: Auditar testemunhas racionais M7
+        run: |
+          python M7/verificadores/verificar_63_testemunhas.py
+          python M7/verificadores/verificar_interioridade_63.py
+          python M7/verificadores/verificar_69_testemunhas_segmentos_finitos.py
+          python M7/verificadores/verificar_gordan_universais_gaps_72.py
+      - name: Auditar simetria dos 72 certificados universais M7
+        run: python M7/verificadores/auditar_simetria_certificados72.py
+      - name: Mapear orientações internas restantes M7
+        run: python M7/verificadores/mapear_orientacoes_certificadas72.py
+          python M7/verificadores/enumerar_padroes_sinais_ordens.py
+          python M7/verificadores/verificar_32_orientacoes_ordem_crescente.py
+          python M7/verificadores/verificar_67_testemunhas_t_crescente.py
+          python M7/verificadores/orbitas_f138_sem_testemunha.py
+
+      - name: Verificar arquivos vetoriais
+        run: |
+          test -s publicacoes/figuras/M4_familia_d_1_5.svg
+          test -s publicacoes/figuras/M5_construcao_exata.svg
+          test -s publicacoes/figuras/M6_testemunha_racional.svg
+
+      - name: Configurar Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Renderizar apresentacao
+        uses: quarto-dev/quarto-actions/render@v2
+        with:
+          path: publicacoes/apresentacao-parcial.qmd
+
+      - name: Renderizar manuscrito de pesquisa
+        run: quarto render publicacoes/artigos/estado-da-pesquisa.qmd --to html --output-dir publicacoes/_site/artigos
+
+      - name: Publicar HTML renderizado
+        uses: actions/upload-artifact@v4
+        with:
+          name: apresentacao-parcial-revealjs
+          path: |
+            publicacoes/_site/apresentacao-parcial.html
+            publicacoes/_site/artigos/estado-da-pesquisa.html
+            publicacoes/figuras/*.svg
+          if-no-files-found: error

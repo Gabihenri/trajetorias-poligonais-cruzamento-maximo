@@ -39,23 +39,41 @@ A_M=\sup_{P\in\mathcal C_M}a(P),
 \]
 onde \(\mathcal C_M\) é a classe das trajetórias admissíveis com \(M\) segmentos.
 
-## 2. Resultados registrados no projeto
+## 2. Estado matemático dos resultados
 
-O documento mestre do repositório registra a fórmula geral
+Esta seção distingue resultados demonstrados de investigações ainda abertas. A fórmula geral discutida durante a pesquisa,
+
 \[
-A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right),\qquad M\geq3,
+A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right),
 \]
-com máximo atingido para \(M\) ímpar e supremo não atingido para \(M\) par.
 
-Os casos particulares registrados incluem:
+é mantida **como conjectura**, não como teorema para todo \(M\). A existência de construções combinatórias com o número máximo de cruzamentos não implica, por si só, que essas construções otimizem o funcional angular.
 
-| Caso | Valor | Situação registrada |
-|---|---:|---|
-| \(M=4\) | \(1\) | Supremo não atingido |
-| \(M=5\) | \(\sqrt{3}/2\) | Atingido |
-| \(M=7\) | \(\sqrt{2}/2\) | Atingido |
+### 2.1 Casos com demonstrações registradas
 
-**Nota de rigor editorial.** Esta tabela reproduz o estado declarado no documento mestre do projeto. Antes de submissão, a prova geral, a construção admissível e a auditoria bibliográfica deverão ser consolidadas e verificadas em sua forma final. A investigação de classificação de ordens e componentes em \(M=7\) permanece um problema separado e não deve ser apresentada como concluída.
+- **\(M=4\):** \(A_4=1\), com supremo não atingido. A demonstração usa uma família admissível cujo funcional tende a 1.
+- **\(M=5\):** \(A_5=\sqrt{3}/2\), com máximo atingido por uma construção exata.
+- **\(M=6\):** \(A_6=\sqrt{3}/2\), com supremo não atingido. A prova por transformação linear e sua auditoria independente estão documentadas no repositório.
+
+As demonstrações completas, hipóteses e verificadores devem ser consultados nos diretórios específicos de cada caso; este resumo não os substitui.
+
+### 2.2 Caso em investigação
+
+Para **\(M=7\)** há um limite superior parcial e certificados computacionais relativos a classes formalizadas de configurações. Ainda não está demonstrada a exaustividade da classificação global de ordens e componentes, nem está consolidada neste manuscrito uma prova completa de atingimento. Portanto, não se declara aqui \(A_7=\sqrt{2}/2\) como teorema.
+
+### 2.3 Resultado combinatório geral
+
+O número de pares de segmentos não consecutivos é
+
+\[
+Q(M)=\binom{M}{2}-(M-1)=\frac{(M-1)(M-2)}{2}.
+\]
+
+Há uma construção inteira explícita, documentada no repositório, que realiza simultaneamente cruzamentos próprios entre todos esses pares para todo \(M\geq3\), respeitando as condições de distinção dos cruzamentos e ausência de concorrência tripla. Esse resultado é combinatório: **não determina** o valor de \(A_M\).
+
+### 2.4 Convenção de admissibilidade
+
+A condição de ausência de sobreposição colinear é aplicada a quaisquer segmentos distintos, inclusive consecutivos. Essa convenção é relevante para a demonstração de não atingibilidade no caso \(M=6\) e deve ser mantida em todas as versões do artigo.
 
 ## 3. Contexto bibliográfico e delimitação do problema
 

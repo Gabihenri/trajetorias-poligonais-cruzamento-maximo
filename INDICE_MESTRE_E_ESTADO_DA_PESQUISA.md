@@ -284,3 +284,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **Correção M6 — auditoria das câmaras v<0 (11/12/2026):** os testemunhos numéricos A/C anunciados no documento de parametrização não foram reproduzidos ao impor simultaneamente os sinais dos fatores lineares e estão retirados. Testes amostrais de margem não produziram testemunho nas amostras concluídas; D ficou incompleta. Nenhuma câmara foi provada viável ou inviável em geral. Ver M6/auditoria_reprodutibilidade_viabilidade_linear_camaras_v_negativo.md.
+
+
+**Correção crítica M6 (11/12/2026):** a parametrização dos menores em A,...,E é bilinear, não linear. A proposta de programação linear e os testes amostrais descritos como lineares ficam invalidados. Normalização válida m0=0,m4=1 reduz as câmaras v<0 a A: 0<y<x<z<1; B: 0<y<z<x<1; C: y<0<x<z<1; D: y<0<z<x<1. Duas condições internas (F2,F3) são automáticas. Ver M6/correcao_parametrizacao_bilinear_camaras_v_negativo.md.

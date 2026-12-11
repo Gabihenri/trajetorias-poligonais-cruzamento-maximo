@@ -1,92 +1,65 @@
-> **RETIFICADO — consultar a versão corrigida.** O sinal do determinante ([P_i,P_j]=y_i y_j(m_i-m_j)) está correto, mas a dedução dos sinais de (q_i) neste documento está invertida. A relação correta é (operatorname{sgn}(q_i)=operatorname{sgn}(h_{i-1})), resultando, no regime (v<0), em (m_4<m_2<m_3<m_0<m_1). Ver `M6/certificado_racional_admissibilidade_dez_cruzamentos.md`.
-
-# Correção crítica do sinal do determinante na parametrização radial — M6
+# Correção definitiva dos sinais na parametrização radial — M6
 
 **Data:** 11/12/2026  
-**Classificação:** correção algébrica fundamental. Invalida a parametrização de inclinações normalizadas dos documentos recentes sobre v<0.
+**Estado:** versão corrigida; consultar também o certificado racional de admissibilidade.
 
-## 1. Determinante correto
+## 1. Convenção correta
 
-Para
+Para (P_i=(y_i m_i,y_i)) e ([P_i,P_j]=x_i y_j-y_i x_j),
 [
-P_i=(x_i,y_i)=(y_i m_i,y_i),
+[P_i,P_j]=y_i y_j(m_i-m_j).
 ]
-e convenção ([P_i,P_j]=x_i y_j-y_i x_j), temos
-[
-oxed{[P_i,P_j]=y_i y_j(m_i-m_j).}
-]
-A fórmula usada anteriormente, (y_i y_j(m_j-m_i)), tem sinal invertido.
-
-## 2. Reparametrização correta
-
-Mantendo
-[
-(y_0,ldots,y_4)=(A,-B,C,-D,E),quad A,B,C,D,E>0,
-]
-e (P_5=(0,0)), obtemos:
+Com (y=(A,-B,C,-D,E)), (A,ldots,E>0), e (P_5=(0,0)):
 [
 egin{aligned}
-q_1&=AB(m_1-m_0),&
-q_2&=BC(m_2-m_1),&
-q_3&=CD(m_3-m_2),\
-u&=AC(m_0-m_2),&
-v&=AD(m_3-m_0),&
-w&=BD(m_1-m_3),\
-h_0&=AE(m_0-m_4),&
-h_1&=BE(m_4-m_1),\
-h_2&=CE(m_2-m_4),&
-h_3&=DE(m_4-m_3).
+h_0&=AE(m_0-m_4),&h_1&=-BE(m_1-m_4),\
+h_2&=CE(m_2-m_4),&h_3&=-DE(m_3-m_4),\
+q_1&=-AB(m_0-m_1),&
+q_2&=-BC(m_1-m_2),&
+q_3&=-CD(m_2-m_3).
 end{aligned}
 ]
 
-Do sistema de sinais já estabelecido:
+## 2. Sinais corretos
+
+Os cruzamentos (S_icap S_5), para i=1,2,3, exigem
 [
-(h_0,h_1,h_2,h_3)=(+,-,+,-),
-quad(q_1,q_2,q_3)=(-,+,-).
+q_i(q_i+h_i-h_{i-1})<0.
 ]
-Concluímos:
+Como (h_0,h_1,h_2,h_3) alternam sinais, resulta
 [
-m_0>m_4,quad m_1>m_4,quad m_2>m_4,quad m_3>m_4,
+operatorname{sgn}(q_i)=operatorname{sgn}(h_{i-1}),
 ]
+não o sinal oposto que constava em documentos anteriores.
+
+Escolhendo por reflexão (h_0>0):
 [
-m_1<m_0,quad m_2>m_1,quad m_3<m_2.
+(h_0,h_1,h_2,h_3)=(+,-,+,-),quad
+(q_1,q_2,q_3)=(+,-,+).
 ]
-No regime v<0, como (v=AD(m_3-m_0)), também temos
+Os h_i implicam (m_i>m_4) para i=0,1,2,3. Os q_i implicam
 [
-m_3<m_0.
+m_1>m_0,quad m_1>m_2,quad m_3>m_2.
 ]
-Portanto, as restrições estritas corretas são:
+No regime (v=[P_0,P_3]<0), como (v=-AD(m_0-m_3)), obtemos (m_0>m_3). Portanto:
 [
-oxed{m_4<m_i (i=0,1,2,3),quad m_1<m_0,quad m_3<m_2,quad m_3<m_0.}
+oxed{m_4<m_2<m_3<m_0<m_1.}
 ]
-
-## 3. Normalização afim e cinco ordens
-
-Como (m_0>m_4), a transformação
+Normalizando por transformação afim positiva:
 [
-mmapstorac{m-m_4}{m_0-m_4}
+m_4=0,quad m_1=1,quad 0<m_2<m_3<m_0<1.
 ]
-preserva a ordem e permite normalizar (m_4=0,m_0=1). As outras três inclinações ficam em (0,1), com restrições (m_1<1), (m_3<m_2), (m_3<1).
 
-Há exatamente cinco ordens estritas compatíveis:
-1. (m_1<m_3<m_0<m_2);
-2. (m_1<m_3<m_2<m_0);
-3. (m_3<m_1<m_0<m_2);
-4. (m_3<m_1<m_2<m_0);
-5. (m_3<m_2<m_1<m_0).
+## 3. Correções aos documentos anteriores
 
-A lista resulta da enumeração das extensões lineares das três relações (m_1<m_0), (m_3<m_2), (m_3<m_0). Igualdades entre inclinações formam fronteiras adicionais e devem ser analisadas separadamente em sequências assintóticas.
+Ficam invalidadas as deduções que usavam ((q_1,q_2,q_3)=(-,+,-)), as quatro câmaras derivadas disso e a lista de condições automáticas baseada nesses sinais. Não usar os antigos resultados de viabilidade associados a essas câmaras.
 
-## 4. Estado lógico e cautelas
+## 4. Construção racional de verificação
 
-A fórmula anterior de determinante tinha sinal invertido, invalidando as quatro câmaras e a normalização m0=0,m4=1. Uma dedução intermediária também inverteu o sinal de q2; a afirmação temporária de uma única ordem foi retirada.
+O documento `M6/certificado_racional_admissibilidade_dez_cruzamentos.md` apresenta uma trajetória com
+[
+(m_0,m_1,m_2,m_3,m_4)=(9/10,1,7/10,17/20,0),
+]
+dez cruzamentos próprios e distintos, confirmando a consistência da ordenação corrigida.
 
-A normalização correta é (m_4=0,m_0=1), com cinco ordens acima. Isso é apenas uma redução combinatória das inclinações, não prova viabilidade nem inviabilidade.
-
-Antes de qualquer busca ou conclusão:
-- reescrever todas as condições de cruzamento com as fórmulas corrigidas;
-- verificar os parâmetros interiores dos cruzamentos com S6;
-- verificar distinção dos pontos e ausência de concorrência tripla;
-- não reutilizar testemunhos, testes ou conclusões das câmaras antigas.
-
-**Conclusão:** a classificação correta no regime v<0 contém cinco ordens estritas, não quatro nem uma. A6 permanece em aberto.
+**Conclusão:** a ordem correta no regime analisado é (m_4<m_2<m_3<m_0<m_1). A correção não resolve o ótimo angular (A_6).

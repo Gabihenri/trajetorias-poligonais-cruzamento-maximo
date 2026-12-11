@@ -5,6 +5,14 @@ import sympy as sp
 angles = [sp.pi * k / 10 for k in range(9)]
 normals = [sp.Matrix([-sp.sin(t), sp.cos(t)]) for t in angles]
 directions = [sp.Matrix([sp.cos(t), sp.sin(t)]) for t in angles]
+
+# Endpoint vectors must lie on the first and ninth support lines.
+first_extension = sp.Matrix([-1, 0])
+last_extension = sp.Matrix([-sp.cos(sp.pi / 5), sp.sin(sp.pi / 5)])
+assert sp.simplify(sp.det(sp.Matrix.hstack(directions[0], first_extension))) == 0
+assert sp.simplify(directions[0].dot(first_extension)) < 0
+assert sp.simplify(sp.det(sp.Matrix.hstack(directions[8], last_extension))) == 0
+assert sp.simplify(directions[8].dot(last_extension)) > 0
 offsets = [
     sp.Rational(819, 1000), -1, 1, -1, 1, -1, 1, -1,
     sp.Rational(819, 1000),

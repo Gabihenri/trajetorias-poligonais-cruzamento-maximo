@@ -180,3 +180,8 @@ Refinamento: no regime v≥0, a identidade de Plücker e as cotas u>v+p3, w>v+p1
 ## Regime v<0: inclinações radiais e partição de Plücker (11/12/2026)
 
 Com m_i=x_i/y_i, as alternâncias dos y_i e h_i implicam m_i<m4 para i=0,1,2,3. Os sinais q1<0,q2>0,q3<0 dão m1>m0, m1>m2 e m3>m2. Além disso, v<0 equivale a m3>m0. Escrevendo t=−v>0, Plücker dá uw=p1p3−p2t, separando três regimes: u,w com mesmo sinal, produto zero ou sinais opostos, conforme t seja menor, igual ou maior que p1p3/p2. Ainda não há contradição. Documento: [regime_v_negativo_ordenacao_inclinacoes_padrao_135.md](regime_v_negativo_ordenacao_inclinacoes_padrao_135.md).
+
+
+## Classificação das ordens de inclinações no regime v<0 (11/12/2026)
+
+As restrições m1>m0, m1>m2, m3>m2 e m3>m0 deixam duas comparações livres: m2 versus m0 e m3 versus m1. Resultam quatro ordens: (A) m0<m2<m1<m3, (B) m0<m2<m3<m1, (C) m2<m0<m1<m3, (D) m2<m0<m3<m1. A e D dão uw>0 e exigem t=−v<p1p3/p2; B e C dão uw<0 e exigem t>p1p3/p2. Nenhum caso foi eliminado. Ver [classificacao_ordens_inclinacoes_regime_v_negativo.md](classificacao_ordens_inclinacoes_regime_v_negativo.md).

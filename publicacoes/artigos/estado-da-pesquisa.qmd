@@ -57,9 +57,38 @@ A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right),
 
 As demonstrações completas, hipóteses e verificadores devem ser consultados nos diretórios específicos de cada caso; este resumo não os substitui.
 
-### 2.2 Caso em investigação
+### 2.2 Caso \(M=7\): classificação parcial
 
-Para **\(M=7\)** há um limite superior parcial e certificados computacionais relativos a classes formalizadas de configurações. Ainda não está demonstrada a exaustividade da classificação global de ordens e componentes, nem está consolidada neste manuscrito uma prova completa de atingimento. Portanto, não se declara aqui \(A_7=\sqrt{2}/2\) como teorema.
+Para **\(M=7\)**, a pesquisa contém a classificação de 63 padrões de sinais dos 35 determinantes na normalização \(0<p<1<q<r<s<v\), 63 testemunhas racionais e certificados de inviabilidade para sistemas específicos. Esses resultados são válidos dentro das classes e hipóteses formalizadas nos respectivos verificadores.
+
+Ainda falta provar que a normalização cobre todos os tipos de ordem globais e integrar a classificação das condições de interioridade e das componentes admissíveis. Portanto, a igualdade \(A_7=\sqrt2/2\), registrada historicamente como candidata, **não é apresentada como teorema global**.
+
+### 2.3 Caso \(M=8\): limite superior e não atingibilidade
+
+Para oito segmentos, os quatro segmentos ímpares são dois a dois não consecutivos. Suas quatro direções no círculo projetivo de comprimento \(\pi\) têm separação angular mínima \(\alpha=\arcsin(a(P))\). Os quatro gaps cíclicos somam \(\pi\), logo \(4\alpha\leq\pi\) e
+\[
+A_8\leq\sin(\pi/4)=\frac{\sqrt2}{2}.
+\]
+O mesmo empacotamento aplicado aos segmentos pares, junto às restrições cruzadas, caracteriza o padrão direcional necessário à igualdade.
+
+A igualdade não pode ocorrer em uma trajetória admissível. O padrão rígido força \(S_1\) e \(S_2\) a terem a mesma reta-suporte, com interiores disjuntos pela proibição de sobreposição colinear consecutiva. Entretanto, \(S_4\) é obrigado a cruzar propriamente ambos. Como sua reta-suporte encontra a reta comum em um único ponto, esse ponto teria de pertencer aos dois interiores disjuntos, contradição.
+
+Assim, \(a(P)<\sqrt2/2\) para toda trajetória admissível. **Isso não determina o supremo**: continua em aberto se \(A_8=\sqrt2/2\) sem atingimento, ou se existe uma cota superior estritamente menor. A não atingibilidade e o problema de sequências quase ótimas são tratados separadamente no diretório M8.
+
+### 2.4 Caso \(M=9\): máximo atingido
+
+Para nove segmentos, os cinco segmentos ímpares \(S_1,S_3,S_5,S_7,S_9\) são dois a dois não consecutivos. Suas cinco direções distintas no círculo projetivo têm gaps que somam \(\pi\), portanto algum gap não excede \(\pi/5\). Segue que
+\[
+A_9\leq\sin(\pi/5)=\sin36^\circ.
+\]
+
+A construção inferior usa nove retas-suporte com direções \(0^\circ,18^\circ,\ldots,144^\circ\) e offsets racionais. Os vértices internos são interseções de retas consecutivas; os extremos são prolongados ao longo das direções das retas extremas. A escolha correta do último vetor de extensão é \(10(-\cos(\pi/5),\sin(\pi/5))\), paralelo à direção \(144^\circ\) da nona reta.
+
+O certificado algébrico verifica 91 margens de interioridade nos sete segmentos internos, 28 margens nos dois segmentos extremos e 84 determinantes de triplas não nulos. Esses testes asseguram os 28 cruzamentos próprios e distintos, desde que o verificador seja executado com sucesso. As nove direções têm separação projetiva mínima \(36^\circ\), e a construção atinge a cota superior:
+\[
+\boxed{A_9=\sin36^\circ, \quad\text{com máximo atingido}.}
+\]
+O script M9/verificadores/verificar_A9.py está integrado à validação contínua; o resultado de execução correspondente deve ser preservado junto à versão do manuscrito.
 
 ### 2.3 Resultado combinatório geral
 

@@ -120,3 +120,8 @@ O teorema corrigido estabelece **18 incidências de coalescência**: 5 para (S1,
 ## Grafo das coalescências: seis componentes
 
 As 18 coalescências corrigidas cobrem todos os 21 cruzamentos obrigatórios. O grafo de incidências é uma floresta com seis componentes conexas, de tamanhos 3, 4, 4, 3, 4 e 3. Em qualquer limite subsequencial de uma sequência quase ótima normalizada, os cruzamentos de cada componente convergem ao mesmo ponto. Assim, os 21 cruzamentos se organizam em no máximo seis grupos de concentração. Documento: `grafo_coalescencias_21_cruzamentos_seis_componentes.md`.
+
+
+## Perfil local dos cruzamentos por segmento
+
+A partição dos 21 cruzamentos em seis componentes induz um perfil local: cada um dos oito segmentos tem cruzamentos incidentes em exatamente três componentes. Em qualquer limite subsequencial quase ótimo normalizado, os cruzamentos de cada componente convergem ao mesmo ponto; portanto, cada segmento tem no máximo três posições-limite de cruzamento. A ordem dos três blocos não foi determinada e blocos diferentes podem ainda coincidir no limite. Ver `perfil_local_cruzamentos_por_segmento.md`.

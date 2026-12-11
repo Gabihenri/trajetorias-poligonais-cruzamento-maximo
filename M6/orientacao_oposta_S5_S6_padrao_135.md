@@ -42,26 +42,30 @@ t_i u_6=-r_i u_5+o(r_i).
 
 ## 3. Orientação necessária
 
-Como X_i está na semirreta de S6 que parte de P5, existe t_i>0 com
+Escreva
 \[
-X_i-P5=t_i u6,
+Y_i-P_5=-r_i u_5,\qquad X_i-P_5=t_i u_6,
 \]
-onde u6 é o vetor unitário orientado de P5 para P6. A estimativa anterior implica
+com r_i=|P5Y_i|>0, t_i>0, u5=(P5-P4)/|S5| e u6=(P6-P5)/|S6|. Pela estimativa relativa,
 \[
-t_i u6=-\lambda_i|S5|u5+o(|S5|).
+t_i u_6=-r_i u_5+o(r_i).
 \]
-Como \lambda_i>0 e t_i>0, necessariamente
+Dividindo por r_i e tomando normas, t_i/r_i→1. Tomando produtos escalares com u5, obtemos
 \[
-u6\cdot u5\to-1.
+(t_i/r_i)(u_6\cdot u_5)\to-1,
 \]
-Ou seja, os vetores orientados P4→P5 e P5→P6 tornam-se opostos. A mera paralelidade não orientada não bastava: o raio de S6 tem de apontar para o lado de P5 ocupado por S5.
+e, portanto,
+\[
+u_6\cdot u_5\to-1.
+\]
+Os vetores orientados P4→P5 e P5→P6 tornam-se opostos. A conclusão usa a orientação dos segmentos, não apenas a direção projetiva módulo pi.
 
-A demonstração não exige que \lambda_i fique afastado de zero; a estimativa relativa o(|S5|) continua válida mesmo se os cruzamentos em S5 se aproximarem de P5.
+## 4. Limites lógicos do resultado
 
-## 4. O que ainda não se conclui
+Não foi demonstrada nenhuma preservação geral da ordem dos pontos Y_i e X_i. A aplicação que associa a cada transversal S_i seus dois pontos de interseção com as retas-suporte não é uma projeção central de centro P5: esse centro pertence às duas retas, tornando tal projeção degenerada. Portanto, qualquer afirmação de ordem entre Y_1,Y_2,Y_3 e X_1,X_2,X_3 deve ser provada por determinantes ou por uma parametrização explícita, e não por esse argumento.
 
-A projeção central de centro P5 entre as duas retas-suporte leva Y_i a X_i. Como os raios relevantes são assintoticamente coincidentes e todos os segmentos S_i são transversais, essa correspondência projetiva é estritamente monótona no intervalo considerado; portanto, preserva a ordem dos pontos Y_i e X_i. Essa preservação é uma correspondência geométrica, não uma restrição adicional sobre a ordem dos índices i. Tampouco exclui que todos os cruzamentos X_i se aproximem de P5 com parâmetros tendendo a zero. Portanto, não prova que o padrão {1,3,5} seja impossível e não determina A6.
+A restrição u6·u5→−1 também não fixa a ordem dos índices i, nem exclui que todos os cruzamentos X_i se aproximem de P5 com parâmetros tendendo a zero. Assim, não prova que o padrão {1,3,5} seja impossível e não determina A6.
 
 ## 5. Próxima consequência a testar
 
-Com S6 orientado para o raio de S5, os cruzamentos X_1,X_2,X_3 ficam, em escala relativa a |S5|, próximos dos cruzamentos Y_1,Y_2,Y_3. A próxima análise deve comparar a ordem de Y_1,Y_2,Y_3 ao longo de S5 com a ordem de X_1,X_2,X_3 ao longo de S6 e incorporar o cruzamento X_4=S4∩S6, usando os sinais dos determinantes de orientação dos extremos.
+Como X_i e Y_i pertencem à mesma transversal S_i e |X_i-Y_i|=o(|P5Y_i|), a próxima análise deve escrever as coordenadas orientadas das quatro transversais e testar diretamente os sinais dos determinantes dos pares de segmentos. Não se presume qualquer preservação de ordem.

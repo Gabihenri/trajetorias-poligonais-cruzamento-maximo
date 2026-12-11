@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera exatamente os 32 sistemas de interioridade para uma ordem de inclinações.
+"""Gera os 32 sistemas para um representante artificial igualmente espaçado da ordem.\n\nATENÇÃO: não classifica a célula inteira de ordem; magnitudes de t_i-t_j importam.
 
 Uso:
   python gerar_sistemas_interioridade_ordem.py 1,2,3,4,5,6,7
@@ -36,7 +36,7 @@ def subtract(u, v):
 
 
 def build_system(order, bits):
-    rank = {label: pos for pos, label in enumerate(order)}
+    # Escolha artificial t_i = posição de i na ordem. Não é uniforme na célula.\n    rank = {label: pos for pos, label in enumerate(order)}
     rows = []
     labels = []
     for i, bit in zip(range(2, 7), bits):

@@ -124,3 +124,38 @@ Assim, após esta redução, as únicas fronteiras que ainda precisam de expans�
 \qquad\text{ou}\qquad
 \boxed{K_4=K_5=K_6.}
 \]
+
+
+## 8. Correção de auditoria — a suposta incompatibilidade entre (4,6) e (5,7) é inválida
+
+**Retificação importante:** a versão anterior desta nota atribuiu incorretamente os coeficientes do par (4,6) às variáveis \(K_i=v_{ix}+v_{iy}\). A tabela simbólica completa de 21 pares mostra que esses coeficientes dependem de
+\[
+L_i=v_{ix}-v_{iy},
+\]
+e não de \(K_i\).
+
+Para o par (4,6), os três coeficientes de ordem 2 relevantes são
+\[
+-2(L_4-L_5),\quad -2(L_4-L_6),\quad -2(L_5-L_6).
+\]
+Logo seu primeiro teste de lados opostos exige
+\[
+(L_4-L_5)(L_4-L_6)<0,
+\]
+isto é, \(L_4\) está entre \(L_5\) e \(L_6\).
+
+Para o par (5,7), os coeficientes do segundo teste são
+\[
+K_4-K_6,\quad K_5-K_6,
+\]
+e exigem
+\[
+(K_4-K_6)(K_5-K_6)<0.
+\]
+Esta última condição diz que \(K_6\) está entre \(K_4\) e \(K_5\).
+
+Como \(L_i\) e \(K_i\) são combinações lineares independentes das coordenadas de \(V_i\), essas condições não são contraditórias. Portanto, a alegada eliminação da câmara regular e a redução de fronteiras que dependia dela ficam **revogadas**.
+
+A única conclusão segura permanece sendo a análise separada de cada família de condições: as restrições em \(L\) vindas do par (4,6), as restrições em \(K\) vindas de (5,7), (5,8), (6,8), e as condições envolvendo \(v_{iy}\) e determinantes de ordem superior. Não há, neste ponto, eliminação do ramo totalmente degenerado.
+
+A seção 7, que classificava igualdades entre \(K_4,K_5,K_6\) como fronteiras remanescentes de uma contradição com (4,6), também deve ser lida como superada: suas conclusões não decorrem do par (4,6).

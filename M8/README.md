@@ -19,3 +19,10 @@ a menos de rotação/reflexão e reordenação de origem angular.
 Documento da prova: [limite_superior_rigidez_direcional.md](limite_superior_rigidez_direcional.md).
 
 **Em aberto:** limite inferior, existência de família quase ótima, atingibilidade e possível contradição geométrica para o padrão rígido. Não declarar \(A_8=\sqrt2/2\) ainda.
+
+
+## Não atingibilidade — 11/12/2026
+
+Foi demonstrado que nenhuma trajetória admissível atinge (\sqrt2/2). Na igualdade angular, (S_1,S_2) são colineares consecutivos sem sobreposição, enquanto (S_4) teria de cruzar propriamente ambos; uma única transversal não pode intersectar a reta-suporte comum em dois pontos interiores distintos. Prova: `nao_atingibilidade_limite_sqrt2_2.md`.
+
+Isso não determina o supremo: (A_8) ainda pode ser (\sqrt2/2) não atingido.

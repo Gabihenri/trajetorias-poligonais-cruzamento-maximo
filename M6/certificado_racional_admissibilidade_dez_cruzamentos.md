@@ -103,3 +103,27 @@ Isto fornece uma construção racional certificada e um limite inferior explíci
 Está demonstrada, por aritmética racional exata, a existência de uma trajetória admissível com seis segmentos e o máximo combinatório de dez cruzamentos próprios, todos distintos. A construção serve também como teste de regressão para os critérios determinantes e para a parametrização corrigida.
 
 Não altera o limite superior (A_6lesqrt3/2), nem decide se esse limite é o supremo. O candidato numérico anterior próximo de (sqrt3/2) continua sendo uma questão separada e ainda precisa de coordenadas exatas e certificado completo.
+
+
+## 6. Parâmetros afins exatos das interseções
+
+Para tornar explícito que cada interseção está no interior dos segmentos, escrevemos
+[
+P_{i-1}+t(P_i-P_{i-1})=P_{j-1}+s(P_j-P_{j-1}).
+]
+Os parâmetros exatos obtidos por resolução racional são:
+
+| Par | (t) no primeiro segmento | (s) no segundo segmento |
+|---|---:|---:|
+| (1,3) | (5423/20012) | (7965/10006) |
+| (1,4) | (496189/1482396) | (2041/247066) |
+| (1,5) | (1/3) | (121/122) |
+| (1,6) | (5/14) | (27/112) |
+| (2,4) | (986207/1449387) | (1621/53681) |
+| (2,5) | (15/22) | (2603/2684) |
+| (2,6) | (3/5) | (81/100) |
+| (3,5) | (3780/3797) | (231590/231617) |
+| (3,6) | (270/271) | (27/10840) |
+| (4,6) | (1/1831) | (1037/73240) |
+
+Todos os vinte parâmetros são estritamente entre zero e um. Portanto, cada cruzamento está no interior dos dois segmentos, não apenas nas retas-suporte. Os pontos listados na seção 3 são dois a dois distintos, completando o certificado de admissibilidade.

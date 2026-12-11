@@ -81,3 +81,8 @@ Se \(S_5^\ast=\{P_4^\ast\}\) e \(S_6^\ast,S_7^\ast,S_8^\ast\) forem não degener
 ## Ramo S5*=0: cruzamento (3,7)
 
 Se além de \(S_5^\ast=0\), os segmentos-limite \(S_3^\ast,S_4^\ast,S_7^\ast\) forem não degenerados, os suportes de \(S_3^\ast,S_4^\ast\) coincidem. Como \(P_4^\ast\in S_7^\ast\), a interseção dos suportes diagonais distintos é \(P_4^\ast\). O cruzamento obrigatório (3,7) implica \(P_4^\ast\in S_3^\ast\), forçando sobreposição positiva de \(S_3^\ast,S_4^\ast\). Ainda não é contradição; subcasos degenerados de S3/S4 seguem abertos. Documento: `ramo_S5_zero_cruzamento_3_7.md`.
+
+
+## Ramo S5*=0: incompatibilidade dos cruzamentos (1,3) e (2,7)
+
+Se \(S_1^\ast,S_2^\ast,S_3^\ast,S_4^\ast,S_7^\ast\) forem não degenerados, o cruzamento obrigatório (1,3) força \(P_2^\ast\in S_1^\ast\), logo \(P_2^\ast\) fica estritamente entre \(P_0^\ast,P_1^\ast\). Já \(P_4^\ast\in S_7^\ast\) e a geometria das retas-limite implicam que o cruzamento (2,7) só pode convergir ao ponto \(T\) além de \(P_2^\ast\), na semirreta oposta a \(P_1^\ast\). Portanto \(T\notin S_2^\ast=[P_1^\ast,P_2^\ast]\), contradição. Assim, o ramo \(S_5^\ast=0\) exige degeneração adicional entre \(S_1^\ast,S_2^\ast,S_3^\ast,S_4^\ast,S_7^\ast\). Documento: `ramo_S5_zero_cruzamentos_1_3_e_2_7.md`.

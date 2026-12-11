@@ -51,6 +51,6 @@ jobs:
         with:
           name: apresentacao-parcial-revealjs
           path: |
-            publicacoes/apresentacao-parcial.html
+            publicacoes/_site/apresentacao-parcial.html
             publicacoes/figuras/*.svg
           if-no-files-found: error

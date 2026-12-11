@@ -73,7 +73,9 @@ O mesmo empacotamento aplicado aos segmentos pares, junto às restrições cruza
 
 A igualdade não pode ocorrer em uma trajetória admissível. O padrão rígido força \(S_1\) e \(S_2\) a terem a mesma reta-suporte, com interiores disjuntos pela proibição de sobreposição colinear consecutiva. Entretanto, \(S_4\) é obrigado a cruzar propriamente ambos. Como sua reta-suporte encontra a reta comum em um único ponto, esse ponto teria de pertencer aos dois interiores disjuntos, contradição.
 
-Assim, \(a(P)<\sqrt2/2\) para toda trajetória admissível. **Isso não determina o supremo**: continua em aberto se \(A_8=\sqrt2/2\) sem atingimento, ou se existe uma cota superior estritamente menor. A não atingibilidade e o problema de sequências quase ótimas são tratados separadamente no diretório M8.
+Assim, \\(a(P)<\\sqrt2/2\\) para toda trajetória admissível. A cota inferior foi fechada por uma família racional explícita \\(P_i(\\varepsilon)=P_i^*+\\varepsilon U_i\\), com \\(a(P(\\varepsilon))\\to\\sqrt2/2\\). O certificado simbólico exato verifica os 21 cruzamentos próprios, a distinção dos pontos de cruzamento, a ausência de concorrências triplas, a não colinearidade dos pares consecutivos e a não degenerescência dos segmentos para todo \\(\\varepsilon>0\\) suficientemente pequeno. Em particular, \\(S_2(\\varepsilon)=(3985648\\varepsilon/10^6,0)\\) é exatamente horizontal. Portanto,
+\\[\\boxed{A_8=\\frac{\\sqrt2}{2},\\quad\\text{com supremo não atingido}.}\\]
+A construção e o verificador estão em `M8/construcao_limite_A8_raiz2_sobre_2_nao_atingido.md` e `M8/verificadores/verificar_familia_limite_A8.py`; a reprodução independente está registrada em `M8/auditorias/auditoria_independente_familia_limite_A8.md`. A verificação computacional da família não substitui a demonstração angular da cota superior nem a prova geométrica de não atingibilidade.
 
 ### 2.4 Caso \(M=9\): máximo atingido
 

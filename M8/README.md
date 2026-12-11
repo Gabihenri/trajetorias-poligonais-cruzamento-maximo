@@ -51,3 +51,8 @@ Normalizando o maior segmento para comprimento 1 e transladando \(P_0\) à orige
 ## Ordem unilateral de Q5,...,Q8
 
 Sob compactação e com \(S_3^\ast\) não degenerado, os cruzamentos obrigatórios de \(S_3\) com \(S_5,S_6,S_7,S_8\) implicam que os quatro pontos-limite \(Q_5,Q_6,Q_7,Q_8\) pertencem à mesma semirreta fechada de \(L\), com origem em \(P_2^\ast\). Em coordenadas \(P_2^\ast=(0,0)\), \(L\) eixo x e \(S_3^\ast\subset y=x\), todos os parâmetros \(q_j\) pertencem ao intervalo entre 0 e a extremidade de \(S_3^\ast\). Documento: `ordem_unilateral_Q5_Q8.md`.
+
+
+## Coalescência dos pares finais
+
+Se \(S_5^\ast,S_6^\ast,S_7^\ast,S_8^\ast\) forem não degenerados, a rigidez angular e os vértices compartilhados implicam suportes coincidentes para \(S_5^\ast,S_6^\ast\) e para \(S_7^\ast,S_8^\ast\). Logo \(Q_5=Q_6\) e \(Q_7=Q_8\). Os quatro cruzamentos obrigatórios entre os dois pares convergem ao único encontro dos dois suportes-limite. Isso é colapso no limite, não contradição com admissibilidade finita. Documento: `coalescencia_Q5_Q6_Q7_Q8.md`.

@@ -41,3 +41,8 @@ Para uma sequência quase ótima com normalização limitada e afastamento trans
 ## Degeneração obrigatória de S1 com S3
 
 Em qualquer sequência quase ótima cujos vértices convirjam e cujos segmentos-limite \(S_1,S_3\) sejam não degenerados, o cruzamento próprio obrigatório de \(S_1\) com \(S_3\) converge ao vértice \(P_2\), extremidade de \(S_3\). Logo não sobrevive como cruzamento próprio no limite. Isso exclui limites compactos não degenerados desse tipo, mas não sequências não compactas ou degeneradas. Documento: `degeneracao_cruzamento_S1_S3.md`.
+
+
+## Compactação e concentração de cruzamentos — ressalva lógica
+
+Normalizando o maior segmento para comprimento 1 e transladando \(P_0\) à origem, toda sequência possui subsequência convergente. O cruzamento obrigatório \(S_1\cap S_3\) converge a \(P_2^\ast\), extremidade de \(S_3^\ast\). **Isso não força, por si só, que \(S_1^\ast\) ou \(S_3^\ast\) tenha comprimento zero**: cruzamentos próprios finitos podem convergir a extremidades. Se \(S_1^\ast\) degenera, seis segmentos-limite \(S_3^\ast,\ldots,S_8^\ast\) contêm seu ponto; se \(S_3^\ast\) degenera, cinco segmentos-limite \(S_1^\ast,S_5^\ast,\ldots,S_8^\ast\) contêm seu ponto. Ver `compactacao_e_concentracao_de_cruzamentos.md`.

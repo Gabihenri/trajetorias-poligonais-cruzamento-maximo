@@ -310,3 +310,8 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 ## Atualização M6 — 11/12/2026
 
 A testemunha racional quase ótima está certificada em `M6/testemunha_racional_quase_otima_086602537.md`. O diagnóstico da estrutura geométrica está em `M6/estrutura_assintotica_testemunha_quase_otima.md`. A testemunha dá limite inferior rigoroso 0.8660253749169021..., mas não prova a igualdade (A_6=\sqrt3/2). O modelo-limite identificado tem três classes de direção separadas por 60° e degeneração (P_4\to P_2); ainda falta construir uma família admissível perturbativa e provar todas as desigualdades.
+
+
+## Avanço adicional M6 — família interpolante
+
+Família explícita racional (P(e)) admissível para todo (0<e\le1), com dez cruzamentos próprios e ausência de concorrência tripla provadas por determinantes polinomiais e contagem exata de raízes. Ver `M6/familia_interpolante_admissivel_limite_funcional.md` e script `M6/verificar_familia_interpolante.py`. Novo limite inferior (A_6\ge0.8660253749169611\ldots). A lacuna até (sqrt3/2) persiste; as direções-limite ainda não são exatamente equiespaçadas.

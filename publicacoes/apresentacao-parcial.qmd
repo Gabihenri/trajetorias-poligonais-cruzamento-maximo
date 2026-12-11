@@ -177,22 +177,72 @@ A separação entre experimento e demonstração é parte do resultado científi
 
 ---
 
-## Caso \(M=7\): investigação em andamento
+## Caso \\(M=7\\): classificação global ainda em aberto
 
-O repositório registra o candidato
-\[
-A_7=\frac{\sqrt2}{2}
-\]
-como atingido, mas a documentação também registra pendências que impedem apresentar aqui a igualdade como teorema global definitivamente fechado.
+O valor
+\\[
+A_7=\\frac{\\sqrt2}{2}
+\\]
+aparece em registros anteriores como candidato, mas **não está demonstrado como resultado global**. Não o apresentamos como máximo nem como supremo estabelecido.
 
-Resultados parciais recuperados:
+Resultados parciais efetivamente certificados:
 
-- classificação de 63 padrões de sinais na normalização estudada;
-- 63 testemunhas racionais com verificações de interioridade;
-- certificados de inviabilidade para sistemas específicos;
-- investigação de direções simétricas e gaps variáveis.
+- classificação de 63 padrões de sinais dos 35 determinantes na normalização \\(0<p<1<q<r<s<v\\);
+- 63 testemunhas racionais, com as condições de interioridade verificadas;
+- certificados de inviabilidade para subconjuntos específicos de assinaturas e orientações;
+- verificações exatas de simetria e de direções fixas.
 
-**Pendente:** provar que a normalização cobre todos os tipos de ordem globais e concluir a classificação de admissibilidade e das componentes. Não confundir classificação de sinais com classificação global das trajetórias.
+**Pendências:** provar que a normalização cobre todos os tipos de ordem globais, integrar todas as condições de interioridade na classificação e distinguir assinaturas algébricas de regiões e componentes conexas. Os 63 padrões não representam uma classificação global de todas as trajetórias.
+
+---
+
+## Caso \\(M=8\\): limite superior e não atingibilidade
+
+**Resultados demonstrados**
+\\[
+A_8\\leq\\frac{\\sqrt2}{2},
+\\qquad
+a(P)<\\frac{\\sqrt2}{2}
+\\quad\\text{para toda trajetória admissível.}
+\\]
+
+O limite superior decorre do empacotamento das quatro direções ímpares e das quatro pares no círculo projetivo. A hipótese de igualdade força um padrão rígido de direções, com pares consecutivos colineares.
+
+Esse padrão é incompatível com a exigência de cruzamentos próprios: um mesmo segmento teria de cruzar dois segmentos consecutivos de mesma reta-suporte, cujos interiores são disjuntos.
+
+**O que ainda não se conclui:** a não atingibilidade não implica que o supremo seja menor que \\(\\sqrt2/2\\). Continua em aberto se existe uma família admissível quase ótima.
+
+<small>Provas: M8/limite_superior_rigidez_direcional.md e M8/nao_atingibilidade_limite_sqrt2_2.md.</small>
+
+---
+
+## Caso \\(M=9\\): máximo atingido
+
+**Teorema demonstrado**
+\\[
+\\boxed{A_9=\\sin(36^\\circ)=\\sin(\\pi/5),\\qquad
+\\text{máximo atingido}.}
+\\]
+
+A cota superior vem dos cinco segmentos ímpares, cujas direções são dois a dois não consecutivas. Como os cinco gaps no círculo projetivo somam \\(\\pi\\), algum deles não excede \\(\\pi/5\\).
+
+A construção usa nove retas com direções
+\\[
+0^\\circ,18^\\circ,36^\\circ,54^\\circ,72^\\circ,
+90^\\circ,108^\\circ,126^\\circ,144^\\circ.
+\\]
+Offsets racionais determinam os vértices consecutivos; os extremos são escolhidos de modo a conter todos os cruzamentos obrigatórios.
+
+A certificação algébrica verifica:
+
+- 91 margens estritamente positivas nos sete segmentos internos;
+- 28 margens positivas nos dois segmentos extremos;
+- 84 determinantes de triplas não nulos, garantindo a distinção dos cruzamentos;
+- ausência de segmentos degenerados e de pares consecutivos colineares.
+
+Assim, os 28 pares não consecutivos cruzam propriamente em pontos distintos e o funcional vale exatamente \\(\\sin36^\\circ\\).
+
+<small>Demonstração: M9/demonstracao_A9_sin36_atingido.md. Verificador: M9/verificadores/verificar_A9.py. A execução documentada é local, não em CI.</small>
 
 ---
 
@@ -248,7 +298,7 @@ As referências completas são geradas a partir do arquivo BibTeX compartilhado 
 
 - A fórmula geral conjecturada Aₘ = sin(π/⌈M/2⌉) ainda requer fechamento da construção admissível e da não atingibilidade nos casos pertinentes.
 - Em M = 7, a cobertura global dos tipos de ordem e a classificação completa da geometria permanecem pendentes.
-- Os casos M ≥ 8 precisam ser apresentados individualmente, conforme o nível de prova disponível.
+- Em M = 8, o limite superior e a não atingibilidade estão provados, mas o valor do supremo permanece aberto.\n- Em M = 9, o máximo \\(A_9=\\sin36^\\circ\\) está demonstrado e atingido.
 - A revisão bibliográfica ainda não autoriza uma afirmação de ineditismo.
 
 A apresentação não transforma evidência numérica em teorema nem extrapola resultados particulares.

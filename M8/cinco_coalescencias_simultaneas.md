@@ -28,7 +28,7 @@ Escreva \(u_1^{(n)},u_2^{(n)}\) para vetores unitários nas direções de \(S_1^
 X_j^{(n)}(t)=A_j^{(n)}+t w_j^{(n)}.
 \]
 
-Sejam \(t_{j,1}^{(n)}\) e \(t_{j,2}^{(n)}\) os parâmetros das interseções dessa reta com as retas-suporte de \(S_1^{(n)}\) e \(S_2^{(n)}\), respectivamente. A identidade determinantal para duas retas dá
+Sejam \(t_{j,1}^{(n)}\) e \(t_{j,2}^{(n)}\) os parâmetros das interseções dessa reta com as retas-suporte de \(S_1^{(n)}\) e \(S_2^{(n)}\), respectivamente. Como \(P_2^{(n)}-P_1^{(n)}\) é paralelo a \(u_2^{(n)}\), a identidade determinantal para as duas retas dá
 \[
 |t_{j,1}^{(n)}-t_{j,2}^{(n)}|
 =

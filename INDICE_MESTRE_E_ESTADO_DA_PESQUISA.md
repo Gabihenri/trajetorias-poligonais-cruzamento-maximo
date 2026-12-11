@@ -248,3 +248,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — orientação relativa S5/S6 no padrão {1,3,5}:** os cruzamentos de S1,S2,S3 com ambos S5 e S6, combinados com a estabilidade angular, obrigam os vetores orientados P4→P5 e P5→P6 a serem assintoticamente opostos. O cruzamento em S5 está no raio que parte de P5 para P4; o cruzamento em S6 está no raio P5→P6, e a distância entre esses dois pontos em cada S_i é o(|S5|). Restrição necessária, ainda sem contradição global. Documento: M6/orientacao_oposta_S5_S6_padrao_135.md. A6 permanece em aberto.
+
+
+**M6 — fortalecimento da orientação S5/S6:** a lei dos senos dá |X_i−Y_i|/|P5Y_i| = |sin angle(S5,S6)|/|sin angle(S_i,S6)|→0 para i=1,2,3. Isso justifica a orientação oposta dos vetores P4→P5 e P5→P6 sem exigir distância mínima dos cruzamentos a P5. A projeção central de centro P5 preserva a ordem dos pontos correspondentes, mas não determina a ordem dos índices. Documento: M6/orientacao_oposta_S5_S6_padrao_135.md. A6 segue em aberto.

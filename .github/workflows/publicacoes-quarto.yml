@@ -8,6 +8,8 @@ on:
       - "publicacoes/**"
       - "M6/**"
       - "M7/**"
+      - "M8/**"
+      - "M9/**"
       - ".github/workflows/publicacoes-quarto.yml"
   workflow_dispatch:
 

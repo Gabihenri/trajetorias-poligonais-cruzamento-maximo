@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
-"""Certificado simbólico para una familia admisible de 8 segmentos con a(P)->sqrt(2)/2.
+"""Exact SymPy certificate for an admissible M=8 family with a(P)->sqrt(2)/2.
 
-Requiere sympy. No usa aritmética de punto flotante.
+Requires sympy. All coordinates and polynomial checks use exact rationals.
 """
 import sympy as sp
 from itertools import combinations
 
 e = sp.symbols("e", positive=True)
-
-# P_i(e) = P_i^* + e U_i, i=0,...,8.
 base = [
     (1, 0), (0, 0), (0, 0), (-1, -1), (0, 0),
     (0, -1), (0, 0), (1, -1), (-1, 1),
@@ -16,7 +14,9 @@ base = [
 U = [
     (0, 0),
     (sp.Rational(-1992569, 1000000), sp.Rational(37917, 62500)),
-    (sp.Rational(1993079, 1000000), sp.Rational(122911, 200000)),
+    # The y-coordinate is deliberately identical to U[1][1].
+    # Thus S_2 is exactly horizontal for every e>0.
+    (sp.Rational(1993079, 1000000), sp.Rational(37917, 62500)),
     (sp.Rational(-329531, 250000), sp.Rational(-50951, 250000)),
     (sp.Rational(1162313, 1000000), sp.Rational(835379, 500000)),
     (sp.Rational(1438493, 1000000), sp.Rational(-11183, 200000)),
@@ -33,7 +33,7 @@ def det(a, b):
     return sp.expand(a[0] * b[1] - a[1] * b[0])
 
 def lead0(poly):
-    """Return (lowest exponent, its coefficient) at e=0."""
+    """Return (lowest exponent, coefficient) at e=0, or None for zero."""
     poly = sp.Poly(sp.expand(poly), e)
     if poly.is_zero:
         return None
@@ -46,8 +46,7 @@ def numerator(expr):
 segments = {i: (P[i-1], P[i]) for i in range(1, 9)}
 pairs = [(i, j) for i in range(1, 9) for j in range(i + 2, 9)]
 
-# 1) The 42 strict side-separation products have negative first nonzero
-# coefficient at e=0. Hence all are negative for every sufficiently small e>0.
+# 1) Proper crossings: both side-separation products must be negative.
 products = {}
 for i, j in pairs:
     A, B = segments[i]
@@ -64,7 +63,7 @@ for pair, pair_products in products.items():
         lead = lead0(product)
         assert lead is not None and lead[1] < 0, (pair, lead)
 
-# 2) Construct all 21 pairwise intersection points as rational functions.
+# 2) The 21 pairwise intersection points as rational functions of e.
 X = {}
 for i, j in pairs:
     A, B = segments[i]
@@ -72,19 +71,14 @@ for i, j in pairs:
     v, w = B - A, D - C
     denominator = det(v, w)
     t = sp.factor(det(C - A, w) / denominator)
-    point = sp.Matrix([sp.factor(A[k] + t * v[k]) for k in range(2)])
-    X[(i, j)] = point
+    X[(i, j)] = sp.Matrix([sp.factor(A[k] + t * v[k]) for k in range(2)])
 
-# 3) The 21 intersection points are pairwise distinct for all sufficiently
-# small positive e: for every pair, at least one coordinate difference has
-# a nonzero numerator polynomial at e=0.
+# 3) Pairwise distinctness of all 21 crossing points.
 for p, q in combinations(pairs, 2):
     differences = [numerator(X[p][k] - X[q][k]) for k in range(2)]
     assert any(lead0(d) is not None for d in differences), (p, q)
 
-# 4) No third segment line passes through any of the 21 crossing points
-# for sufficiently small positive e. This is stronger than excluding a
-# third segment through the crossing point: we exclude even its supporting line.
+# 4) No third supporting line passes through any crossing point.
 for (i, j), point in X.items():
     for k in range(1, 9):
         if k in (i, j):
@@ -93,14 +87,13 @@ for (i, j), point in X.items():
         collinearity_numerator = numerator(det(B - A, point - A))
         assert lead0(collinearity_numerator) is not None, ((i, j), k)
 
-# 5) Consecutive segment directions are not collinear for sufficiently
-# small positive e, so consecutive segments cannot overlap on a line.
+# 5) Consecutive segments are not collinear.
 for k in range(1, 8):
     v = P[k] - P[k-1]
     w = P[k+1] - P[k]
     assert lead0(det(v, w)) is not None, k
 
-# 6) All segments are nondegenerate for sufficiently small positive e.
+# 6) All segments are nondegenerate for sufficiently small e>0.
 for i in range(1, 9):
     v = P[i] - P[i-1]
     if i == 2:
@@ -108,6 +101,12 @@ for i in range(1, 9):
     else:
         assert any(sp.simplify(c.subs(e, 0)) != 0 for c in v)
 
+# 7) Crucial exact direction check: S2 is horizontal, not merely close.
+s2 = P[2] - P[1]
+assert sp.simplify(s2[1]) == 0
+assert sp.simplify(s2[0] - e * sp.Rational(3985648, 1000000)) == 0
+
 print("OK: 21 pairs, 42 strict crossing products, 210 distinctness tests,")
 print("126 no-third-line tests, 7 adjacent noncollinearity tests.")
+print("S2 is exactly horizontal: (3985648/1000000 * e, 0).")
 print("All conditions hold for every sufficiently small positive epsilon.")

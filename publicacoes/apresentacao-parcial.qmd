@@ -1,0 +1,255 @@
+---
+title: "Trajetórias Poligonais de Cruzamento Máximo"
+subtitle: "Formulação do problema e resultados parciais"
+author: "Leandro Sabino dos Santos"
+lang: pt-BR
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    show-slide-number: all
+    controls: true
+    progress: true
+    transition: fade
+    center: false
+    math: mathjax
+    width: 1280
+    height: 720
+---
+
+## Motivação e pergunta central
+
+- Considere uma trajetória poligonal no plano.
+- Exigimos que **todo par de segmentos não consecutivos se cruze propriamente**.
+- Entre todas as trajetórias admissíveis com (M) segmentos, queremos maximizar o menor seno do ângulo entre essas direções.
+
+**Pergunta:** quão bem separados angularmente podem ficar todos os pares de segmentos que precisam se cruzar?
+
+---
+
+## Objeto geométrico
+
+Seja
+\[
+P_0\to P_1\to\cdots\to P_M,
+\qquad S_i=P_{i-1}P_i.
+\]
+
+Denotamos por \(\theta_i\) a direção de \(S_i\), considerada módulo \(\pi\), pois uma reta não possui orientação privilegiada.
+
+O problema combina duas exigências:
+
+1. incidência geométrica dos segmentos finitos;
+2. otimização angular das direções.
+
+---
+
+## Admissibilidade
+
+Uma trajetória é admissível quando:
+
+1. todos os segmentos são não degenerados;
+2. todo par não consecutivo \((S_i,S_j)\), com \(|i-j|\geq2\), tem um cruzamento próprio;
+3. cada cruzamento pertence ao interior dos dois segmentos;
+4. os pontos de cruzamento são dois a dois distintos;
+5. não há concorrência de três ou mais segmentos;
+6. não há sobreposição colinear, inclusive entre segmentos consecutivos.
+
+**Atenção:** cruzamento das retas-suporte não basta. É necessário verificar os parâmetros estritamente entre 0 e 1 nos dois segmentos.
+
+---
+
+## Funcional angular
+
+Definimos
+\[
+a(P)=\min_{\substack{1\leq i<j\leq M\\j-i\geq2}}
+|\sin(\theta_i-\theta_j)|.
+\]
+
+E o valor extremal:
+\[
+A_M=\sup_{P\in\mathcal C_M}a(P),
+\]
+onde \(\mathcal C_M\) é a classe das trajetórias admissíveis com \(M\) segmentos.
+
+Como o seno absoluto mede a separação angular entre duas direções de retas, maximizar \(a(P)\) significa evitar pares de direções não consecutivas quase paralelas.
+
+---
+
+## Uma ferramenta: círculo projetivo
+
+As direções de retas pertencem ao círculo \(\mathbb R/\pi\mathbb Z\), de comprimento angular \(\pi\).
+
+Para três direções, pelo menos um dos três intervalos circulares consecutivos tem comprimento no máximo \(\pi/3\). Consequentemente, entre essas três direções existe um par cujo seno absoluto é no máximo
+\[
+\sin(\pi/3)=\frac{\sqrt3}{2}.
+\]
+
+Essa observação fornece limites superiores quando escolhemos trios de segmentos dois a dois não consecutivos.
+
+---
+
+## Caso \(M=4\): supremo igual a 1
+
+**Resultado demonstrado**
+\[
+\boxed{A_4=1,\qquad\text{supremo não atingido}.}
+\]
+
+Uma família explícita, para \(0<d<1/3\), é
+\[
+\begin{aligned}
+P_0&=(2,-2d),&P_1&=(0,0),\\
+P_2&=(1,d),&P_3&=(1,-3d),\\
+P_4&=(1-d^2,3d).
+\end{aligned}
+\]
+
+Os três pares não consecutivos cruzam propriamente, com pontos distintos. O funcional tende a 1 quando \(d\to0^+\), mas nenhum membro da família atinge 1.
+
+<small>Prova e verificador: M4/demonstracao_A4_familia_e_supremo.md.</small>
+
+---
+
+## Caso \(M=5\): máximo atingido
+
+**Resultado demonstrado**
+\[
+\boxed{A_5=\frac{\sqrt3}{2},\qquad\text{máximo atingido}.}
+\]
+
+A construção exata possui direções, módulo \(\pi\),
+\[
+0^\circ,\ 30^\circ,\ 60^\circ,\ 90^\circ,\ 120^\circ.
+\]
+
+Os seis pares não consecutivos cruzam propriamente em seis pontos distintos. Os senos absolutos relevantes são \(\sqrt3/2\) ou 1; portanto, o mínimo é \(\sqrt3/2\).
+
+<small>Coordenadas, parâmetros de interseção e prova: M5/demonstracao_A5_construcao_exata.md.</small>
+
+---
+
+## Caso \(M=6\): supremo não atingido
+
+**Resultado registrado como demonstrado e auditado**
+\[
+\boxed{A_6=\frac{\sqrt3}{2},\qquad\text{supremo não atingido}.}
+\]
+
+A prova combina:
+
+- limite superior universal obtido com os trios \((S_1,S_3,S_5)\) e \((S_2,S_4,S_6)\);
+- uma família interpolante admissível;
+- verificação exata de 40 determinantes de cruzamento e 20 determinantes de concorrência;
+- transformação linear invertível que leva as três direções-limite a \(0^\circ,60^\circ,120^\circ\);
+- prova de que nenhuma trajetória admissível finita atinge o limite.
+
+<small>Prova: M6/prova_A6_raiz3_sobre_2_por_transformacao_linear.md. Auditoria: M6/auditoria_independente_prova_A6_raiz3_sobre_2.md.</small>
+
+---
+
+## O papel da computação em \(M=6\)
+
+O experimento de 1.000 trajetórias é evidência computacional, não é a prova de \(A_6\).
+
+A conclusão angular vem da família interpolante certificada e do argumento geométrico do limite superior e da não atingibilidade.
+
+A auditoria independente reproduziu:
+
+- 10 pares não consecutivos;
+- 40 determinantes de orientação;
+- 20 determinantes de concorrência tripla;
+- ausência de raízes proibidas no intervalo do parâmetro.
+
+A separação entre experimento e demonstração é parte do resultado científico.
+
+---
+
+## Caso \(M=7\): investigação em andamento
+
+O repositório registra o candidato
+\[
+A_7=\frac{\sqrt2}{2}
+\]
+como atingido, mas a documentação também registra pendências que impedem apresentar aqui a igualdade como teorema global definitivamente fechado.
+
+Resultados parciais recuperados:
+
+- classificação de 63 padrões de sinais na normalização estudada;
+- 63 testemunhas racionais com verificações de interioridade;
+- certificados de inviabilidade para sistemas específicos;
+- investigação de direções simétricas e gaps variáveis.
+
+**Pendente:** provar que a normalização cobre todos os tipos de ordem globais e concluir a classificação de admissibilidade e das componentes. Não confundir classificação de sinais com classificação global das trajetórias.
+
+---
+
+## Resultado combinatório separado: número máximo de cruzamentos
+
+O número de pares não consecutivos é
+\[
+Q(M)=\binom M2-(M-1)
+=\frac{(M-1)(M-2)}2.
+\]
+
+Há uma construção explícita inteira, válida para todo \(M\geq3\), que faz todos esses pares se cruzarem propriamente em pontos distintos.
+
+Uma família de pontos de suporte é
+\[
+C_k=(k,k^2+\tfrac{k^3}{10M^3}),
+\qquad k=0,\ldots,M,
+\]
+visitados na ordem dos índices pares seguida dos ímpares.
+
+Após homotetia, as coordenadas são inteiras. A prova exclui concorrências triplas por determinantes.
+
+**Escopo:** este teorema é combinatório; não determina \(A_M\).
+
+<small>Prova: M3_M30_construcoes_maximas/demonstracao_geral_existencia_M_todo.md.</small>
+
+---
+
+## O que ainda não está concluído
+
+- A fórmula geral conjecturada para \(A_M\) ainda requer fechamento da construção admissível e da não atingibilidade nos casos pertinentes.
+- Em \(M=7\), a cobertura global dos tipos de ordem e a classificação completa da geometria permanecem pendentes.
+- Os casos \(M\geq8\) precisam ser apresentados individualmente, conforme o nível de prova disponível.
+- A revisão bibliográfica ainda não autoriza uma afirmação de ineditismo.
+
+A apresentação não transforma evidência numérica em teorema nem extrapola resultados particulares.
+
+---
+
+## Síntese dos resultados apresentados
+
+| Caso | Conclusão editorial |
+|---|---|
+| \(M=4\) | \(A_4=1\), supremo não atingido — demonstrado |
+| \(M=5\) | \(A_5=\sqrt3/2\), máximo atingido — demonstrado |
+| \(M=6\) | \(A_6=\sqrt3/2\), supremo não atingido — prova e auditoria registradas |
+| \(M=7\) | investigação parcial; igualdade não promovida aqui a teorema global |
+| Todo \(M\geq3\) | máximo combinatório \(Q(M)\) — demonstrado |
+
+---
+
+## Próximas etapas científicas
+
+1. Reproduzir as figuras diretamente das coordenadas exatas e dos verificadores.
+2. Executar os verificadores em checkout limpo e registrar ambiente, comando e saída.
+3. Consolidar a auditoria bibliográfica e a terminologia relacionada.
+4. Fechar as pendências globais de \(M=7\).
+5. Avançar nos casos seguintes sem extrapolar a fórmula conjecturada.
+
+---
+
+## Encerramento
+
+O problema possui uma estrutura dupla:
+
+- **combinatória:** quantos cruzamentos próprios podem ser impostos simultaneamente;
+- **angular:** quão grande pode ser o menor seno entre direções não consecutivas.
+
+A primeira parte dispõe de uma construção geral para todo \(M\geq3\). A segunda já possui resultados demonstrados em casos específicos, mas sua teoria geral permanece em desenvolvimento.
+
+**A distinção entre o que foi provado, o que foi certificado computacionalmente e o que continua conjectural é central para a apresentação.**

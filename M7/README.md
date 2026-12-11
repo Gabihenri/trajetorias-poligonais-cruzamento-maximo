@@ -32,3 +32,8 @@ A dualidade Q_i=(t_i,z_i) ↔ L_i: y=t_i x-z_i permite testar diretamente se cad
 A redução anterior que substituía cada inclinação por sua posição inteira não preservava os denominadores das abscissas de interseção e, portanto, não era um filtro global por ordem. Foi substituída pela formulação semialgébrica com inclinações reais variáveis em [formulacao_semialgebrica_global_inclinacoes.md](demonstracoes/formulacao_semialgebrica_global_inclinacoes.md).
 
 Para cada uma das 2.520 células de ordem e 32 orientações, o sistema contém 40 desigualdades bilineares estritas de interioridade e 35 condições de não concorrência. A formulação está estabelecida; sua decisão exaustiva ainda não foi executada. Os geradores que fixam as inclinações em posições inteiras são apenas testes de uma seção particular, não certificados de cobertura global.
+
+
+## Redução por simetria — 2026-12-11
+
+A reversão da trajetória, acompanhada da normalização da orientação horizontal, induz uma involução nas 2.520 ordens de inclinação. O verificador registra 24 ordens fixas e 1.248 órbitas de tamanho dois, totalizando 1.272 órbitas. Isso reduz a enumeração por simetria sem substituir inclinações reais por posições inteiras. Ver demonstracao [reducao_simetria_reversao.md](demonstracoes/reducao_simetria_reversao.md) e script [simetria_reversao_ordens.py](verificadores/simetria_reversao_ordens.py). A redução não decide realizabilidade das órbitas.

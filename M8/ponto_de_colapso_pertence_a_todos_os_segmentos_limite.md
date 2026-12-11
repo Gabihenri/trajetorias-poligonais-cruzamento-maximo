@@ -64,7 +64,7 @@ De fato, se \(R_r\ne Q\), a convexidade dos segmentos e as inclusões \(Q,R_r\in
 \]
 um segmento de comprimento positivo.
 
-Assim, cada par consecutivo da configuração-limite ou se encontra em \(Q\), ou retr percorre um trecho comum não degenerado. A segunda possibilidade não contradiz a admissibilidade das trajetórias finitas: a condição de não sobreposição não é necessariamente preservada no limite.
+Assim, cada par consecutivo da configuração-limite ou se encontra em \(Q\), ou se sobrepõem ao longo de um trecho comum não degenerado. A segunda possibilidade não contradiz a admissibilidade das trajetórias finitas: a condição de não sobreposição não é necessariamente preservada no limite.
 
 ## Consequência para a investigação
 

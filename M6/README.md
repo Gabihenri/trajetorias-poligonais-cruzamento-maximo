@@ -208,3 +208,8 @@ Para P_i=(y_i m_i,y_i), o determinante correto é [P_i,P_j]=y_i y_j(m_i−m_j), 
 
 
 **Retificação da correção do sinal radial (11/12/2026):** além de corrigir [Pi,Pj]=yi yj(mi−mj), também foi corrigida a leitura de q2. As relações corretas são m1<m0, m2>m1, m3<m2, e v<0 implica m3<m0; com m4=0,m0=1 restam cinco ordens estritas, listadas em [correcao_critica_sinal_determinante_parametrizacao_radial.md](correcao_critica_sinal_determinante_parametrizacao_radial.md). A afirmação intermediária de uma única ordem foi retirada.
+
+
+## Sistema determinantal corrigido: quatro ordens e cinco desigualdades (11/12/2026)
+
+Com [Pi,Pj]=yi yj(mi−mj), normalizando m4=0,m0=1, as condições são 0<x=m1<1, 0<z=m3<1, y=m2>x,z. Há quatro ordens estritas, conforme y<1 ou y>1 e x<z ou z<x. Das nove expressões distintas do sistema interno, F2,F3,F6,F7 são automáticas; restam F1>0,F4>0,F5<0,F8<0,F9>0. Documento: [sistema_corrigido_normalizado_quatro_ordens.md](sistema_corrigido_normalizado_quatro_ordens.md).

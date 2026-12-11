@@ -12,44 +12,46 @@ L_i:-\sin(\theta_i)x+\cos(\theta_i)y=c_i
 \]
 tais que todos os cruzamentos exigidos ocorram no interior dos segmentos delimitados pelas interseções com as retas consecutivas.
 
-## Formulação linear
+## Coordenada de cruzamento
 
-Seja \(d_i=(\cos\theta_i,\sin\theta_i)\), vetor tangente unitário à reta \(L_i\). Para \(j\ne i\), denote por
+Na reta \(L_i\), use o vetor tangente unitário \(d_i=(\cos\theta_i,\sin\theta_i)\). A coordenada tangencial da interseção com \(L_j\) é
 \[
-t_{ij}=d_i\cdot(L_i\cap L_j)
+t_{ij}=\frac{c_i\cos(\theta_j-\theta_i)-c_j}
+{\sin(\theta_j-\theta_i)}.
 \]
-a coordenada tangencial do cruzamento na reta \(L_i\). Como a interseção de duas retas com direções fixas é linear nos offsets, cada \(t_{ij}\) é uma função linear de \(c_i,c_j\).
+Esta expressão é linear nos offsets para as direções fixadas.
 
-Para cada segmento interno \(S_i\), os extremos são \(L_{i-1}\cap L_i\) e \(L_i\cap L_{i+1}\). Escolhida uma orientação \(\sigma_i\in\{-1,+1\}\), todas as interseções não consecutivas precisam satisfazer
+## Condições de interioridade
+
+Para cada segmento interno \(S_i\), todas as coordenadas \(t_{ij}\), com \(j\notin\{i-1,i,i+1\}\), precisam ficar estritamente entre \(t_{i,i-1}\) e \(t_{i,i+1}\). Escolhida uma orientação \(\sigma_i\in\{-1,+1\}\), as condições são
 \[
 \sigma_i(t_{ij}-t_{i,i-1})>0,
 \qquad
-\sigma_i(t_{i,i+1}-t_{ij})>0
+\sigma_i(t_{i,i+1}-t_{ij})>0.
 \]
-para todo \(j\notin\{i-1,i,i+1\}\). Uma margem comum \(\delta>0\) transforma as desigualdades estritas em um problema de viabilidade linear.
 
-## Resultado computacional
+Os dois segmentos extremos também impõem condições: para \(S_1\), todos os cruzamentos com \(L_3,\ldots,L_{13}\) precisam estar do mesmo lado de \(P_1=L_1\cap L_2\); para \(S_{13}\), todos os cruzamentos com \(L_1,\ldots,L_{11}\) precisam estar do mesmo lado de \(P_{12}=L_{12}\cap L_{13}\). Essas condições permitem que os endpoints livres sejam prolongados para além do último cruzamento em cada extremo.
 
-Foi resolvido o problema de programação linear para todas as
+## Correção da enumeração
+
+A primeira versão do script enumerava apenas as orientações dos onze segmentos internos (\(2^{11}\)) e omitia as condições dos dois segmentos extremos. Portanto, aquela contagem não constituía uma auditoria completa.
+
+O script foi corrigido em M13/scripts/auditoria_offsets_lp.py. A versão corrigida enumera todas as
 \[
-2^{11}=2048
+2^{13}=8192
 \]
-escolhas de orientação dos segmentos internos \(S_2,\ldots,S_{12}\) (índices matemáticos começando em 1). Em cada caso, foi exigida margem comum estritamente positiva. Nenhuma combinação foi considerada viável.
+combinações de orientação, incluindo os dois segmentos extremos, e exige uma margem comum positiva. Na execução independente com SciPy/HiGHS, nenhuma combinação foi considerada estritamente viável.
 
-Foi feita também uma checagem reduzida usando apenas os cruzamentos com as retas de índices \(i-2\) e \(i+2\), quando existentes. Também não houve combinação viável.
+## Classificação e limitações
 
-## Reprodutibilidade e limitações
+**Resultado: evidência numérica completa para o modelo linear de offsets com as direções fixadas, não prova exata.** O cálculo usa coeficientes trigonométricos em ponto flutuante. Não foi produzido certificado exato de Farkas no campo algébrico correspondente.
 
-A auditoria independente foi executada com scipy.optimize.linprog (HiGHS), usando coeficientes trigonométricos em ponto flutuante. Uma variável de translação foi fixada por \(c_1=0\), sem perda de generalidade, e a variável de margem foi maximizada sob as desigualdades lineares.
+A conclusão permitida é somente: o LP numérico não encontrou offsets que realizem a configuração angular uniforme exata. Não se pode afirmar impossibilidade matemática sem certificado exato.
 
-**Classificação: evidência numérica, não prova.** Não foi produzido certificado racional/exato de Farkas, e os coeficientes envolvem senos e cossenos de múltiplos de \(\pi/14\). Portanto, a ausência de solução numérica não deve ser anunciada como impossibilidade matemática demonstrada.
+Além disso, mesmo que a configuração exata não seja realizável, isso não exclui uma sequência de trajetórias admissíveis com direções e offsets variáveis que se aproxime da configuração angular de igualdade. Logo, não determina se \(A_{13}\) é igual à cota superior como supremo.
 
-## O que permanece em aberto
+## Próximas tarefas
 
-1. Produzir certificado exato de inviabilidade para a configuração angular de igualdade, idealmente no campo real ciclotômico associado a \(\pi/14\).
-2. Se a igualdade exata for impossível, investigar se há uma sequência de direções e offsets admissíveis convergindo para ela. A não atingibilidade não implica que a cota não seja o supremo.
-3. Determinar o valor efetivo de \(A_{13}\).
-
-## Interpretação
-
-O sistema linear captura as condições de interioridade dos cruzamentos para os onze segmentos internos. Os segmentos extremos podem ser prolongados após a escolha dos offsets, mas isso não corrige uma falha de interioridade em qualquer segmento interno. A auditoria é, portanto, um teste necessário para a realização da configuração de igualdade, não uma solução do problema angular de M13.
+1. Gerar certificado de inviabilidade exato no campo real algébrico gerado pelos valores trigonométricos de múltiplos de \(\pi/14\).
+2. Investigar famílias admissíveis com direções que tendam à configuração uniforme, sem exigir offsets convergentes.
+3. Determinar o valor de \(A_{13}\), distinguindo máximo atingido, supremo não atingido e cota não ótima.

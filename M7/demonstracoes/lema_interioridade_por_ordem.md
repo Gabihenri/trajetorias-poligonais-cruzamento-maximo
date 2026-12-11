@@ -29,7 +29,7 @@ D_{ijk}=(t_k-t_i)(z_j-z_i)-(t_j-t_i)(z_k-z_i).
 Uma subtração direta fornece a identidade
 \[
 x_{ij}-x_{ik}
-=\frac{D_{ijk}}{(t_i-t_j)(t_i-t_k)}.
+=-\frac{D_{ijk}}{(t_i-t_j)(t_i-t_k)}.
 \]
 
 Em particular, para \(k=i-1\) e \(k=i+1\),
@@ -88,9 +88,9 @@ Analogamente, na reta \(L_7\), deve existir \(\varepsilon_7\in\{-1,+1\}\) tal qu
 \]
 Essas são dez desigualdades adicionais, agrupadas em dois sinais comuns. Como
 \[
-x_{ij}-x_{ik}=\frac{D_{ijk}}{(t_i-t_j)(t_i-t_k)},
+x_{ij}-x_{ik}=-\frac{D_{ijk}}{(t_i-t_j)(t_i-t_k)},
 \]
-elas também podem ser expressas exatamente por sinais de determinantes e diferenças de inclinações.
+elas também podem ser expressas exatamente por sinais de determinantes e diferenças de inclinações. O sinal global negativo é absorvido pela escolha de \(\varepsilon_1\) ou \(\varepsilon_7\).
 
 Portanto, a redução completa da interioridade exige vinte condições para as cinco retas internas **e** as dez condições de semieixo para as duas retas extremas. A contagem de trinta condições é uma contagem de incidências ordenadas (cada cruzamento é verificado em cada reta que o contém), não de trinta cruzamentos distintos.
 

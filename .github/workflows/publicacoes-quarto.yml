@@ -45,6 +45,8 @@ jobs:
           python M7/verificadores/verificar_interioridade_63.py
           python M7/verificadores/verificar_69_testemunhas_segmentos_finitos.py
           python M7/verificadores/verificar_gordan_universais_gaps_72.py
+      - name: Auditar simetria dos 72 certificados universais M7
+        run: python M7/verificadores/auditar_simetria_certificados72.py
           python M7/verificadores/enumerar_padroes_sinais_ordens.py
           python M7/verificadores/verificar_32_orientacoes_ordem_crescente.py
           python M7/verificadores/verificar_67_testemunhas_t_crescente.py

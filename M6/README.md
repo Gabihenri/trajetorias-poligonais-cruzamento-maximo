@@ -127,3 +127,13 @@ Foi retirada a afirmação de que a correspondência Y_i=S_i∩S5 ↔ X_i=S_i∩
 ## Sistema determinantal do padrão {1,3,5} — 11/12/2026
 
 Fixando P5=(0,0) e S6 como eixo horizontal, os cruzamentos S1,...,S4 com S6 impõem y0>0, y1<0, y2>0, y3<0, y4>0. Os seis cruzamentos internos da cadeia curta são expressos por doze desigualdades estritas usando D(A,B,C)=det(B−A,C−A), com critério de sinais opostos em cada par de extremos. Os quatro interceptos com S6 têm abscissas xi_i=(x_{i−1}y_i−x_i y_{i−1})/(y_i−y_{i−1}), distintas dois a dois. Essa é uma formulação algébrica exata, ainda sem prova de inconsistência. Ver [sistema_determinantes_cruzamentos_padrao_135.md](sistema_determinantes_cruzamentos_padrao_135.md).
+
+
+## Redução dos sinais dos cruzamentos com S5 — padrão {1,3,5} (11/12/2026)
+
+Para i=1,2,3, o cruzamento próprio de Si=P_{i-1}P_i com S5=P4P5, onde P5=(0,0), equivale exatamente a
+[
+D(P_{i-1},P_i,P_4)[P_{i-1},P_i]<0,qquad
+[P_{i-1},P_4][P_i,P_4]<0.
+]
+Definindo h_j=[P_j,P4], a segunda família implica h0,h1,h2,h3 não nulos e alternados em sinal. Assim, P0,P1,P2,P3 alternam os semiplanos da reta-suporte de S5, além da alternância dos semiplanos da reta S6 já conhecida. A primeira família de desigualdades continua essencial e não foi eliminada. É uma redução exata de sinais, não uma contradição assintótica; A6 permanece em aberto. Ver [reducao_sinais_cruzamentos_com_S5_padrao_135.md](reducao_sinais_cruzamentos_com_S5_padrao_135.md).

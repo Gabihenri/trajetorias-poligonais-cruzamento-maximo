@@ -6,20 +6,35 @@ Foi demonstrado o limite superior
 \[
 A_8\le\frac{\sqrt2}{2}.
 \]
-A prova usa os quatro segmentos ímpares e os quatro pares: cada classe forma um conjunto de quatro direções mutuamente separadas no círculo projetivo de circunferência angular \(\pi\).
-
-Se a igualdade angular ocorrer, as direções ímpares e pares precisam ser equiespaçadas. As restrições cruzadas forçam o mesmo alinhamento:
+A prova usa os quatro segmentos ímpares e os quatro pares, cada classe contendo quatro direções mutuamente separadas no círculo projetivo de circunferência angular \(\pi\). Se houver igualdade, a rigidez angular força
 \[
 (\theta_1,\ldots,\theta_8)
 \equiv(0,0,\pi/4,\pi/4,\pi/2,\pi/2,3\pi/4,3\pi/4)
-\pmod\pi,
+\pmod\pi.
 \]
-a menos de rotação/reflexão e reordenação de origem angular.
+Documento: [limite_superior_rigidez_direcional.md](limite_superior_rigidez_direcional.md).
 
-Documento da prova: [limite_superior_rigidez_direcional.md](limite_superior_rigidez_direcional.md).
+## Fechamento do supremo — 11/12/2026
 
-**Em aberto:** limite inferior, existência de família quase ótima, atingibilidade e possível contradição geométrica para o padrão rígido. Não declarar \(A_8=\sqrt2/2\) ainda.
+A cota inferior foi fechada por uma família racional explícita. Na versão corrigida, o segmento colapsante \(S_2\) é exatamente horizontal:
+\[
+S_2(\varepsilon)=\left(\frac{3985648}{10^6}\varepsilon,0\right).
+\]
+O verificador simbólico certifica os 21 cruzamentos próprios, 210 testes de distinção dos pontos, 126 testes de exclusão de terceira reta, os sete pares consecutivos não colineares e a não degenerescência dos oito segmentos para todo \(\varepsilon>0\) suficientemente pequeno.
 
+As direções-limite são
+\[
+(0,0,\pi/4,\pi/4,\pi/2,\pi/2,3\pi/4,3\pi/4)\pmod\pi,
+\]
+logo \(a(P(\varepsilon))\to\sqrt2/2\). Com a cota superior, conclui-se
+\[
+\boxed{A_8=\sqrt2/2.}
+\]
+O supremo não é atingido, pelo argumento geométrico abaixo.
+
+Construção: M8/construcao_limite_A8_raiz2_sobre_2_nao_atingido.md.  
+Verificador: M8/verificadores/verificar_familia_limite_A8.py.  
+Auditoria/correção: M8/auditoria_independente_correcao_direcao_S2.md.
 
 ## Não atingibilidade — 11/12/2026
 

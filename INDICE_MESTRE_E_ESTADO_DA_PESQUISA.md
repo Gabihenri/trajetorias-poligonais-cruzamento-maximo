@@ -281,3 +281,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — fatores geométricos nas câmaras de inclinação v<0 (11/12/2026):** com y=(A,−B,C,−D,E), A,...,E>0, os determinantes foram expressos como produtos de módulos e diferenças de inclinação. Para inclinações fixadas, os fatores das condições internas são lineares nos módulos, permitindo análise de viabilidade estrita. Busca aleatória encontrou testemunhos para as câmaras A e C, mas não B e D; ausência em amostra não é prova de inviabilidade. Documento: M6/fatores_geometricos_ordens_inclinacoes_regime_v_negativo.md.
+
+
+**Correção M6 — auditoria das câmaras v<0 (11/12/2026):** os testemunhos numéricos A/C anunciados no documento de parametrização não foram reproduzidos ao impor simultaneamente os sinais dos fatores lineares e estão retirados. Testes amostrais de margem não produziram testemunho nas amostras concluídas; D ficou incompleta. Nenhuma câmara foi provada viável ou inviável em geral. Ver M6/auditoria_reprodutibilidade_viabilidade_linear_camaras_v_negativo.md.

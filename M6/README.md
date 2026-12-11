@@ -259,3 +259,8 @@ Foi construída uma transformação linear invertível (T) que leva as três dir
 - Prova: `prova_A6_raiz3_sobre_2_por_transformacao_linear.md`.
 - Família e verificador: `familia_interpolante_admissivel_limite_funcional.md`, `verificar_familia_interpolante.py`.
 - A transformação é exata em (\mathbb Q(\sqrt3)); (w=\alpha u+\beta v), (Tu=-2\beta(1,0)), (Tv=\alpha(1,\sqrt3)).
+
+
+## Auditoria independente — 11/12/2026
+
+A família interpolante e a transformação linear foram reproduzidas independentemente em SymPy: 40 determinantes de cruzamento sem raízes em (0<e<1), 20 determinantes de concorrência tripla sem raízes, seis segmentos não degenerados e pares consecutivos não colineares para (e>0). Relatório: `auditoria_independente_prova_A6_raiz3_sobre_2.md`. A conclusão (A_6=\sqrt3/2), supremo não atingido, usa a definição geral que proíbe sobreposição colinear também entre segmentos consecutivos.

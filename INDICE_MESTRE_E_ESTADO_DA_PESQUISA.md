@@ -320,3 +320,8 @@ Família explícita racional (P(e)) admissível para todo (0<e\le1), com dez cru
 ## Conclusão de M6 — 11/12/2026
 
 **Teorema:** (A_6=\sqrt3/2), supremo não atingido. A família interpolante racional é admissível em todo (e\in(0,1]), conforme verificador simbólico; transformação linear invertível em (\mathbb Q(\sqrt3)) leva as três direções-limite a (0°,60°,120°), logo o funcional tende a (\sqrt3/2). Prova detalhada: `M6/prova_A6_raiz3_sobre_2_por_transformacao_linear.md`.
+
+
+## Auditoria independente de M6 — 11/12/2026
+
+A prova (A_6=\sqrt3/2), supremo não atingido, foi submetida a reprodução independente: os 40 determinantes de cruzamento e 20 determinantes de concorrência tripla não têm raízes em (0<e<1); segmentos não degenerados e pares consecutivos não colineares foram conferidos; os coeficientes da transformação linear foram recalculados exatamente. Relatório em `M6/auditoria_independente_prova_A6_raiz3_sobre_2.md`. A não atingibilidade depende da proibição de sobreposição colinear entre pares consecutivos, conforme definição geral vigente.

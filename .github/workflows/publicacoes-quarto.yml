@@ -61,11 +61,15 @@ jobs:
         with:
           path: publicacoes/apresentacao-parcial.qmd
 
+      - name: Renderizar manuscrito de pesquisa
+        run: quarto render publicacoes/artigos/estado-da-pesquisa.qmd --to html --output-dir publicacoes/_site/artigos
+
       - name: Publicar HTML renderizado
         uses: actions/upload-artifact@v4
         with:
           name: apresentacao-parcial-revealjs
           path: |
             publicacoes/_site/apresentacao-parcial.html
+            publicacoes/_site/artigos/estado-da-pesquisa.html
             publicacoes/figuras/*.svg
           if-no-files-found: error

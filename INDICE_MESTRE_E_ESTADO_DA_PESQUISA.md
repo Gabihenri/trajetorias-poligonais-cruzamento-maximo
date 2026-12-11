@@ -251,3 +251,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — fortalecimento da orientação S5/S6:** a lei dos senos dá |X_i−Y_i|/|P5Y_i| = |sin angle(S5,S6)|/|sin angle(S_i,S6)|→0 para i=1,2,3. Isso justifica a orientação oposta dos vetores P4→P5 e P5→P6 sem exigir distância mínima dos cruzamentos a P5. A projeção central de centro P5 preserva a ordem dos pontos correspondentes, mas não determina a ordem dos índices. Documento: M6/orientacao_oposta_S5_S6_padrao_135.md. A6 segue em aberto.
+
+
+**Correção de auditoria M6 — ordem entre cruzamentos em S5 e S6:** retirada a alegação de preservação de ordem por projeção central de centro P5, pois P5 pertence às duas retas e a projeção é degenerada. Permanecem demonstradas a estimativa relativa |X_i−Y_i|/|P5Y_i|→0 e a orientação oposta u6·u5→−1. Relações de ordem ainda precisam ser provadas por determinantes. Documento corrigido: M6/orientacao_oposta_S5_S6_padrao_135.md.

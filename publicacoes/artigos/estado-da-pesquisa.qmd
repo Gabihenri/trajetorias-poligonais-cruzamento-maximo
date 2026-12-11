@@ -55,7 +55,7 @@ A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right),
 - **\(M=5\):** \(A_5=\sqrt{3}/2\), com máximo atingido por uma construção exata.
 - **\(M=6\):** \(A_6=\sqrt{3}/2\), com supremo não atingido. A prova por transformação linear e sua auditoria independente estão documentadas no repositório.
 
-As demonstrações completas, hipóteses e verificadores devem ser consultados nos diretórios específicos de cada caso; este resumo não os substitui.
+- **\\(M=10\\):** \\(A_{10}=\\sin(\\pi/5)\\), com máximo atingido por construção exata em dez retas-suporte. O verificador exato passou no CI: 120 margens internas, 16 margens extremas e 120 determinantes triplos não nulos.\n- **\\(M=11\\):** \\(A_{11}=1/2\\), com máximo atingido por construção exata em onze retas-suporte. O verificador exato passou no CI: 144 margens internas, 36 margens extremas e 165 determinantes triplos não nulos.\n\nAs demonstrações completas, hipóteses e verificadores devem ser consultados nos diretórios específicos de cada caso; este resumo não os substitui. A aprovação do verificador confirma os certificados computacionais codificados, não substitui a revisão matemática independente de cada argumento.
 
 ### 2.2 Caso \(M=7\): classificação parcial
 
@@ -489,3 +489,4 @@ O material técnico e o histórico de correções permanecem no [repositório pr
 3. Concluir a auditoria bibliográfica de novidade.
 4. Vincular cada afirmação computacional ao seu script e certificado reproduzível.
 5. Definir autoria, afiliação, referências bibliográficas e periódico ou evento de destino.
+\n\n### 2.4 Caso \\(M=12\\): cota e família-limite; atingibilidade em aberto\n\nOs seis segmentos ímpares fornecem \\(A_{12}\\leq1/2\\). Uma família parametrizada por \\(\\varepsilon>0\\), com offsets racionais, foi construída para aproximar \\(1/2\\); os verificadores simbólicos testam as margens internas, as extensões extremas e os determinantes de triplas. A prova anterior de não atingibilidade foi retirada porque concluiu incorretamente que colinearidade de segmentos consecutivos implica sobreposição. A igualdade angular apenas força a colinearidade das retas-suporte de \\(S_{11}\\) e \\(S_{12}\\); ainda é necessário analisar os sentidos dos vetores orientados. Portanto, a atingibilidade de \\(1/2\\) permanece em aberto.\n

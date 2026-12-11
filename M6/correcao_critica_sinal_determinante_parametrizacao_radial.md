@@ -1,3 +1,5 @@
+> **RETIFICADO — consultar a versão corrigida.** O sinal do determinante ([P_i,P_j]=y_i y_j(m_i-m_j)) está correto, mas a dedução dos sinais de (q_i) neste documento está invertida. A relação correta é (operatorname{sgn}(q_i)=operatorname{sgn}(h_{i-1})), resultando, no regime (v<0), em (m_4<m_2<m_3<m_0<m_1). Ver `M6/certificado_racional_admissibilidade_dez_cruzamentos.md`.
+
 # Correção crítica do sinal do determinante na parametrização radial — M6
 
 **Data:** 11/12/2026  

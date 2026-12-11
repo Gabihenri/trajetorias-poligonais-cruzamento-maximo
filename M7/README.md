@@ -63,3 +63,6 @@ A prioridade não é produzir mais certificados por busca numérica. É recupera
 - produza a diferença exata dos conjuntos e hashes dos arquivos.
 
 Até lá, a conclusão universal documentada e reproduzível permanece restrita aos 72 certificados publicados.
+## Cruzamento entre certificados universais e testemunhas
+
+A comparação exata das chaves `(signature,bits)` dos 72 certificados universais e das 67 testemunhas não encontrou pares idênticos. Os 72 certificados contêm 36 assinaturas, fechadas em 18 pares pela involução. Isso não permite ainda atribuir esses certificados às 65 órbitas sem testemunha, pois falta formalizar a ação da simetria sobre as cinco escolhas de orientação. Ver [auditoria comparativa](auditorias/intersecao_certificados72_testemunhas67.md).

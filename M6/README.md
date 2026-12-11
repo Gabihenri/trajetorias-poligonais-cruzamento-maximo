@@ -151,3 +151,12 @@ operatorname{sgn}(q_i)=-operatorname{sgn}(h_{i-1}),qquad
 0<|q_i|<|h_{i-1}|+|h_i|.
 ]
 Assim q1,q2,q3 também alternam de sinal. A desigualdade é exata, mas não dá cota uniforme isolada porque os h_j podem degenerar em taxas distintas. Ver [limites_magnitude_determinantes_consecutivos_padrao_135.md](limites_magnitude_determinantes_consecutivos_padrao_135.md). Não há contradição assintótica; A6 segue em aberto.
+
+
+## Sistema interno integrado e identidade de Plücker — padrão {1,3,5} (11/12/2026)
+
+Foram expressos os cruzamentos S1∩S3, S1∩S4 e S2∩S4 por seis desigualdades estritas nas variáveis q1,q2,q3,h0,...,h3 e u=r02,v=r03,w=r13. As três variáveis auxiliares obedecem à identidade exata de Plücker
+[
+q_1q_3-u w+v q_2=0.
+]
+A identidade mostra que u,v,w não são independentes e deve ser combinada às desigualdades de cruzamento, aos limites de magnitude dos q_i e às duas alternâncias de semiplanos. Ainda não foi demonstrada incompatibilidade assintótica. Documento: [sistema_interno_com_relacao_plucker_padrao_135.md](sistema_interno_com_relacao_plucker_padrao_135.md). A6 permanece em aberto.

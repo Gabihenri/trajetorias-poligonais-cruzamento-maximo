@@ -1,3 +1,5 @@
+> **SUPERADO — não usar as conclusões de sinais/ordenação deste documento.** A relação correta é sgn(q_i)=sgn(h_{i-1}), e no regime v<0 resulta m4<m2<m3<m0<m1. Ver `M6/correcao_critica_sinal_determinante_parametrizacao_radial.md` e `M6/certificado_racional_admissibilidade_dez_cruzamentos.md`.
+
 # Fatores geométricos nas quatro ordens — regime v<0, M6
 
 **Data:** 11/12/2026  

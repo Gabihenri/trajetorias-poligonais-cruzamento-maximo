@@ -213,3 +213,12 @@ Para P_i=(y_i m_i,y_i), o determinante correto é [P_i,P_j]=y_i y_j(m_i−m_j), 
 ## Sistema determinantal corrigido: quatro ordens e cinco desigualdades (11/12/2026)
 
 Com [Pi,Pj]=yi yj(mi−mj), normalizando m4=0,m0=1, as condições são 0<x=m1<1, 0<z=m3<1, y=m2>x,z. Há quatro ordens estritas, conforme y<1 ou y>1 e x<z ou z<x. Das nove expressões distintas do sistema interno, F2,F3,F6,F7 são automáticas; restam F1>0,F4>0,F5<0,F8<0,F9>0. Documento: [sistema_corrigido_normalizado_quatro_ordens.md](sistema_corrigido_normalizado_quatro_ordens.md).
+
+
+## Certificado racional de admissibilidade M6 — dez cruzamentos próprios (11/12/2026)
+
+Foi construída e verificada por determinantes racionais a trajetória:
+P0=(27/4,15/2), P1=(−27/2,−27/2), P2=(63/10,9), P3=(−17/600,−1/30), P4=(0,61), P5=(0,0), P6=(−2,0).
+Os dez pares não consecutivos cruzam propriamente; os dez pontos de cruzamento são distintos, excluindo concorrência tripla. A parametrização normalizada é m4=0,m1=1 e 0<m2=7/10<m3=17/20<m0=9/10<1. O funcional desta construção é aproximadamente 0,15548756. Documento com todos os determinantes e pontos exatos: [certificado_racional_admissibilidade_dez_cruzamentos.md](certificado_racional_admissibilidade_dez_cruzamentos.md).
+
+**Retificação:** a dedução anterior dos sinais q_i estava invertida. No regime v<0, a ordem correta é m4<m2<m3<m0<m1. Os documentos de quatro câmaras e de cinco desigualdades foram marcados como superados.

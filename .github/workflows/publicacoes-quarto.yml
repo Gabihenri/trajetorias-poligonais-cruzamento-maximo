@@ -10,6 +10,7 @@ on:
       - "M7/**"
       - "M8/**"
       - "M9/**"
+      - "INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md"
       - ".github/workflows/publicacoes-quarto.yml"
   workflow_dispatch:
 
@@ -70,7 +71,7 @@ jobs:
           path: publicacoes/apresentacao-parcial.qmd
 
       - name: Renderizar manuscrito de pesquisa
-        run: quarto render publicacoes/artigos/estado-da-pesquisa.qmd --to html --output-dir publicacoes/_site/artigos
+        run: quarto render publicacoes/artigos/estado-da-pesquisa.qmd --to html
 
       - name: Publicar HTML renderizado
         uses: actions/upload-artifact@v4

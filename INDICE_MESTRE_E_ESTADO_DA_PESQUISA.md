@@ -242,3 +242,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — propagação pelos vértices no padrão {1,3,5}:** se S1,S3,S5 degeneram em C, então P0,...,P5→C e, consequentemente, S2 e S4 também degeneram. Os cinco primeiros segmentos tendem a zero; após normalização, S6 carrega o diâmetro e os parâmetros dos quatro cruzamentos S6∩Si (i=1,...,4) tendem a zero. Isso não contradiz a interioridade estrita em cada trajetória finita. Documento: M6/propagacao_pelos_vertices_padrao_135.md. A6 permanece em aberto.
+
+
+**M6 — sinais orientados da cadeia curta em relação a S6:** no padrão {1,3,5}, a reta-suporte de S6 impõe alternância de semiplanos P0:+, P1:-, P2:+, P3:-, P4:+, P5:0. Os quatro cruzamentos S_i∩S6 (i=1,...,4) são distintos em cada trajetória, mas podem colapsar no limite. A quase paralelidade S5∥S6 torna P4 relativamente próximo da reta, sem anular seu sinal em configurações finitas. A alternância não fixa a ordem dos cruzamentos e não gera contradição. Documento: M6/sinais_orientados_cadeia_curta_reta_S6.md. A6 permanece em aberto.

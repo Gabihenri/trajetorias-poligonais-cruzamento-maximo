@@ -39,8 +39,7 @@ T=(2d,0).
 ]
 O cruzamento obrigatório (2,7) deve convergir a (T), e o fechamento dos segmentos implica (T\in S_2^\ast). Como (d\ne0), (T\ne P_2^\ast). Portanto (S_2^\ast) contém pontos além de (P_2^\ast), na direção da semirreta oposta a (P_1^\ast).
 
-Isso contradiz (S_2^\ast\subseteq S_1^\ast), pois (S_1^\ast) e (S_2^\ast) compartilham o extremo (P_1^\ast), e (S_2^\ast\subseteq S_1^\ast) coloca (P_2^\ast) dentro de (S_1^\ast), de modo que (S_1^\ast) termina ou ultrapassa (P_2^\ast) no sentido oposto ao exigido por (T). Mais diretamente, se (P_2^\ast\in S_1^\ast), a colinearidade e o fato de (P_1^\ast,P_2^\ast) serem os extremos de (S_2^\ast) implicam que o intervalo (S_2^\ast=[P_1^\ast,P_2^\ast]) está contido em (S_1^\ast), mas isso, por si só, não impede que (S_2^\ast) se estenda até (T). A contradição correta decorre da ordem dos extremos: (P_2^\ast\in S_1^\ast=[P_0^\ast,P_1^\ast]), enquanto (T\in S_2^\ast=[P_1^\ast,P_2^\ast]) e (T\) está além de (P_2^\ast) a partir de (P_1^\ast). Assim, na reta orientada, (P_2^\ast) teria de estar simultaneamente entre (P_0^\ast,P_1^\ast) e depois de (P_1^\ast), impossível para (P_2^\ast\ne P_1^\ast).
-
+Como (P_2^\ast\in S_1^\ast=[P_0^\ast,P_1^\ast]) e (P_2^\ast\ne P_1^\ast), o ponto (P_2^\ast) está estritamente entre (P_0^\ast) e (P_1^\ast). Portanto o segmento (S_2^\ast=[P_1^\ast,P_2^\ast]) termina em (P_2^\ast) e não contém nenhum ponto da semirreta que parte de (P_2^\ast) para longe de (P_1^\ast). Mas (T=(2d,0)) está exatamente nessa semirreta, pois (P_2^\ast=(0,0)) e (d\ne0). Logo (T\notin S_2^\ast), contradizendo o cruzamento obrigatório (2,7).
 ## Conclusão
 
 Sob as hipóteses listadas, o ramo (S_5^\ast=0) é impossível. Portanto qualquer sequência quase ótima nesse ramo precisa ainda degenerar pelo menos um entre (S_1^\ast,S_2^\ast,S_3^\ast,S_4^\ast,S_7^\ast).

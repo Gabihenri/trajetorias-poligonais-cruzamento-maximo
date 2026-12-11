@@ -119,3 +119,48 @@ seguida da imposição das vinte desigualdades \(I_{ij}\).
 Uma futura enumeração pode agrupar ordens que produzam o mesmo vetor desses cinco sinais. Esse agrupamento é apenas um pré-filtro: ordens no mesmo grupo ainda podem diferir nas magnitudes relativas das inclinações e, portanto, na viabilidade das desigualdades completas.
 
 **Status:** identidade algébrica demonstrada e condições das retas extremas explicitadas. Nenhuma das 2.520 ordens foi eliminada nesta etapa; não há ainda resultado de contagem de ordens geometricamente realizáveis.
+
+## 7. Decomposição em câmaras de sinais e sistemas lineares
+
+A equivalência da Seção 2 permite uma redução útil para a etapa de viabilidade. Fixe uma ordem estrita das inclinações (t_1,ldots,t_7). Os sinais dos fatores (t_i-t_j) ficam então determinados. Cada diferença
+[
+x_{ij}-x_{ik}=rac{D_{ijk}}{(t_i-t_j)(t_i-t_k)}
+]
+tem sinal igual ao sinal de (D_{ijk}), multiplicado por um fator conhecido pela ordem.
+
+Para cada condição interna (I_{ij}), a exigência de que o produto das duas diferenças seja negativo equivale à disjunção de duas alternativas:
+[
+egin{cases}
+x_{ij}-x_{i,i-1}>0,\
+x_{ij}-x_{i,i+1}<0,
+end{cases}
+qquad	ext{ou}qquad
+egin{cases}
+x_{ij}-x_{i,i-1}<0,\
+x_{ij}-x_{i,i+1}>0.
+end{cases}
+]
+Depois de fixar uma alternativa para cada par interno, e os dois sinais comuns das retas extremas, todas as condições tornam-se desigualdades estritas lineares nas alturas (z_1,ldots,z_7), pois cada (D_{ijk}) é linear em (z).
+
+Assim, para uma ordem fixa, a viabilidade geométrica pode ser decomposta em câmaras de sinais. Cada câmara é um sistema homogêneo da forma
+[
+A(t)z>0.
+]
+Para inclinações racionais fixadas, o teorema de Gordan fornece uma dicotomia exata: ou existe (z) que satisfaz estritamente o sistema, ou existe um vetor não nulo (lambdage0) com
+[
+lambda^{mathsf T}A(t)=0.
+]
+Esse vetor é um certificado de inviabilidade daquela câmara para aquelas inclinações.
+
+**Limite desta redução:** um certificado em uma escolha de inclinações não elimina automaticamente a mesma câmara para todos os valores dos gaps. Para uma conclusão uniforme, é necessário provar que o certificado permanece não negativo em todo o domínio dos gaps considerado, ou cobrir esse domínio por regiões certificadas. Também é necessário cobrir todas as câmaras de sinais e todas as ordens normalizadas. Os lotes de certificados já registrados não satisfazem, por si sós, essa cobertura global.
+
+## 8. Consequência para a estratégia de classificação
+
+A classificação não deve identificar os 768 padrões dos fatores de denominador com 768 casos geométricos. Eles apenas determinam os sinais conhecidos que convertem as desigualdades de interioridade em alternativas sobre os determinantes. O objeto de classificação efetivo é o conjunto de câmaras de sinais dos determinantes compatíveis com:
+1. uma das 2.520 ordens normalizadas;
+2. as vinte condições internas de cruzamento;
+3. os dois grupos de cinco condições nas retas extremas;
+4. as condições de não concorrência e não degeneração.
+
+O uso dos certificados de Gordan é adequado depois de fixada uma câmara. A pendência central passa a ser demonstrar uma cobertura sem lacunas das câmaras relevantes, com certificados uniformes nos gaps quando estes não estiverem fixados.
+

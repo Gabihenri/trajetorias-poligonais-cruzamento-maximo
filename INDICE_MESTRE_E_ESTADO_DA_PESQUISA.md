@@ -290,3 +290,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **Correção crítica M6 — sinal do determinante radial (11/12/2026):** para P_i=(y_i m_i,y_i), [P_i,P_j]=y_i y_j(m_i−m_j). A fórmula anterior estava com sinal invertido, invalidando as quatro câmaras v<0 e a normalização recente. Dos sinais já estabelecidos resulta m4<m3<m2<m1<m0; normalizando m4=0,m0=1, a única ordem é 0<m3<m2<m1<1. Ver M6/correcao_critica_sinal_determinante_parametrizacao_radial.md. Nenhuma conclusão sobre A6 foi alterada.
+
+
+**Retificação M6 (11/12/2026):** a correção do sinal radial também exigiu corrigir a leitura de q2. No regime v<0, as relações são m1<m0, m2>m1, m3<m2, m3<m0, com todos mi>m4. Após m4=0,m0=1, há cinco ordens estritas compatíveis, não uma. Ver M6/correcao_critica_sinal_determinante_parametrizacao_radial.md.

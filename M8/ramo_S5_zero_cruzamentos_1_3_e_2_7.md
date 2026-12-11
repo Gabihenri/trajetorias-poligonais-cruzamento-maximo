@@ -6,7 +6,7 @@
 
 Considere uma sequência admissível quase ótima com vértices convergentes após normalização e suponha:
 - (S_5^\ast=0), isto é, (P_4^\ast=P_5^\ast);
-- (S_1^\ast,S_2^\ast,S_3^\ast,S_4^\ast,S_7^\ast) não degenerados;
+- (S_1^\ast,S_2^\ast,S_3^\ast,S_4^\ast,S_7^\ast) não degenerados;\n- para a dedução da desigualdade estrita abaixo, adicionalmente (P_4^\ast\\ne P_2^\ast).
 - rigidez angular-limite: (S_1^\ast,S_2^\ast) horizontais, (S_3^\ast,S_4^\ast) de inclinação (+1), e (S_7^\ast) de inclinação (-1).
 
 Do ramo (S_5^\ast=0), os cruzamentos (5,7) e (5,8) implicam (P_4^\ast\in S_7^\ast\cap S_8^\ast).

@@ -61,3 +61,8 @@ Se \(S_5^\ast,S_6^\ast,S_7^\ast,S_8^\ast\) forem não degenerados, a rigidez ang
 ## Ponto de colapso pertence aos quatro segmentos
 
 Sob compactação e não degenerescência de \(S_5^\ast,\ldots,S_8^\ast\), os quatro cruzamentos obrigatórios entre os pares \((5,7),(5,8),(6,7),(6,8)\) convergem à interseção única \(R\) dos dois suportes-limite. Pelo fechamento dos segmentos, \(R\) pertence simultaneamente a \(S_5^\ast,S_6^\ast,S_7^\ast,S_8^\ast\). Isso força sobreposição dos pares consecutivos no limite ou coincidência com seus vértices compartilhados. Documento: `ponto_colapso_pertence_aos_quatro_segmentos.md`.
+
+
+## Sobreposição positiva obrigatória dos pares consecutivos
+
+Sob as hipóteses de compactação e não degenerescência de \(S_5^\ast,\ldots,S_8^\ast\), o ponto de colapso comum aos quatro segmentos não pode ser apenas \(P_5^\ast\): a coordenada vertical obrigaria o vetor de \(S_6^\ast\) a ser nulo. Tampouco pode ser apenas \(P_7^\ast\): a coordenada horizontal obrigaria o vetor de \(S_7^\ast\) a ser nulo. Portanto ambos os pares consecutivos têm sobreposição positiva no limite; seus vetores orientados apontam no mesmo sentido em cada par. Documento: `sobreposicao_positiva_S5_S6_S7_S8.md`.

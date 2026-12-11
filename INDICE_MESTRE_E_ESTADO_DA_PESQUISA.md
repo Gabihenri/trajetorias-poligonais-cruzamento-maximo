@@ -275,3 +275,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — regime v<0 por inclinações radiais (11/12/2026):** com m_i=x_i/y_i, obtém-se m_i<m4 para i=0,...,3, m1>m0, m1>m2, m3>m2 e, como v<0, m3>m0. Escrevendo t=−v, Plücker fornece uw=p1p3−p2t, com três regimes conforme t compare com p1p3/p2. Não há contradição concluída. Documento: M6/regime_v_negativo_ordenacao_inclinacoes_padrao_135.md.
+
+
+**M6 — classificação das ordens de inclinações no regime v<0 (11/12/2026):** as restrições de ordem deixam duas comparações livres e produzem quatro casos: m0<m2<m1<m3, m0<m2<m3<m1, m2<m0<m1<m3 e m2<m0<m3<m1. Os casos com uw>0 exigem −v<p1p3/p2; os casos com uw<0 exigem −v>p1p3/p2. Nenhum caso foi excluído. Documento: M6/classificacao_ordens_inclinacoes_regime_v_negativo.md.

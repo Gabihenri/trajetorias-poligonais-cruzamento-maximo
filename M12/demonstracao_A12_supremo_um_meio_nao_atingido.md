@@ -1,11 +1,7 @@
-# M12 — prova do supremo A12 = 1/2, não atingido
+# M12 — família-limite para A12 = 1/2 e status da atingibilidade
 
-## Teorema
-\[
-A_{12}=\frac12,\quad\text{e o supremo não é atingido}.
-\]
-
-A cota superior decorre dos seis segmentos ímpares. A igualdade exigiria suas direções espaçadas por 30 graus; a restrição sobre S12 força sua direção a coincidir com S11, contradizendo a não colinearidade de segmentos consecutivos.
+## Resultado certificado pela família-limite
+A construção abaixo, se considerada junto à cota superior pelos seis segmentos ímpares, sustenta o candidato \(A_{12}=1/2\). A prova de não atingibilidade, porém, não está estabelecida: a obstrução anterior confunde colinearidade consecutiva com sobreposição colinear, que são condições distintas.
 
 ## Família
 O parâmetro \(\varepsilon\) é medido em radianos. Defina
@@ -36,6 +32,6 @@ Para epsilon positivo suficientemente pequeno, a menor separação projetiva ent
 \[
 a(P_\varepsilon)=\sin(\pi/6-\varepsilon)\to1/2.
 \]
-Com a cota superior, \(A_{12}=1/2\), e a obstrução angular mostra que o supremo não é atingido.
+Com a cota superior, conclui-se \(A_{12}=1/2\), desde que todas as desigualdades da família sejam satisfeitas para um mesmo intervalo \(0<\varepsilon<\varepsilon_0\). A atingibilidade permanece em aberto; não se afirma aqui que o supremo não é atingido.
 
 O verificador associado confirma os sinais dos coeficientes dominantes. A finitude das listas de desigualdades fornece um epsilon_0 comum; o script não otimiza uma estimativa numérica para esse limiar.

@@ -200,3 +200,8 @@ Correção: os testemunhos numéricos A/C anunciados anteriormente não foram re
 ## Correção algébrica — sistema bilinear nas câmaras v<0 (11/12/2026)
 
 A proposta anterior de programação linear direta estava errada: menores como q1=−AB(m1−m0) e h0=AE(m4−m0) são bilineares nos módulos. Foi introduzida a normalização válida m0=0,m4=1, com câmaras A: 0<y<x<z<1; B: 0<y<z<x<1; C: y<0<x<z<1; D: y<0<z<x<1. As condições F2 e F3 do sistema interno são automáticas. Documento: [correcao_parametrizacao_bilinear_camaras_v_negativo.md](correcao_parametrizacao_bilinear_camaras_v_negativo.md). A alegação anterior de testes lineares fica invalidada.
+
+
+## Correção crítica: sinal do determinante radial (11/12/2026)
+
+Para P_i=(y_i m_i,y_i), o determinante correto é [P_i,P_j]=y_i y_j(m_i−m_j), e não y_i y_j(m_j−m_i). A parametrização recente das câmaras v<0 e suas quatro ordens ficam invalidadas. Recalculando com os sinais previamente estabelecidos, resulta m4<m3<m2<m1<m0; normalizando m4=0,m0=1, resta a única ordem 0<m3<m2<m1<1. Nenhuma conclusão de viabilidade foi feita. Documento: [correcao_critica_sinal_determinante_parametrizacao_radial.md](correcao_critica_sinal_determinante_parametrizacao_radial.md).

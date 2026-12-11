@@ -257,3 +257,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — sistema determinantal do padrão {1,3,5}:** com P5=(0,0) e S6 eixo horizontal, os cruzamentos de S1,...,S4 com S6 impõem sinais alternados y0>0,y1<0,y2>0,y3<0,y4>0. Os seis cruzamentos internos da cadeia curta equivalem a doze desigualdades estritas de determinantes orientados. Os quatro interceptos em S6 são expressos por xi_i=(x_{i−1}y_i−x_i y_{i−1})/(y_i−y_{i−1}) e devem ser distintos. A formulação é exata, mas sua inviabilidade assintótica ainda não foi provada. Documento: M6/sistema_determinantes_cruzamentos_padrao_135.md. A6 permanece em aberto.
+
+
+**M6 — redução dos sinais dos cruzamentos com S5 no padrão {1,3,5} (11/12/2026):** para i=1,2,3, o cruzamento próprio Si∩S5 equivale a duas desigualdades compactas de determinantes. A segunda força h0,h1,h2,h3, com hj=[Pj,P4], a alternarem estritamente de sinal. Portanto P0,...,P3 alternam os semiplanos da reta-suporte de S5, além da alternância em relação a S6. A primeira desigualdade continua impondo que P4 e P5 estejam em lados opostos da reta-suporte de cada Si. Resultado exato de sinais, sem contradição assintótica; A6 continua em aberto. Documento: M6/reducao_sinais_cruzamentos_com_S5_padrao_135.md.

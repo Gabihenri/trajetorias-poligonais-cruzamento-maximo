@@ -260,3 +260,6 @@ Foi demonstrado um resultado condicional por compactação: nenhuma sequência n
 
 
 **M6 — redução dos sinais dos cruzamentos com S5 no padrão {1,3,5} (11/12/2026):** para i=1,2,3, o cruzamento próprio Si∩S5 equivale a duas desigualdades compactas de determinantes. A segunda força h0,h1,h2,h3, com hj=[Pj,P4], a alternarem estritamente de sinal. Portanto P0,...,P3 alternam os semiplanos da reta-suporte de S5, além da alternância em relação a S6. A primeira desigualdade continua impondo que P4 e P5 estejam em lados opostos da reta-suporte de cada Si. Resultado exato de sinais, sem contradição assintótica; A6 continua em aberto. Documento: M6/reducao_sinais_cruzamentos_com_S5_padrao_135.md.
+
+
+**M6 — limites de magnitude dos determinantes consecutivos no padrão {1,3,5} (11/12/2026):** definindo h_j=[P_j,P4] e q_i=[P_{i−1},P_i], a condição Si∩S5 fornece q_i(q_i+h_{i−1}−h_i)<0. Como h_{i−1} e h_i têm sinais opostos, resulta sgn(q_i)=−sgn(h_{i−1}) e 0<|q_i|<|h_{i−1}|+|h_i|. Logo q1,q2,q3 alternam de sinal. Refinamento algébrico exato, ainda sem contradição assintótica. Documento: M6/limites_magnitude_determinantes_consecutivos_padrao_135.md.

@@ -147,7 +147,8 @@ A prova combina:
 
 - limite superior universal obtido com os trios \((S_1,S_3,S_5)\) e \((S_2,S_4,S_6)\);
 - uma família interpolante admissível;
-- verificação exata de 40 determinantes de cruzamento e 20 determinantes de concorrência;
+- verificação simbólica exata de 40 determinantes de cruzamento e 20 determinantes de concorrência;
+- seis segmentos não degenerados e cinco pares consecutivos não colineares em todo o intervalo pertinente;
 - transformação linear invertível que leva as três direções-limite a \(0^\circ,60^\circ,120^\circ\);
 - prova de que nenhuma trajetória admissível finita atinge o limite.
 
@@ -163,12 +164,14 @@ O experimento de 1.000 trajetórias é evidência computacional, não é a prova
 
 A conclusão angular vem da família interpolante certificada e do argumento geométrico do limite superior e da não atingibilidade.
 
-A auditoria independente reproduziu:
+A auditoria independente reproduziu os testes geométricos. Além disso, a versão ampliada do verificador foi executada localmente com SymPy e passou por:
 
-- 10 pares não consecutivos;
-- 40 determinantes de orientação;
-- 20 determinantes de concorrência tripla;
-- ausência de raízes proibidas no intervalo do parâmetro.
+- 6 segmentos não degenerados em todo \\(0\\leq e\\leq1\\);
+- 5 pares consecutivos não colineares em \\(0<e\\leq1\\);
+- 10 pares não consecutivos com cruzamento próprio;
+- 20 determinantes de concorrência tripla sem raízes em \\(0<e\\leq1\\).
+
+O teste local não equivale ainda a uma execução em checkout Git limpo.
 
 A separação entre experimento e demonstração é parte do resultado científico.
 

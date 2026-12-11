@@ -10,6 +10,9 @@ on:
       - "M7/**"
       - "M8/**"
       - "M9/**"
+      - "M10/**"
+      - "M11/**"
+      - "M12/**"
       - "INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md"
       - ".github/workflows/publicacoes-quarto.yml"
   workflow_dispatch:
@@ -61,6 +64,17 @@ jobs:
 
       - name: Auditar construção exata M9
         run: python M9/verificadores/verificar_A9.py
+
+      - name: Auditar construção exata M10
+        run: python M10/verificadores/verificar_A10.py
+
+      - name: Auditar construção exata M11
+        run: python M11/verificadores/verificar_A11.py
+
+      - name: Auditar família-limite e testemunha M12
+        run: |
+          python M12/verificadores/verificar_familia_limite_A12.py
+          python M12/verificadores/verificar_testemunha_sin29.py
 
       - name: Verificar arquivos vetoriais
         run: |

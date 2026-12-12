@@ -407,3 +407,15 @@ Arquivos:
 Reprodução: `python M16/verificadores/verificar_M16_exato.py` (requer SymPy).
 
 A auditoria bibliográfica específica da novidade do funcional angular continua pendente. A atualização foi feita na branch `integracao/quarto-publicacoes`; `main` permanece intocada.
+
+
+## M17 — candidato documentado, certificação pendente (12/12/2026)
+
+Foi versionado `M17/experimento_candidato_e_pendencias.md` com a configuração de 17 suportes, os offsets racionais, a fórmula correta do parâmetro de interseção e o estado das verificações.
+
+- 680 determinantes de triplas examinados por simplificação simbólica exata; nenhum foi identificado como zero. A reprodução independente em script ainda está pendente.
+- 210 condições de ordenação interior passaram numericamente; menor folga observada aproximadamente 4.4082566321.
+- Condições dos dois suportes extremos passaram numericamente para endpoints de parâmetros -10 e 10.
+- As condições de ordenação e de extremos ainda não têm certificado rigoroso de sinal versionado.
+
+**Classificação:** candidato, não teorema. A igualdade (A_{17}=\sin(\pi/9)) permanece condicional à certificação completa da admissibilidade. Não atualizar como resultado concluído até a execução integral de um verificador independente. Esta atualização está na branch `integracao/quarto-publicacoes`; `main` permanece intocada.

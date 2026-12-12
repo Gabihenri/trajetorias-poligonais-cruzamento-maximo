@@ -426,3 +426,27 @@ Foi versionado `M17/experimento_candidato_e_pendencias.md` com a configuração 
 A testemunha inicialmente documentada em `M17/experimento_candidato_e_pendencias.md` foi reavaliada com a fórmula geométrica exata do parâmetro de interseção e intervalos racionais para (a=2\cos(\pi/18)). A verificação encontrou apenas 30/210 condições interiores satisfeitas; 180 falham. Exemplo: no suporte L2, os vértices adjacentes têm parâmetros aproximados -0,0239225332 e 0,0394599455, mas a interseção com L4 ocorre em -0,3472963553, fora do segmento. A testemunha é inválida e não demonstra (A_{17}=\sin(\pi/9)).
 
 Os 680 determinantes de triplas têm restos não nulos após redução exata módulo (a^6-6a^4+9a^2-3), mas isso apenas exclui concorrências triplas; não garante que os cruzamentos estejam nos segmentos. Ficam revogadas as alegações anteriores de que as 210 ordenações e as condições extremas passaram. M17 retorna à etapa de busca de uma nova testemunha admissível.
+
+
+## Retificação e fechamento matemático — M17 (12/12/2026)
+
+A configuração alternativa de 17 suportes, com direções theta_i=(i-1)pi/18 e offsets racionais
+(0,-2,-0.499840,-1.214752,2,0.772553,2,0.499840,2,-2,-0.499840,-2,-1.051188,-2,-0.499840,-2,2),
+foi submetida a uma reprodução independente das verificações algébricas exatas:
+
+- 210/210 desigualdades de ordenação nos suportes interiores passaram;
+- 680/680 determinantes de triplas de suportes foram não nulos;
+- 62/62 comparações algébricas dos extremos passaram: duas posições dos vértices e 60 limites dos cruzamentos nos suportes extremos.
+
+Os offsets decimais foram interpretados como racionais exatos. A reprodução independente usou SymPy e as expressões trigonométricas exatas. Importante: o código foi reconstituído a partir da lógica do verificador versionado; não foi possível executar diretamente o arquivo baixado do GitHub neste ambiente. Portanto, a reprodução confirma os cálculos, mas a execução direta do artefato versionado permanece pendente.
+
+A construção define P_i=L_i cap L_{i+1} para i=1,...,16, P_0=X_1(-10) e P_17=X_17(10). Com as verificações acima, todos os pares não consecutivos cruzam propriamente, não há concorrência tripla e os pontos de cruzamento são distintos.
+
+Como as direções são theta_i=(i-1)pi/18, o funcional vale sin(pi/9). Com a cota superior geral A_17<=sin(pi/9), conclui-se:
+
+**Teorema M17:** A_17=sin(pi/9), com máximo atingido.
+
+Documento: M17/teorema_A17_sin_pi_9.md.
+Verificador versionado: M17/verificadores/verificar_M17_exato.py.
+
+A auditoria bibliográfica da novidade do funcional angular permanece pendente. Esta atualização não altera main.

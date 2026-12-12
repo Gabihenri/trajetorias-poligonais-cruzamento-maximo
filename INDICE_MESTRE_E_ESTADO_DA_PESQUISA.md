@@ -419,3 +419,10 @@ Foi versionado `M17/experimento_candidato_e_pendencias.md` com a configuração 
 - As condições de ordenação e de extremos ainda não têm certificado rigoroso de sinal versionado.
 
 **Classificação:** candidato, não teorema. A igualdade (A_{17}=\sin(\pi/9)) permanece condicional à certificação completa da admissibilidade. Não atualizar como resultado concluído até a execução integral de um verificador independente. Esta atualização está na branch `integracao/quarto-publicacoes`; `main` permanece intocada.
+
+
+## Retificação crítica — M17 (12/12/2026)
+
+A testemunha inicialmente documentada em `M17/experimento_candidato_e_pendencias.md` foi reavaliada com a fórmula geométrica exata do parâmetro de interseção e intervalos racionais para (a=2\cos(\pi/18)). A verificação encontrou apenas 30/210 condições interiores satisfeitas; 180 falham. Exemplo: no suporte L2, os vértices adjacentes têm parâmetros aproximados -0,0239225332 e 0,0394599455, mas a interseção com L4 ocorre em -0,3472963553, fora do segmento. A testemunha é inválida e não demonstra (A_{17}=\sin(\pi/9)).
+
+Os 680 determinantes de triplas têm restos não nulos após redução exata módulo (a^6-6a^4+9a^2-3), mas isso apenas exclui concorrências triplas; não garante que os cruzamentos estejam nos segmentos. Ficam revogadas as alegações anteriores de que as 210 ordenações e as condições extremas passaram. M17 retorna à etapa de busca de uma nova testemunha admissível.

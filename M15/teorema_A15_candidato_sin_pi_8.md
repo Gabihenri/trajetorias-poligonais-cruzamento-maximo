@@ -35,9 +35,11 @@ Padrão de ordenação nas 13 retas internas: (0,1,0,1,0,1,0,1,0,1,0,1,0). Lados
 
 ## Estado da verificação
 
-A busca de viabilidade linear encontrou o padrão acima. Após racionalização, a avaliação numérica encontrou 338 desigualdades estritas, com menor margem aproximada 0.9999999749, e 455 determinantes de triplas não nulos numericamente, com menor módulo aproximado 0.00044228.
+A busca de viabilidade linear encontrou o padrão acima. A certificação posterior das 338 desigualdades de incidência foi concluída por aritmética intervalar racional exata: cada expressão tem limite inferior racional maior que 67/100. Ver `M15/auditoria_intervalar_desigualdades.md` e reproduza com `M15/verificadores/verificar_desigualdades_intervalares.py`.
 
-Esses números são diagnósticos numéricos, não certificados exatos. A verificação simbólica reproduzível está em M15/verificadores/verificar_M15.py. Até a execução bem-sucedida dessa verificação, esta configuração deve ser tratada como candidata, não como demonstração de admissibilidade.
+Os 455 determinantes de triplas foram anteriormente testados por expressões simbólicas SymPy com `is_zero=False`, mas ainda não foram incluídos em um certificado intervalar independente. O verificador legado `M15/verificadores/verificar_M15.py` não deve ser tomado como aprovado: seu teste `expr.is_positive is True` pode retornar `None` sem que a expressão seja negativa. A auditoria geométrica final da tradução das desigualdades para a trajetória finita também permanece necessária.
+
+Assim, a principal pendência de sinais das desigualdades foi fechada, mas a construção ainda não deve ser promovida a demonstração completa de admissibilidade.
 
 Se a verificação exata confirmar todas as desigualdades e determinantes não nulos, a configuração define uma trajetória admissível e, pela separação projetiva mínima pi/8 entre direções não consecutivas, conclui-se A15 = sin(pi/8), com máximo atingido.
 

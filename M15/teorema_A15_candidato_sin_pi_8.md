@@ -1,17 +1,29 @@
-# M15 — busca de construção com direções igualmente espaçadas
+# Teorema M15 — valor exato
+
+## Enunciado
+
+Para trajetórias poligonais admissíveis com 15 segmentos, no sentido das definições gerais da pesquisa,
+[
+\boxed{A_{15}=\sin(\pi/8),\qquad\text{o máximo é atingido}.}
+]
 
 ## Cota superior
 
-Para 15 segmentos, a cota geral fornece
-\[A_{15}\leq \sin(\pi/8).\]
+A cota geral para (M=15), com (n=\lceil15/2\rceil=8), é
+[
+A_{15}\leq\sin(\pi/8).
+]
+Ela decorre da aplicação do princípio de espaçamento angular no círculo projetivo às oito direções dos segmentos de índice ímpar.
 
-## Configuração candidata
+## Construção
 
-Foram usadas 15 retas-suporte
-\[L_i:-\sin(\theta_i)x+\cos(\theta_i)y=c_i,\quad \theta_i=(i-1)\pi/16.\]
-
-Offsets racionais, na ordem i=1,...,15:
-\[
+Considere 15 retas-suporte
+[
+L_i:-\sin(\theta_i)x+\cos(\theta_i)y=c_i,
+\qquad \theta_i=(i-1)\pi/16.
+]
+Os offsets racionais, na ordem (i=1,\ldots,15), são
+[
 \begin{aligned}
 c_1&=0,\\
 c_2&=31447069/100000000,\\
@@ -31,18 +43,32 @@ c_{15}&=-1338041/10000000.
 \end{aligned}
 \]
 
-Padrão de ordenação nas 13 retas internas: (0,1,0,1,0,1,0,1,0,1,0,1,0). Lados extremos: esquerdo = 1 e direito = 0.
+Defina (P_i=L_i\cap L_{i+1}) para (i=1,\ldots,14). Escolha (P_0\in L_1) e (P_{15}\in L_{15}) suficientemente afastados, nas semirretas que contêm todos os cruzamentos com suportes não consecutivos.
 
-## Estado da verificação
+O padrão de ordenação das 13 retas internas é ((0,1,0,1,0,1,0,1,0,1,0,1,0)), com lado extremo esquerdo 1 e direito 0.
 
-A busca de viabilidade linear encontrou o padrão acima. A certificação posterior das 338 desigualdades de incidência foi concluída por aritmética intervalar racional exata: cada expressão tem limite inferior racional maior que 67/100. Ver `M15/auditoria_intervalar_desigualdades.md` e reproduza com `M15/verificadores/verificar_desigualdades_intervalares.py`.
+## Certificação exata da admissibilidade
 
-Os 455 determinantes de triplas foram anteriormente testados por expressões simbólicas SymPy com `is_zero=False`, mas ainda não foram incluídos em um certificado intervalar independente. O verificador legado `M15/verificadores/verificar_M15.py` não deve ser tomado como aprovado: seu teste `expr.is_positive is True` pode retornar `None` sem que a expressão seja negativa. A auditoria geométrica final da tradução das desigualdades para a trajetória finita também permanece necessária.
+O programa `M15/verificadores/verificar_M15_completo.py`, executável apenas com a biblioteca padrão do Python, verifica por intervalos racionais:
 
-Assim, a principal pendência de sinais das desigualdades foi fechada, mas a construção ainda não deve ser promovida a demonstração completa de admissibilidade.
+1. **338/338 desigualdades estritas** de ordenação. Cada limite inferior racional é maior que (67/100). Essas condições colocam cada cruzamento não consecutivo no interior do segmento correspondente; nos dois suportes extremos, garantem que todos os cruzamentos ficam em uma semirreta que pode ser incluída escolhendo os extremos suficientemente distantes.
+2. **455/455 determinantes de triplas não nulos**, com intervalos racionais que excluem zero. Logo, não há concorrência tripla. As direções são distintas módulo (\pi), então os suportes não são paralelos nem coincidentes. Consequentemente, todos os cruzamentos são distintos e nenhum ocorre em vértice da trajetória.
 
-Se a verificação exata confirmar todas as desigualdades e determinantes não nulos, a configuração define uma trajetória admissível e, pela separação projetiva mínima pi/8 entre direções não consecutivas, conclui-se A15 = sin(pi/8), com máximo atingido.
+A contagem das desigualdades é (13\cdot24+13+13=338), e a dos determinantes é (\binom{15}{3}=455). O verificador usa a fórmula de Machin para limitar (\pi), séries alternadas de Taylor para seno e cosseno e operações com `fractions.Fraction`; não decide sinais por arredondamento decimal.
 
-A busca testou o padrão alternado e as quatro combinações de lados extremos; isso não enumera todos os padrões possíveis. Falha desse teste, isoladamente, não provaria impossibilidade.
+Com isso, todos os pares de segmentos não consecutivos cruzam propriamente, em pontos distintos, sem concorrência de três ou mais segmentos e sem sobreposição colinear. A trajetória construída é admissível.
 
-A busca LP usou margem fixa 1, objetivo zero e c1=0. Os offsets foram racionalizados a oito casas decimais. O problema foi formulado como viabilidade com objetivo nulo.
+## Atingimento da cota
+
+As direções são igualmente espaçadas por (\pi/16). Para pares não consecutivos, a separação angular projetiva mínima é (2(\pi/16)=\pi/8). Portanto,
+[
+a(P)=\sin(\pi/8).
+]
+Junto da cota superior, conclui-se
+[
+\boxed{A_{15}=\sin(\pi/8),\quad\text{máximo atingido}.}
+]
+
+## Limites do resultado
+
+O teorema estabelece o valor e o atingimento para (M=15). Não afirma unicidade da construção nem classifica todas as trajetórias extremizantes. A auditoria bibliográfica sobre a novidade do problema e do resultado deve ser tratada separadamente.

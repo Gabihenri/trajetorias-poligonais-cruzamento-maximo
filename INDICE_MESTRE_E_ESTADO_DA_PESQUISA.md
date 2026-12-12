@@ -366,3 +366,23 @@ Arquivos:
 A cota geral fornece A15 ≤ sin(π/8). Uma busca LP com direções θᵢ=(i−1)π/16 encontrou um padrão alternado interno e lados extremos (esquerdo 1, direito 0). Os offsets foram racionalizados e registrados em `M15/teorema_A15_candidato_sin_pi_8.md`; o verificador simbólico está em `M15/verificadores/verificar_M15.py`.
 
 **Estado:** candidato, ainda não promovido a teorema. A avaliação numérica após racionalização encontrou 338 desigualdades estritas com margem mínima aproximada 0,9999999749 e 455 determinantes de triplas não nulos, mínimo aproximado 0,00044228. Esses diagnósticos não substituem certificação exata. O script exige `is_positive=True` e `is_zero=False` do SymPy para todos os casos; a execução bem-sucedida ainda precisa ser registrada. A busca cobriu o padrão alternado e quatro escolhas de extremos, não todos os padrões possíveis.
+
+
+## Retificação e conclusão — M=15 (11/12/2026)
+
+**O estado candidato registrado acima está superado.** A construção M15 foi promovida a resultado exato após auditoria intervalar racional e fechamento da tradução geométrica para segmentos finitos:
+
+- (A_{15}=\sin(\pi/8)), com máximo atingido.
+- 338/338 desigualdades de ordenação certificadas por intervalos racionais, com limites inferiores estritamente maiores que (67/100).
+- 455/455 determinantes de triplas de suportes certificados por intervalos racionais que excluem zero; menor margem absoluta certificada aproximadamente (0,00044228269370006614).
+- A trajetória finita é obtida tomando (P_i=L_i\cap L_{i+1}) para (i=1,\ldots,14) e escolhendo (P_0,P_{15}) suficientemente afastados nos suportes extremos. As 338 desigualdades garantem que todos os cruzamentos não consecutivos estão no interior dos segmentos correspondentes.
+- Os determinantes não nulos excluem concorrências triplas; as direções distintas módulo (\pi) excluem paralelismo e coincidência dos suportes. Assim, os cruzamentos são distintos e não há sobreposição colinear.
+
+Arquivos atualizados:
+- `M15/teorema_A15_candidato_sin_pi_8.md` — agora contém o teorema e a demonstração completa.
+- `M15/auditoria_intervalar_desigualdades.md` — auditoria geométrica e certificado integrado.
+- `M15/verificadores/verificar_M15_completo.py` — verificador único, apenas biblioteca padrão Python.
+
+Reprodução: `python M15/verificadores/verificar_M15_completo.py`.
+
+**Limite do resultado:** não há classificação de todas as configurações extremizantes nem prova de unicidade. A auditoria bibliográfica sobre novidade continua pendente. Esta atualização está na branch `integracao/quarto-publicacoes`; `main` não foi alterada.

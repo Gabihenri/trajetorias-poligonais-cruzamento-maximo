@@ -341,3 +341,21 @@ Arquivos centrais:
 
 **Correção registrada:** a versão anterior do LP maximizava a margem e classificava unbounded como se fosse infeasible. Essa interpretação era incorreta. O resultado M13 agora está fundamentado na construção exata, não naquela classificação numérica.
 
+
+
+
+## Novo teorema — M=14 (11/12/2026)
+
+Foi encontrada uma construção admissível com 14 segmentos que atinge a cota angular geral:
+\\[
+A_{14}=\\sin(\\pi/7),
+\\]
+com máximo atingido. A construção usa 14 retas-suporte com direções \\(\\theta_i=(i-1)\\pi/14\\) e offsets racionais explícitos.
+
+O verificador SymPy exato certifica 288 desigualdades estritas de incidência e 364 determinantes de triplas não nulos. Os endpoints livres das duas retas extremas são escolhidos além dos cruzamentos finitos correspondentes. Assim, todos os pares não consecutivos cruzam propriamente em pontos distintos.
+
+Arquivos:
+- `M14/teorema_A14_sin_pi_7.md` — construção, teorema e prova de otimalidade.
+- `M14/verificadores/verificar_A14_exato.py` — verificador algébrico exato.
+
+**Classificação:** resultado exato demonstrado por construção racional e certificados simbólicos. Auditoria bibliográfica de novidade ainda não realizada. Branch de integração atualizada; `main` não foi alterada.

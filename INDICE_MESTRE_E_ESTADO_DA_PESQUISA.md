@@ -328,3 +328,16 @@ Família explícita racional (P(e)) admissível para todo (0<e\le1), com dez cru
 
 A prova (A_6=\sqrt3/2), supremo não atingido, foi submetida a reprodução independente: os 40 determinantes de cruzamento e 20 determinantes de concorrência tripla não têm raízes em (0<e<1); segmentos não degenerados e pares consecutivos não colineares foram conferidos; os coeficientes da transformação linear foram recalculados exatamente. Relatório em `M6/auditoria_independente_prova_A6_raiz3_sobre_2.md`. A não atingibilidade depende da proibição de sobreposição colinear entre pares consecutivos, conforme definição geral vigente.
 \n\n## Atualização de estado — M10 a M12 (11/12/2026)\n\n- **M10:** construção exata com \\(A_{10}=\\sin36^\\circ\\), máximo atingido. Verificador `M10/verificadores/verificar_A10.py` aprovado no CI do projeto (run 48881630372, etapa M10).\n- **M11:** construção exata com \\(A_{11}=1/2\\), máximo atingido. Verificador `M11/verificadores/verificar_A11.py` aprovado no mesmo run (etapa M11).\n- **M12:** cota superior \\(A_{12}\\leq1/2\\) e família-limite documentada. A prova de não atingibilidade foi retirada por falha lógica: colinearidade consecutiva não implica sobreposição. A atingibilidade permanece em aberto. Ver os dois arquivos de M12.\n- **CI:** run `48881630372` estava na etapa de auditoria da família-limite/testemunha M12 na última consulta; não declarar o workflow completo até resultado terminal.\n- **Apresentação/manuscrito:** esta atualização sincroniza o estado dos resultados, sem promover conjecturas a teoremas nem alterar `main`.\n
+
+## Novo teorema — M=13 (11/12/2026)
+
+Foi construída uma trajetória admissível de 13 segmentos que atinge a cota angular geral: \\(A_{13}=\\sin(\\pi/7)\\), com máximo atingido. A construção usa direções \\(\\theta_i=(i-1)\\pi/14\\) e offsets racionais para 13 retas-suporte. O verificador SymPy exato certifica 242 desigualdades estritas de incidência e 286 determinantes de triplas não nulos. Os 66 pares não consecutivos cruzam propriamente em pontos distintos.
+
+Arquivos centrais:
+- M13/teorema_A13_sin_pi_7.md — enunciado e prova.
+- M13/verificadores/verificar_A13_exato.py — verificador algébrico exato.
+- M13/auditoria_numerica_offsets_igualdade.md — retificação da auditoria anterior.
+- M13/scripts/auditoria_offsets_lp.py — LP diagnóstico corrigido.
+
+**Correção registrada:** a versão anterior do LP maximizava a margem e classificava unbounded como se fosse infeasible. Essa interpretação era incorreta. O resultado M13 agora está fundamentado na construção exata, não naquela classificação numérica.
+

@@ -1,43 +1,55 @@
-# M15 — certificado intervalar das desigualdades de incidência
+# M15 — certificado completo de incidência e não concorrência
 
 Data: 11/12/2026
 
-## Resultado
+## Resultado reproduzível
 
-O novo verificador `M15/verificadores/verificar_desigualdades_intervalares.py` certifica, por aritmética intervalar racional, todas as 338 desigualdades estritas necessárias à ordenação dos cruzamentos nas 15 retas-suporte da configuração candidata.
+O verificador único `M15/verificadores/verificar_M15_completo.py` certifica, por aritmética intervalar racional exata:
 
-Saída da execução independente:
+- **338/338 desigualdades estritas** que ordenam os cruzamentos ao longo dos suportes;
+- **455/455 determinantes de triplas** de retas-suporte com intervalos que excluem zero.
 
-- 338/338 desigualdades aprovadas;
-- cada limite inferior intervalar racional é estritamente maior que (67/100);
-- menor limite inferior observado: aproximadamente 0,6797426225451326;
-- caso mais próximo do limite: reta interna 2, cruzamento com a reta 15, segunda desigualdade.
+A decisão é feita com `fractions.Fraction`; os decimais impressos são apenas resumos. O programa usa a fórmula de Machin para limitar pi e séries alternadas de Taylor para seno e cosseno. Os restos são limitados pelo primeiro termo omitido.
 
-O valor decimal é apenas uma apresentação do limite racional exato calculado pelo programa. A decisão de sinal é feita pela comparação exata entre frações, não por ponto flutuante.
-
-## Método de certificação
-
-1. Enclausuramento racional de (pi) pela fórmula de Machin:
-   [
-   pi=16arctan(1/5)-4arctan(1/239).
-   ]
-   Cada arco-tangente é limitado por somas parciais consecutivas da série alternada.
-2. Seno e cosseno em múltiplos de (pi/16) são limitados por séries de Taylor alternadas, após redução ao intervalo ([0,pi/2]). A monotonicidade de seno e cosseno nesse intervalo permite usar os extremos do intervalo racional do argumento.
-3. Soma, subtração, multiplicação e divisão são executadas com intervalos de `Fraction`. Os denominadores foram verificados como intervalos que não contêm zero.
-4. Cada expressão das 338 condições é aceita somente se seu limite inferior racional for maior que (67/100).
-
-As séries usadas estão no regime de termos decrescentes, de modo que o resto é limitado pelo primeiro termo omitido. A aritmética racional preserva o caráter rigoroso dos enclausuramentos.
-
-## Escopo e limitações
-
-Este resultado fecha a certificação dos sinais das 338 desigualdades de incidência. Não substitui a verificação dos 455 determinantes de triplas nem a auditoria geométrica final da construção por retas-suporte e da escolha dos segmentos finitos.
-
-Os 455 determinantes continuam registrados como não nulos na auditoria simbólica anterior, mas não foram incluídos neste novo certificado intervalar. Portanto, M15 ainda não deve ser promovido a teorema até concluir essas verificações e revisar a correspondência entre as condições algébricas e a admissibilidade da trajetória.
-
-## Reprodução
+Reprodução, sem dependências externas:
 
 ```bash
-python M15/verificadores/verificar_desigualdades_intervalares.py
+python M15/verificadores/verificar_M15_completo.py
 ```
 
-O verificador não depende de bibliotecas externas: usa apenas a biblioteca padrão do Python.
+## Tradução geométrica para uma trajetória finita
+
+Sejam os suportes
+[
+L_i:-\sin(\theta_i)x+\cos(\theta_i)y=c_i,
+\qquad \theta_i=(i-1)\pi/16,
+\quad i=1,\ldots,15.
+]
+Defina os 14 vértices internos por
+[
+P_i=L_i\cap L_{i+1},\qquad i=1,\ldots,14.
+]
+
+Para cada suporte interno (L_i), (2\leq i\leq14), as 24 desigualdades correspondentes colocam cada interseção com um suporte não consecutivo estritamente entre (P_{i-1}) e (P_i). Para (L_1), as 13 desigualdades colocam todas as interseções não consecutivas na semirreta de (L_1) que parte de (P_1); escolhe-se (P_0\in L_1) suficientemente distante nessa direção. Analogamente, escolhe-se (P_{15}\in L_{15}) suficientemente distante de (P_{14}) para incluir todas as interseções de (L_{15}) com (L_1,\ldots,L_{13}).
+
+Assim, cada par de segmentos não consecutivos cruza propriamente no interior de ambos os segmentos. A contagem das condições é
+[
+13\cdot24+13+13=338.
+]
+
+Os 455 determinantes não nulos excluem concorrência de quaisquer três suportes. Como as direções são distintas módulo pi, os suportes são dois a dois não paralelos; portanto, todos os cruzamentos são distintos e nenhum cruzamento coincide com um vértice interno. Não há suportes coincidentes nem sobreposição colinear.
+
+## Conclusão para M15
+
+A construção é admissível. As direções dos segmentos são (	heta_i=(i-1)\pi/16). Para pares não consecutivos, a menor separação angular projetiva é (\pi/8), logo
+[
+a(P)=\sin(\pi/8).
+]
+A cota geral já fornece (A_{15}\leq\sin(\pi/8)). A construção certificada fornece a desigualdade oposta e atinge o valor. Portanto,
+[
+\boxed{A_{15}=\sin(\pi/8),\quad\text{máximo atingido}.}
+]
+
+## Escopo
+
+Este certificado fecha a admissibilidade da configuração específica apresentada em `M15/teorema_A15_candidato_sin_pi_8.md`. Não classifica todas as configurações possíveis, nem prova unicidade da construção. A auditoria bibliográfica de novidade permanece uma tarefa separada.

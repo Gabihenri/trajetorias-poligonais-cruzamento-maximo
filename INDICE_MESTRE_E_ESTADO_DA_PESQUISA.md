@@ -386,3 +386,24 @@ Arquivos atualizados:
 Reprodução: `python M15/verificadores/verificar_M15_completo.py`.
 
 **Limite do resultado:** não há classificação de todas as configurações extremizantes nem prova de unicidade. A auditoria bibliográfica sobre novidade continua pendente. Esta atualização está na branch `integracao/quarto-publicacoes`; `main` não foi alterada.
+
+
+## Retificação e conclusão — M=16 (12/12/2026)
+
+M16 foi fechado com testemunha explícita, verificação algébrica e intervalar reproduzível:
+
+- A_16 = sin(pi/8), com máximo atingido.
+- Direções theta_i=(i-1)pi/16, i=1,...,16.
+- Offsets racionais registrados em `M16/teorema_A16_sin_pi_8.md`.
+- 560/560 determinantes de triplas têm resto polinomial não nulo em Q[a], a=2cos(pi/16), cujo polinômio mínimo é a^8-8a^6+20a^4-16a^2+2.
+- 182/182 desigualdades de ordenação nos suportes interiores foram certificadas por intervalos racionais.
+- 28/28 cruzamentos não adjacentes nos suportes extremos foram certificados entre o vértice adjacente e o extremo livre de parâmetro t=2.
+- A combinação dessas condições prova admissibilidade da trajetória finita e distinção dos cruzamentos.
+
+Arquivos:
+- `M16/teorema_A16_sin_pi_8.md`
+- `M16/verificadores/verificar_M16_exato.py`
+
+Reprodução: `python M16/verificadores/verificar_M16_exato.py` (requer SymPy).
+
+A auditoria bibliográfica específica da novidade do funcional angular continua pendente. A atualização foi feita na branch `integracao/quarto-publicacoes`; `main` permanece intocada.

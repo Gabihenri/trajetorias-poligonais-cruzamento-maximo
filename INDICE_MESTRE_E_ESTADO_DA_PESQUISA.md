@@ -359,3 +359,10 @@ Arquivos:
 - `M14/verificadores/verificar_A14_exato.py` — verificador algébrico exato.
 
 **Classificação:** resultado exato demonstrado por construção racional e certificados simbólicos. Auditoria bibliográfica de novidade ainda não realizada. Branch de integração atualizada; `main` não foi alterada.
+
+
+## M=15 — busca de construção angular (11/12/2026)
+
+A cota geral fornece A15 ≤ sin(π/8). Uma busca LP com direções θᵢ=(i−1)π/16 encontrou um padrão alternado interno e lados extremos (esquerdo 1, direito 0). Os offsets foram racionalizados e registrados em `M15/teorema_A15_candidato_sin_pi_8.md`; o verificador simbólico está em `M15/verificadores/verificar_M15.py`.
+
+**Estado:** candidato, ainda não promovido a teorema. A avaliação numérica após racionalização encontrou 338 desigualdades estritas com margem mínima aproximada 0,9999999749 e 455 determinantes de triplas não nulos, mínimo aproximado 0,00044228. Esses diagnósticos não substituem certificação exata. O script exige `is_positive=True` e `is_zero=False` do SymPy para todos os casos; a execução bem-sucedida ainda precisa ser registrada. A busca cobriu o padrão alternado e quatro escolhas de extremos, não todos os padrões possíveis.

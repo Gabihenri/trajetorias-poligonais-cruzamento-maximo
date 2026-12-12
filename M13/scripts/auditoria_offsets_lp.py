@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Numerical offset feasibility audit for M=13, theta_i=(i-1) pi/14.
+"""Floating-point feasibility audit for M=13, theta_i=(i-1) pi/14.
 
-Tests all segment orientations, including both extreme segments.
-Requires numpy and scipy. Floating-point diagnostic, not an exact proof.
+Tests all segment orientations, including both extreme segments. The objective
+is zero: maximizing the margin can be unbounded even when the feasible set is
+nonempty, so an unbounded status must never be mistaken for infeasibility.
+Exact construction verification is in ../verificadores/verificar_A13_exato.py.
+Requires numpy and scipy; this script is diagnostic, not an exact proof.
 """
 from itertools import product
 import math
@@ -60,10 +63,10 @@ def constraints(signs):
 
 def test_orientation(signs):
     A = constraints(signs)
-    # By homogeneity, any strictly positive feasible margin can be scaled to 1.
-    # c_0=0 removes the common translation of all support lines.
+    # Feasibility only: do not maximize delta, since that objective may be
+    # unbounded on a nonempty feasible region. c_0=0 removes common translation.
     return linprog(
-        c=np.r_[np.zeros(M), -1.0],
+        c=np.zeros(NVAR),
         A_ub=A,
         b_ub=np.zeros(A.shape[0]),
         bounds=[(0.0, 0.0)] + [(None, None)] * (M - 1) + [(1.0, None)],

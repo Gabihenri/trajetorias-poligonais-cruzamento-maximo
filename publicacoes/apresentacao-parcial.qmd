@@ -348,3 +348,16 @@ O problema possui uma estrutura dupla:
 A primeira parte dispõe de uma construção geral para todo \(M\geq3\). A segunda já possui resultados demonstrados em casos específicos, mas sua teoria geral permanece em desenvolvimento.
 
 **A distinção entre o que foi provado, o que foi certificado computacionalmente e o que continua conjectural é central para a apresentação.**
+
+## Caso M=13: máximo atingido
+
+**Novo teorema com construção racional e verificador algébrico exato**
+
+\\[\\boxed{A_{13}=\\sin(\\pi/7),\\qquad\\text{máximo atingido}.}\\]
+
+A cota superior geral é \\(A_{13}\\leq\\sin(\\pi/7)\\). Para atingi-la, usamos treze retas-suporte com direções \\(\\theta_i=(i-1)\\pi/14\\) e offsets racionais. O verificador exato confirma 242 desigualdades estritas de incidência e 286 determinantes de triplas não nulos. Assim, todos os 66 pares não consecutivos se cruzam propriamente em pontos distintos, sem concorrência tripla. Os endpoints livres dos dois segmentos extremos são escolhidos além dos cruzamentos mais distantes.
+
+A construção e o certificado estão em M13/teorema_A13_sin_pi_7.md e M13/verificadores/verificar_A13_exato.py.
+
+**Correção metodológica:** a auditoria numérica anterior classificou incorretamente um LP ilimitado como inviável. O erro foi corrigido; a conclusão atual não depende do LP, mas da construção racional verificada em aritmética algébrica exata.
+

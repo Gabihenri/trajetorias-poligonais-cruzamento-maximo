@@ -76,5 +76,5 @@ for x in right_crossings:
 
 print("OK: 210/210 ordenacoes interiores")
 print("OK: 680/680 determinantes de triplas nao nulos")
-print("OK: 28/28 cruzamentos nos suportes extremos dentro dos segmentos")
+print("OK: 30/30 cruzamentos nos suportes extremos dentro dos segmentos")
 print("Offsets racionais exatos:", c)

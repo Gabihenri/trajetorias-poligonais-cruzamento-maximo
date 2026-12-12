@@ -36,15 +36,22 @@ t_{ij}=\frac{c_i\cos(\theta_j-\theta_i)-c_j}
 
 ## Lacunas que impedem a promoção a teorema
 
-- As 210 desigualdades de ordenação ainda não têm certificado rigoroso de sinal por intervalos racionais ou método algébrico equivalente.
-- As 30 condições associadas aos suportes extremos também não têm certificado rigoroso registrado.
+- A configuração falha 180 das 210 condições de ordenação interior, mesmo antes de exigir certificação de sinal.
+- As condições dos suportes extremos não precisam ser prosseguidas para esta testemunha, pois a falha interior já a invalida.
 - O teste de não nulidade dos 680 determinantes precisa estar em um script independente, executável do zero, com saída reproduzível e hash.
 - Não há ainda verificador M17 versionado nem auditoria independente do conjunto completo.
 
 ## Consequência matemática condicional
 
-A cota superior geral dá \(A_{17}\leq\sin(\pi/9)\). Se a configuração acima for certificada como admissível, suas direções garantem \(a(P)=\sin(\pi/9)\), e então \(A_{17}=\sin(\pi/9)\), com máximo atingido. **Essa conclusão permanece condicional até o fechamento das lacunas listadas.**
+A cota superior geral dá \(A_{17}\leq\sin(\pi/9)\). Se a configuração acima for certificada como admissível, suas direções garantem \(a(P)=\sin(\pi/9)\), e então \(A_{17}=\sin(\pi/9)\), com máximo atingido. **A configuração atual não fornece uma testemunha admissível; logo, não sustenta a conclusão para A17.**
 
 ## Regra de continuidade
 
 Não declarar M17 como teorema, não alterar o estado para “concluído” e não confundir avaliações numéricas com certificados. Próxima tarefa: implementar um verificador independente que use aritmética algébrica exata/intervalar racional para todas as condições e executá-lo integralmente.
+
+
+## RETIFICAÇÃO CRÍTICA M17 — 12/12/2026
+
+Uma reavaliação independente da fórmula dos parâmetros de interseção, com intervalos racionais para a raiz algébrica, detectou erro nas alegações numéricas anteriores de ordenação. Das 210 condições interiores, somente 30 passam; 180 falham. No suporte L2, os parâmetros dos vértices são aproximadamente -0,0239225332 e 0,0394599455, enquanto a interseção com L4 tem parâmetro aproximadamente -0,3472963553, fora do segmento. Portanto, os offsets registrados não definem uma trajetória admissível.
+
+Os 680 determinantes de triplas foram reduzidos exatamente módulo (m(a)=a^6-6a^4+9a^2-3), com resto não nulo em todos os casos; isso exclui concorrência tripla, mas não corrige a falha de ordenação. **M17 volta a estado de busca/candidato inválido; não há teorema A17 derivado desta configuração.** A afirmação anterior de aprovação das 210 condições e das condições extremas fica expressamente revogada.

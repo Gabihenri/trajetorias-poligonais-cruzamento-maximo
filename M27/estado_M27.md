@@ -50,3 +50,14 @@ As direções dos segmentos são igualmente espaçadas por \(\pi/28\). Entre par
 CI Python 3.13: PASS — execução 49065683748. O verificador confirmou as cotas racionais e os 25 resíduos não consecutivos.
 
 Nenhuma alteração em main.
+
+
+## Convenção de orientação tangencial — correção de auditoria
+
+Use
+\[
+N_i=(-1)^{i-1}(-\sin\theta_i,\cos\theta_i),\qquad
+U_i=(-1)^i(\cos\theta_i,\sin\theta_i),\qquad
+X_i(\tau)=3N_i+\tau U_i.
+\]
+Assim \(U_i\) é a rotação positiva de 90 graus de \(N_i\), e \(\tau_{ij}=3\tan(\Delta_{ij}/2)\). A orientação tangencial oposta foi substituída no teorema completo; os extremos \(P_0=X_1(30)\), \(P_{27}=X_{27}(-30)\) ficam consistentes.

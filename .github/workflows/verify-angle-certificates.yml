@@ -1,0 +1,33 @@
+name: Verify polygonal crossing certificates
+
+on:
+  push:
+    branches:
+      - integracao/quarto-publicacoes
+    paths:
+      - "M19/verificadores/**"
+      - "M21/verificadores/**"
+      - "M22/verificadores/**"
+      - ".github/workflows/verify-angle-certificates.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-rational-certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Verify M19
+        run: python M19/verificadores/verificar_M19_intervalos_racionais.py
+      - name: Verify M21
+        run: python M21/verificadores/verificar_M21_intervalos_racionais.py
+      - name: Verify M22
+        run: python M22/verificadores/verificar_M22_candidato_intervalar.py

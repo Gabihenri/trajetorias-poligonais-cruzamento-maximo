@@ -39,6 +39,8 @@ Atualizado em 13/12/2026. Este repositório é a fonte oficial do projeto. Conve
 | M=26 | A_26=sin(π/13), supremo não atingido | Família tangencial perturbativa; prova geométrica de admissibilidade e não atingibilidade; CI Python 3.13 PASS (run 49065499579); ver M26/ |
 | M=27 | A_27=sin(π/14), máximo atingido | Construção tangencial explícita; prova analítica de admissibilidade; CI Python 3.13 PASS (run 49065683748); ver M27/ |
 | M=28 | A_28=sin(π/14), supremo não atingido | Família tangencial perturbativa; prova de admissibilidade e não atingibilidade; CI Python 3.13 PASS (run 49065797686); ver M28/ |
+| M=29 | A_29=sin(π/15), máximo atingido | Corolário do teorema geral; construção tangencial explícita para todo M ímpar |
+| M=30 | A_30=sin(π/15), supremo não atingido | Corolário do teorema geral; família perturbativa e não atingibilidade para todo M par |
 | Fórmula geral | A_M=sin(π/ceil(M/2)) para todo M≥3 | Teorema geral demonstrado para paridade ímpar e par; máximo atingido se M ímpar e supremo não atingido se M par; ver TEOREMA_GERAL_VALOR_EXATO_A_M.md |
 
 ## Resultado geral angular — atualização de 13/12/2026

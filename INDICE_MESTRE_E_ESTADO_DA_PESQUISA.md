@@ -1,6 +1,6 @@
 # Índice operacional e estado consolidado da pesquisa
 
-Atualizado em 11/12/2026. Este repositório é a fonte oficial do projeto. Conversas, mensagens e memórias não são fontes primárias nem devem ser necessárias para reproduzir resultados.
+Atualizado em 13/12/2026. Este repositório é a fonte oficial do projeto. Conversas, mensagens e memórias não são fontes primárias nem devem ser necessárias para reproduzir resultados.
 
 ## Como retomar o trabalho
 
@@ -18,8 +18,20 @@ Atualizado em 11/12/2026. Este repositório é a fonte oficial do projeto. Conve
 | M=5 | A5=√3/2; atingido | Construção exata e verificador em M5/ |
 | M=6 | (A_6=\sqrt3/2); supremo não atingido | Prova construtiva por família interpolante admissível e transformação linear exata; ver M6/prova_A6_raiz3_sobre_2_por_transformacao_linear.md |
 | M=7 | Valor global ainda não estabelecido | 63 padrões de sinais e testemunhas na normalização geral estudada; seção simétrica separada com 1.024 assinaturas; cobertura global e componentes ainda em aberto |
-| M=8 | \(A_8\le\sqrt2/2\); igualdade não atingida | Limite superior, rigidez e não atingibilidade demonstrados; valor do supremo ainda em aberto; ver M8/ |
+| M=8 | A_8=√2/2; supremo não atingido | Cota superior, família racional admissível aproximante e não atingibilidade demonstradas; ver M8/README.md e documentos centrais |
 | M=9 | \(A_9=\sin36^\circ\); máximo atingido | Construção por nove retas-suporte, 28 cruzamentos próprios distintos; ver M9/demonstracao_A9_sin36_atingido.md e M9/verificadores/verificar_A9.py |
+| M=10 | A_10=sin(π/5); máximo atingido | Construção exata e verificador aprovado no CI; atualização registrada em 11/12/2026 |
+| M=11 | A_11=1/2; máximo atingido | Construção exata e verificador aprovado no CI; atualização registrada em 11/12/2026 |
+| M=12 | A_12≤1/2; atingibilidade em aberto | Cota superior e família-limite documentadas; prova anterior de não atingibilidade retirada por falha lógica |
+| M=13 | A_13=sin(π/7); máximo atingido | Construção exata com 242 desigualdades de incidência e 286 determinantes de triplas certificados |
+| M=14 | A_14=sin(π/7); máximo atingido | Construção exata com 288 desigualdades de incidência e 364 determinantes de triplas certificados |
+| M=15 | A_15=sin(π/8); máximo atingido | Construção racional com certificação intervalar de 338 ordenações e 455 determinantes |
+| M=16 | A_16=sin(π/8); máximo atingido | Construção exata; 560 determinantes e 210 condições de ordenação/extremos certificados |
+| M=17 | A_17=sin(π/9); máximo atingido | Construção racional; 680 determinantes, 210 ordenações e 62 condições extremas certificados independentemente |
+| M=18 | A_18=sin(π/9); máximo atingido | Construção racional com certificação intervalar independente; reprodução direta do script ainda a registrar |
+| M=19 | A_19=sin(π/10); máximo atingido | 969 determinantes, 272 ordenações e extremos certificados; reprodução independente em 13/12/2026 |
+| M=20 | A_20=sin(π/10); máximo atingido | Construção racional; 1.140 determinantes, 612 ordenações e 38 condições extremas certificadas |
+| M=21 | A_21=sin(π/11); máximo atingido | Nova construção racional; 1.330 determinantes, 684 ordenações e 76 desigualdades extremas certificados; ver M21/ |
 | Fórmula geral | Fórmula registrada como resultado de trabalho | Auditoria ainda aponta lacunas na admissibilidade e na não atingibilidade para M par |
 
 ## Artefatos recuperados e integridade

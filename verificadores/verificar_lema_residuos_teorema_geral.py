@@ -2,7 +2,7 @@
 """Regressão exata da identidade de resíduos usada no caso ímpar do teorema geral.
 
 A prova universal está em TEOREMA_GERAL_VALOR_EXATO_A_M.md.
-Este programa verifica a identidade inteira para n=2,...,10000;
+Este programa verifica a identidade inteira para n=2,...,2000;
 não substitui a demonstração algébrica.
 """
 for n in range(2, 2_001):

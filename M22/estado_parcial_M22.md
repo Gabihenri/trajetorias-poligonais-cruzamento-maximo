@@ -10,9 +10,9 @@ A cota superior geral para 22 segmentos é
 A_{22}\leq\sin\left(\frac{\pi}{11}\right).
 \]
 
-Além disso, o valor da cota superior **não pode ser atingido por uma trajetória admissível**. Isso não exclui que seja o supremo; a distinção é essencial.
+Além disso, o valor da cota superior **não pode ser atingido por uma trajetória admissível**. Esta prova angular/ combinatória é independente do certificado computacional. Isso não exclui que seja o supremo; a distinção é essencial.
 
-Foi construída e certificada uma trajetória admissível explícita com
+Foi proposta uma trajetória explícita com
 \[
 a(P)=\sin\left(\frac{99\pi}{1100}\right).
 \]
@@ -83,14 +83,14 @@ P_i=L_i\cap L_{i+1}\quad(i=1,\ldots,21),
 \qquad P_0=X_1(-11),\quad P_{22}=X_{22}(-11).
 \]
 
-O verificador intervalar racional certifica:
+O verificador originalmente publicado reportava os seguintes resultados, mas sua justificativa para os limites de cosseno continha uma lacuna (a série alternada de cosseno não tem termos decrescentes desde o primeiro termo em todo [0, pi/2]). O código foi corrigido para usar cos(x)=sin(pi/2-x); a execução integral do código corrigido e a revalidação das margens ainda estão pendentes. Os números abaixo são, portanto, resultados históricos não revalidados:
 
 - 1.540/1.540 determinantes de triplas de suportes excluem zero;
 - 760/760 desigualdades de ordenação interior são estritas;
 - 80/80 desigualdades dos dois suportes extremos são estritas;
 - as margens inferiores são, respectivamente, 0,0138914012668082; 10,6340707737608; e 0,214234626776742.
 
-Assim, todos os pares de segmentos não consecutivos cruzam propriamente, não há concorrências triplas e os pontos de cruzamento são distintos.
+Se o verificador corrigido passar, essas condições estabelecerão que todos os pares de segmentos não consecutivos cruzam propriamente, não há concorrências triplas e os pontos de cruzamento são distintos. Até lá, a admissibilidade da testemunha permanece candidata, não teorema.
 
 Entre os pares não consecutivos, a menor distância angular projetiva é
 \[
@@ -106,7 +106,7 @@ Arquivo: verificadores/verificar_M22_candidato_intervalar.py
 Comando:
     python M22/verificadores/verificar_M22_candidato_intervalar.py
 
-O verificador usa somente a biblioteca padrão e aritmética racional intervalar. O resultado é um certificado para uma testemunha específica, não uma prova de que a família se estende a todo parâmetro tendendo a zero.
+O verificador usa somente a biblioteca padrão e aritmética racional intervalar. A versão corrigida está publicada, mas ainda precisa ser executada em ambiente limpo. Mesmo após aprovada, o resultado será um certificado para uma testemunha específica, não uma prova de que a família se estende a todo parâmetro tendendo a zero.
 
 ## Próxima pendência
 

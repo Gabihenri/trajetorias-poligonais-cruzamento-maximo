@@ -106,7 +106,7 @@ A demonstração completa a seguir transforma essa intuição em desigualdades e
 
 ### Lema 1 — cota superior universal {#lem-upper}
 
-**Hipóteses.** Seja $M\\geq3$ e seja $P\\in\\mathcal C_M$ uma trajetória admissível com $M$ segmentos, conforme [Definição 1](#def-admissible). Ponha $n=\\lceil M/2\\rceil$. **Conclusão.** Vale $a(P)\\leq\\sin(\\pi/n)$ e, portanto, $A_M\\leq\\sin(\\pi/n)$.
+**Hipóteses.** Seja $M\geq3$ e seja $P\in\mathcal C_M$ uma trajetória admissível com $M$ segmentos, conforme [Definição 1](#def-admissible). Ponha $n=\lceil M/2\rceil$. **Conclusão.** Vale $a(P)\leq\sin(\pi/n)$ e, portanto, $A_M\leq\sin(\pi/n)$.
 
 **Demonstração.** As direções dos segmentos são pontos no círculo projetivo $\mathbb{RP}^1$, de comprimento angular $\pi$. Em uma trajetória admissível, quaisquer dois segmentos não consecutivos se cruzam propriamente; portanto suas direções não podem ser paralelas. Em particular, os $n=\lceil M/2\rceil$ segmentos ímpares
 $$
@@ -318,19 +318,19 @@ Portanto o supremo não é atingido.
 
 ## 6. Casos, tabelas e exemplos {#sec-casos}
 
-A classificação completa para $M=3,\\ldots,30$, incluindo paridade, expressão exata e atingibilidade, está na [tabela de casos do guia visual](guia-visual.qmd#sec-casos). A tabela de símbolos ampliada também pode ser consultada em [notação](guia-visual.qmd#sec-notacao).
+A classificação completa para $M=3,\ldots,30$, incluindo paridade, expressão exata e atingibilidade, está na [tabela de casos do guia visual](guia-visual.qmd#sec-casos). A tabela de símbolos ampliada também pode ser consultada em [notação](guia-visual.qmd#sec-notacao).
 
 ### Exemplo ímpar: $M=5$
 
 ![](figuras/caso_impar_M5_atingido.svg){fig-alt="Construção de cinco segmentos; o máximo angular é atingido." width=82%}
 
-Aqui $n=3$ e $A_5=\\sin(\\pi/3)=\\sqrt3/2$. A construção realiza exatamente o limite superior.
+Aqui $n=3$ e $A_5=\sin(\pi/3)=\sqrt3/2$. A construção realiza exatamente o limite superior.
 
 ### Exemplo par: $M=8$
 
 ![](figuras/caso_par_M8_aproximante.svg){fig-alt="Família aproximante de oito segmentos com 21 cruzamentos não consecutivos." width=82%}
 
-Neste caso $n=4$ e $A_8=\\sqrt2/2$, mas o valor é supremo não atingido. A figura mostra um membro da família para um parâmetro positivo; não representa uma configuração ótima atingidora. Consulte a [documentação específica de M=8](caso-M8.qmd).
+Neste caso $n=4$ e $A_8=\sqrt2/2$, mas o valor é supremo não atingido. A figura mostra um membro da família para um parâmetro positivo; não representa uma configuração ótima atingidora. Consulte a [documentação específica de M=8](caso-M8.qmd).
 
 ## 7. Conclusão geral
 

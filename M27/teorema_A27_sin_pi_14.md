@@ -126,3 +126,11 @@ Ele verifica os limites racionais \(157/50<\pi<22/7\), as desigualdades trigonom
 
 \[
 \boxed{A_{27}=\sin(\pi/14),\quad\text{máximo atingido}.}
+
+
+## 6. Verificação automatizada
+
+GitHub Actions — Python 3.13, PASS:
+https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49065683748
+
+O verificador confirmou as desigualdades racionais que controlam os parâmetros de cruzamento e os 25 resíduos não consecutivos.

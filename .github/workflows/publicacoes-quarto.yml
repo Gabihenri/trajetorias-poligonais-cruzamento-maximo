@@ -170,7 +170,7 @@ jobs:
       - name: Preparar artefato do GitHub Pages
         uses: actions/upload-pages-artifact@v3
         with:
-          path: publicacoes/_site
+          path: _site
 
       - name: Publicar site
         id: deployment

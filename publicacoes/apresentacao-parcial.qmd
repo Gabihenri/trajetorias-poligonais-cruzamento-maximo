@@ -154,3 +154,13 @@ O CI passou nas verificações automatizadas configuradas. Isso confirma apenas 
 - [Índice detalhado, tabela por M e histórico](indice-detalhado.qmd)
 - [Repositório e arquivos-fonte](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/tree/integracao/quarto-publicacoes)
 - [Execução da CI Quarto](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49106905498)
+
+## Autoria e como citar
+
+**Autor:** Leandro Sabino dos Santos.
+
+**Citação sugerida:**
+
+> SANTOS, Leandro Sabino dos. *Trajetórias Poligonais de Cruzamento Máximo*. Publicação online, 13 dez. 2026. Disponível em: https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/. Acesso em: [inserir data de acesso].
+
+Identificação bibliográfica e metadados de citação: [CITATION.cff](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/CITATION.cff). A autoria identifica a responsabilidade pelo trabalho aqui documentado; não implica revisão matemática independente nem altera as ressalvas sobre prioridade e originalidade apresentadas nesta publicação.

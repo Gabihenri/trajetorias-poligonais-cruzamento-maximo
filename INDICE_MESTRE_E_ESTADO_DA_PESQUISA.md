@@ -29,10 +29,10 @@ Atualizado em 13/12/2026. Este repositório é a fonte oficial do projeto. Conve
 | M=16 | A_16=sin(π/8); máximo atingido | Construção exata; 560 determinantes e 210 condições de ordenação/extremos certificados |
 | M=17 | A_17=sin(π/9); máximo atingido | Construção racional; 680 determinantes, 210 ordenações e 62 condições extremas certificados independentemente |
 | M=18 | A_18=sin(π/9); máximo atingido | Construção racional com certificação intervalar independente; reprodução direta do script ainda a registrar |
-| M=19 | A_19=sin(π/10); máximo atingido | 969 determinantes, 272 ordenações e extremos certificados; reprodução independente em 13/12/2026 |
+| M=19 | Resultado construtivo reportado: A_19=sin(π/10), máximo atingido; certificado sob revalidação | Verificador corrigido quanto ao resto do cosseno; reexecução em ambiente limpo pendente |
 | M=20 | A_20=sin(π/10); máximo atingido | Construção racional; 1.140 determinantes, 612 ordenações e 38 condições extremas certificadas |
-| M=21 | A_21=sin(π/11); máximo atingido | Nova construção racional; 1.330 determinantes, 684 ordenações e 76 desigualdades extremas certificados; ver M21/ |
-| M=22 | A_22 ≤ sin(π/11); cota superior não atingida | Testemunha com a=sin(99π/1100) proposta, mas admissibilidade pendente de reexecução após correção do limitador intervalar do cosseno; ver M22/estado_parcial_M22.md |
+| M=21 | Resultado construtivo reportado: A_21=sin(π/11), máximo atingido; certificado sob revalidação | Verificador corrigido quanto ao resto do cosseno; reexecução em ambiente limpo pendente |
+| M=22 | A_22 ≤ sin(π/11); cota superior não atingida | Testemunha sin(99π/1100) candidata; verificador corrigido, reexecução pendente; valor do supremo em aberto |
 | Fórmula geral | Fórmula registrada como resultado de trabalho | Auditoria ainda aponta lacunas na admissibilidade e na não atingibilidade para M par |
 
 ## Artefatos recuperados e integridade

@@ -150,3 +150,7 @@ A demonstração geométrica das ordens de interseção está nas seções 3.1�
 \[
 \boxed{A_{26}=\sin(\pi/13),\quad\text{supremo não atingido}.}
 \]
+
+
+GitHub Actions — Python 3.13, PASS:
+https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49065499579

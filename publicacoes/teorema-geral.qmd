@@ -46,7 +46,7 @@ Seja $\theta_i$ a direção de $S_i$, considerada módulo $\pi$. Definimos
 
 
 $$
-a(P)=\min_{\substack{1\leq i<j\leq M\\ j-i\geq2}} \left|\sin(\theta_i-\theta_j)\right|, \qquad A_M=\sup_{P\in\mathcal C_M}a(P).
+a(P)=\min_{\substack{1\leq i<j\leq M\ j-i\geq2}} \left|\sin(\theta_i-\theta_j)\right|, \qquad A_M=\sup_{P\in\mathcal C_M}a(P).
 $$
 
 
@@ -90,7 +90,7 @@ Além disso:
 - se $M$ é ímpar, o máximo é atingido;
 - se $M$ é par, o supremo não é atingido.
 
-A cota superior do teorema é estabelecida pelo [Lema 1](#lem-upper); as cotas inferiores decorrem das construções das [Seções 5.3](#sec-caso-impar) e [5.4](#sec-caso-par). O [Lema 2](#lem-tangents) entra explicitamente nas duas construções: fornece a parametrização comum dos cruzamentos por $\\tau_{ij}=3\\tan(\\Delta_{ij}/2)$, cuja monotonicidade transforma a ordem circular das normais na ordem dos pontos de interseção ao longo de cada suporte; isso é usado para provar que cada cruzamento não consecutivo fica dentro do segmento finito. A mesma construção por tangentes exclui concorrências triplas: por um ponto exterior ao círculo passam no máximo duas tangentes distintas, por um ponto sobre o círculo passa uma e por um ponto interior nenhuma. Para uma leitura geométrica complementar, consulte o [guia visual](guia-visual.qmd), que reúne diagramas das construções ímpar e par, o exemplo $M=8$, gráficos e tabelas de notação e de casos.
+A cota superior do teorema é estabelecida pelo [Lema 1](#lem-upper); as cotas inferiores decorrem das construções das [Seções 5.3](#sec-caso-impar) e [5.4](#sec-caso-par). O [Lema 2](#lem-tangents) entra explicitamente nas duas construções: fornece a parametrização comum dos cruzamentos por $\tau_{ij}=3\tan(\Delta_{ij}/2)$, cuja monotonicidade transforma a ordem circular das normais na ordem dos pontos de interseção ao longo de cada suporte; isso é usado para provar que cada cruzamento não consecutivo fica dentro do segmento finito. A mesma construção por tangentes exclui concorrências triplas: por um ponto exterior ao círculo passam no máximo duas tangentes distintas, por um ponto sobre o círculo passa uma e por um ponto interior nenhuma. Para uma leitura geométrica complementar, consulte o [guia visual](guia-visual.qmd), que reúne diagramas das construções ímpar e par, o exemplo $M=8$, gráficos e tabelas de notação e de casos.
 
 ---
 
@@ -292,7 +292,7 @@ Para $2\leq |m|\leq D-2$, a identidade de resíduos é:
 
 
 $$
-r_m= \begin{cases} m,&m\text{ par},\\ m-D,&m\text{ ímpar}, \end{cases} \quad(m>0),
+r_m= \begin{cases} m,&m\text{ par},\ m-D,&m\text{ ímpar}, \end{cases} \quad(m>0),
 $$
 
 
@@ -450,7 +450,7 @@ e
 
 
 $$
-\Delta(A_k,B_j)= \begin{cases} -\pi+(j-k)h+\varepsilon,&j\geq k+1,\\ \pi-(k-j)h+\varepsilon,&j\leq k-2. \end{cases}
+\Delta(A_k,B_j)= \begin{cases} -\pi+(j-k)h+\varepsilon,&j\geq k+1,\ \pi-(k-j)h+\varepsilon,&j\leq k-2. \end{cases}
 $$
 
 
@@ -482,7 +482,7 @@ e
 
 
 $$
-\Delta(B_k,A_j)= \begin{cases} \pi-(k-j)h-\varepsilon,&j\leq k-1,\\ -\pi+(j-k)h-\varepsilon,&j\geq k+2. \end{cases}
+\Delta(B_k,A_j)= \begin{cases} \pi-(k-j)h-\varepsilon,&j\leq k-1,\ -\pi+(j-k)h-\varepsilon,&j\geq k+2. \end{cases}
 $$
 
 
@@ -646,9 +646,9 @@ A literatura citada trata problemas relacionados, mas com classes geométricas e
 ::: {#refs}
 :::
 
-## Nota de auditoria: cota $r\\geq R/2$
+## Nota de auditoria: cota $r\geq R/2$
 
-A cota $r\\geq R/2$ não aparece no texto atual da demonstração do teorema geral nem na auditoria bibliográfica preliminar consultada para esta revisão. O argumento publicado usa os parâmetros explícitos das interseções das tangentes, os extremos livres $\\pm R$ e as comparações escritas diretamente nas construções ímpar e par. Portanto, não há neste texto uma derivação documentada de $r\\geq R/2$, nem uma afirmação de que seja *sharp*, nem exemplo de igualdade. A cota não é usada na prova apresentada; não se deve atribuir-lhe derivação, optimalidade ou exemplo sem localizar e auditar uma fonte matemática específica.
+A cota $r\geq R/2$ não aparece no texto atual da demonstração do teorema geral nem na auditoria bibliográfica preliminar consultada para esta revisão. O argumento publicado usa os parâmetros explícitos das interseções das tangentes, os extremos livres $\pm R$ e as comparações escritas diretamente nas construções ímpar e par. Portanto, não há neste texto uma derivação documentada de $r\geq R/2$, nem uma afirmação de que seja *sharp*, nem exemplo de igualdade. A cota não é usada na prova apresentada; não se deve atribuir-lhe derivação, optimalidade ou exemplo sem localizar e auditar uma fonte matemática específica.
 
 ## 9. Histórico de prioridade bibliográfica
 

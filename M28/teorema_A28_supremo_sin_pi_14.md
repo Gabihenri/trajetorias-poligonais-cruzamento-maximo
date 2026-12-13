@@ -155,3 +155,9 @@ Ele certifica \(3\cot(\pi/28)<30\), a margem usada nos dois suportes terminais.
 \[
 \boxed{A_{28}=\sin(\pi/14),\quad\text{supremo não atingido}.}
 \]
+
+
+## 7. Verificação automatizada
+
+GitHub Actions — Python 3.13, PASS:
+https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49065797686

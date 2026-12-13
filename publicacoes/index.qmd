@@ -1,47 +1,49 @@
 ---
-title: "Publicações e manuscritos"
-subtitle: "Trajetórias Poligonais de Cruzamento Máximo"
+title: "Trajetórias Poligonais de Cruzamento Máximo"
+subtitle: "Um estudo matemático: intuição, definições, teorema, demonstração e visualizações"
 ---
 
-Este espaço reúne versões editoriais da pesquisa, com foco em textos matemáticos reproduzíveis, demonstrações auditáveis e resultados computacionais acompanhados de seus verificadores.
+# Roteiro de leitura
 
-[README e visão geral do repositório](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/README.md) · [Índice mestre da pesquisa](indice-detalhado.qmd)
+Esta publicação apresenta um resultado de geometria combinatória com uma exposição em camadas: primeiro a intuição e o problema; depois as definições e hipóteses; em seguida o teorema; por fim a demonstração completa, os exemplos e os materiais de revisão.
 
-::: {.callout-note}
-**Estado editorial:** manuscrito em preparação para compartilhamento e revisão. A demonstração está documentada, mas ainda não recebeu revisão matemática independente formal. A auditoria bibliográfica é preliminar; não se reivindica originalidade ou prioridade científica. A CI verifica regressões computacionais finitas e não substitui a prova nem a revisão independente.
-:::
+## 1. Problema e intuição
 
-## Apresentação parcial
+Uma trajetória poligonal deve cruzar propriamente todo par de segmentos não consecutivos. O problema é determinar quão grande pode ser o menor ângulo entre as direções desses segmentos. A dificuldade está em combinar uma restrição angular global com a exigência geométrica de que todos os cruzamentos ocorram dentro dos segmentos finitos.
 
-[Apresentação científica em Quarto Reveal.js](apresentacao-parcial.qmd)
+## 2. Definições, hipóteses e notação
 
-Apresentação renderizada em Quarto Reveal.js, com os diagramas vetoriais disponíveis e links para as demonstrações e arquivos-fonte. A revisão matemática independente e a auditoria bibliográfica completa ainda estão pendentes.
+O estudo define explicitamente a classe admissível, o funcional angular e todos os símbolos antes de enunciar o resultado. Cada definição, lema e teorema tem hipóteses identificadas e links internos para suas dependências.
 
-## Guia visual de estudo
+## 3. Teorema principal e demonstração
 
-[Diagramas das construções tangenciais, exemplos M=5 e M=8, gráficos de $A_M$, tabela de símbolos e tabela de casos](guia-visual.qmd). A página reúne recursos visuais de apoio sem substituir as demonstrações analíticas.
+[**Abrir o estudo completo: teorema geral e demonstração analítica**](teorema-geral.qmd)
 
-## Resultado matemático central
-
-O teorema geral está documentado para todo $M\geq3$:
+O resultado central, para todo inteiro $M\\geq3$, é
 $$
-A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
+A_M=\\sin\\left(\\frac{\\pi}{\\lceil M/2\\rceil}\\right).
 $$
-O máximo é atingido quando M é ímpar; quando M é par, o valor é um supremo não atingido.
+O máximo é atingido quando $M$ é ímpar; quando $M$ é par, o valor é um supremo não atingido.
 
-[Teorema geral e demonstração completa](teorema-geral.qmd)
+## 4. Diagramas, gráficos e tabelas
 
-## Manuscrito em preparação
+[**Guia visual de estudo**](guia-visual.qmd): retas tangentes ao círculo, construções ímpar e par, exemplo $M=8$, gráfico de $A_M$, curva do seno, tabela de símbolos e tabela de casos de $M=3$ a $M=30$.
 
-[Estado da pesquisa e formulação do problema](artigos/estado-da-pesquisa.qmd)
+## 5. Exemplos e documentação específica
 
-[Índice detalhado com a tabela de casos e histórico](indice-detalhado.qmd)
+- [Caso $M=8$: supremo $\\sqrt2/2$ não atingido](caso-M8.qmd).
+- [Resumo de pesquisa e estado da revisão](artigos/estado-da-pesquisa.qmd).
+- [Índice mestre, casos e histórico](indice-detalhado.qmd).
+- [Apresentação parcial](apresentacao-parcial.qmd).
 
-[Documentação matemática integral de M8](caso-M8.qmd)
+## 6. Revisão e integridade científica
 
-## Política de publicação
+A demonstração está documentada, mas ainda não recebeu revisão matemática independente formal. A auditoria bibliográfica é preliminar; não se reivindica originalidade, novidade ou prioridade científica. Os testes de CI são regressões computacionais finitas e não substituem prova matemática universal.
 
-- Resultados demonstrados serão distinguidos de evidências numéricas e conjecturas.
-- Afirmações computacionais serão acompanhadas de código, dados e certificados quando aplicável.
-- Correções serão registradas no histórico do repositório.
-- A versão publicada deverá ser reproduzível a partir dos arquivos-fonte.
+A bibliografia e a comparação com trabalhos relacionados estão no [estudo completo](teorema-geral.qmd#sec-revisao) e na [auditoria bibliográfica preliminar](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md).
+
+## Fontes do projeto
+
+- [Repositório GitHub](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/tree/integracao/quarto-publicacoes)
+- [Teorema e demonstração em Markdown](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/TEOREMA_GERAL_VALOR_EXATO_A_M.md)
+- [Índice mestre](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md)

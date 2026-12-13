@@ -67,7 +67,12 @@ for k in sorted(KSET):
         cos_sign = -1
     xl, xh = F(a, DEN)*PI[0], F(a, DEN)*PI[1]
     si = (taylor(xl, "sin")[0], taylor(xh, "sin")[1])
-    co = (taylor(xh, "cos")[0], taylor(xl, "cos")[1])
+    # cos(x)=sin(pi/2-x). This avoids using the alternating-series
+    # remainder theorem for the cosine Taylor series near pi/2, where
+    # its first terms are not monotonically decreasing.
+    ylo = PI[0]/2 - xh
+    yhi = PI[1]/2 - xl
+    co = (taylor(ylo, "sin")[0], taylor(yhi, "sin")[1])
     if sin_sign < 0: si = (-si[1], -si[0])
     if cos_sign < 0: co = (-co[1], -co[0])
     TRIG[k] = (si, co)

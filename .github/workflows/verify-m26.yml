@@ -1,0 +1,25 @@
+name: Verify M26 tangent-family bound
+
+on:
+  push:
+    branches:
+      - integracao/quarto-publicacoes
+    paths:
+      - "M26/verificadores/verificar_M26_familia_tangencial.py"
+      - ".github/workflows/verify-m26.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  m26:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Verify rational endpoint bound
+        run: python M26/verificadores/verificar_M26_familia_tangencial.py

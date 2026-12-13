@@ -1,4 +1,8 @@
-# M18 — certificado intervalar racional da construção candidata
+# M18 — certificado intervalar racional da construção candidata (conclusão angular corrigida)
+
+> **Correção angular — 13/12/2026.** A certificação geométrica desta configuração não implica que ela atinja o valor ótimo. Como \(\theta_i=(i-1)\pi/18\) para 18 segmentos, o par não consecutivo \((S_1,S_{18})\) tem distância projetiva \(\pi/18\). Portanto, se a configuração certificada é admissível, seu funcional é \(\sin(\pi/18)\), e não \(\sin(\pi/9)\). O teorema geral estabelece \(A_{18}=\sin(\pi/9)\), com supremo não atingido. Esta nota preserva a certificação de admissibilidade, mas revoga a conclusão de atingibilidade abaixo.
+
+
 
 Data: 12/12/2026. Branch: `integracao/quarto-publicacoes`.
 
@@ -26,9 +30,7 @@ Margens numéricas apenas para leitura, calculadas após a certificação racion
 
 ## Conclusão matemática
 
-A configuração é admissível. Como a diferença angular mínima entre direções de segmentos não consecutivos é `2pi/18=pi/9`, ela atinge `sin(pi/9)`. A cota geral `A18<=sin(pi/9)` implica:
-
-`A18=sin(pi/9)`, com máximo atingido.
+A configuração é certificada como admissível. A distância projetiva mínima para todos os pares não consecutivos inclui o par de extremidades (S1,S18), de valor pi/18; portanto seu funcional é sin(pi/18). Ela não atinge o supremo geral A18=sin(pi/9), que, pelo teorema geral, não é atingido.
 
 ## Reprodutibilidade e ressalva
 

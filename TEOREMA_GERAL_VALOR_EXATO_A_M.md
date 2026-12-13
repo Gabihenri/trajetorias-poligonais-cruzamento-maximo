@@ -243,3 +243,11 @@ A construção usa apenas suportes tangentes a um círculo, offsets alternados \
 ## 6. Estado de prioridade bibliográfica
 
 Este documento estabelece a demonstração matemática interna do problema definido neste repositório. Ele não faz afirmação de prioridade ou novidade na literatura. A auditoria bibliográfica deve ser conduzida separadamente antes de qualquer alegação de originalidade/publicação.
+
+
+## 7. Regressão computacional do lema inteiro
+
+O script verificadores/verificar_lema_residuos_teorema_geral.py verificou exatamente a identidade de resíduos do caso ímpar para \(n=2,\ldots,10000\). GitHub Actions — Python 3.13, PASS:
+https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49066162210
+
+Essa execução é uma checagem de consistência para uma faixa finita de índices; a validade para todo \(n\) decorre da demonstração algébrica por paridade na Seção 3.1, não da amostragem computacional.

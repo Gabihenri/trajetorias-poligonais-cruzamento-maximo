@@ -493,7 +493,7 @@ Ressalva de reprodução: a implementação intervalar equivalente foi executada
 ## M20 — construção racional certificada (12/12/2026)
 
 Construção com 20 suportes igualmente espaçados, offsets racionais
-`(0,-2.0002173,0.31148301,-2.296713,0.29839817,-2.02791376,0.29105912,-1.99968357,0.3026742,-2.00485254,0.33445253,-1.99229475,0.51963967,-1.9566011,0.9074325,-1.11969173,1.85908737,-0.07660003,1.98449975,0.5)`, e extremos nos parâmetros -10 e +15.
+`(0,-2.0002173,0.31148301,-1.9927603,0.29839817,-2.02791376,0.29105912,-1.99968357,0.3026742,-2.00485254,0.33445253,-1.99229475,0.51963967,-1.9566011,0.9074325,-1.11969173,1.85908737,-0.07660003,1.98449975,0.5)`, e extremos nos parâmetros -10 e +15.
 
 Certificação intervalar racional independente executada nesta sessão:
 - 1.140/1.140 determinantes de triplas excluem zero;

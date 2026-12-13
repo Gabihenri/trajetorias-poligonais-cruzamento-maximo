@@ -19,6 +19,8 @@ website:
         text: Resumo
       - href: teorema-geral.qmd
         text: Teorema geral
+      - href: guia-visual.qmd
+        text: Guia visual
       - href: caso-M8.qmd
         text: Caso M=8
       - href: indice-detalhado.qmd

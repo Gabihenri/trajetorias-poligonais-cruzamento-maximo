@@ -56,21 +56,9 @@ Os vértices internos são as interseções de retas consecutivas. As desigualda
 
 ## Auditoria da alegação anterior de otimalidade
 
-A cota superior geral já demonstrada fornece
+A cota superior \(A_{14}\leq\sin(\pi/7)\) está correta. A configuração deste documento usa \(\theta_i=(i-1)\pi/14\). O par não consecutivo \((S_1,S_{14})\) tem diferença \(13\pi/14\), cuja distância projetiva é \(\pi/14\). Portanto o funcional da configuração é \(a(P)=\sin(\pi/14)\), não \(\sin(\pi/7)\). A certificação de incidências e determinantes, se reproduzida, certifica apenas a admissibilidade geométrica; não demonstra que a cota superior seja atingida.
 
-\[
-A_{14}\leq\sin\left(\frac{\pi}{\lceil14/2\rceil}\right)
-=\sin(\pi/7).
-\]
-
-Na construção, as direções são \(\theta_i=(i-1)\pi/14\). Para pares não consecutivos, a menor distância angular projetiva é \(\pi/7\), e essa distância ocorre. Portanto,
-
-\[
-a(P)=\min_{|i-j|\geq2}|\sin(\theta_i-\theta_j)|
-=\sin(\pi/7).
-\]
-
-A construção certificada atinge a cota superior. Logo \(A_{14}=\sin(\pi/7)\), com máximo atingido. \(\square\)
+O teorema geral determina \(A_{14}=\sin(\pi/7)\), com supremo não atingido. Esta construção histórica não atinge esse valor.
 
 ## Classificação
 

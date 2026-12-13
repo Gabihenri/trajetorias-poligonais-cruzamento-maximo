@@ -22,16 +22,16 @@ format:
 
 Considere uma trajetória poligonal no plano. Exigimos que todo par de segmentos não consecutivos se cruze propriamente.
 
-Entre todas as trajetórias admissíveis com \(M\) segmentos, qual é o maior valor possível do menor seno do ângulo entre as direções que precisam se cruzar?
+Entre todas as trajetórias admissíveis com $M$ segmentos, qual é o maior valor possível do menor seno do ângulo entre as direções que precisam se cruzar?
 
 ## Objeto geométrico
 
-\[
+$$
 P_0\to P_1\to\cdots\to P_M,
 \qquad S_i=P_{i-1}P_i.
-\]
+$$
 
-As direções \(\theta_i\) são consideradas módulo \(\pi\), pois a direção de uma reta não distingue sentidos opostos.
+As direções $\theta_i$ são consideradas módulo $\pi$, pois a direção de uma reta não distingue sentidos opostos.
 
 ## Admissibilidade
 
@@ -43,15 +43,15 @@ Uma trajetória é admissível quando:
 4. não há concorrência de três ou mais segmentos;
 5. não há sobreposição colinear, inclusive entre segmentos consecutivos.
 
-Cruzamentos das retas-suporte não bastam: os parâmetros de interseção devem pertencer estritamente a \((0,1)\) nos dois segmentos finitos.
+Cruzamentos das retas-suporte não bastam: os parâmetros de interseção devem pertencer estritamente a $(0,1)$ nos dois segmentos finitos.
 
 ## Funcional angular
 
-\[
+$$
 a(P)=\min_{j-i\geq2}|\sin(\theta_i-\theta_j)|,
 \qquad
 A_M=\sup_{P\in\mathcal C_M}a(P).
-\]
+$$
 
 O objetivo é maximizar a separação angular mínima entre direções de segmentos não consecutivos.
 
@@ -59,26 +59,26 @@ O objetivo é maximizar a separação angular mínima entre direções de segmen
 
 **Resultado matemático central**
 
-Para todo inteiro \(M\geq3\), escrevendo \(n=\lceil M/2\rceil\),
+Para todo inteiro $M\geq3$, escrevendo $n=\lceil M/2\rceil$,
 
-\[
+$$
 \boxed{A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).}
-\]
+$$
 
-- Se \(M\) é ímpar, o máximo é atingido.
-- Se \(M\) é par, o valor é um supremo não atingido.
+- Se $M$ é ímpar, o máximo é atingido.
+- Se $M$ é par, o valor é um supremo não atingido.
 
 A demonstração analítica completa está na página [Teorema geral](teorema-geral.qmd).
 
 ## Ideia da cota superior
 
-As direções dos segmentos ímpares \(S_1,S_3,S_5,\ldots\) são distintas no círculo projetivo de comprimento \(\pi\), pois cada par desses segmentos é não consecutivo.
+As direções dos segmentos ímpares $S_1,S_3,S_5,\ldots$ são distintas no círculo projetivo de comprimento $\pi$, pois cada par desses segmentos é não consecutivo.
 
-Há \(n=\lceil M/2\rceil\) direções. As lacunas cíclicas somam \(\pi\), logo alguma lacuna tem tamanho no máximo \(\pi/n\). Portanto,
+Há $n=\lceil M/2\rceil$ direções. As lacunas cíclicas somam $\pi$, logo alguma lacuna tem tamanho no máximo $\pi/n$. Portanto,
 
-\[
+$$
 a(P)\leq\sin(\pi/n).
-\]
+$$
 
 ## Construções e atingibilidade
 
@@ -91,9 +91,9 @@ Os parâmetros e as verificações geométricas estão detalhados no documento d
 
 ## Caso M=8
 
-\[
+$$
 \boxed{A_8=\frac{\sqrt2}{2},\qquad\text{supremo não atingido}.}
-\]
+$$
 
 O fechamento específico combina:
 

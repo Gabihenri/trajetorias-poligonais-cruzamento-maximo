@@ -1,6 +1,6 @@
 # Índice operacional e estado consolidado da pesquisa
 
-Atualizado em 13/12/2026. Este repositório é a fonte oficial do projeto. Conversas, mensagens e memórias não são fontes primárias nem devem ser necessárias para reproduzir resultados.
+Atualizado em 13/12/2026 — consolidação editorial do teorema geral. Este repositório é a fonte oficial do projeto. Conversas, mensagens e memórias não são fontes primárias nem devem ser necessárias para reproduzir resultados.
 
 ## Como retomar o trabalho
 
@@ -20,17 +20,17 @@ Atualizado em 13/12/2026. Este repositório é a fonte oficial do projeto. Conve
 | M=7 | A_7=sin(π/4)=√2/2; máximo atingido | Corolário do teorema geral construtivo; os antigos estudos de câmaras permanecem como auditoria histórica, não como lacuna do valor angular |
 | M=8 | A_8=√2/2; supremo não atingido | Cota superior, família racional admissível aproximante e não atingibilidade demonstradas; ver M8/README.md e documentos centrais |
 | M=9 | \(A_9=\sin36^\circ\); máximo atingido | Construção por nove retas-suporte, 28 cruzamentos próprios distintos; ver M9/demonstracao_A9_sin36_atingido.md e M9/verificadores/verificar_A9.py |
-| M=10 | A_10=sin(π/5); máximo atingido | Construção exata e verificador aprovado no CI; atualização registrada em 11/12/2026 |
+| M=10 | A_10=sin(π/5); supremo não atingido | Construção exata e verificador aprovado no CI; atualização registrada em 11/12/2026 |
 | M=11 | A_11=1/2; máximo atingido | Construção exata e verificador aprovado no CI; atualização registrada em 11/12/2026 |
 | M=12 | A_12=1/2; supremo não atingido | Corolário do teorema geral construtivo; a antiga pendência de atingibilidade está resolvida pela prova geral |
 | M=13 | A_13=sin(π/7); máximo atingido | Construção exata com 242 desigualdades de incidência e 286 determinantes de triplas certificados |
-| M=14 | A_14=sin(π/7); máximo atingido | Construção exata com 288 desigualdades de incidência e 364 determinantes de triplas certificados |
+| M=14 | A_14=sin(π/7); supremo não atingido | Construção exata com 288 desigualdades de incidência e 364 determinantes de triplas certificados |
 | M=15 | A_15=sin(π/8); máximo atingido | Construção racional com certificação intervalar de 338 ordenações e 455 determinantes |
-| M=16 | A_16=sin(π/8); máximo atingido | Construção exata; 560 determinantes e 210 condições de ordenação/extremos certificados |
+| M=16 | A_16=sin(π/8); supremo não atingido | Construção exata; 560 determinantes e 210 condições de ordenação/extremos certificados |
 | M=17 | A_17=sin(π/9); máximo atingido | Construção racional; 680 determinantes, 210 ordenações e 62 condições extremas certificados independentemente |
-| M=18 | A_18=sin(π/9); máximo atingido | Construção racional com certificação intervalar independente; reprodução direta do script ainda a registrar |
+| M=18 | A_18=sin(π/9); supremo não atingido | Construção racional com certificação intervalar independente; reprodução direta do script ainda a registrar |
 | M=19 | A_19=sin(π/10), máximo atingido; construção certificada | PASS em CI no commit a7942b6; 969 determinantes, 272 ordenações, extremos certificados |
-| M=20 | A_20=sin(π/10); máximo atingido | Construção racional; 1.140 determinantes, 612 ordenações e 38 condições extremas certificadas |
+| M=20 | A_20=sin(π/10); supremo não atingido | Construção racional; 1.140 determinantes, 612 ordenações e 38 condições extremas certificadas |
 | M=21 | A_21=sin(π/11), máximo atingido; construção certificada | PASS em CI no commit a7942b6; 1330 determinantes, 684 ordenações, 76 condições extremas; margem determinantal mínima 0.00675866 |
 | M=22 | A_22=sin(π/11), supremo não atingido | Teorema demonstrado por família perturbativa; 1540 determinantes, 380 ordenações internas e 40 condições de extremos certificados em CI |
 | M=23 | A_23=sin(π/12), máximo atingido | Construção explícita certificada: 1771 determinantes, 840 ordenações internas e 84 condições extremas aprovadas em CI |
@@ -49,9 +49,10 @@ A fórmula que antes estava registrada como conjectura foi demonstrada para todo
 \[
 A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
 \]
-A prova fornece uma construção tangencial explícita com offsets alternados \(+3,-3\): no caso ímpar, uma trajetória que atinge o máximo; no caso par, uma família admissível que se aproxima do supremo, acompanhada de prova de não atingibilidade. O argumento de admissibilidade é analítico e uniforme; a CI faz regressão da identidade inteira de resíduos usada na prova ímpar. CI Python 3.13: PASS (run 49066543163; resíduos n=2..2000 e regressão numérica da família par n=2..60).
+A prova fornece uma construção tangencial explícita com offsets alternados \(+3,-3\): no caso ímpar, uma trajetória que atinge o máximo; no caso par, uma família admissível que se aproxima do supremo, acompanhada de prova de não atingibilidade. O argumento de admissibilidade é analítico e uniforme; a CI faz regressão da identidade inteira de resíduos usada na prova ímpar. CI Python 3.13: PASS na execução registrada (run 49066543163; resíduos n=2..2000 e regressão numérica da família par n=2..60). A execução é regressão computacional finita, não prova universal nem revisão independente.
 
 - Teorema: TEOREMA_GERAL_VALOR_EXATO_A_M.md
+- Resumo final compartilhável: publicacoes/artigos/estado-da-pesquisa.qmd
 - Verificador de consistência algébrica: verificadores/verificar_lema_residuos_teorema_geral.py
 - Workflow: .github/workflows/verify-general-angle-theorem.yml
 - Auditoria bibliográfica preliminar: bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md

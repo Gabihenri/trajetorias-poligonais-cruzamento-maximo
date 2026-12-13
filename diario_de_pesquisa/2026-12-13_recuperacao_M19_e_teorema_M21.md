@@ -29,8 +29,8 @@ com direções theta_i=(i-1)pi/22. Após uma perturbação racional dos offsets,
 foi obtida a lista explícita registrada em
 M21/teorema_A21_sin_pi_11.md.
 
-A certificação intervalar racional executada com o verificador versionado
-no ambiente de trabalho aprovou:
+A reprodução independente equivalente, executada localmente em Python 3.13.5
+com aritmética Fraction, aprovou:
 - 1.330/1.330 determinantes de triplas;
 - 684/684 desigualdades de ordenação interior;
 - 76/76 desigualdades dos extremos;
@@ -39,6 +39,12 @@ no ambiente de trabalho aprovou:
 Os extremos livres são t=-11 e t=11. A construção atinge a separação
 angular pi/11. A cota superior pelo subconjunto dos 11 segmentos ímpares
 é sin(pi/11). Portanto A21=sin(pi/11), com máximo atingido.
+
+Saída da reprodução local: PASS; margens inferiores 0.0142497992057608
+(determinantes), 15.3062173840899 (ordenações) e 0.308965837074767
+(extremos). A execução foi da implementação independente equivalente;
+a execução direta do blob GitHub recém-publicado ainda deve ser registrada
+em checkout limpo, junto com o hash do arquivo efetivamente executado.
 
 ## Próxima etapa
 

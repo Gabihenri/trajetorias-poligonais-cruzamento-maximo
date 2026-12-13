@@ -1,54 +1,62 @@
-# M25 — estado inicial da investigação
+# M25 — resultado exato demonstrado
 
 Data: 13/12/2026  
 Branch: integracao/quarto-publicacoes
 
-## 1. Cota superior demonstrada
+## Resultado
 
-Para uma trajetória admissível com 25 segmentos, os 13 segmentos ímpares
 \[
-S_1,S_3,\ldots,S_{25}
+\boxed{A_{25}=\sin(\pi/13)}
 \]
-são dois a dois não consecutivos. Suas direções são 13 pontos distintos no círculo projetivo, de comprimento angular \(\pi\). Se \(\delta\) é a menor distância angular projetiva entre direções de segmentos não consecutivos, as 13 lacunas cíclicas somam \(\pi\), portanto
+e o máximo é atingido.
+
+## Construção
+
 \[
-\delta\leq\pi/13.
+\theta_i=(i-1)\pi/26,\qquad c_i=3(-1)^{i-1}.
 \]
-Como \(a(P)=\sin\delta\) no intervalo angular relevante,
+Os suportes são
 \[
-\boxed{A_{25}\leq\sin(\pi/13).}
+L_i:-\sin\theta_i\,x+\cos\theta_i\,y=c_i.
 \]
-
-## 2. Candidato angular
-
-A configuração angular equiespaçada
+Após multiplicar a equação de cada suporte por \((-1)^{i-1}\), todos se tornam tangentes ao círculo de raio 3, com normais de ângulos
 \[
-\theta_i=(i-1)\pi/26,\quad i=1,\ldots,25
+\phi_i=\pi/2+(i-1)27\pi/26.
 \]
-tem separação angular mínima \(\pi/13\) entre pares não consecutivos. Em particular, o par terminal \((S_1,S_{25})\) tem distância projetiva \(\pi/13\).
+Os vértices internos são \(P_i=L_i\cap L_{i+1}\); os extremos são \(P_0=X_1(30)\) e \(P_{25}=X_{25}(-30)\), na parametrização tangencial \(X_i(\tau)=3N_i+\tau U_i\).
 
-Essa configuração é apenas candidata. Ainda não foi encontrada nem certificada uma sequência de offsets \(c_i\) que produza uma trajetória admissível com essas direções.
+## Prova de admissibilidade
 
-## 3. Condições que faltam
-
-Para os suportes
+Para o cruzamento de \(L_i,L_j\), com \(m=j-i\), o parâmetro tangencial é
 \[
-L_i:-\sin\theta_i\,x+\cos\theta_i\,y=c_i,
+\tau_{ij}=3\tan(27m\pi/52).
 \]
-é necessário determinar offsets e extremos tais que:
+Para pares consecutivos, os parâmetros dos vértices são \(\pm3\cot(\pi/52)\), cujo módulo é maior que 30. Para pares não consecutivos, \(2\leq|m|\leq24\), os resíduos de \(27m\) módulo 52 têm representante assinado de módulo no máximo 24. Logo
+\[
+|\tau_{ij}|\leq3\tan(6\pi/13)<30.
+\]
+Assim todos os cruzamentos não consecutivos ficam estritamente dentro de cada segmento, inclusive nos suportes terminais com extremos em \(+30\) e \(-30\).
 
-1. todos os determinantes de triplas de suportes sejam não nulos;
-2. em cada suporte interno, todos os cruzamentos com suportes não consecutivos estejam estritamente entre os dois vértices adjacentes;
-3. nos dois suportes terminais, os cruzamentos não consecutivos estejam estritamente entre o extremo escolhido e o vértice interno;
-4. todos os pares não consecutivos cruzem propriamente e em pontos distintos.
+Todos os suportes são tangentes ao mesmo círculo. Não há três tangentes concorrentes; além disso, nenhum par é paralelo, pois 26 não divide qualquer diferença \(m\in\{1,\ldots,24\}\). Logo todos os cruzamentos existem e são distintos.
 
-O problema dos offsets, para direções fixas, pode ser formulado por desigualdades lineares após fixar a ordem dos dois parâmetros dos vértices adjacentes em cada suporte. Uma próxima abordagem é identificar padrões coerentes dessas ordens e resolver os sistemas de viabilidade, depois certificar a solução com aritmética racional intervalar.
+As duas desigualdades trigonométricas foram verificadas por limites racionais elementares no script M25/verificadores/verificar_M25_tangentes_circulo.py:
+- \(\tan(\pi/52)<1/10\), usando \(\sin x<x\) e \(\cos x>1-x^2/2\);
+- \(\tan(6\pi/13)<10\), usando \(\cos(6\pi/13)=\sin(\pi/26)>1/10\).
 
-## 4. Estado epistêmico
+## Valor angular
 
-- Cota superior: demonstrada.
-- Configuração angular candidata: identificada.
-- Construção admissível: em aberto.
-- Valor exato de A25: em aberto.
-- A fórmula conjectural A25=sin(pi/13) não deve ser anunciada como teorema até existir uma construção admissível certificada.
+A distância angular projetiva entre \(S_i,S_j\) é
+\[
+\frac{\pi}{26}\min(|i-j|,26-|i-j|).
+\]
+Para pares não consecutivos, o mínimo é \(\pi/13\), atingido quando \(|i-j|=2\) ou 24. A cota superior vem dos 13 segmentos ímpares. Portanto \(A_{25}=\sin(\pi/13)\), com máximo atingido.
 
-Nenhuma alteração na branch main.
+## Arquivos e CI
+
+- Demonstração: M25/teorema_A25_sin_pi_13.md
+- Verificador: M25/verificadores/verificar_M25_tangentes_circulo.py
+- Workflow: .github/workflows/verify-m25.yml
+
+A execução local do núcleo racional passou. O workflow independente foi adicionado e sua execução remota deve ser consultada antes de marcar CI como aprovado.
+
+Nenhuma alteração em main.

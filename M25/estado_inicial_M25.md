@@ -57,6 +57,6 @@ Para pares não consecutivos, o mínimo é \(\pi/13\), atingido quando \(|i-j|=2
 - Verificador: M25/verificadores/verificar_M25_tangentes_circulo.py
 - Workflow: .github/workflows/verify-m25.yml
 
-A execução local do núcleo racional passou. O workflow independente foi adicionado e sua execução remota deve ser consultada antes de marcar CI como aprovado.
+CI Python 3.13: PASS — execução 49065308234. O verificador confirmou os limites racionais, os 23 resíduos não consecutivos e as desigualdades estritas dos parâmetros.
 
 Nenhuma alteração em main.

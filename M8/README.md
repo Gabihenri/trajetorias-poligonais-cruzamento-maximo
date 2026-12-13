@@ -14,6 +14,10 @@ A conclusão combina (i) a cota superior angular, (ii) a família racional admis
 
 ---
 
+## Relação com o teorema geral — 13/12/2026
+
+O caso M=8 é também um corolário do teorema geral em [TEOREMA_GERAL_VALOR_EXATO_A_M.md](../TEOREMA_GERAL_VALOR_EXATO_A_M.md). Os documentos locais mantêm a prova específica: cota superior/rigidez, família racional aproximante e não atingibilidade. As seções exploratórias posteriores continuam como histórico condicional e não reabrem o valor de \(A_8\).
+
 ## Estado matemático — 11/12/2026
 
 Foi demonstrado o limite superior

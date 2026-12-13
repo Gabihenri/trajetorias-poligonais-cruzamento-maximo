@@ -171,3 +171,7 @@ Na configuração-limite representativa e no regime em que os deslocamentos vert
 ## Sistema de segunda ordem para o ramo S5*=S6*=0
 
 A análise conjunta dos pares (S4,S6) e (S5,S7) foi refeita mantendo o termo de área de ordem quatro do triângulo formado pelos vértices que colapsam. As quatro desigualdades dominantes são compatíveis: há testemunha racional para os vetores de segunda ordem U4=(-1,-5), U5=(4,-2), U6=(-2,1). Isso não verifica os outros 17 pares nem estabelece admissibilidade global. Documento: `sistema_segunda_ordem_ramo_S5_S6_zero.md`.
+
+## Sistema determinantal de perturbação do esqueleto de colapso
+
+Foi formalizado o teste algébrico para decidir se o esqueleto-limite pode ser aproximado por trajetórias admissíveis. A condição de cruzamento próprio de AB e CD é expressa por dois produtos de determinantes orientados estritamente negativos. Para M=8 há 21 pares não consecutivos, portanto 42 desigualdades estritas, além da condição angular e da exclusão de concorrências triplas. O documento organiza a expansão dos determinantes sob perturbações dos vértices e identifica o primeiro bloco de pares envolvendo S5 e S6. Ainda não foi resolvida a viabilidade conjunta do sistema. Documento: `sistema_determinantal_perturbacao_colapso.md`.

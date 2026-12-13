@@ -31,14 +31,3 @@ A cota superior vem dos 14 segmentos ímpares. A não atingibilidade é provada 
 - Workflow: .github/workflows/verify-m28.yml
 
 CI Python 3.13: PASS — execução 49065797686. O verificador confirmou o limite racional 3 cot(π/28)<30. Nenhuma alteração em main.
-
-
-## Convenção de orientação tangencial — correção de auditoria
-
-Use
-\[
-N_i=(-1)^{i-1}(-\sin\theta_i,\cos\theta_i),\qquad
-U_i=(-1)^i(\cos\theta_i,\sin\theta_i),\qquad
-X_i(\tau)=3N_i+\tau U_i.
-\]
-Então \(\tau_{ij}=3\tan(\Delta_{ij}/2)\). A orientação tangencial oposta foi substituída no teorema completo; os extremos \(P_0=X_1(30)\), \(P_{28}=X_{28}(-30)\) ficam consistentes.

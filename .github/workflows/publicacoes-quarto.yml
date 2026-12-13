@@ -140,9 +140,11 @@ jobs:
             theorem: document.querySelector('#thm-main')?.innerText ?? '',
             lemma1: document.querySelector('#lem-upper')?.innerText ?? '',
             lemma2: document.querySelector('#lem-tangents')?.innerText ?? '',
-            pdf: [...document.querySelectorAll('a')].some(a => a.getAttribute('href') === 'teorema-geral.pdf')
+            pdfUrl: [...document.querySelectorAll('a')].find(a => new URL(a.href).pathname.endsWith('/teorema-geral.pdf'))?.href ?? null
           }));
-          if (!check.theorem.includes('Teorema principal') || !check.lemma1.includes('Lema 1') || !check.lemma2.includes('Lema 2') || !check.pdf) throw new Error('Faltam seções ou link PDF na página: ' + JSON.stringify(check));
+          const pdfResponse = check.pdfUrl ? await page.request.get(check.pdfUrl) : null;
+          check.pdfStatus = pdfResponse?.status() ?? null;
+          if (!check.theorem.includes('Teorema principal') || !check.lemma1.includes('Lema 1') || !check.lemma2.includes('Lema 2') || !check.pdfUrl || !pdfResponse?.ok()) throw new Error('Faltam seções ou PDF acessível na página: ' + JSON.stringify(check));
           console.log(JSON.stringify(check));
           await browser.close();
           NODE

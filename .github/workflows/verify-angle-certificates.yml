@@ -31,3 +31,5 @@ jobs:
         run: python M21/verificadores/verificar_M21_intervalos_racionais.py
       - name: Verify M22
         run: python M22/verificadores/verificar_M22_candidato_intervalar.py
+      - name: Verify M22 perturbative limit
+        run: python M22/verificadores/verificar_M22_limite_parametrico.py

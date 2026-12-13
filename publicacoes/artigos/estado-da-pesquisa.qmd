@@ -99,11 +99,11 @@ A CI executa verificações computacionais finitas e regressões dos scripts ass
 
 ## 8. Arquivos centrais
 
-- [Teorema geral e demonstração](../../TEOREMA_GERAL_VALOR_EXATO_A_M.md)
-- [Índice mestre e estado consolidado](../../INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md)
-- [README do repositório](../../README.md)
-- [Auditoria bibliográfica preliminar](../../bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md)
-- [Workflow da regressão do teorema geral](../../.github/workflows/verify-general-angle-theorem.yml)
+- [Teorema geral e demonstração](../teorema-geral.qmd)
+- [Índice mestre e estado consolidado](../indice-detalhado.qmd)
+- [README do repositório](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/README.md)
+- [Auditoria bibliográfica preliminar](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md)
+- [Workflow da regressão do teorema geral](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/.github/workflows/verify-general-angle-theorem.yml)
 
 ## Referências e contexto
 

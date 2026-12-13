@@ -1,6 +1,8 @@
-# Teorema para M=16
+# M16 — construção racional histórica e correção da alegação de atingibilidade
 
-## Resultado
+> **Correção de estado — 13/12/2026.** Pelo teorema geral, \(A_{16}=\sin(\pi/8)\), mas o supremo não é atingido. A construção abaixo usa \(\theta_i=(i-1)\pi/16\); o par não consecutivo \((S_1,S_{16})\) tem distância projetiva \(\pi/16\), não \(\pi/8\). Assim, sua funcional é \(a(P)=\sin(\pi/16)\), se a trajetória for admissível, e não atinge a cota. Os certificados geométricos são preservados como histórico, mas não provam o antigo resultado angular. Consulte [o teorema geral](../TEOREMA_GERAL_VALOR_EXATO_A_M.md).
+
+## Resultado vigente
 
 Para a classe de trajetórias poligonais admissíveis definida no documento mestre,
 
@@ -8,7 +10,7 @@ Para a classe de trajetórias poligonais admissíveis definida no documento mest
 \boxed{A_{16}=\sin(\pi/8)}
 \]
 
-e o máximo é atingido.
+e o supremo não é atingido.
 
 ## Cota superior
 

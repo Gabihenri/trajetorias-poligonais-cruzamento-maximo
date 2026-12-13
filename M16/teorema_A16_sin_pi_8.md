@@ -67,10 +67,8 @@ Saída esperada:
 - PASS: 182/182 interior ordering inequalities strictly negative
 - PASS: 28/28 endpoint crossing parameters lie between vertex and t=2
 
-## Conclusão
+## Conclusão corrigida
 
-A não nulidade dos determinantes impede concorrência tripla. Como as direções das retas são distintas, também impede que dois cruzamentos correspondentes a pares diferentes coincidam. As desigualdades de ordenação garantem que os cruzamentos entre suportes não consecutivos estão no interior dos segmentos internos. Os testes dos extremos fazem o mesmo nos dois segmentos de ponta. Portanto, a trajetória finita é admissível.
+A certificação dos determinantes e das desigualdades de ordenação, se reproduzida, sustenta a admissibilidade geométrica da configuração. Entretanto, as direções dos 16 segmentos têm passo \(\pi/16\), e o par não consecutivo \((S_1,S_{16})\) tem distância projetiva \(\pi/16\). Portanto, o funcional da testemunha é \(a(P)=\sin(\pi/16)\), não \(\sin(\pi/8)\). Ela não atinge o supremo geral \(A_{16}=\sin(\pi/8)\), que não é atingido pelo teorema geral.
 
-As direções dos 16 segmentos são consecutivas, com passo pi/16. Entre segmentos não consecutivos, a menor diferença angular módulo pi é pi/8. Logo, a testemunha atinge a(P)=sin(pi/8), fechando a cota superior.
-
-**Classificação:** teorema com testemunha explícita e verificador reproduzível. A novidade bibliográfica específica do funcional angular continua sendo uma questão separada e não é afirmada aqui.
+**Classificação corrigida:** construção geométrica histórica com verificador; não é testemunha de atingibilidade angular. O teorema geral fornece o valor do supremo e sua não atingibilidade. A novidade bibliográfica continua em aberto.

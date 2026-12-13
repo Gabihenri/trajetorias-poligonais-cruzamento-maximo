@@ -37,6 +37,7 @@ format:
     number-sections: true
     code-copy: true
     html-math-method: mathjax
+    css: math-mobile.css
     link-external-newwindow: true
 
 execute:

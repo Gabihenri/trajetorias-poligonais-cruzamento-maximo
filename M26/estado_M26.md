@@ -40,3 +40,13 @@ A cota superior vem dos 13 segmentos ímpares. A prova de não atingibilidade us
 CI Python 3.13: PASS — execução 49065499579. O limite racional sin(π/26)>1/10 foi confirmado.
 
 Nenhuma alteração em main.
+
+
+## Convenção de orientação tangencial — correção de auditoria
+
+A convenção compatível com os extremos \(+30\) em \(A_0\) e \(-30\) em \(B_{12}\) é
+\[
+N_i=(-1)^{i-1}(-\sin\theta_i,\cos\theta_i),\qquad
+U_i=(-1)^i(\cos\theta_i,\sin\theta_i).
+\]
+Com \(X_i(\tau)=3N_i+\tau U_i\), vale \(\tau_{ij}=3\tan(\Delta_{ij}/2)\). O vetor tangente da versão anterior tinha orientação oposta; a fórmula e os extremos do teorema foram auditados com a convenção corrigida.

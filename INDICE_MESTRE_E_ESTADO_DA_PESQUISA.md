@@ -468,3 +468,23 @@ Artefatos:
 - `M17/auditoria_intervalar_racional_independente_2026-12-12.md` — método, resultados e proveniência.
 
 **Proveniência:** a implementação independente equivalente foi executada nesta sessão. O novo arquivo versionado deve ainda ser executado diretamente em uma reprodução limpa. A execução do verificador SymPy original continua sem confirmação por exceder o limite de tempo. M18 permanece em aberto. `main` não foi alterada.
+
+
+## M18 — construção racional certificada (12/12/2026)
+
+Nova construção com 18 suportes de direções `theta_i=(i-1)pi/18` e offsets racionais:
+`(0,-3,2.385501,-2.296713,2.375440,-1.423845,2.002497,-1.011884,2.767877,-1.081527,1.642275,-1.571453,1.970753,-1.353429,1.799922,-1.167768,3,0)`.
+Extremos nos parâmetros `t=-10` e `t=20`.
+
+Certificação intervalar racional independente:
+- 816/816 determinantes de triplas excluem zero;
+- 240/240 cruzamentos nos suportes internos estritamente entre vértices (480 desigualdades escalares);
+- 34/34 desigualdades dos extremos finitos estritas.
+
+Conclusão: construção admissível que atinge a separação angular `pi/9`; com a cota geral, `A18=sin(pi/9)`, máximo atingido.
+
+Artefatos:
+- `M18/verificadores/verificar_M18_intervalar_racional.py`
+- `M18/auditoria_certificacao_intervalar_racional_2026-12-12.md`
+
+Ressalva de reprodução: a implementação intervalar equivalente foi executada nesta sessão; o script recém-versionado ainda deve ser executado diretamente em ambiente limpo. A pista histórica `c18=0.1` não foi recuperada nem utilizada. `main` permanece intocada.

@@ -85,20 +85,43 @@ jobs:
       - name: Configurar Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      - name: Renderizar apresentacao
-        uses: quarto-dev/quarto-actions/render@v2
-        with:
-          path: publicacoes/apresentacao-parcial.qmd
+      - name: Renderizar site Quarto completo
+        run: quarto render publicacoes
 
-      - name: Renderizar manuscrito de pesquisa
-        run: quarto render publicacoes/artigos/estado-da-pesquisa.qmd --to html
-
-      - name: Publicar HTML renderizado
+      - name: Guardar site renderizado para inspeção
         uses: actions/upload-artifact@v4
         with:
-          name: apresentacao-parcial-revealjs
-          path: |
-            publicacoes/_site/apresentacao-parcial.html
-            publicacoes/_site/artigos/estado-da-pesquisa.html
-            publicacoes/figuras/*.svg
+          name: site-publicacoes-quarto
+          path: publicacoes/_site/
           if-no-files-found: error
+
+  deploy-pages:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    needs: render-apresentacao
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Baixar site renderizado
+        uses: actions/download-artifact@v4
+        with:
+          name: site-publicacoes-quarto
+          path: publicacoes/_site
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Preparar artefato do GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: publicacoes/_site
+
+      - name: Publicar site
+        id: deployment
+        uses: actions/deploy-pages@v4

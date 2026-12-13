@@ -143,3 +143,18 @@ O caso M=25 está resolvido por uma construção tangencial explícita, sem busc
 \[
 \boxed{A_{25}=\sin(\pi/13)\quad\text{(máximo atingido).}}
 \]
+
+
+## 6. Verificação reproduzível
+
+O verificador racional de desigualdades é:
+M25/verificadores/verificar_M25_tangentes_circulo.py
+
+GitHub Actions — Python 3.13, PASS:
+https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49065308234
+
+A execução confirmou:
+- \(157/50<\pi<22/7\);
+- \(\tan(\pi/52)<1/10\), logo \(3\cot(\pi/52)>30\);
+- \(\sin(\pi/26)>1/10\), logo \(\tan(6\pi/13)<10\);
+- os 23 resíduos assinados não consecutivos, com módulo máximo 24.

@@ -1,8 +1,8 @@
-# M14 — investigação da igualdade da cota superior
+# M14 — registro histórico da investigação de igualdade (superado pelo teorema geral)
 
-## Estado
+## Correção de estado — 13/12/2026
 
-Investigação aberta. Nenhum resultado de atingibilidade ou fórmula exata para A_14 é afirmado neste documento.
+O teorema geral agora determina \(A_{14}=\\sin(\\pi/7)\), com supremo não atingido. Esta investigação é um registro histórico da tentativa de igualdade. A sequência de direções igualmente espaçadas \(\\theta_i=(i-1)\\pi/14\) não atinge a cota: o par não consecutivo \((S_1,S_{14})\) tem distância projetiva \(\\pi/14\). Portanto, mesmo que os offsets tornem a trajetória admissível, seu funcional é no máximo \(\\sin(\\pi/14)\), e não \(\\sin(\\pi/7)\). Ver [teorema geral](../TEOREMA_GERAL_VALOR_EXATO_A_M.md).
 
 ## Cota superior já disponível
 
@@ -63,5 +63,6 @@ O caso M13 já possui construção racional exata e verificador independente em 
 - Cota superior: demonstrada, A_14 <= sin(pi/7).
 - Configuração angular candidata: demonstrada como suficiente para atingir a cota no funcional, caso seja geometricamente realizável.
 - Existência de offsets admissíveis para M14: em aberto.
-- Valor exato de A_14 e atingibilidade: em aberto.
+- Valor exato: determinado pelo teorema geral; o supremo não é atingido.
+- A configuração angular igualmente espaçada acima não atinge a cota por causa do par não consecutivo de extremidades.
 - Novidade bibliográfica: não avaliada nesta etapa.

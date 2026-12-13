@@ -28,11 +28,7 @@ E
 [
 G_{47}=-Mn-Nm
 ]
-nao e a expressao correta; usando diretamente (G_{47}=-Mn-Nm) confundiria os coeficientes. A expressao correta e
-[
-G_{47}=-Mn-Nm
-]
-somente se (M=N), o que nao se assume. Portanto escrevemos explicitamente:
+nao e a expressao correta: os coeficientes de m e n sao diferentes. A expressao correta e
 [
 G_{47}=-M n-Nm
 =\frac{(-Mb-Na)d_1+(ML-Np)d_4}{K}.
@@ -83,12 +79,8 @@ G d_4>0,\quad(Kd_4-G)d_4>0.
 ]
 Em cada quadrante de sinais de (d1,d4), as oito condicoes sao desigualdades lineares estritas em duas variaveis, pois os sinais de d1,d4 ficam fixados e K>0.
 
-## 5. Observacao sobre uma errata interna
+## 5. Conclusao
 
-A definicao correta e (G_{47}=-M n-Nm), com (M=a+A), (N=1-b-B). A formula transformada acima foi obtida substituindo (m,n) da inversa. Nao interpretar os dois coeficientes como iguais.
+A mudanca de coordenadas transforma a verificacao de cada quadrante em viabilidade de semiplanos abertos em (d1,d4). Os parametros alpha17 e beta47 dao restricoes de intervalo em cada denominador individual; lambda17 e gamma47 fornecem as restricoes acopladas.
 
-## 6. Conclusao
-
-A mudanca de coordenadas efetivamente transforma a verificacao de cada quadrante em viabilidade de semiplanos abertos em (d1,d4). Os parametros alpha17 e beta47 dao restricoes de intervalo em cada denominador individual; lambda17 e gamma47 fornecem as restricoes acopladas.
-
-Nenhum quadrante foi eliminado nesta etapa. O passo seguinte e calcular os coeficientes numericos/simbolicos a partir das variaveis centrais e testar se a intersecao de semiplanos e vazia para algum ramo, usando certificados exatos.
+Nenhum quadrante foi eliminado nesta etapa. O passo seguinte e calcular os coeficientes simbolicos a partir das variaveis centrais e testar se a intersecao de semiplanos e vazia para algum ramo, usando certificados exatos.

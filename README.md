@@ -1,66 +1,87 @@
 # Trajetórias Poligonais de Cruzamento Máximo
 
-Repositório de pesquisa sobre trajetórias poligonais retilíneas com cruzamento próprio entre todos os pares de segmentos não consecutivos.
+**Autor:** Leandro Sabino dos Santos
 
-## Fonte oficial e retomada independente
+Pesquisa sobre trajetórias poligonais retilíneas em que todo par de segmentos não consecutivos se cruza propriamente, com cruzamentos distintos, sem concorrência tripla ou sobreposição colinear.
 
-- [Índice mestre e estado consolidado da pesquisa](INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md) — ponto de entrada obrigatório para qualquer retomada, inclusive por outro pesquisador ou em outra ferramenta.
-- [Documento mestre](DOCUMENTO_MESTRE.md)
-- [Relatório completo de recuperação e continuidade — 10/12/2026](RELATORIO_RECUPERACAO_CONTINUIDADE_2026-12-10.md)
-- [Auditoria e pendências](problemas_abertos/AUDITORIA_E_PENDENCIAS.md)
+## Resultado principal
 
-## Resultado angular geral demonstrado
-
-Para toda trajetória admissível com \(M\geq3\) segmentos,
+Para todo (M\geq3),
 \[
-A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
+\boxed{A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).}
 \]
-O máximo é atingido se M é ímpar; se M é par, o valor é um supremo não atingido. A demonstração analítica completa está em [TEOREMA_GERAL_VALOR_EXATO_A_M.md](TEOREMA_GERAL_VALOR_EXATO_A_M.md). O [índice mestre](INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md) consolida os casos e as limitações dos resultados. O [resumo final para compartilhamento](publicacoes/artigos/estado-da-pesquisa.qmd) apresenta a formulação, o resultado, o caso M8 e as ressalvas editoriais; o [índice de publicações](publicacoes/index.qmd) organiza os materiais Quarto.
+O valor é atingido para (M) ímpar e é um supremo não atingido para (M) par. A demonstração está em [TEOREMA_GERAL_VALOR_EXATO_A_M.md](TEOREMA_GERAL_VALOR_EXATO_A_M.md).
 
-**Estado editorial:** a prova está documentada no repositório, mas ainda não passou por revisão matemática independente formal. A auditoria bibliográfica disponível é preliminar e não permite reivindicar originalidade ou prioridade. A CI executa regressões computacionais finitas; não substitui a prova analítica nem revisão independente.
+**Ressalvas científicas:** a prova está documentada no repositório; CI executa regressões finitas e não substitui prova analítica nem revisão matemática independente formal. A auditoria bibliográfica é preliminar e não fundamenta alegações de originalidade ou prioridade.
 
-## Site de publicação científica
+## Publicação
 
-O site Quarto reúne o manuscrito, a demonstração geral, a documentação detalhada de M8, o índice por casos, a apresentação e os diagramas vetoriais. Endereço planejado: https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/ . A publicação aberta depende de tornar o repositório público e concluir o primeiro deploy do GitHub Pages.
+[Site publicado no GitHub Pages](https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/) · [fontes Quarto](publicacoes/README.md).
 
-## Objetivo
+## Por onde começar
 
-Estudar, para uma trajetória com M segmentos, o maior valor possível do menor seno do ângulo entre direções de segmentos não consecutivos, sob condições geométricas de admissibilidade.
+1. [Índice mestre e estado consolidado](INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md).
+2. [Documento mestre](DOCUMENTO_MESTRE.md).
+3. [Teorema geral](TEOREMA_GERAL_VALOR_EXATO_A_M.md).
+4. [Relatório de recuperação e continuidade](RELATORIO_RECUPERACAO_CONTINUIDADE_2026-12-10.md).
+5. [Auditoria e pendências](problemas_abertos/AUDITORIA_E_PENDENCIAS.md).
 
-A documentação separa:
-- **Resultados demonstrados:** acompanhados de argumentos matemáticos completos.
-- **Resultados computacionais:** acompanhados de código, dados e certificados verificáveis.
-- **Conjecturas e problemas abertos:** não tratados como teoremas.
+## Onde está o quê
 
-## Estrutura
+| Tema | Entrada |
+|---|---|
+| Teorema geral | [Teorema geral](TEOREMA_GERAL_VALOR_EXATO_A_M.md) |
+| Documento mestre | [Documento mestre](DOCUMENTO_MESTRE.md) |
+| Índice mestre | [Índice mestre](INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md) |
+| Casos M4 a M28 | [Índice dos casos](#casos-m4-a-m28) |
+| Publicações | [README](publicacoes/README.md) · [índice Quarto](publicacoes/index.qmd) |
+| Demonstrações | [demonstracoes/](demonstracoes/README.md) |
+| Fundamentos | [fundamentos/](fundamentos/README.md) |
+| Bibliografia | [bibliografia/](bibliografia/README.md) |
+| Diário de pesquisa | [diario_de_pesquisa/](diario_de_pesquisa/README.md) |
+| Resultados | [resultados/](resultados/README.md) |
+| Simulações | [simulacoes/](simulacoes/README.md) |
+| Verificadores | [verificadores/](verificadores/README.md) |
+| Problemas abertos | [problemas_abertos/](problemas_abertos/README.md) · [auditoria](problemas_abertos/AUDITORIA_E_PENDENCIAS.md) |
+| Construções M3–M30 | [M3_M30_construcoes_maximas/](M3_M30_construcoes_maximas/README.md) |
+| Construções combinatórias M7–M8 | [M7_M8_cruzamentos_maximos/](M7_M8_cruzamentos_maximos/README.md) |
+| Experimento M6 (1.000 trajetórias) | [M6_experimento_1000/](M6_experimento_1000/README.md) |
 
-- `fundamentos/`: definições, notação e ferramentas geométricas.
-- `demonstracoes/`: provas gerais e lemas.
-- `M4/`, `M5/`, `M6/`, `M7/`: estudos por número de segmentos.
-- `simulacoes/`: experimentos numéricos.
-- `problemas_abertos/`: questões não resolvidas e auditorias.
-- `diario_de_pesquisa/`: histórico datado das decisões e avanços.
+## Casos M4 a M28
 
-## Política de documentação
+Os valores abaixo decorrem do teorema geral. Os documentos locais registram demonstrações específicas, construções, auditorias ou histórico; o [índice mestre](INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md) delimita o escopo dos artefatos.
 
-Toda demonstração deve preservar enunciado, hipóteses, definições, estratégia, lemas, desenvolvimento passo a passo, justificativas, casos-limite, dependências, conclusão e status de revisão.
+| Caso | Resultado angular | Entrada |
+|---|---|---|
+| M4 | (A_4=1), supremo não atingido | [prova](M4/demonstracao_A4_familia_e_supremo.md) · [README](M4/README.md) |
+| M5 | (A_5=\sqrt3/2), atingido | [prova](M5/demonstracao_A5_construcao_exata.md) · [README](M5/README.md) |
+| M6 | (A_6=\sqrt3/2), supremo não atingido | [prova](M6/prova_A6_raiz3_sobre_2_por_transformacao_linear.md) · [README](M6/README.md) |
+| M7 | (A_7=\sqrt2/2), atingido | [README](M7/README.md) |
+| M8 | (A_8=\sqrt2/2), supremo não atingido | [README](M8/README.md) |
+| M9 | (A_9=\sin(\pi/5)), atingido | [prova](M9/demonstracao_A9_sin36_atingido.md) · [README](M9/README.md) |
+| M10 | (A_{10}=\sin(\pi/5)), supremo não atingido | [README](M10/README.md) |
+| M11 | (A_{11}=1/2), atingido | [README](M11/README.md) |
+| M12 | (A_{12}=1/2), supremo não atingido | [README](M12/README.md) |
+| M13 | (A_{13}=\sin(\pi/7)), atingido | [README](M13/README.md) |
+| M14 | (A_{14}=\sin(\pi/7)), supremo não atingido | [README](M14/README.md) |
+| M15 | (A_{15}=\sin(\pi/8)), atingido | [README](M15/README.md) |
+| M16 | (A_{16}=\sin(\pi/8)), supremo não atingido | [README](M16/README.md) |
+| M17 | (A_{17}=\sin(\pi/9)), atingido | [README](M17/README.md) |
+| M18 | (A_{18}=\sin(\pi/9)), supremo não atingido | [README](M18/README.md) |
+| M19 | (A_{19}=\sin(\pi/10)), atingido | [README](M19/README.md) |
+| M20 | (A_{20}=\sin(\pi/10)), supremo não atingido | [README](M20/README.md) |
+| M21 | (A_{21}=\sin(\pi/11)), atingido | [README](M21/README.md) |
+| M22 | (A_{22}=\sin(\pi/11)), supremo não atingido | [README](M22/README.md) |
+| M23 | (A_{23}=\sin(\pi/12)), atingido | [README](M23/README.md) |
+| M24 | (A_{24}=\sin(\pi/12)), supremo não atingido | [README](M24/README.md) |
+| M25 | (A_{25}=\sin(\pi/13)), atingido | [README](M25/README.md) |
+| M26 | (A_{26}=\sin(\pi/13)), supremo não atingido | [README](M26/README.md) |
+| M27 | (A_{27}=\sin(\pi/14)), atingido | [README](M27/README.md) |
+| M28 | (A_{28}=\sin(\pi/14)), supremo não atingido | [README](M28/README.md) |
 
-Código, dados e certificados ficam em diretórios próprios e vinculados à demonstração. Diferenciar: (i) prova concluída e auditada; (ii) derivação simbólica; (iii) script não executado; (iv) teste executado com saída registrada; (v) conjectura ou questão aberta.
+## Integridade e reprodução
 
-Nenhuma etapa intermediária deve ser descartada quando uma versão posterior for corrigida. Registrar a correção e manter o histórico no Git.
-
-## Integridade científica
-
-Nenhuma fórmula ou conclusão pendente de verificação deve ser promovida a resultado demonstrado. Toda afirmação computacional deve, sempre que possível, vir acompanhada de verificador independente.
-
-## Auditorias matemáticas recentes
-
-- [Auditoria da fórmula geral para A_M](demonstracoes/auditoria_formula_geral_AM.md).
-- [Lote de 230 certificados universais com gaps variáveis em M=7](M7/auditorias/certificados_gordan_variaveis_gaps_lote_230.md) — artefatos de reprodução ainda pendentes.
-- [Auditoria da seção simétrica de direções fixas em M=7](M7/auditorias/secao_simetrica_direcoes_fixas/README.md).
-
-## Estudos M4–M6
-
-- M4: [demonstração de A4](M4/demonstracao_A4_familia_e_supremo.md) e [verificador](M4/verificadores/verificar_A4.py).
-- M5: [construção exata de A5](M5/demonstracao_A5_construcao_exata.md) e [verificador](M5/verificadores/verificar_A5.py).
-- M6: [índice e estado](M6/README.md), [experimento de 1.000 trajetórias](M6/experimento_1000_trajetorias_2026-12-06.md) e [auditoria do candidato 0.86598](M6/auditoria_candidato_086598.md).
+- [Licença dos documentos](LICENSE) · [licença do código](LICENSE-CODE) · [CITATION.cff](CITATION.cff).
+- [Auditoria bibliográfica preliminar](bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md).
+- Leia os índices locais antes de executar scripts; registre ambiente, comando, saída e commit.
+- Não confunda prova analítica, certificado computacional, experimento, conjectura e problema aberto. Preserve o histórico e registre correções em novos commits.

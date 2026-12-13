@@ -1,0 +1,25 @@
+name: Verify M24 perturbative limit
+
+on:
+  push:
+    branches:
+      - integracao/quarto-publicacoes
+    paths:
+      - "M24/verificadores/verificar_M24_limite_parametrico.py"
+      - ".github/workflows/verify-m24-limit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  m24-limit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Certify M24 limiting configuration
+        run: python M24/verificadores/verificar_M24_limite_parametrico.py

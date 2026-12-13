@@ -1,12 +1,10 @@
 # M10 — auditoria da construção igualmente espaçada (alegação de máximo corrigida)
 
-## Teorema
+## Correção do resultado
 
-\[
-\boxed{A_{10}=\sin(\pi/5)=\sin36^\circ
-=\frac{\sqrt{10-2\sqrt5}}4,}
-\]
-e o máximo é atingido.
+O teorema geral estabelece \(A_{10}=\sin(\pi/5)\), com supremo não atingido. A configuração deste documento usa \(\theta_i=(i-1)\pi/10\). O par não consecutivo \((S_1,S_{10})\) tem diferença \(9\pi/10\), cuja distância projetiva é \(\pi/10\). Portanto, o funcional desta configuração é \(a(P)=\sin(\pi/10)\), não \(\sin(\pi/5)\). A construção e seus certificados podem permanecer como registro de uma realização geométrica, mas não demonstram a otimalidade nem a atingibilidade alegadas anteriormente.
+
+A conclusão vigente é o caso M=10 do [teorema geral](../TEOREMA_GERAL_VALOR_EXATO_A_M.md).
 
 ## Cota superior
 
@@ -54,13 +52,13 @@ Para cada tripla \(i<j<k\), o determinante das três equações homogêneas das 
 
 Como as direções consecutivas diferem por 18 graus, retas consecutivas não são paralelas nem coincidentes; os segmentos são não degenerados e não há sobreposição colinear.
 
-## Valor do funcional
+## Valor efetivo do funcional nesta configuração
 
-As direções são \(0^\circ,18^\circ,\ldots,162^\circ\). Para quaisquer dois índices não consecutivos, a distância angular projetiva é pelo menos \(36^\circ\), e essa distância é realizada por pares com diferença de dois índices. Portanto
+As direções são \(0^\circ,18^\circ,\ldots,162^\circ\). O par não consecutivo \(S_1,S_{10}\) tem distância projetiva \(18^\circ=\pi/10\). Assim, a menor distância entre direções de pares não consecutivos é \(\pi/10\), e
 \[
-a(P)=\sin36^\circ.
+a(P)=\sin(\pi/10).
 \]
-Junto com a cota superior, conclui-se \(A_{10}=\sin36^\circ\), com máximo atingido.
+Este valor é estritamente menor que \(A_{10}=\sin(\pi/5)\); logo esta construção não atinge o supremo.
 
 ## Reprodutibilidade
 

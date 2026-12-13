@@ -32,7 +32,7 @@ Atualizado em 13/12/2026. Este repositório é a fonte oficial do projeto. Conve
 | M=19 | A_19=sin(π/10); máximo atingido | 969 determinantes, 272 ordenações e extremos certificados; reprodução independente em 13/12/2026 |
 | M=20 | A_20=sin(π/10); máximo atingido | Construção racional; 1.140 determinantes, 612 ordenações e 38 condições extremas certificadas |
 | M=21 | A_21=sin(π/11); máximo atingido | Nova construção racional; 1.330 determinantes, 684 ordenações e 76 desigualdades extremas certificados; ver M21/ |
-| M=22 | sin(99π/1100) ≤ A_22 ≤ sin(π/11); cota superior não atingida | Candidato racional certificado; 1.540 determinantes, 760 ordenações e 80 condições extremas; prova de não atingibilidade da cota; valor do supremo em aberto; ver M22/estado_parcial_M22.md |
+| M=22 | A_22 ≤ sin(π/11); cota superior não atingida | Testemunha com a=sin(99π/1100) proposta, mas admissibilidade pendente de reexecução após correção do limitador intervalar do cosseno; ver M22/estado_parcial_M22.md |
 | Fórmula geral | Fórmula registrada como resultado de trabalho | Auditoria ainda aponta lacunas na admissibilidade e na não atingibilidade para M par |
 
 ## Artefatos recuperados e integridade

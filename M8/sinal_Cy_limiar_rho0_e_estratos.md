@@ -55,7 +55,7 @@ se (C_y\le0), entao
 [
 \boxed{H_{17}>0.}
 ]
-Logo, nesse regime, (K_{47}>0) (pois o sinal de d4 e o de K47, e d4 tem sinal de H17*K47; a identidade gamma isolada usa K47 nao nulo) e a condicao isolada de gamma47 decorre da relacao (g_4>H_{17}>0). Mais precisamente, a identidade (H_{17}<g_4) garante (g_4>0).
+Logo, nesse regime, a condicao isolada de gamma47 decorre da relacao (g_4>H_{17}>0). Nao se conclui qualquer sinal para (K_{47}); apenas sabemos que ele e nao nulo pela interioridade de beta47.
 
 Se (C_y>0), o sinal de H17 permanece dependente da comparacao
 [

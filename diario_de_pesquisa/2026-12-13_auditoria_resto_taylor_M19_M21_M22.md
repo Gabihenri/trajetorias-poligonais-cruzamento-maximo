@@ -36,3 +36,22 @@ Não usar as antigas margens como se fossem margens já revalidadas.
 2. Se algum teste falhar, localizar a desigualdade e corrigir a construção, não relaxar o teste.
 3. Se todos passarem, publicar novos logs de execução e atualizar o índice mestre.
 4. Depois, investigar a família perturbativa de M22. A continuidade para epsilon tendendo a zero é um problema distinto da certificação de uma única testemunha.
+
+
+## Segunda revisão: ângulos de fronteira
+
+Na correção inicial, também foi necessário isolar os argumentos exatamente iguais a 0 e pi/2. Nesses casos, os valores trigonométricos são agora inseridos exatamente:
+- sin(0)=0, cos(0)=1;
+- sin(pi/2)=1, cos(pi/2)=0.
+
+Isso evita depender de monotonicidade em um intervalo de argumento cuja extremidade racional aproximada pode ultrapassar ligeiramente pi/2.
+
+## Integração contínua
+
+Foi criado o workflow `.github/workflows/verify-angle-certificates.yml`, que executa em Python 3.13 os verificadores M19, M21 e M22 em sequência.
+
+Execução mais recente observada:
+- workflow run: https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49064014196
+- estado na última consulta: em andamento, etapa M19 ainda executando; M21 e M22 aguardando.
+
+Não há ainda conclusão de aprovação ou falha. Os resultados permanecem sob revalidação até a conclusão do workflow e inspeção das saídas.

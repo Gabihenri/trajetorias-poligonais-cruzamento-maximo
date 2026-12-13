@@ -98,6 +98,12 @@ jobs:
       - name: Renderizar site Quarto completo
         run: quarto render publicacoes
 
+      - name: Incluir PDF do teorema no site publicado
+        run: |
+          test -s publicacoes/teorema-geral.pdf
+          cp publicacoes/teorema-geral.pdf publicacoes/_site/teorema-geral.pdf
+          test -s publicacoes/_site/teorema-geral.pdf
+
       - name: Guardar site renderizado para inspeção
         uses: actions/upload-artifact@v4
         with:

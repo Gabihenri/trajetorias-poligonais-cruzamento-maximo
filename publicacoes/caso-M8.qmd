@@ -12,6 +12,10 @@ $$
 
 O caso está fechado por três componentes: cota superior e rigidez, família racional admissível aproximante, e prova de não atingibilidade. Os certificados computacionais verificam predicados algébricos finitos da família; não substituem os argumentos geométricos.
 
+![](figuras/caso_par_M8_aproximante.svg){fig-alt="Exemplo visual da família aproximante para oito segmentos, com retas tangentes ao círculo e 21 cruzamentos próprios." width=95%}
+
+O diagrama usa $\varepsilon/h=0{,}23$ como parâmetro ilustrativo. A tabela completa dos casos e a explicação dos símbolos estão no [guia visual](guia-visual.qmd).
+
 ## 1. Cota superior e rigidez direcional
 
 

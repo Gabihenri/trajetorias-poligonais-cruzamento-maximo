@@ -488,3 +488,24 @@ Artefatos:
 - `M18/auditoria_certificacao_intervalar_racional_2026-12-12.md`
 
 Ressalva de reprodução: a implementação intervalar equivalente foi executada nesta sessão; o script recém-versionado ainda deve ser executado diretamente em ambiente limpo. A pista histórica `c18=0.1` não foi recuperada nem utilizada. `main` permanece intocada.
+
+
+## M20 — construção racional certificada (12/12/2026)
+
+Construção com 20 suportes igualmente espaçados, offsets racionais
+`(0,-2.0002173,0.31148301,-2.296713,0.29839817,-2.02791376,0.29105912,-1.99968357,0.3026742,-2.00485254,0.33445253,-1.99229475,0.51963967,-1.9566011,0.9074325,-1.11969173,1.85908737,-0.07660003,1.98449975,0.5)`, e extremos nos parâmetros -10 e +15.
+
+Certificação intervalar racional independente executada nesta sessão:
+- 1.140/1.140 determinantes de triplas excluem zero;
+- 306 cruzamentos internos, 612/612 desigualdades de ordenação estritas;
+- 38/38 desigualdades nos suportes extremos.
+
+Margens mínimas aproximadas: determinantes 0.0030672879572368143; ordenações 3.2257494815815075; extremos 3.5780239076686615. As decisões de sinal foram tomadas por intervalos racionais; os decimais de margem são apenas apresentação.
+
+Conclusão: construção admissível que atinge a separação angular `pi/10`; logo `A20=sin(pi/10)`, máximo atingido.
+
+Artefatos:
+- `M20/verificadores/verificar_M20_intervalar_racional.py`
+- `M20/auditoria_certificacao_intervalar_racional_2026-12-12.md`
+
+Ressalva: a implementação equivalente foi executada nesta sessão; o arquivo versionado ainda deve passar por execução direta em ambiente limpo. `main` intacta.

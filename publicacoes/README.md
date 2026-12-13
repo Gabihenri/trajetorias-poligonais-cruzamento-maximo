@@ -18,6 +18,14 @@ quarto preview publicacoes
 
 A saída HTML é gerada em `publicacoes/_site/`.
 
+## Estado do manuscrito
+
+O manuscrito estado-da-pesquisa.qmd apresenta o teorema geral
+\[
+A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right),\quad M\ge3,
+\]
+com máximo atingido para M ímpar e supremo não atingido para M par. A prova completa está no arquivo técnico ../TEOREMA_GERAL_VALOR_EXATO_A_M.md. O manuscrito é uma versão de trabalho: não houve revisão matemática independente formal, e a auditoria bibliográfica permanece preliminar.
+
 ## Fluxo editorial
 
 1. Desenvolver o manuscrito em arquivos `.qmd`.

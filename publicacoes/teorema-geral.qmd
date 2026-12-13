@@ -23,7 +23,7 @@ Além disso:
 - se $M$ é ímpar, o máximo é atingido;
 - se $M$ é par, o supremo não é atingido.
 
-A demonstração é construtiva e usa suportes tangentes a um círculo.
+A demonstração é construtiva e usa suportes tangentes a um círculo. Para uma leitura geométrica complementar, consulte o [guia visual](guia-visual.qmd), que reúne diagramas das construções ímpar e par, o exemplo $M=8$, gráficos e tabelas de notação e de casos.
 
 ---
 

@@ -1,6 +1,8 @@
-# M14 — construção racional e certificação exata
+# M14 — construção racional histórica e correção da alegação de atingibilidade
 
-## Teorema
+> **Correção de estado — 13/12/2026.** O teorema geral estabelece \(A_{14}=\sin(\pi/7)\), mas o supremo não é atingido. A construção abaixo usa \(\theta_i=(i-1)\pi/14\); o par não consecutivo \((S_1,S_{14})\) tem distância projetiva \(\pi/14\), não \(\pi/7\). Portanto, mesmo que os certificados geométricos de incidência estejam corretos, essa configuração tem funcional \(a(P)=\sin(\pi/14)\) e não atinge a cota. O material é preservado como registro histórico; sua conclusão angular antiga está revogada. Consulte [o teorema geral](../TEOREMA_GERAL_VALOR_EXATO_A_M.md).
+
+## Teorema vigente
 
 Para a classe de trajetórias poligonais admissíveis definida no projeto,
 
@@ -8,7 +10,7 @@ Para a classe de trajetórias poligonais admissíveis definida no projeto,
 \boxed{A_{14}=\sin(\pi/7),}
 \]
 
-e o máximo é atingido.
+e o supremo não é atingido.
 
 ## Construção
 
@@ -52,7 +54,7 @@ O arquivo `verificadores/verificar_A14_exato.py` verifica com SymPy:
 
 Os vértices internos são as interseções de retas consecutivas. As desigualdades estritas garantem que todos os cruzamentos requeridos estão no interior dos segmentos correspondentes. Nas extremidades, escolhem-se os endpoints livres além do conjunto finito de cruzamentos. Os determinantes não nulos excluem concorrência de três retas; as direções distintas módulo π garantem que cruzamentos de pares diferentes não coincidam. Os vértices consecutivos são distintos, pois retas consecutivas não são paralelas.
 
-## Prova da otimalidade
+## Auditoria da alegação anterior de otimalidade
 
 A cota superior geral já demonstrada fornece
 
@@ -76,5 +78,5 @@ A construção certificada atinge a cota superior. Logo \(A_{14}=\sin(\pi/7)\), 
 - Construção: offsets racionais explícitos.
 - Incidências: certificadas por desigualdades estritas exatas.
 - Ausência de concorrência tripla: certificada por determinantes exatos.
-- Atingibilidade e valor exato: demonstrados.
+- Atingibilidade: refutada para M par pelo teorema geral; a construção deste arquivo não atinge o supremo.
 - Auditoria bibliográfica de novidade: ainda não realizada; não se afirma ineditismo.

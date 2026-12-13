@@ -19,6 +19,10 @@ O máximo é atingido se M é ímpar; se M é par, o valor é um supremo não at
 
 **Estado editorial:** a prova está documentada no repositório, mas ainda não passou por revisão matemática independente formal. A auditoria bibliográfica disponível é preliminar e não permite reivindicar originalidade ou prioridade. A CI executa regressões computacionais finitas; não substitui a prova analítica nem revisão independente.
 
+## Site de publicação científica
+
+O site Quarto reúne o manuscrito, a demonstração geral, a documentação detalhada de M8, o índice por casos, a apresentação e os diagramas vetoriais. Endereço planejado: https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/ . A publicação aberta depende de tornar o repositório público e concluir o primeiro deploy do GitHub Pages.
+
 ## Objetivo
 
 Estudar, para uma trajetória com M segmentos, o maior valor possível do menor seno do ângulo entre direções de segmentos não consecutivos, sob condições geométricas de admissibilidade.

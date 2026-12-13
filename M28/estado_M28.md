@@ -30,4 +30,4 @@ A cota superior vem dos 14 segmentos ímpares. A não atingibilidade é provada 
 - Verificador: M28/verificadores/verificar_M28_familia_tangencial.py
 - Workflow: .github/workflows/verify-m28.yml
 
-A CI remota será consultada antes de marcar a verificação automatizada como aprovada. Nenhuma alteração em main.
+CI Python 3.13: PASS — execução 49065797686. O verificador confirmou o limite racional 3 cot(π/28)<30. Nenhuma alteração em main.

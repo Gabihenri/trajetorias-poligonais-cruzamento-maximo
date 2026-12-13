@@ -6,7 +6,7 @@ subtitle: "Trajetórias Poligonais de Cruzamento Máximo"
 Este espaço reúne versões editoriais da pesquisa, com foco em textos matemáticos reproduzíveis, demonstrações auditáveis e resultados computacionais acompanhados de seus verificadores.
 
 ::: {.callout-note}
-**Estado editorial:** ambiente de publicação em preparação. Os textos aqui disponibilizados devem passar por revisão matemática e editorial antes de serem apresentados como artigos finais.
+**Estado editorial:** manuscrito em preparação para compartilhamento e revisão. A demonstração está documentada, mas ainda não recebeu revisão matemática independente formal. A auditoria bibliográfica é preliminar; não se reivindica originalidade ou prioridade científica. A CI verifica regressões computacionais finitas e não substitui a prova nem a revisão independente.
 :::
 
 ## Apresentação parcial
@@ -14,6 +14,16 @@ Este espaço reúne versões editoriais da pesquisa, com foco em textos matemát
 [Apresentação científica em Quarto Reveal.js](apresentacao-parcial.qmd)
 
 Rascunho editorial que separa resultados demonstrados, resultados parciais e questões abertas. As figuras vetoriais dos casos M=4, M=5 e M=6 já estão incorporadas; a renderização final em Quarto e a revisão editorial permanecem pendentes.
+
+## Resultado matemático central
+
+O teorema geral está documentado para todo \(M\geq3\):
+\[
+A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
+\]
+O máximo é atingido quando M é ímpar; quando M é par, o valor é um supremo não atingido.
+
+[Teorema geral e demonstração completa](../TEOREMA_GERAL_VALOR_EXATO_A_M.md)
 
 ## Manuscrito em preparação
 

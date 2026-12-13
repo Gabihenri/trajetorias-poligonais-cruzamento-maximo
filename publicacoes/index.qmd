@@ -19,10 +19,10 @@ Apresentação renderizada em Quarto Reveal.js, com os diagramas vetoriais dispo
 
 ## Resultado matemático central
 
-O teorema geral está documentado para todo \(M\geq3\):
-\[
+O teorema geral está documentado para todo $M\geq3$:
+$$
 A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
-\]
+$$
 O máximo é atingido quando M é ímpar; quando M é par, o valor é um supremo não atingido.
 
 [Teorema geral e demonstração completa](teorema-geral.qmd)

@@ -99,13 +99,13 @@ jobs:
         run: quarto render publicacoes/teorema-geral.qmd --to typst
 
       - name: Confirmar PDF do teorema no site renderizado
-        run: test -s _site/teorema-geral.pdf
+        run: test -s publicacoes/_site/teorema-geral.pdf
 
       - name: Guardar site renderizado para inspeção
         uses: actions/upload-artifact@v4
         with:
           name: site-publicacoes-quarto
-          path: _site/
+          path: publicacoes/_site/
           if-no-files-found: error
 
   verificar-renderizacao-navegador:

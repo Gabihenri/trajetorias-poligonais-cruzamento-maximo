@@ -106,7 +106,9 @@ A demonstração completa a seguir transforma essa intuição em desigualdades e
 
 ### Lema 1 — cota superior universal {#lem-upper}
 
-**Hipóteses.** Seja $M\\geq3$ e seja $P\\in\\mathcal C_M$ uma trajetória admissível com $M$ segmentos, conforme [Definição 1](#def-admissible). Ponha $n=\\lceil M/2\\rceil$. **Conclusão.** Vale $a(P)\\leq\\sin(\\pi/n)$ e, portanto, $A_M\\leq\\sin(\\pi/n)$.\n\n**Demonstração.** As direções dos segmentos são pontos no círculo projetivo $\mathbb{RP}^1$, de comprimento angular $\pi$. Em uma trajetória admissível, quaisquer dois segmentos não consecutivos se cruzam propriamente; portanto suas direções não podem ser paralelas. Em particular, os $n=\lceil M/2\rceil$ segmentos ímpares
+**Hipóteses.** Seja $M\\geq3$ e seja $P\\in\\mathcal C_M$ uma trajetória admissível com $M$ segmentos, conforme [Definição 1](#def-admissible). Ponha $n=\\lceil M/2\\rceil$. **Conclusão.** Vale $a(P)\\leq\\sin(\\pi/n)$ e, portanto, $A_M\\leq\\sin(\\pi/n)$.
+
+**Demonstração.** As direções dos segmentos são pontos no círculo projetivo $\mathbb{RP}^1$, de comprimento angular $\pi$. Em uma trajetória admissível, quaisquer dois segmentos não consecutivos se cruzam propriamente; portanto suas direções não podem ser paralelas. Em particular, os $n=\lceil M/2\rceil$ segmentos ímpares
 $$
 S_1,S_3,S_5,\ldots
 $$

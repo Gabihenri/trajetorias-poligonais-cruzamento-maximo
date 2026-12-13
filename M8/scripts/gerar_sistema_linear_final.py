@@ -86,17 +86,14 @@ def build_system(r_in: Dict[int, Fraction], h3_in: Fraction, order):
     rows: List[Tuple[str,Form]] = []
     def put(label,form): rows.append((label,form))
 
-    # Alternating signs of the six vertex heights.
     for j,sgn in ((4,1),(5,-1),(6,1),(7,-1),(8,1)):
         put(f"sign H{j}",scale(F(sgn),H[j]))
 
-    # Each Y_j lies strictly inside S_j.
     for j,(lo,hi) in intervals.items():
         put(f"q{j}>0",qvar(j))
         put(f"q{j}>L{j}",sub(qvar(j),lo))
         put(f"q{j}<U{j}",sub(hi,qvar(j)))
 
-    # H_jk belongs to both open intervals I_j and I_k.
     for j,k in PAIRS:
         delta = r[j]-r[k]
         if delta == 0:
@@ -117,9 +114,23 @@ def evaluate(form: Form, values: Dict[str,Fraction]) -> Fraction:
         total += form[j-4]*F(values[f"q{j}"])
     return total + form[5]*F(values["H8"])
 
+def self_test() -> None:
+    """Structural regression checks; not a feasibility or geometry proof."""
+    orders = angular_orders()
+    assert len(orders) == 20, f"expected 20 angular cells, got {len(orders)}"
+    r = {4:Fraction(9), 5:Fraction(7), 6:Fraction(6),
+         7:Fraction(3), 8:Fraction(2)}
+    order = (4,5,6,7,8)
+    rows = build_system(r, Fraction(-1), order)
+    assert len(rows) == 44, f"expected 44 strict inequalities, got {len(rows)}"
+    assert len({name for name,_ in rows}) == 44, "duplicate inequality labels"
+    assert all(len(form)==7 and all(isinstance(c,Fraction) for c in form)
+               for _,form in rows), "non-rational or malformed row"
+    assert sum(name.startswith("H") and " in " in name for name,_ in rows)==24
+    assert sum(name.startswith("sign H") for name,_ in rows)==5
+    assert sum(name.startswith("q") for name,_ in rows)==15
+    print("SELF-TEST OK: 20 angular cells; 44 exact-rational inequalities.")
+    print("Scope remains the final-crossing subsystem only.")
+
 if __name__ == "__main__":
-    orders=angular_orders()
-    print("compatible angular orders:",len(orders))
-    for i,p in enumerate(orders,1):
-        print(i,">".join(map(str,p)))
-    print("Use build_system() to obtain exact rational strict inequalities.")
+    self_test()

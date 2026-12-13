@@ -62,6 +62,12 @@ for k in range(-20, 21):
     if 2*a > DEN:
         a = DEN-a
         cos_sign = -1
+    if 2*a == DEN:
+        TRIG[k] = ((F(1), F(1)), (F(0), F(0)))
+        continue
+    if a == 0:
+        TRIG[k] = ((F(0), F(0)), (F(1), F(1)))
+        continue
     xl, xh = F(a, DEN)*PI[0], F(a, DEN)*PI[1]
     si = (taylor(xl, "sin")[0], taylor(xh, "sin")[1])
     # Use cos(x)=sin(pi/2-x); the cosine Taylor terms are not

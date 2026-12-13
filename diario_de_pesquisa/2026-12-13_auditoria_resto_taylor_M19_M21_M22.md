@@ -69,3 +69,18 @@ Saídas:
 Link da execução: https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49063980527
 
 Essa execução já continha a substituição da série direta do cosseno por cos(x)=sin(pi/2-x). Ela antecede os commits que passaram a tratar explicitamente os argumentos extremos 0 e pi/2. Três execuções adicionais, disparadas por esses commits posteriores, ainda estavam em andamento na última consulta. Portanto, o primeiro conjunto corrigido passou; a versão mais recente com casos extremos exatos aguarda confirmação própria.
+
+
+## Reexecução da versão mais recente — concluída
+
+A execução correspondente ao commit `a7942b67e70e89773d995ba9c213826eba0d6f3a`, que inclui também os casos exatos dos ângulos 0 e pi/2, terminou com sucesso:
+https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49064019662
+
+Resultados da versão mais recente:
+- M19: PASS; 969/969 determinantes, 272/272 ordenações; margem determinantal inferior 0.0108017143598.
+- M21: PASS; 1330/1330 determinantes, 684/684 ordenações, 76/76 condições extremas; margem determinantal inferior 0.00675866217664444.
+- M22: PASS; 1540/1540 determinantes, 760/760 ordenações, 80/80 condições extremas; margem determinantal inferior 0.0138914012668082.
+
+A margem mínima de determinantes de M21 mudou em relação à execução anterior (0.0142497992 para 0.00675866218) após o tratamento exato dos extremos. Continua estritamente positiva e o verificador passou. Devemos usar o valor da execução mais recente, não o histórico anterior.
+
+Conclusão operacional: os três verificadores corrigidos, incluindo o tratamento exato das fronteiras, passaram em CI. Isso revalida as realizações M19 e M21 e a admissibilidade da testemunha M22. O valor exato do supremo M22, porém, continua em aberto.

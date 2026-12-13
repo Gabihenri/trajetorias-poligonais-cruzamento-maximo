@@ -47,7 +47,7 @@ Além disso:
 - se M é ímpar, existe uma trajetória admissível que atinge o valor;
 - se M é par, o valor é um supremo e nenhuma trajetória admissível o atinge.
 
-A demonstração analítica completa, incluindo as condições de admissibilidade das construções, está em [TEOREMA_GERAL_VALOR_EXATO_A_M.md](../../TEOREMA_GERAL_VALOR_EXATO_A_M.md). O presente resumo não substitui essa demonstração.
+A demonstração analítica completa, incluindo as condições de admissibilidade das construções, está em [Teorema geral](../teorema-geral.qmd). O presente resumo não substitui essa demonstração.
 
 ## 3. Ideia da cota superior
 
@@ -66,7 +66,7 @@ Isso fornece a cota superior universal.
 A construção usa retas-suporte tangentes a um círculo, offsets alternados e a ordenação dos pontos de interseção ao longo de cada suporte.
 
 - **M ímpar:** direções igualmente espaçadas com passo \(\pi/(M+1)\) produzem uma trajetória admissível que atinge \(\sin(\pi/n)\).
-- **M par:** uma perturbação angular \(\\varepsilon\), com \(0<\\varepsilon<\\pi/n\), produz uma família admissível cujo funcional tende a \(\\sin(\\pi/n)\) quando \(\\varepsilon\\to0^+\). Para a não atingibilidade, a igualdade exigiria que os conjuntos de direções dos segmentos ímpares e pares fossem dois n-gonos regulares no círculo projetivo. Se suas fases diferirem, entre as \(2n\) direções vizinhas de classes distintas há pares separados por menos de \(h=\\pi/n\); como apenas \(2n-1\) pares são consecutivos na cadeia, pelo menos um par não consecutivo violaria o limite. Se as fases coincidirem, a ausência de direções paralelas em segmentos não consecutivos força o emparelhamento por pares consecutivos; então \(S_1,S_2\) são colineares e o segmento \(S_4\), obrigado a cruzar propriamente ambos, não pode fazê-lo em interiores disjuntos.
+- **M par:** uma perturbação angular \(\varepsilon\), com \(0<\\varepsilon<\pi/n\), produz uma família admissível cujo funcional tende a \(\sin(\\pi/n)\) quando \(\\varepsilon\to0^+\). Para a não atingibilidade, a igualdade exigiria que os conjuntos de direções dos segmentos ímpares e pares fossem dois n-gonos regulares no círculo projetivo. Se suas fases diferirem, entre as \(2n\) direções vizinhas de classes distintas há pares separados por menos de \(h=\\pi/n\); como apenas \(2n-1\) pares são consecutivos na cadeia, pelo menos um par não consecutivo violaria o limite. Se as fases coincidirem, a ausência de direções paralelas em segmentos não consecutivos força o emparelhamento por pares consecutivos; então \(S_1,S_2\) são colineares e o segmento \(S_4\), obrigado a cruzar propriamente ambos, não pode fazê-lo em interiores disjuntos.
 
 O documento técnico detalha os parâmetros, os intervalos de cruzamento e os argumentos de não concorrência. A verificação computacional é apresentada apenas como regressão de identidades e amostras finitas; a validade universal decorre dos argumentos analíticos.
 
@@ -76,7 +76,7 @@ Para oito segmentos,
 \[
 \boxed{A_8=\frac{\sqrt2}{2},\qquad\text{supremo não atingido}.}
 \]
-A cota superior segue do empacotamento das quatro direções ímpares. Uma família racional específica fecha a cota inferior; seu verificador simbólico examina os 21 cruzamentos obrigatórios, a distinção dos pontos, a ausência de concorrências triplas, a não colinearidade consecutiva e a não degenerescência. A prova de não atingibilidade é geométrica. Os documentos locais estão em [M8/README.md](../../M8/README.md), [construção aproximante](../../M8/construcao_limite_A8_raiz2_sobre_2_nao_atingido.md), [cota superior e rigidez](../../M8/limite_superior_rigidez_direcional.md) e [não atingibilidade](../../M8/nao_atingibilidade_limite_sqrt2_2.md).
+A cota superior segue do empacotamento das quatro direções ímpares. Uma família racional específica fecha a cota inferior; seu verificador simbólico examina os 21 cruzamentos obrigatórios, a distinção dos pontos, a ausência de concorrências triplas, a não colinearidade consecutiva e a não degenerescência. A prova de não atingibilidade é geométrica. Os documentos locais estão em [documentação integral de M8](../caso-M8.qmd).
 
 ## 6. Resultados que não são resolvidos pelo teorema
 
@@ -107,4 +107,4 @@ A CI executa verificações computacionais finitas e regressões dos scripts ass
 
 ## Referências e contexto
 
-A relação com a literatura de path thrackles e crossing-angle resolution é discutida, sem alegação de prioridade, na [auditoria bibliográfica preliminar](../../bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md). Essa auditoria inclui as referências e os links bibliográficos consultados.
+A relação com a literatura de path thrackles e crossing-angle resolution é discutida, sem alegação de prioridade, na [auditoria bibliográfica preliminar](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md). Essa auditoria inclui as referências e os links bibliográficos consultados.

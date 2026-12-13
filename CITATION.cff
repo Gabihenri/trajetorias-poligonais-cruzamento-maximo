@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Se você utilizar esta pesquisa, cite-a da seguinte forma."
+title: "Trajetórias Poligonais de Cruzamento Máximo"
+authors:
+  - family-names: "Santos"
+    given-names: "Leandro Sabino dos"
+date-released: 2026-12-13
+url: "https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/"

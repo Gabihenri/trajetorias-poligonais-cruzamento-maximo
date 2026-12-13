@@ -19,9 +19,9 @@ O estudo define explicitamente a classe admissível, o funcional angular e todos
 
 [**Abrir o estudo completo: teorema geral e demonstração analítica**](teorema-geral.qmd)
 
-O resultado central, para todo inteiro $M\\geq3$, é
+O resultado central, para todo inteiro $M\geq3$, é
 $$
-A_M=\\sin\\left(\\frac{\\pi}{\\lceil M/2\\rceil}\\right).
+A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
 $$
 O máximo é atingido quando $M$ é ímpar; quando $M$ é par, o valor é um supremo não atingido.
 
@@ -31,7 +31,7 @@ O máximo é atingido quando $M$ é ímpar; quando $M$ é par, o valor é um sup
 
 ## 5. Exemplos e documentação específica
 
-- [Caso $M=8$: supremo $\\sqrt2/2$ não atingido](caso-M8.qmd).
+- [Caso $M=8$: supremo $\sqrt2/2$ não atingido](caso-M8.qmd).
 - [Resumo de pesquisa e estado da revisão](artigos/estado-da-pesquisa.qmd).
 - [Índice mestre, casos e histórico](indice-detalhado.qmd).
 - [Apresentação parcial](apresentacao-parcial.qmd).

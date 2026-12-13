@@ -122,7 +122,7 @@ jobs:
           missing = [name for name in required if name.casefold() not in normalized]
           if missing:
               raise SystemExit("Bibliografia ausente/incompleta no PDF: " + ", ".join(missing))
-          pages = [page.strip() for page in text.split("\\f") if page.strip()]
+          pages = [page.strip() for page in text.split("\f") if page.strip()]
           if not pages or "bibliografia" not in " ".join(pages[-2:]).casefold():
               raise SystemExit("A seção Bibliografia não aparece nas páginas finais do PDF.")
           if not any(name in pages[-1].casefold() for name in ["pammer", "didimo", "arikushi", "dehkordi", "sakai", "pach"]):

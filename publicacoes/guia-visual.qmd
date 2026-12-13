@@ -104,6 +104,8 @@ A repetição de cada valor em dois casos consecutivos decorre de $\lceil M/2\rc
 
 ## 5. Tabela de símbolos e notação
 
+::: {.table-responsive}
+
 | Símbolo | Significado |
 |:--|:--|
 | $M$ | Número de segmentos da trajetória. |

@@ -669,8 +669,9 @@ A regressão também verifica numericamente a ordem de parâmetros na família p
 **Citação sugerida:**
 
 > SANTOS, Leandro Sabino dos. *Trajetórias Poligonais de Cruzamento Máximo*. Publicação online, 13 dez. 2026. Disponível em: https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/. Acesso em: [inserir data de acesso].
+> DOI: [10.5281/zenodo.25167553](https://doi.org/10.5281/zenodo.25167553). Registro Zenodo: https://zenodo.org/records/25167553.
 
-Identificação bibliográfica e metadados de citação: [CITATION.cff](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/CITATION.cff). A autoria identifica a responsabilidade pelo trabalho aqui documentado; não implica revisão matemática independente nem altera as ressalvas sobre prioridade e originalidade apresentadas nesta publicação.
+DOI permanente: [10.5281/zenodo.25167553](https://doi.org/10.5281/zenodo.25167553) (versão v1.0.3). Registro: [Zenodo](https://zenodo.org/records/25167553). Identificação bibliográfica e metadados de citação: [CITATION.cff](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/CITATION.cff). A autoria identifica a responsabilidade pelo trabalho aqui documentado; não implica revisão matemática independente nem altera as ressalvas sobre prioridade e originalidade apresentadas nesta publicação.
 
 # Bibliografia
 

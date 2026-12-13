@@ -13,6 +13,8 @@ lang: pt-BR
 bibliography: referencias.bib
 ---
 
+*Versão de trabalho consolidada em 13/12/2026 para compartilhamento e revisão.*
+
 ## 1. Problema e admissibilidade
 
 Considere uma trajetória poligonal

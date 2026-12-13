@@ -60,18 +60,3 @@ Para pares não consecutivos, o mínimo é \(\pi/13\), atingido quando \(|i-j|=2
 CI Python 3.13: PASS — execução 49065308234. O verificador confirmou os limites racionais, os 23 resíduos não consecutivos e as desigualdades estritas dos parâmetros.
 
 Nenhuma alteração em main.
-
-
-## Convenção de orientação tangencial — correção de auditoria
-
-Para manter os extremos \(P_0=X_1(30)\) e \(P_{25}=X_{25}(-30)\) e obter a fórmula positiva do parâmetro, a convenção correta é
-\[
-N_i=(-1)^{i-1}(-\sin\theta_i,\cos\theta_i),\qquad
-U_i=(-1)^i(\cos\theta_i,\sin\theta_i).
-\]
-Então \(U_i\) é a rotação positiva de 90 graus de \(N_i\), e
-\[
-X_i(\tau)=3N_i+\tau U_i,\qquad
-\tau_{ij}=3\tan(\Delta_{ij}/2).
-\]
-A versão anterior do vetor tangente tinha o sinal oposto e foi corrigida no teorema completo. Os suportes, offsets e pontos geométricos extremos permanecem os mesmos.

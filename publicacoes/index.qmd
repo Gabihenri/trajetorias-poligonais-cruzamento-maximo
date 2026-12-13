@@ -5,7 +5,7 @@ subtitle: "Trajetórias Poligonais de Cruzamento Máximo"
 
 Este espaço reúne versões editoriais da pesquisa, com foco em textos matemáticos reproduzíveis, demonstrações auditáveis e resultados computacionais acompanhados de seus verificadores.
 
-[README e visão geral do repositório](../README.md) · [Índice mestre da pesquisa](../INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md)
+[README e visão geral do repositório](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/README.md) · [Índice mestre da pesquisa](indice-detalhado.qmd)
 
 ::: {.callout-note}
 **Estado editorial:** manuscrito em preparação para compartilhamento e revisão. A demonstração está documentada, mas ainda não recebeu revisão matemática independente formal. A auditoria bibliográfica é preliminar; não se reivindica originalidade ou prioridade científica. A CI verifica regressões computacionais finitas e não substitui a prova nem a revisão independente.
@@ -25,11 +25,15 @@ A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
 \]
 O máximo é atingido quando M é ímpar; quando M é par, o valor é um supremo não atingido.
 
-[Teorema geral e demonstração completa](../TEOREMA_GERAL_VALOR_EXATO_A_M.md)
+[Teorema geral e demonstração completa](teorema-geral.qmd)
 
 ## Manuscrito em preparação
 
 [Estado da pesquisa e formulação do problema](artigos/estado-da-pesquisa.qmd)
+
+[Índice detalhado com a tabela de casos e histórico](indice-detalhado.qmd)
+
+[Documentação matemática integral de M8](caso-M8.qmd)
 
 ## Política de publicação
 

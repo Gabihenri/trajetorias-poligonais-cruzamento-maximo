@@ -1,128 +1,134 @@
 #!/usr/bin/env python3
-"""Build exact rational strict-linear systems for the six M8 final crossings.
+"""Exact rational linear system for the six M8 final crossings.
 
-Scope:
-- fixed positive rational r4,...,r8, pairwise distinct;
-- fixed rational H3;
-- one of the 20 compatible strict angular orders;
-- variables q=(q4,q5,q6,q7,q8).
+Fixed data: positive pairwise-distinct rational r4,...,r8 and rational H3.
+Variables: q4,...,q8 and the terminal height H8.
+Each returned row is (a4,a5,a6,a7,a8,aH8,b), representing
+a4*q4+...+a8*q8+aH8*H8+b > 0.
 
-The script builds inequalities g(q)>0 as rational coefficient vectors
-(a4,a5,a6,a7,a8,b), meaning sum(ai*qi)+b > 0.
-It does not solve the LP and does not claim global M8 infeasibility.
+This builds the complete 24 interval comparisons for pairs
+(4,6),(4,7),(4,8),(5,7),(5,8),(6,8), plus q_j interiority.
+It does not solve the LP and does not certify global M8 infeasibility.
 """
 from __future__ import annotations
 from fractions import Fraction
 from itertools import permutations
 from typing import Dict, List, Tuple
 
-Q = Tuple[Fraction, Fraction, Fraction, Fraction, Fraction, Fraction]
-ZERO = (Fraction(0),) * 6
+Form = Tuple[Fraction, Fraction, Fraction, Fraction, Fraction, Fraction, Fraction]
+ZERO: Form = (Fraction(0),) * 7
 
 def F(x) -> Fraction:
     return x if isinstance(x, Fraction) else Fraction(str(x))
 
-def add(x: Q, y: Q) -> Q:
+def add(x: Form, y: Form) -> Form:
     return tuple(a+b for a,b in zip(x,y))  # type: ignore
 
-def sub(x: Q, y: Q) -> Q:
+def sub(x: Form, y: Form) -> Form:
     return tuple(a-b for a,b in zip(x,y))  # type: ignore
 
-def scale(c: Fraction, x: Q) -> Q:
+def scale(c: Fraction, x: Form) -> Form:
     return tuple(c*a for a in x)  # type: ignore
 
-def var(j: int) -> Q:
+def qvar(j: int) -> Form:
     z = list(ZERO)
     z[j-4] = Fraction(1)
     return tuple(z)  # type: ignore
 
-def constant(c: Fraction) -> Q:
+def h8var() -> Form:
     z = list(ZERO)
-    z[5] = c
+    z[5] = Fraction(1)
     return tuple(z)  # type: ignore
 
-def dot_const(c: Fraction, x: Q) -> Q:
-    return scale(c, x)
+def const(c: Fraction) -> Form:
+    z = list(ZERO)
+    z[6] = c
+    return tuple(z)  # type: ignore
 
 def angular_orders():
-    """All total orders, decreasing, with 4>5, 6>7, 6>8."""
+    """All decreasing total orders with 4>5, 6>7, and 6>8."""
     out = []
-    for p in permutations((4,5,6,7,8)):
-        pos = {v:i for i,v in enumerate(p)}
+    for p in permutations((4, 5, 6, 7, 8)):
+        pos = {v: i for i, v in enumerate(p)}
         if pos[4] < pos[5] and pos[6] < pos[7] and pos[6] < pos[8]:
             out.append(p)
     return out
 
-PAIRS = ((4,6),(4,7),(4,8),(5,7),(5,8),(6,8))
+PAIRS = ((4, 6), (4, 7), (4, 8), (5, 7), (5, 8), (6, 8))
 
 def build_system(r_in: Dict[int, Fraction], h3_in: Fraction, order):
-    r = {j:F(r_in[j]) for j in range(4,9)}
+    r = {j: F(r_in[j]) for j in range(4, 9)}
     h3 = F(h3_in)
-    if any(r[j] <= 0 for j in range(4,9)):
+    if any(r[j] <= 0 for j in range(4, 9)):
         raise ValueError("All r_j must be positive.")
     if len(set(r.values())) != 5:
-        raise ValueError("This routine handles pairwise distinct r_j only.")
-    if tuple(sorted(order, key=lambda j: -r[j])) != tuple(order):
+        raise ValueError("Pairwise-distinct r_j required; equality walls are separate cases.")
+    actual_order = tuple(sorted(r, key=lambda j: -r[j]))
+    if tuple(order) != actual_order:
         raise ValueError("The supplied order does not match the r values.")
     if not (r[4] > r[5] and r[6] > r[7] and r[6] > r[8]):
-        raise ValueError("The required angular partial order is not satisfied.")
+        raise ValueError("Required partial angular order is not satisfied.")
 
-    # s_j=q_j*r_j, represented as a linear form.
-    s = {j:scale(r[j], var(j)) for j in range(4,9)}
+    s = {j: scale(r[j], qvar(j)) for j in range(4, 9)}
+    H = {3: const(h3)}
+    for j in range(4, 8):
+        den = r[j] - r[j+1]
+        if den == 0:
+            raise ValueError("Adjacent equal directions require a separate degeneracy analysis.")
+        H[j] = scale(F(1) / den, sub(s[j], s[j+1]))
+    H[8] = h8var()
 
-    # H4,...,H7 as linear forms in q.
-    H = {3:constant(h3)}
-    for j in range(4,8):
-        den = r[j]-r[j+1]
-        H[j] = scale(F(1)/den, sub(s[j],s[j+1]))
-    H[8] = None  # terminal endpoint height is not a shared vertex.
-
-    inequalities: List[Tuple[str,Q]] = []
-    def put(label, form):
-        inequalities.append((label, form))
-
-    # q_j > 0 and q_j lies strictly inside segment S_j.
-    for j in range(4,9):
-        put(f"q{j}>0", var(j))
     intervals = {
-        4:(H[3],H[4]),
-        5:(H[5],H[4]),
-        6:(H[5],H[6]),
-        7:(H[7],H[6]),
-        # H8 is the terminal endpoint height and is not determined here.
-        # This routine therefore omits the upper endpoint test for S8.
+        4: (H[3], H[4]),
+        5: (H[5], H[4]),
+        6: (H[5], H[6]),
+        7: (H[7], H[6]),
+        8: (H[7], H[8]),
     }
-    for j,(lo,hi) in intervals.items():
-        put(f"q{j}>L{j}", sub(var(j),lo))
-        put(f"q{j}<U{j}", sub(hi,var(j)))
+    rows: List[Tuple[str, Form]] = []
 
-    # Pairwise crossing heights must lie in both segment intervals.
-    # For S8, its upper endpoint H8 is a separate free terminal parameter;
-    # consequently only comparisons against the known lower endpoint H7
-    # are included here. Supply H8 in an extended model for full M8.
-    for j,k in PAIRS:
-        delta = r[j]-r[k]
-        C = sub(s[j],s[k])
-        # Each pair's known lower and upper bounds from I_j intersect I_k.
-        lower = [H[3] if j==4 else H[5] if j in (5,6) else H[7],
-                 H[3] if k==4 else H[5] if k in (5,6) else H[7]]
-        # Known upper endpoints; H8 is intentionally excluded.
-        upper_map = {4:H[4],5:H[4],6:H[6],7:H[6]}
-        upper = [upper_map[x] for x in (j,k) if x in upper_map]
-        for idx,T in enumerate(lower):
-            phi = sub(C, scale(delta,T))
-            # H_jk > T if delta>0, otherwise reverse.
-            put(f"H{j}{k}>lower{idx}", phi if delta>0 else scale(F(-1),phi))
-        for idx,T in enumerate(upper):
-            phi = sub(C, scale(delta,T))
-            # H_jk < T if delta>0, otherwise reverse.
-            put(f"H{j}{k}<upper{idx}", scale(F(-1),phi) if delta>0 else phi)
+    def put(label: str, form: Form):
+        rows.append((label, form))
 
-    return inequalities
+    # q_j is the height of the interior point Y_j on S_j.
+    for j in range(4, 9):
+        lo, hi = intervals[j]
+        put(f"q{j}>0", qvar(j))
+        put(f"q{j}>L{j}", sub(qvar(j), lo))
+        put(f"q{j}<U{j}", sub(hi, qvar(j)))
+
+    # All four interval comparisons for each of the six required crossings.
+    for j, k in PAIRS:
+        delta = r[j] - r[k]
+        if delta == 0:
+            raise ValueError("A required pair has parallel directions; separate case.")
+        C = sub(s[j], s[k])
+        lower_j, upper_j = intervals[j]
+        lower_k, upper_k = intervals[k]
+        for label, T, want_greater in (
+            (f"S{j} lower", lower_j, True),
+            (f"S{k} lower", lower_k, True),
+            (f"S{j} upper", upper_j, False),
+            (f"S{k} upper", upper_k, False),
+        ):
+            # H_jk > T iff (C-T*delta)/delta > 0.
+            # H_jk < T iff (C-T*delta)/delta < 0.
+            phi = sub(C, scale(delta, T))
+            sign = (1 if want_greater else -1) * (1 if delta > 0 else -1)
+            put(f"H{j}{k} in {label}", scale(F(sign), phi))
+
+    return rows
+
+def evaluate(form: Form, values: Dict[str, Fraction]) -> Fraction:
+    total = form[6]
+    for j in range(4, 9):
+        total += form[j-4] * F(values[f"q{j}"])
+    total += form[5] * F(values["H8"])
+    return total
 
 if __name__ == "__main__":
     orders = angular_orders()
     print("compatible angular orders:", len(orders))
-    for i,p in enumerate(orders,1):
-        print(i, ">".join(map(str,p)))
-    print("\nPass rational r-values and H3 to build_system() from an importing script.")
+    for i, p in enumerate(orders, 1):
+        print(i, ">".join(map(str, p)))
+    print("The builder returns exact rational rows for a supplied rational cell.")

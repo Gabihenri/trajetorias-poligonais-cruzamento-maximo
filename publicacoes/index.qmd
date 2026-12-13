@@ -1,143 +1,55 @@
 ---
 title: "Trajetórias Poligonais de Cruzamento Máximo"
-subtitle: "Geometria combinatória • otimização angular • construções e demonstrações"
+subtitle: "Um estudo matemático: intuição, definições, teorema, demonstração e visualizações"
 author: "Leandro Sabino dos Santos"
 ---
 
-::: {.landing-hero}
+# Roteiro de leitura
 
-::: {.hero-copy}
-<span class="eyebrow">PESQUISA MATEMÁTICA · GEOMETRIA COMBINATÓRIA</span>
+Esta publicação apresenta um resultado de geometria combinatória com uma exposição em camadas: primeiro a intuição e o problema; depois as definições e hipóteses; em seguida o teorema; por fim a demonstração completa, os exemplos e os materiais de revisão.
 
-# Quando cada caminho precisa cruzar todos os outros.
+## 1. Problema e intuição
 
-Uma investigação sobre trajetórias poligonais em que todo par de segmentos não consecutivos se cruza propriamente — e sobre o maior valor possível para o menor ângulo entre suas direções.
+Uma trajetória poligonal deve cruzar propriamente todo par de segmentos não consecutivos. O problema é determinar quão grande pode ser o menor ângulo entre as direções desses segmentos. A dificuldade está em combinar uma restrição angular global com a exigência geométrica de que todos os cruzamentos ocorram dentro dos segmentos finitos.
 
-**Autor: Leandro Sabino dos Santos**
+## 2. Definições, hipóteses e notação
 
-[Leia o estudo completo](teorema-geral.qmd){.btn .btn-primary .btn-lg .hero-button}
-[Explore o guia visual](guia-visual.qmd){.btn .btn-outline-light .btn-lg .hero-button}
-:::
+O estudo define explicitamente a classe admissível, o funcional angular e todos os símbolos antes de enunciar o resultado. Cada definição, lema e teorema tem hipóteses identificadas e links internos para suas dependências.
 
-![](figuras/caso_par_M8_aproximante.svg){.hero-art fig-alt="Construção geométrica aproximante de uma trajetória com oito segmentos e seus cruzamentos próprios."}
+## 3. Teorema principal e demonstração
 
-:::
+[**Abrir o estudo completo: teorema geral e demonstração analítica**](teorema-geral.qmd)
 
-::: {.formula-highlight}
-<div class="formula-kicker">O RESULTADO CENTRAL</div>
-
+O resultado central, para todo inteiro $M\geq3$, é
 $$
-\boxed{\displaystyle A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right)}
+A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
 $$
+O máximo é atingido quando $M$ é ímpar; quando $M$ é par, o valor é um supremo não atingido.
 
-<div class="formula-caption">Para todo inteiro $M\geq 3$: o valor é atingido quando $M$ é ímpar e é um supremo não atingido quando $M$ é par.</div>
-:::
+## 4. Diagramas, gráficos e tabelas
 
-::: {.author-strip}
-<div><span class="meta-label">AUTORIA</span><strong>Leandro Sabino dos Santos</strong></div>
-<div><span class="meta-label">OBJETO DE ESTUDO</span><strong>Trajetórias poligonais e cruzamentos próprios</strong></div>
-<div><span class="meta-label">FORMATO</span><strong>Estudo completo + guia visual + casos</strong></div>
-:::
+[**Guia visual de estudo**](guia-visual.qmd): retas tangentes ao círculo, construções ímpar e par, exemplo $M=8$, gráfico de $A_M$, curva do seno, tabela de símbolos e tabela de casos de $M=3$ a $M=30$.
 
-## Explore a pesquisa
+## 5. Exemplos e documentação específica
 
-A publicação foi organizada em percursos de leitura. Você pode começar pela ideia geométrica, consultar diretamente o resultado e depois acompanhar as hipóteses e a demonstração integral.
+- [Caso $M=8$: supremo $\sqrt2/2$ não atingido](caso-M8.qmd).
+- [Resumo de pesquisa e estado da revisão](artigos/estado-da-pesquisa.qmd).
+- [Índice mestre, casos e histórico](indice-detalhado.qmd).
+- [Apresentação parcial](apresentacao-parcial.qmd).
 
-::: {.row .g-3 .publication-cards}
+## 6. Revisão e integridade científica
 
-::: {.col-12 .col-md-6}
-::: {.publication-card .card-main}
-<div class="card-index">01 · RESULTADO E PROVA</div>
-## Estudo completo
-
-Definições, classe admissível, funcional angular, teorema geral, lemas e demonstração analítica.
-
-[**Ler o teorema e a demonstração →**](teorema-geral.qmd)
-:::
-:::
-
-::: {.col-12 .col-md-6}
-::: {.publication-card}
-<div class="card-index">02 · INTUIÇÃO GEOMÉTRICA</div>
-## Guia visual
-
-Diagramas das construções, caso ímpar, família aproximante par, gráficos, símbolos e tabela de casos.
-
-[**Abrir o guia visual →**](guia-visual.qmd)
-:::
-:::
-
-::: {.col-12 .col-md-6}
-::: {.publication-card}
-<div class="card-index">03 · EXEMPLO DETALHADO</div>
-## Caso $M=8$
-
-A construção aproximante, os 21 cruzamentos exigidos e a análise do supremo $\sqrt2/2$ não atingido.
-
-[**Ver o caso $M=8$ →**](caso-M8.qmd)
-:::
-:::
-
-::: {.col-12 .col-md-6}
-::: {.publication-card}
-<div class="card-index">04 · CONTEXTO DA PESQUISA</div>
-## Estado da pesquisa
-
-Síntese do desenvolvimento, documentação, referências e ressalvas da revisão científica.
-
-[**Consultar o estado da pesquisa →**](artigos/estado-da-pesquisa.qmd)
-:::
-:::
-
-::: {.col-12}
-::: {.publication-card .card-secondary}
-<div class="card-index">05 · NAVEGAÇÃO E APRESENTAÇÃO</div>
-<div class="row align-items-center">
-<div class="col-md-8">
-
-## Índice detalhado e apresentação parcial
-
-Acesse o índice mestre, os casos documentados e a apresentação de síntese da investigação.
-
-</div>
-<div class="col-md-4 d-flex flex-wrap gap-2">
-[Índice detalhado](indice-detalhado.qmd){.btn .btn-outline-primary}
-[Apresentação parcial](apresentacao-parcial.qmd){.btn .btn-outline-primary}
-</div>
-</div>
-:::
-:::
-
-:::
-
-## A ideia em poucas linhas
-
-Considere uma trajetória poligonal $P_0,P_1,\ldots,P_M$, formada por $M$ segmentos. Impõe-se que todo par de segmentos não consecutivos se cruze propriamente, em pontos distintos, sem concorrências múltiplas ou sobreposições colineares.
-
-Para cada trajetória admissível, mede-se o menor seno absoluto do ângulo entre direções de segmentos não consecutivos. O problema é otimizar esse valor sob todas as restrições geométricas da trajetória. O teorema geral e sua demonstração apresentam a resposta para todo $M\geq3$.
-
-::: {.visual-preview}
-![](figuras/caso_impar_M5_atingido.svg){.preview-figure fig-alt="Construção tangencial para cinco segmentos com cruzamentos próprios."}
-<div>
-
-**Duas situações, um mesmo valor ótimo.**
-
-Nos casos ímpares, existe uma construção que atinge o máximo. Nos casos pares, uma família admissível se aproxima do valor ótimo, mas a não atingibilidade faz parte do resultado.
-
-[Entenda as construções no guia visual →](guia-visual.qmd)
-
-</div>
-:::
-
-## Integridade científica e limites da publicação
-
-::: {.scientific-caveat}
-**Estado da revisão.** A demonstração está documentada, mas ainda não recebeu revisão matemática independente formal. A auditoria bibliográfica é preliminar; não se reivindica originalidade, novidade ou prioridade científica. Os testes de CI são regressões computacionais finitas e não substituem prova matemática universal nem revisão externa.
-:::
+A demonstração está documentada, mas ainda não recebeu revisão matemática independente formal. A auditoria bibliográfica é preliminar; não se reivindica originalidade, novidade ou prioridade científica. Os testes de CI são regressões computacionais finitas e não substituem prova matemática universal.
 
 A bibliografia e a comparação com trabalhos relacionados estão no [estudo completo](teorema-geral.qmd#sec-revisao) e na [auditoria bibliográfica preliminar](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md).
 
-## Autoria, citação e licenças
+## Repositório e arquivos-fonte
+
+- [Repositório GitHub](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/tree/integracao/quarto-publicacoes)
+- [Teorema e demonstração em Markdown](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/TEOREMA_GERAL_VALOR_EXATO_A_M.md)
+- [Índice mestre](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md)
+
+## Autoria e como citar
 
 **Autor:** Leandro Sabino dos Santos.
 
@@ -145,12 +57,8 @@ A bibliografia e a comparação com trabalhos relacionados estão no [estudo com
 
 > SANTOS, Leandro Sabino dos. *Trajetórias Poligonais de Cruzamento Máximo*. Publicação online, 13 dez. 2026. Disponível em: https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/. Acesso em: [inserir data de acesso].
 
-Metadados bibliográficos: [CITATION.cff](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/CITATION.cff).
+Identificação bibliográfica e metadados de citação: [CITATION.cff](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/CITATION.cff). A autoria identifica a responsabilidade pelo trabalho aqui documentado; não implica revisão matemática independente nem altera as ressalvas sobre prioridade e originalidade apresentadas nesta publicação.
 
-- **Texto, diagramas, gráficos e tabelas:** Creative Commons Atribuição 4.0 Internacional (**CC BY 4.0**). Ao reutilizar, indique autoria, fonte e eventuais modificações. Consulte o arquivo [LICENSE](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/LICENSE).
-- **Códigos dos verificadores e scripts:** licença **MIT**, em [LICENSE-CODE](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/LICENSE-CODE).
-- Materiais de terceiros permanecem sujeitos às respectivas licenças e condições.
+**Licenças da publicação e do código.** O texto original, os diagramas, os gráficos e as tabelas desta publicação são disponibilizados por Leandro Sabino dos Santos sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Ao reutilizar, indique a autoria, a fonte e eventuais modificações. O texto jurídico da licença está em [LICENSE](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/LICENSE). Os códigos dos verificadores e scripts são licenciados separadamente sob a [MIT License](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/LICENSE-CODE). Materiais de terceiros permanecem sujeitos às respectivas licenças e condições.
 
-A autoria identifica a responsabilidade pelo trabalho aqui documentado; não implica revisão matemática independente nem altera as ressalvas científicas acima.
-
-[Repositório e arquivos-fonte no GitHub](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/tree/integracao/quarto-publicacoes)
+A licença não modifica o estado científico declarado acima: a demonstração ainda não recebeu revisão matemática independente formal; a auditoria bibliográfica permanece preliminar e não há reivindicação de originalidade, novidade ou prioridade. Os testes computacionais finitos não substituem prova universal nem revisão externa.

@@ -450,3 +450,21 @@ Documento: M17/teorema_A17_sin_pi_9.md.
 Verificador versionado: M17/verificadores/verificar_M17_exato.py.
 
 A auditoria bibliográfica da novidade do funcional angular permanece pendente. Esta atualização não altera main.
+
+
+## Certificação independente M17 — 12/12/2026
+
+A testemunha alternativa M17 foi certificada por implementação independente com intervalos racionais e aritmética `Fraction`:
+
+- 680/680 determinantes de triplas excluem zero;
+- 210/210 ordenações interiores estritas;
+- 62/62 comparações de vértices e extremos finitos;
+- margens inferiores mínimas: determinantes 0.018178100634281345; ordenações 11.822381633237121; extremos 4.152391199673826.
+
+Conclusão: a construção é admissível e atinge a cota angular, portanto `A17=sin(pi/9)`, máximo atingido.
+
+Artefatos:
+- `M17/verificadores/verificar_M17_intervalar_independente.py` — novo verificador independente, biblioteca padrão;
+- `M17/auditoria_intervalar_racional_independente_2026-12-12.md` — método, resultados e proveniência.
+
+**Proveniência:** a implementação independente equivalente foi executada nesta sessão. O novo arquivo versionado deve ainda ser executado diretamente em uma reprodução limpa. A execução do verificador SymPy original continua sem confirmação por exceder o limite de tempo. M18 permanece em aberto. `main` não foi alterada.

@@ -15,7 +15,7 @@ Este espaço reúne versões editoriais da pesquisa, com foco em textos matemát
 
 [Apresentação científica em Quarto Reveal.js](apresentacao-parcial.qmd)
 
-Rascunho editorial que separa resultados demonstrados, resultados parciais e questões abertas. As figuras vetoriais dos casos M=4, M=5 e M=6 já estão incorporadas; a renderização final em Quarto e a revisão editorial permanecem pendentes.
+Apresentação renderizada em Quarto Reveal.js, com os diagramas vetoriais disponíveis e links para as demonstrações e arquivos-fonte. A revisão matemática independente e a auditoria bibliográfica completa ainda estão pendentes.
 
 ## Resultado matemático central
 

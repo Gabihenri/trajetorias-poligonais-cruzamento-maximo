@@ -134,3 +134,11 @@ span.math.display mjx-container[display="true"] {
   .publication-card { transition: none; }
   .publication-card:hover { transform: none; }
 }
+
+/* A home usa seu próprio título de abertura; evita título e numeração duplicados do Quarto. */
+body:has(.landing-hero) #title-block-header {
+  display: none;
+}
+body:has(.landing-hero) .header-section-number {
+  display: none;
+}

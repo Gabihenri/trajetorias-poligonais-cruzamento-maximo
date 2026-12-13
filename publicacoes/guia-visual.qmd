@@ -1,0 +1,171 @@
+---
+title: "Guia visual — construções, gráficos e notação"
+subtitle: "Leitura geométrica do teorema geral e dos casos M=5 e M=8"
+---
+
+# Guia visual da pesquisa
+
+Esta página complementa as demonstrações analíticas com diagramas, gráficos e tabelas de consulta. As figuras são esquemáticas e vetoriais; os valores matemáticos e as condições de admissibilidade são os estabelecidos no [teorema geral](teorema-geral.qmd).
+
+::: {.callout-note}
+**Como ler as figuras.** O círculo tracejado tem raio 3; as linhas cinzas são retas-suporte tangentes; os segmentos coloridos formam a trajetória; os pontos escuros assinalam cruzamentos próprios entre segmentos não consecutivos. As figuras de construção não substituem as provas de interioridade, distinção dos cruzamentos ou ausência de concorrências múltiplas.
+:::
+
+## 1. Construção tangencial
+
+A construção usa retas
+$$
+L_i:\quad N_i\cdot(x,y)=3,
+$$
+com vetores normais unitários $N_i$. Como a distância da origem a cada reta é 3, todas são tangentes ao círculo
+$$
+x^2+y^2=9.
+$$
+Um vetor unitário $V_i$ tangente ao círculo no ponto de contato é obtido por rotação de $90^\circ$ de $N_i$. Cada suporte admite a parametrização
+$$
+X_i(\tau)=3N_i+\tau V_i.
+$$
+A interseção de dois suportes é localizada por
+$$
+\tau_{ij}=3\tan\left(\frac{\Delta_{ij}}2\right),
+$$
+em que $\Delta_{ij}$ é a diferença angular principal entre as normais.
+
+![](figuras/tangentes_circulo.svg){fig-alt="Cinco retas tangentes a um círculo de raio 3, com normais radiais e pontos de tangência." width=90%}
+
+A ordem angular das normais controla a ordem dos pontos de interseção ao longo de cada suporte. É esse controle que permite provar que os cruzamentos entre retas-suporte pertencem aos interiores dos segmentos finitos.
+
+## 2. Caso ímpar: máximo atingido
+
+Para $M=2n-1$, as direções são igualmente espaçadas com passo $\pi/(2n)$. A construção tangencial fecha uma trajetória admissível cujo funcional é exatamente
+$$
+a(P)=\sin\left(\frac{\pi}{n}\right)=A_{2n-1}.
+$$
+
+![](figuras/caso_impar_M5_atingido.svg){fig-alt="Construção tangencial com cinco segmentos, círculo de raio 3 e seis cruzamentos próprios entre segmentos não consecutivos." width=95%}
+
+**Exemplo concreto: $M=5$.** Aqui $n=3$, portanto
+$$
+A_5=\sin\left(\frac\pi3\right)=\frac{\sqrt3}{2}.
+$$
+O diagrama mostra os cinco segmentos e os seis cruzamentos obrigatórios. O máximo é atingido.
+
+## 3. Caso par: família aproximante
+
+Para $M=2n$, ponha $h=\pi/n$ e escolha $0<\varepsilon<h$. As direções alternam entre
+$$
+\theta_{2k+1}=kh,\qquad
+\theta_{2k+2}=kh+\varepsilon.
+$$
+A família é admissível e satisfaz
+$$
+a(P_\varepsilon)=\sin(h-\varepsilon)
+\longrightarrow\sin h=A_{2n}
+\quad(\varepsilon\to0^+).
+$$
+O valor-limite é o supremo, mas a prova de não atingibilidade mostra que nenhuma trajetória admissível o realiza.
+
+![](figuras/caso_par_M8_aproximante.svg){fig-alt="Família aproximante tangencial para oito segmentos, com oito segmentos coloridos e 21 cruzamentos próprios entre pares não consecutivos." width=95%}
+
+**Exemplo concreto: $M=8$.** Temos $n=4$ e $h=\pi/4$. A figura usa $\varepsilon/h=0{,}23$ apenas para visualizar um membro da família:
+$$
+a(P_\varepsilon)=\sin\left(\frac\pi4-\varepsilon\right)
+\longrightarrow\frac{\sqrt2}{2}.
+$$
+Assim,
+$$
+\boxed{A_8=\frac{\sqrt2}{2},\quad\text{supremo não atingido}.}
+$$
+Os 21 pontos escuros representam todos os pares não consecutivos de oito segmentos: $\binom82-7=21$.
+
+## 4. Gráficos do valor ótimo
+
+### Valor em função do número de segmentos
+
+Para todo $M\geq3$,
+$$
+A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
+$$
+O gráfico abaixo mostra os valores para $M=3,\ldots,30$. Os pontos verdes correspondem a máximos atingidos (M ímpar); os vermelhos, a supremos não atingidos (M par).
+
+![](figuras/grafico_A_M_3_30.svg){fig-alt="Gráfico de A_M para M de 3 a 30; pares de valores coincidem em cada par ímpar-par, com atingibilidade alternada." width=95%}
+
+### Curva de referência do seno
+
+A sequência de valores é obtida amostrando a curva
+$$
+y=\sin\left(\frac\pi n\right),
+\qquad n=\left\lceil\frac M2\right\rceil.
+$$
+
+![](figuras/curva_seno_pi_sobre_n.svg){fig-alt="Curva decrescente y igual seno de pi sobre n, com pontos inteiros de n igual a 2 até 15." width=95%}
+
+A repetição de cada valor em dois casos consecutivos decorre de $\lceil M/2\rceil$: os casos $M=2n-1$ e $M=2n$ têm o mesmo valor de $A_M$, mas diferem quanto à atingibilidade.
+
+## 5. Tabela de símbolos e notação
+
+| Símbolo | Significado |
+|:--|:--|
+| $M$ | Número de segmentos da trajetória. |
+| $P_0,\ldots,P_M$ | Vértices, na ordem da trajetória. |
+| $S_i=P_{i-1}P_i$ | Segmento de índice $i$. |
+| $\theta_i$ | Direção de $S_i$, considerada módulo $\pi$. |
+| $\mathcal C_M$ | Classe das trajetórias admissíveis com $M$ segmentos. |
+| $a(P)$ | Menor seno absoluto do ângulo entre direções de segmentos não consecutivos. |
+| $A_M$ | Supremo de $a(P)$ sobre $\mathcal C_M$. |
+| $n=\lceil M/2\rceil$ | Número de segmentos ímpares (e também de pares, quando $M$ é par). |
+| $L_i$ | Reta-suporte do segmento $S_i$. |
+| $c_i=3(-1)^{i-1}$ | Offset alternado na equação normal original dos suportes. |
+| $N_i$ | Normal unitária orientada do suporte $L_i$. |
+| $V_i$ | Vetor unitário tangente ao suporte, rotação de $90^\circ$ de $N_i$. |
+| $X_i(\tau)=3N_i+\tau V_i$ | Parametrização do suporte $L_i$. |
+| $\tau_{ij}$ | Parâmetro, no suporte $L_i$, do ponto $L_i\cap L_j$. |
+| $\Delta_{ij}$ | Diferença angular principal entre as normais $N_i$ e $N_j$. |
+| $D=M+1$ | Parâmetro auxiliar no caso ímpar $M=2n-1$. |
+| $r_m$ | Representante assinado do resíduo modular usado na prova de interioridade do caso ímpar. |
+| $h=\pi/n$ | Passo angular-base no caso par. |
+| $\varepsilon$ | Perturbação angular positiva, menor que $h$, na família aproximante par. |
+| $R$ | Parâmetro que determina os extremos livres dos segmentos terminais. |
+| $d_\pi$ | Distância angular projetiva entre direções, em $[0,\pi/2]$. |
+| $\mathbb{RP}^1$ | Círculo projetivo das direções de retas, de comprimento angular $\pi$. |
+
+## 6. Tabela dos casos: valor e atingibilidade
+
+A fórmula geral fornece a classificação de todos os casos abaixo. A coluna “valor exato” usa simplificações conhecidas quando convenientes; nos demais casos, mantém-se $\sin(\pi/n)$.
+
+| $M$ | Paridade | $n=\lceil M/2\rceil$ | Valor exato de $A_M$ | Estado |
+|---:|:--:|---:|:--|:--|
+| 3 | ímpar | 2 | $1$ | Máximo atingido |
+| 4 | par | 2 | $1$ | Supremo não atingido |
+| 5 | ímpar | 3 | $\sqrt3/2$ | Máximo atingido |
+| 6 | par | 3 | $\sqrt3/2$ | Supremo não atingido |
+| 7 | ímpar | 4 | $\sqrt2/2$ | Máximo atingido |
+| 8 | par | 4 | $\sqrt2/2$ | Supremo não atingido |
+| 9 | ímpar | 5 | $\sin(\pi/5)$ | Máximo atingido |
+| 10 | par | 5 | $\sin(\pi/5)$ | Supremo não atingido |
+| 11 | ímpar | 6 | $1/2$ | Máximo atingido |
+| 12 | par | 6 | $1/2$ | Supremo não atingido |
+| 13 | ímpar | 7 | $\sin(\pi/7)$ | Máximo atingido |
+| 14 | par | 7 | $\sin(\pi/7)$ | Supremo não atingido |
+| 15 | ímpar | 8 | $\sin(\pi/8)$ | Máximo atingido |
+| 16 | par | 8 | $\sin(\pi/8)$ | Supremo não atingido |
+| 17 | ímpar | 9 | $\sin(\pi/9)$ | Máximo atingido |
+| 18 | par | 9 | $\sin(\pi/9)$ | Supremo não atingido |
+| 19 | ímpar | 10 | $\sin(\pi/10)$ | Máximo atingido |
+| 20 | par | 10 | $\sin(\pi/10)$ | Supremo não atingido |
+| 21 | ímpar | 11 | $\sin(\pi/11)$ | Máximo atingido |
+| 22 | par | 11 | $\sin(\pi/11)$ | Supremo não atingido |
+| 23 | ímpar | 12 | $\sin(\pi/12)$ | Máximo atingido |
+| 24 | par | 12 | $\sin(\pi/12)$ | Supremo não atingido |
+| 25 | ímpar | 13 | $\sin(\pi/13)$ | Máximo atingido |
+| 26 | par | 13 | $\sin(\pi/13)$ | Supremo não atingido |
+| 27 | ímpar | 14 | $\sin(\pi/14)$ | Máximo atingido |
+| 28 | par | 14 | $\sin(\pi/14)$ | Supremo não atingido |
+| 29 | ímpar | 15 | $\sin(\pi/15)$ | Máximo atingido |
+| 30 | par | 15 | $\sin(\pi/15)$ | Supremo não atingido |
+
+**Padrão geral:** cada valor ocorre para $M=2n-1$ e $M=2n$. A diferença é estrutural: no primeiro caso existe uma construção que realiza o valor; no segundo, somente uma família aproximante.
+
+## 7. Limites científicos
+
+Os diagramas e gráficos são recursos explicativos derivados das construções e da fórmula demonstrada. Eles não substituem a demonstração das condições de admissibilidade. A demonstração ainda não recebeu revisão matemática independente formal. A auditoria bibliográfica permanece preliminar; não se reivindica originalidade, novidade ou prioridade científica. A CI verifica regressões computacionais finitas e não constitui prova universal.

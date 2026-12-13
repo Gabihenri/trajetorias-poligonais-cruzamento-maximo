@@ -1,0 +1,25 @@
+name: Verify general angular theorem residue identity
+
+on:
+  push:
+    branches:
+      - integracao/quarto-publicacoes
+    paths:
+      - "verificadores/verificar_lema_residuos_teorema_geral.py"
+      - ".github/workflows/verify-general-angle-theorem.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  general-residue-identity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Verify exact integer residue identity
+        run: python verificadores/verificar_lema_residuos_teorema_geral.py

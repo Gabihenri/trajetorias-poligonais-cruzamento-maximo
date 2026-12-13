@@ -9,6 +9,16 @@ Repositório de pesquisa sobre trajetórias poligonais retilíneas com cruzament
 - [Relatório completo de recuperação e continuidade — 10/12/2026](RELATORIO_RECUPERACAO_CONTINUIDADE_2026-12-10.md)
 - [Auditoria e pendências](problemas_abertos/AUDITORIA_E_PENDENCIAS.md)
 
+## Resultado angular geral demonstrado
+
+Para toda trajetória admissível com \(M\geq3\) segmentos,
+\[
+A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
+\]
+O máximo é atingido se M é ímpar; se M é par, o valor é um supremo não atingido. A demonstração analítica completa está em [TEOREMA_GERAL_VALOR_EXATO_A_M.md](TEOREMA_GERAL_VALOR_EXATO_A_M.md). O [índice mestre](INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md) consolida os casos e as limitações dos resultados.
+
+**Estado editorial:** a prova está documentada no repositório, mas ainda não passou por revisão matemática independente formal. A auditoria bibliográfica disponível é preliminar e não permite reivindicar originalidade ou prioridade. A CI executa regressões computacionais finitas; não substitui a prova analítica nem revisão independente.
+
 ## Objetivo
 
 Estudar, para uma trajetória com M segmentos, o maior valor possível do menor seno do ângulo entre direções de segmentos não consecutivos, sob condições geométricas de admissibilidade.

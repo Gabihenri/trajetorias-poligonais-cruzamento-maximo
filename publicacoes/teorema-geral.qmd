@@ -11,6 +11,7 @@ Data: 13/12/2026
 Branch: integracao/quarto-publicacoes
 
 [**Baixar versão estática em PDF**](teorema-geral.pdf) — alternativa para leitura e impressão.
+O arquivo é produzido pelo mesmo fluxo de publicação a partir desta fonte Quarto.
 
 ## 1. Problema e intuição {#sec-problema}
 

@@ -37,6 +37,6 @@ A cota superior vem dos 13 segmentos ímpares. A prova de não atingibilidade us
 - Verificador: M26/verificadores/verificar_M26_familia_tangencial.py
 - Workflow: .github/workflows/verify-m26.yml
 
-O verificador racional foi executado localmente; o CI remoto foi adicionado e deve ser consultado antes de marcar aprovação.
+CI Python 3.13: PASS — execução 49065499579. O limite racional sin(π/26)>1/10 foi confirmado.
 
 Nenhuma alteração em main.

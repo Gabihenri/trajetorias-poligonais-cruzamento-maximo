@@ -1,6 +1,7 @@
 ---
 title: "Teorema geral — valor exato do funcional angular"
-subtitle: "Demonstração analítica completa"
+subtitle: "Exposição guiada: intuição, definições, teorema e demonstração completa"
+bibliography: artigos/referencias.bib
 ---
 
 # Teorema geral — valor exato do funcional angular
@@ -8,13 +9,67 @@ subtitle: "Demonstração analítica completa"
 Data: 13/12/2026  
 Branch: integracao/quarto-publicacoes
 
-## Teorema
+## 1. Problema e intuição {#sec-problema}
 
-Seja $M\geq3$, e seja $A_M$ o supremo do funcional
-$$
-a(P)=\min_{j-i\geq2}|\sin(\theta_i-\theta_j)|
-$$
-sobre trajetórias poligonais admissíveis com $M$ segmentos. Então, escrevendo $n=\lceil M/2\rceil$,
+Imagine uma linha poligonal que se dobra repetidamente, mas com uma exigência forte: **cada par de segmentos que não compartilha uma extremidade precisa atravessar-se**. Entre todas essas trajetórias, queremos tornar tão grandes quanto possível os menores ângulos de cruzamento.
+
+Há duas dificuldades que precisam ser separadas. A primeira é angular: quantas direções distintas cabem no círculo de direções de retas, cuja volta completa mede $\\pi$? A segunda é geométrica: mesmo que escolhamos direções favoráveis, como garantir que as interseções das retas-suporte caiam dentro dos segmentos finitos, e não fora deles? A prova resolve primeiro a questão angular por um argumento de lacunas e depois constrói trajetórias que realizam ou aproximam o limite, controlando a ordem dos pontos de interseção.
+
+A distinção entre **máximo** e **supremo** é essencial. Nos casos ímpares, a configuração ótima existe. Nos casos pares, há trajetórias cada vez melhores, mas nenhuma atinge o valor-limite.
+
+![](figuras/tangentes_circulo.svg){fig-alt="Retas tangentes a um círculo de raio 3, com normais e pontos de contato." width=88%}
+
+Para acompanhar a construção antes dos detalhes algébricos, veja também o [guia visual](guia-visual.qmd), com diagramas dos casos ímpar e par, gráficos e tabelas.
+
+## 2. Definições e símbolos {#sec-definicoes}
+
+### Definição 1 — trajetórias admissíveis {#def-admissible}
+
+Fixe um inteiro $M\\geq3$. Uma trajetória poligonal plana é uma sequência ordenada de pontos $P_0,\\ldots,P_M$ e segmentos $S_i=P_{i-1}P_i$, para $1\\leq i\\leq M$. Ela é **admissível** se, e somente se, satisfaz simultaneamente:
+
+1. cada segmento é não degenerado;
+2. todo par $S_i,S_j$ com $|i-j|\\geq2$ se cruza propriamente, isto é, em um ponto interior de ambos;
+3. os pontos de cruzamento associados a pares distintos são dois a dois distintos;
+4. não há ponto pertencente a três ou mais segmentos;
+5. não há sobreposição colinear entre segmentos, inclusive entre segmentos consecutivos.
+
+Denotamos por $\\mathcal C_M$ a classe dessas trajetórias. A palavra “propriamente” sempre se refere a cruzamento transversal nos interiores; interseção de retas-suporte, por si só, não basta.
+
+### Definição 2 — funcional angular {#def-functional}
+
+Seja $\\theta_i$ a direção de $S_i$, considerada módulo $\\pi$. Definimos
+$
+a(P)=\\min_{1\\leq i<j\\leq M,\\ j-i\\geq2}
+|\\sin(\\theta_i-\\theta_j)|,
+\\qquad
+A_M=\\sup_{P\\in\\mathcal C_M}a(P).
+$
+Assim, $a(P)$ mede o menor seno do ângulo agudo entre direções de segmentos não consecutivos, e $A_M$ é o melhor limite superior possível dentro da classe admissível.
+
+### Notação de referência {#sec-notacao}
+
+| Símbolo | Significado |
+|:--|:--|
+| $M$ | Número de segmentos. |
+| $P_i$ e $S_i$ | Vértice e segmento de índice $i$, com $S_i=P_{i-1}P_i$. |
+| $\\theta_i$ | Direção de $S_i$, módulo $\\pi$. |
+| $\\mathcal C_M$ | Classe das trajetórias admissíveis com $M$ segmentos. |
+| $a(P)$ e $A_M$ | Funcional de uma trajetória e seu supremo na classe. |
+| $n=\\lceil M/2\\rceil$ | Número de segmentos de cada paridade (com a convenção do teto). |
+| $L_i$ | Reta-suporte do segmento $S_i$. |
+| $c_i=3(-1)^{i-1}$ | Offset alternado dos suportes. |
+| $N_i,V_i$ | Normal unitária e vetor tangente unitário ao suporte. |
+| $X_i(\\tau)$ | Parametrização de $L_i$; $\\tau_{ij}$ localiza $L_i\\cap L_j$. |
+| $\\Delta_{ij}$ | Diferença angular principal entre normais. |
+| $D,r_m$ | Parâmetro auxiliar e resíduo assinado usados na prova ímpar. |
+| $h,\\varepsilon$ | Passo angular e perturbação da família par. |
+| $R$ | Parâmetro que fixa os extremos livres dos segmentos terminais. |
+
+A tabela expandida, com distância projetiva e outras convenções, está no [guia visual](guia-visual.qmd#sec-notacao).
+
+## 3. Teorema principal {#thm-main}
+
+**Hipóteses.** Seja $M\\geq3$ um inteiro. Considere exatamente a classe $\\mathcal C_M$ definida em [Definição 1](#def-admissible), e o funcional $a(P)$ de [Definição 2](#def-functional). Escreva $n=\\lceil M/2\\rceil$. Então
 $$
 \boxed{A_M=\sin\left(\frac{\pi}{n}\right)
 =\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).}
@@ -27,7 +82,7 @@ A demonstração é construtiva e usa suportes tangentes a um círculo. Para uma
 
 ---
 
-## 1. Cota superior universal
+## 5. Demonstração completa {#sec-demonstracao}\n\n### 5.1 Cota superior universal {#sec-upper}
 
 As direções dos segmentos são pontos no círculo projetivo $\mathbb{RP}^1$, de comprimento angular $\pi$. Em uma trajetória admissível, quaisquer dois segmentos não consecutivos se cruzam propriamente; portanto suas direções não podem ser paralelas. Em particular, os $n=\lceil M/2\rceil$ segmentos ímpares
 $$
@@ -44,7 +99,7 @@ $$
 \boxed{A_M\leq\sin(\pi/n).}
 $$
 
-## 2. Lema geométrico das tangentes
+### 5.2 Lema geométrico das tangentes {#lem-tangents}\n\n**Hipóteses do lema.** Sejam $\\theta_1,\\ldots,\\theta_M$ ângulos tais que as normais definidas abaixo sejam duas a duas não paralelas, e sejam $c_i=3(-1)^{i-1}$. Então os suportes definidos a seguir são tangentes ao círculo de raio 3; para cada par $i,j$, a interseção tem o parâmetro indicado. Além disso, nenhum ponto é comum a três suportes distintos.
 
 Considere uma sequência de ângulos $\theta_i$ e offsets $c_i=3(-1)^{i-1}$. Defina os suportes
 $$
@@ -78,7 +133,7 @@ Três tangentes distintas a um círculo não podem ser concorrentes: por um pont
 
 ---
 
-## 3. Caso ímpar: o máximo é atingido
+### 5.3 Caso ímpar: o máximo é atingido {#sec-caso-impar}
 
 Seja $M=2n-1$, com $n\geq2$, e ponha $D=2n=M+1$. Escolha
 $$
@@ -155,7 +210,7 @@ e o máximo é atingido.
 
 ---
 
-## 4. Caso par: o supremo é exato, mas não é atingido
+### 5.4 Caso par: o supremo é exato, mas não é atingido {#sec-caso-par}
 
 Seja $M=2n$, $n\geq2$, e ponha $h=\pi/n$. Para $k=0,\ldots,n-1$, escolha
 $$
@@ -235,7 +290,7 @@ Portanto o supremo não é atingido.
 
 ---
 
-## 5. Conclusão geral
+## 6. Casos, tabelas e exemplos {#sec-casos}\n\nA classificação completa para $M=3,\\ldots,30$, incluindo paridade, expressão exata e atingibilidade, está na [tabela de casos do guia visual](guia-visual.qmd#sec-casos). A tabela de símbolos ampliada também pode ser consultada em [notação](guia-visual.qmd#sec-notacao).\n\n### Exemplo ímpar: $M=5$\n\n![](figuras/caso_impar_M5_atingido.svg){fig-alt="Construção de cinco segmentos; o máximo angular é atingido." width=82%}\n\nAqui $n=3$ e $A_5=\\sin(\\pi/3)=\\sqrt3/2$. A construção realiza exatamente o limite superior.\n\n### Exemplo par: $M=8$\n\n![](figuras/caso_par_M8_aproximante.svg){fig-alt="Família aproximante de oito segmentos com 21 cruzamentos não consecutivos." width=82%}\n\nNeste caso $n=4$ e $A_8=\\sqrt2/2$, mas o valor é supremo não atingido. A figura mostra um membro da família para um parâmetro positivo; não representa uma configuração ótima atingidora. Consulte a [documentação específica de M=8](caso-M8.qmd).\n\n## 7. Conclusão geral
 
 Para todo $M\geq3$, com $n=\lceil M/2\rceil$,
 $$
@@ -245,12 +300,12 @@ O máximo é atingido quando $M$ é ímpar; quando $M$ é par, o valor é apenas
 
 A construção usa apenas suportes tangentes a um círculo, offsets alternados $+3,-3$ e, no caso par, uma perturbação angular $\varepsilon$. O argumento é analítico; a verificação computacional dos resíduos é somente uma checagem de consistência, não substitui a prova algébrica acima.
 
-## 6. Estado de prioridade bibliográfica
+## 8. Estado da revisão e referências {#sec-revisao}\n\n### Estado da revisão\n\nA demonstração está documentada neste repositório, mas ainda não recebeu revisão matemática independente formal. A auditoria bibliográfica é preliminar. Não se reivindica originalidade, novidade ou prioridade científica. Os resultados da CI são regressões computacionais finitas e não constituem prova universal.\n\n### Referências e contexto\n\nA terminologia de *path thrackles* e a existência de desenhos retilíneos de caminhos aparecem na literatura de desenhos geométricos; a otimização da menor angulação entre arestas que se cruzam também é estudada sob o nome *crossing-angle resolution*. Entre as referências relacionadas estão @pammer2014, @didimoLiotta2013, @didimoEtAl2012, @arikushiToth2014 e @dehkordi2013. A relação com o problema específico e as diferenças de hipóteses estão registradas na [auditoria bibliográfica preliminar](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md). A busca não prova ausência de resultados anteriores.\n\n::: {#refs}\n:::\n\n## 9. Histórico de prioridade bibliográfica
 
 Este documento estabelece a demonstração matemática interna do problema definido neste repositório. Ele não faz afirmação de prioridade ou novidade na literatura. A auditoria bibliográfica deve ser conduzida separadamente antes de qualquer alegação de originalidade/publicação.
 
 
-## 7. Regressão computacional do lema inteiro
+## 10. Regressão computacional do lema inteiro
 
 O script verificadores/verificar_lema_residuos_teorema_geral.py verificou exatamente a identidade de resíduos do caso ímpar para $n=2,\ldots,2000$. GitHub Actions — Python 3.13, PASS:
 https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49066543163

@@ -38,7 +38,7 @@ Atualizado em 13/12/2026. Este repositório é a fonte oficial do projeto. Conve
 | M=25 | A_25=sin(π/13), máximo atingido | Construção tangencial explícita; offsets alternados ±3; prova analítica e CI Python 3.13 PASS (run 49065308234); ver M25/ |
 | M=26 | A_26=sin(π/13), supremo não atingido | Família tangencial perturbativa; prova geométrica de admissibilidade e não atingibilidade; CI Python 3.13 PASS (run 49065499579); ver M26/ |
 | M=27 | A_27=sin(π/14), máximo atingido | Construção tangencial explícita; prova analítica de admissibilidade; CI Python 3.13 PASS (run 49065683748); ver M27/ |
-| M=28 | A_28=sin(π/14), supremo não atingido | Família tangencial perturbativa com offsets alternados ±3; admissibilidade e não atingibilidade demonstradas em M28/ |
+| M=28 | A_28=sin(π/14), supremo não atingido | Família tangencial perturbativa; prova de admissibilidade e não atingibilidade; CI Python 3.13 PASS (run 49065797686); ver M28/ |
 | Fórmula geral | Fórmula registrada como resultado de trabalho | Auditoria ainda aponta lacunas na admissibilidade e na não atingibilidade para M par |
 
 ## Artefatos recuperados e integridade

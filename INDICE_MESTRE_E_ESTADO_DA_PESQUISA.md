@@ -37,7 +37,7 @@ Atualizado em 13/12/2026. Este repositório é a fonte oficial do projeto. Conve
 | M=24 | A_24=sin(π/12), supremo não atingido | Família perturbativa certificada no limite: 2024 determinantes, 462 ordenações internas e 44 condições extremas aprovadas em CI |
 | M=25 | A_25=sin(π/13), máximo atingido | Construção tangencial explícita; offsets alternados ±3; prova analítica e CI Python 3.13 PASS (run 49065308234); ver M25/ |
 | M=26 | A_26=sin(π/13), supremo não atingido | Família tangencial perturbativa; prova geométrica de admissibilidade e não atingibilidade; CI Python 3.13 PASS (run 49065499579); ver M26/ |
-| M=27 | A_27=sin(π/14), máximo atingido | Construção tangencial explícita com offsets alternados ±3; prova analítica de admissibilidade; ver M27/ |
+| M=27 | A_27=sin(π/14), máximo atingido | Construção tangencial explícita; prova analítica de admissibilidade; CI Python 3.13 PASS (run 49065683748); ver M27/ |
 | Fórmula geral | Fórmula registrada como resultado de trabalho | Auditoria ainda aponta lacunas na admissibilidade e na não atingibilidade para M par |
 
 ## Artefatos recuperados e integridade

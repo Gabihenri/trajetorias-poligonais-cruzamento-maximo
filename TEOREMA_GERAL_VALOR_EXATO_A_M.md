@@ -248,6 +248,6 @@ Este documento estabelece a demonstração matemática interna do problema defin
 ## 7. Regressão computacional do lema inteiro
 
 O script verificadores/verificar_lema_residuos_teorema_geral.py verificou exatamente a identidade de resíduos do caso ímpar para \(n=2,\ldots,10000\). GitHub Actions — Python 3.13, PASS:
-https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49066162210
+https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49066543163
 
-Essa execução é uma checagem de consistência para uma faixa finita de índices; a validade para todo \(n\) decorre da demonstração algébrica por paridade na Seção 3.1, não da amostragem computacional.
+A regressão também verifica numericamente a ordem de parâmetros na família par para n=2..60 e ε/h em {0.1,0.5,0.9}. Esses testes são finitos; a validade universal decorre das demonstrações analíticas nas Seções 3 e 4.

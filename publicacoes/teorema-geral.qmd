@@ -78,7 +78,7 @@ Além disso:
 - se $M$ é ímpar, o máximo é atingido;
 - se $M$ é par, o supremo não é atingido.
 
-A demonstração é construtiva e usa suportes tangentes a um círculo. Para uma leitura geométrica complementar, consulte o [guia visual](guia-visual.qmd), que reúne diagramas das construções ímpar e par, o exemplo $M=8$, gráficos e tabelas de notação e de casos.
+A cota superior do teorema é estabelecida pelo [Lema 1](#lem-upper); as cotas inferiores decorrem das construções das [Seções 5.3](#sec-caso-impar) e [5.4](#sec-caso-par), usando o [Lema 2](#lem-tangents) para controlar as interseções. Para uma leitura geométrica complementar, consulte o [guia visual](guia-visual.qmd), que reúne diagramas das construções ímpar e par, o exemplo $M=8$, gráficos e tabelas de notação e de casos.
 
 ---
 
@@ -104,9 +104,9 @@ A demonstração completa a seguir transforma essa intuição em desigualdades e
 
 ## 5. Demonstração completa {#sec-demonstracao}
 
-### 5.1 Cota superior universal {#sec-upper}
+### Lema 1 — cota superior universal {#lem-upper}
 
-As direções dos segmentos são pontos no círculo projetivo $\mathbb{RP}^1$, de comprimento angular $\pi$. Em uma trajetória admissível, quaisquer dois segmentos não consecutivos se cruzam propriamente; portanto suas direções não podem ser paralelas. Em particular, os $n=\lceil M/2\rceil$ segmentos ímpares
+**Hipóteses.** Seja $M\\geq3$ e seja $P\\in\\mathcal C_M$ uma trajetória admissível com $M$ segmentos, conforme [Definição 1](#def-admissible). Ponha $n=\\lceil M/2\\rceil$. **Conclusão.** Vale $a(P)\\leq\\sin(\\pi/n)$ e, portanto, $A_M\\leq\\sin(\\pi/n)$.\n\n**Demonstração.** As direções dos segmentos são pontos no círculo projetivo $\mathbb{RP}^1$, de comprimento angular $\pi$. Em uma trajetória admissível, quaisquer dois segmentos não consecutivos se cruzam propriamente; portanto suas direções não podem ser paralelas. Em particular, os $n=\lceil M/2\rceil$ segmentos ímpares
 $$
 S_1,S_3,S_5,\ldots
 $$
@@ -121,9 +121,9 @@ $$
 \boxed{A_M\leq\sin(\pi/n).}
 $$
 
-### 5.2 Lema geométrico das tangentes {#lem-tangents}
+### Lema 2 — geometria das tangentes {#lem-tangents}
 
-**Hipóteses do lema.** Sejam $\theta_1,\ldots,\theta_M$ ângulos tais que as normais definidas abaixo sejam duas a duas não paralelas, e sejam $c_i=3(-1)^{i-1}$. Então os suportes definidos a seguir são tangentes ao círculo de raio 3; para cada par $i,j$, a interseção tem o parâmetro indicado. Além disso, nenhum ponto é comum a três suportes distintos.
+**Hipóteses.** Sejam $\theta_1,\ldots,\theta_M$ ângulos tais que as normais definidas abaixo sejam duas a duas não paralelas, e sejam $c_i=3(-1)^{i-1}$. Então os suportes definidos a seguir são tangentes ao círculo de raio 3; para cada par $i,j$, a interseção tem o parâmetro indicado. Além disso, nenhum ponto é comum a três suportes distintos.
 
 Considere uma sequência de ângulos $\theta_i$ e offsets $c_i=3(-1)^{i-1}$. Defina os suportes
 $$

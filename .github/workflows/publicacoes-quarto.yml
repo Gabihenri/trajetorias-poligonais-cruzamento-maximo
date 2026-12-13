@@ -92,11 +92,11 @@ jobs:
       - name: Configurar Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      - name: Gerar PDF estático do teorema geral
-        run: quarto render publicacoes/teorema-geral.qmd --to typst
-
       - name: Renderizar site Quarto completo
         run: quarto render publicacoes
+
+      - name: Gerar PDF estático do teorema geral
+        run: quarto render publicacoes/teorema-geral.qmd --to typst
 
       - name: Confirmar PDF do teorema no site renderizado
         run: test -s _site/teorema-geral.pdf

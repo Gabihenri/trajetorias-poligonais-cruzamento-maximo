@@ -11,6 +11,8 @@ website:
   title: "Trajetórias Poligonais de Cruzamento Máximo"
   description: "Pesquisa matemática sobre cruzamentos próprios e otimização angular em trajetórias poligonais."
   site-url: "https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/"
+  page-footer: >-
+    Conteúdo textual e visual: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); código dos verificadores e scripts: [MIT](https://opensource.org/license/mit/). Autor: Leandro Sabino dos Santos.
   navbar:
     left:
       - href: index.qmd

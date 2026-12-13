@@ -24,7 +24,7 @@ Atualizado em 13/12/2026 — consolidação editorial do teorema geral. Este rep
 | M=6 | (A_6=\sqrt3/2); supremo não atingido | Prova construtiva por família interpolante admissível e transformação linear exata; ver M6/prova_A6_raiz3_sobre_2_por_transformacao_linear.md |
 | M=7 | A_7=sin(π/4)=√2/2; máximo atingido | Corolário do teorema geral construtivo; os antigos estudos de câmaras permanecem como auditoria histórica, não como lacuna do valor angular |
 | M=8 | A_8=√2/2; supremo não atingido | Cota superior, família racional admissível aproximante e não atingibilidade demonstradas; ver M8/README.md e documentos centrais |
-| M=9 | \(A_9=\sin36^\circ\); máximo atingido | Construção por nove retas-suporte, 28 cruzamentos próprios distintos; ver M9/demonstracao_A9_sin36_atingido.md e M9/verificadores/verificar_A9.py |
+| M=9 | $A_9=\sin36^\circ$; máximo atingido | Construção por nove retas-suporte, 28 cruzamentos próprios distintos; ver M9/demonstracao_A9_sin36_atingido.md e M9/verificadores/verificar_A9.py |
 | M=10 | A_10=sin(π/5); supremo não atingido | Teorema geral; construção igualmente espaçada antiga tem funcional sin(π/10), não atinge o supremo; certificado geométrico preservado como histórico |
 | M=11 | A_11=1/2; máximo atingido | Construção exata e verificador aprovado no CI; atualização registrada em 11/12/2026 |
 | M=12 | A_12=1/2; supremo não atingido | Corolário do teorema geral construtivo; a antiga pendência de atingibilidade está resolvida pela prova geral |
@@ -50,11 +50,11 @@ Atualizado em 13/12/2026 — consolidação editorial do teorema geral. Este rep
 
 ## Resultado geral angular — atualização de 13/12/2026
 
-A fórmula que antes estava registrada como conjectura foi demonstrada para todo \(M\geq3\):
-\[
+A fórmula que antes estava registrada como conjectura foi demonstrada para todo $M\geq3$:
+$$
 A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
-\]
-A prova fornece uma construção tangencial explícita com offsets alternados \(+3,-3\): no caso ímpar, uma trajetória que atinge o máximo; no caso par, uma família admissível que se aproxima do supremo, acompanhada de prova de não atingibilidade. O argumento de admissibilidade é analítico e uniforme; a CI faz regressão da identidade inteira de resíduos usada na prova ímpar. CI Python 3.13: PASS na execução registrada (run 49066543163; resíduos n=2..2000 e regressão numérica da família par n=2..60). A execução é regressão computacional finita, não prova universal nem revisão independente.
+$$
+A prova fornece uma construção tangencial explícita com offsets alternados $+3,-3$: no caso ímpar, uma trajetória que atinge o máximo; no caso par, uma família admissível que se aproxima do supremo, acompanhada de prova de não atingibilidade. O argumento de admissibilidade é analítico e uniforme; a CI faz regressão da identidade inteira de resíduos usada na prova ímpar. CI Python 3.13: PASS na execução registrada (run 49066543163; resíduos n=2..2000 e regressão numérica da família par n=2..60). A execução é regressão computacional finita, não prova universal nem revisão independente.
 
 - Teorema: TEOREMA_GERAL_VALOR_EXATO_A_M.md
 - Resumo final compartilhável: publicacoes/artigos/estado-da-pesquisa.qmd
@@ -198,24 +198,24 @@ Logo, o coeficiente linear é exatamente +(s₁+s₂+s₃)D₀, não um termo in
 ## Correção de sinal e auditoria estrutural da família cúbica — 10/12/2026
 
 Correção editorial: na forma compacta do determinante cúbico, o sinal correto do termo linear é positivo:
-\[
+$$
 D(\lambda)=D_0[1+\lambda(s_1+s_2+s_3)]+\lambda^2D_2.
-\]
+$$
 Uma caixa-resumo anterior no README de M3–M30 apresentava sinal negativo por erro de transcrição; foi corrigida.
 
-A condição \(D_0=D_2=0\) é possível para três cordas arbitrárias com seis extremos distintos (exemplo: (0,5), (1,4), (2,3)). Logo, a prova precisa usar a estrutura especial das arestas par/ímpar. Busca exata finita nessa estrutura, para M=3,...,79, não encontrou triplas disjuntas com \(D_0=D_2=0\). Tentativa ampliada até M=200 interrompida por limite de execução, sem resultado. Não há prova universal ainda.
+A condição $D_0=D_2=0$ é possível para três cordas arbitrárias com seis extremos distintos (exemplo: (0,5), (1,4), (2,3)). Logo, a prova precisa usar a estrutura especial das arestas par/ímpar. Busca exata finita nessa estrutura, para M=3,...,79, não encontrou triplas disjuntas com $D_0=D_2=0$. Tentativa ampliada até M=200 interrompida por limite de execução, sem resultado. Não há prova universal ainda.
 
 
-## Novo lema exato para a família cúbica: caso \(D_0=0\) excluído — 10/12/2026
+## Novo lema exato para a família cúbica: caso $D_0=0$ excluído — 10/12/2026
 
 Para três cordas que se cruzam duas a duas, com seis extremos distintos, a ordenação dos extremos pode ser escrita como (a,d), (b,e), (c,f), com a<b<c<d<e<f. Definindo x=b-a, y=c-b, z=d-c, w=e-d, v=f-e, todos positivos, a condição D₀=0 implica
-\[
+$$
 v=\frac{wy(w+x+y+z)}{xz-wy},\qquad xz-wy>0.
-\]
+$$
 Substituindo em D₂, obtém-se a identidade
-\[
+$$
 D_2=\frac{wxyz(w+x)(w+z)(x+y)(y+z)(w+x+y+z)}{(xz-wy)^2}>0.
-\]
+$$
 Consequentemente, para λ>0, D(λ)=λ²D₂>0 quando D₀=0. O caso degenerado está provado para toda tripla de cordas mutuamente cruzantes, não apenas para arestas da permutação par/ímpar. A demonstração detalhada está no README de M3–M30.
 
 O caso D₀≠0 permanece aberto: é necessário excluir cancelamento em D₀[1+λ(s₁+s₂+s₃)]+λ²D₂ para λ=1/(10M³). A família cúbica ainda não possui prova universal completa.
@@ -251,38 +251,38 @@ Usando q=u²+uv+v²<=3M² e ps=uv(u+v)<=2M³, obtém-se |D2|<=12M^5, em vez de 1
 
 ## 10/12/2026 — auditoria de uma possível cota condicional para D₂
 
-A tentativa de melhorar o expoente das coordenadas por uma cota universal \(|D_2|\le C M^2|D_0|\) foi refutada por uma família exata de cinco gaps positivos. Para \((x,y,z,w,v)=(1,t,t+1,1,2t^2+3t+1)\), temos \(D_0=-1\), \(D_2=(2t+3)(4t^5+18t^4+32t^3+25t^2+t-8)\) e \(M=2t^2+5t+4\); logo \(|D_2|/(M^2|D_0|)\to\infty\). Isso não altera a construção universal com coordenadas O(M^(9/2)); apenas mostra que a hipótese de cruzamento mútuo das três cordas, sozinha, não fornece a cota quadrática desejada. Documento: M3_M30_construcoes_maximas/contraexemplo_cota_condicional_D2_M2.md.
+A tentativa de melhorar o expoente das coordenadas por uma cota universal $|D_2|\le C M^2|D_0|$ foi refutada por uma família exata de cinco gaps positivos. Para $(x,y,z,w,v)=(1,t,t+1,1,2t^2+3t+1)$, temos $D_0=-1$, $D_2=(2t+3)(4t^5+18t^4+32t^3+25t^2+t-8)$ e $M=2t^2+5t+4$; logo $|D_2|/(M^2|D_0|)\to\infty$. Isso não altera a construção universal com coordenadas O(M^(9/2)); apenas mostra que a hipótese de cruzamento mútuo das três cordas, sozinha, não fornece a cota quadrática desejada. Documento: M3_M30_construcoes_maximas/contraexemplo_cota_condicional_D2_M2.md.
 
 
 ## M=6 — estabilidade angular perto do limite superior (10/12/2026)
 
-Além do limite universal \(A_6\le\sqrt3/2\) e da prova de não atingibilidade, foi demonstrada uma estimativa de estabilidade: se \(a(P)\ge\sqrt3/2-\varepsilon\), para \(0\le\varepsilon<(\sqrt3-\sqrt2)/2\), então cada par consecutivo de segmentos tem distância angular projetiva no máximo \(6\varepsilon\). Ver `M6/estabilidade_angular_perto_raiz3_2.md`.
+Além do limite universal $A_6\le\sqrt3/2$ e da prova de não atingibilidade, foi demonstrada uma estimativa de estabilidade: se $a(P)\ge\sqrt3/2-\varepsilon$, para $0\le\varepsilon<(\sqrt3-\sqrt2)/2$, então cada par consecutivo de segmentos tem distância angular projetiva no máximo $6\varepsilon$. Ver `M6/estabilidade_angular_perto_raiz3_2.md`.
 
-**Escopo:** condição necessária para sequências maximizantes; não prova a existência de tais sequências e não determina se \(A_6=\sqrt3/2\). A constante 6 não foi otimizada.
+**Escopo:** condição necessária para sequências maximizantes; não prova a existência de tais sequências e não determina se $A_6=\sqrt3/2$. A constante 6 não foi otimizada.
 
 
 ## M=6 — colapso relativo dos pontos de cruzamento (10/12/2026)
 
-Foi incorporada uma identidade exata para a distância entre as interseções de duas retas que passam por um mesmo vértice com uma transversal. Junto da estabilidade angular, resulta que a separação entre os dois cruzamentos selecionados, dividida pela distância do vértice à transversal, é \(O(\varepsilon)\) quando \(a(P)\ge\sqrt3/2-\varepsilon\). Ver `M6/colapso_relativo_pontos_cruzamento.md`.
+Foi incorporada uma identidade exata para a distância entre as interseções de duas retas que passam por um mesmo vértice com uma transversal. Junto da estabilidade angular, resulta que a separação entre os dois cruzamentos selecionados, dividida pela distância do vértice à transversal, é $O(\varepsilon)$ quando $a(P)\ge\sqrt3/2-\varepsilon$. Ver `M6/colapso_relativo_pontos_cruzamento.md`.
 
-**Escopo:** colapso relativo, não absoluto; não há controle de escala nem construção de família admissível. O resultado não determina \(A_6\).
+**Escopo:** colapso relativo, não absoluto; não há controle de escala nem construção de família admissível. O resultado não determina $A_6$.
 
 
 ## M=6 — obstrução compacta a sequências quase ótimas (10/12/2026)
 
-Foi demonstrado um resultado condicional por compactação: nenhuma sequência normalizada com funcional tendendo a \(\sqrt3/2\) pode manter simultaneamente todos os comprimentos de segmentos uniformemente positivos e os cruzamentos selecionados uniformemente interiores. Se uma sequência quase ótima existir, terá de degenerar em comprimento de segmento ou posição de cruzamento. Documento: `M6/obstrucao_compacta_sequencias_quase_otimas.md`. O resultado não exclui sequências degenerantes e não determina \(A_6\).
+Foi demonstrado um resultado condicional por compactação: nenhuma sequência normalizada com funcional tendendo a $\sqrt3/2$ pode manter simultaneamente todos os comprimentos de segmentos uniformemente positivos e os cruzamentos selecionados uniformemente interiores. Se uma sequência quase ótima existir, terá de degenerar em comprimento de segmento ou posição de cruzamento. Documento: `M6/obstrucao_compacta_sequencias_quase_otimas.md`. O resultado não exclui sequências degenerantes e não determina $A_6$.
 
-**Refinamento M6:** foi explicitado o corolário \(\liminf\rho_n=0\), onde \(\rho_n\) é o mínimo entre o menor comprimento de segmento e a menor margem de extremidade dos cruzamentos selecionados. Qualquer sequência quase ótima precisa perder pelo menos uma dessas uniformidades ao longo de uma subsequência. Não se determina qual mecanismo ocorre.
+**Refinamento M6:** foi explicitado o corolário $\liminf\rho_n=0$, onde $\rho_n$ é o mínimo entre o menor comprimento de segmento e a menor margem de extremidade dos cruzamentos selecionados. Qualquer sequência quase ótima precisa perder pelo menos uma dessas uniformidades ao longo de uma subsequência. Não se determina qual mecanismo ocorre.
 
-**M6 — refinamento da compactação:** foi demonstrada uma obstrução à degeneração apenas por extremidades. Sem impor margens uniformes dos parâmetros dos cruzamentos, a separação angular da transversal já impede que os cruzamentos selecionados colapsem no vértice comum dos segmentos consecutivos. Consequentemente, se \(a(P^{(n)})\to\sqrt3/2\), os segmentos não podem todos permanecer com comprimento uniformemente positivo: algum comprimento tende a zero ao longo de subsequência. Ver `M6/obstrucao_extremidades_por_separacao_angular.md`. Hipótese essencial: não sobreposição colinear incluindo pares consecutivos.
+**M6 — refinamento da compactação:** foi demonstrada uma obstrução à degeneração apenas por extremidades. Sem impor margens uniformes dos parâmetros dos cruzamentos, a separação angular da transversal já impede que os cruzamentos selecionados colapsem no vértice comum dos segmentos consecutivos. Consequentemente, se $a(P^{(n)})\to\sqrt3/2$, os segmentos não podem todos permanecer com comprimento uniformemente positivo: algum comprimento tende a zero ao longo de subsequência. Ver `M6/obstrucao_extremidades_por_separacao_angular.md`. Hipótese essencial: não sobreposição colinear incluindo pares consecutivos.
 
-**M6 — propagação de segmentos curtos:** numa sequência quase ótima, se \(|S_1|\to0\), então necessariamente \(\min(|S_3|,|S_4|)\to0\) e \(\min(|S_5|,|S_6|)\to0\). A prova usa os cruzamentos de ambos os pares com a transversal \(S_1\), a estabilidade angular e a obstrução local por separação angular. Resultado necessário, ainda sem contradição global. Documento: `M6/propagacao_degeneracao_segmento_curto.md`.
-
-
-**M6 — classificação inicial dos padrões de degeneração:** se \(S_1\to0\), a propagação exige degeneração de ao menos um segmento de cada par \((S_3,S_4)\) e \((S_5,S_6)\), reduzindo os padrões mínimos a quatro combinações. Para o padrão \(S_1,S_3,S_5\to0\), foi descrita a geometria-limite: os cruzamentos dos ímpares e, em seguida, os cruzamentos mútuos dos pares convergem a um ponto comum. Essa concorrência ocorre apenas no limite e não fornece contradição para as trajetórias admissíveis da sequência. Documento: M6/classificacao_inicial_padroes_degeneracao.md. Não altera o estado: A6 permanece em aberto.
+**M6 — propagação de segmentos curtos:** numa sequência quase ótima, se $|S_1|\to0$, então necessariamente $\min(|S_3|,|S_4|)\to0$ e $\min(|S_5|,|S_6|)\to0$. A prova usa os cruzamentos de ambos os pares com a transversal $S_1$, a estabilidade angular e a obstrução local por separação angular. Resultado necessário, ainda sem contradição global. Documento: `M6/propagacao_degeneracao_segmento_curto.md`.
 
 
-**M6 — configuração-limite do padrão {1,3,5}:** sob \(S_1,S_3,S_5\to0\), os cruzamentos entre os ímpares convergem a C; os segmentos pares e seus cruzamentos mútuos também se aproximam de C. Todos os segmentos contêm C na configuração-limite, mas isso não contradiz a admissibilidade das trajetórias finitas. A análise de ordem zero não basta; o próximo alvo são taxas e sinais orientados dos determinantes de interseção. Documento: M6/analise_primeira_ordem_configuracao_limite.md. A6 permanece em aberto.
+**M6 — classificação inicial dos padrões de degeneração:** se $S_1\to0$, a propagação exige degeneração de ao menos um segmento de cada par $(S_3,S_4)$ e $(S_5,S_6)$, reduzindo os padrões mínimos a quatro combinações. Para o padrão $S_1,S_3,S_5\to0$, foi descrita a geometria-limite: os cruzamentos dos ímpares e, em seguida, os cruzamentos mútuos dos pares convergem a um ponto comum. Essa concorrência ocorre apenas no limite e não fornece contradição para as trajetórias admissíveis da sequência. Documento: M6/classificacao_inicial_padroes_degeneracao.md. Não altera o estado: A6 permanece em aberto.
+
+
+**M6 — configuração-limite do padrão {1,3,5}:** sob $S_1,S_3,S_5\to0$, os cruzamentos entre os ímpares convergem a C; os segmentos pares e seus cruzamentos mútuos também se aproximam de C. Todos os segmentos contêm C na configuração-limite, mas isso não contradiz a admissibilidade das trajetórias finitas. A análise de ordem zero não basta; o próximo alvo são taxas e sinais orientados dos determinantes de interseção. Documento: M6/analise_primeira_ordem_configuracao_limite.md. A6 permanece em aberto.
 
 
 **M6 — propagação pelos vértices no padrão {1,3,5}:** se S1,S3,S5 degeneram em C, então P0,...,P5→C e, consequentemente, S2 e S4 também degeneram. Os cinco primeiros segmentos tendem a zero; após normalização, S6 carrega o diâmetro e os parâmetros dos quatro cruzamentos S6∩Si (i=1,...,4) tendem a zero. Isso não contradiz a interioridade estrita em cada trajetória finita. Documento: M6/propagacao_pelos_vertices_padrao_135.md. A6 permanece em aberto.
@@ -369,11 +369,11 @@ Família explícita racional (P(e)) admissível para todo (0<e\le1), com dez cru
 ## Auditoria independente de M6 — 11/12/2026
 
 A prova (A_6=\sqrt3/2), supremo não atingido, foi submetida a reprodução independente: os 40 determinantes de cruzamento e 20 determinantes de concorrência tripla não têm raízes em (0<e<1); segmentos não degenerados e pares consecutivos não colineares foram conferidos; os coeficientes da transformação linear foram recalculados exatamente. Relatório em `M6/auditoria_independente_prova_A6_raiz3_sobre_2.md`. A não atingibilidade depende da proibição de sobreposição colinear entre pares consecutivos, conforme definição geral vigente.
-\n\n## Atualização de estado — M10 a M12 (11/12/2026)\n\n- **M10:** construção exata com \\(A_{10}=\\sin36^\\circ\\), máximo atingido. Verificador `M10/verificadores/verificar_A10.py` aprovado no CI do projeto (run 48881630372, etapa M10).\n- **M11:** construção exata com \\(A_{11}=1/2\\), máximo atingido. Verificador `M11/verificadores/verificar_A11.py` aprovado no mesmo run (etapa M11).\n- **M12:** cota superior \\(A_{12}\\leq1/2\\) e família-limite documentada. A prova de não atingibilidade foi retirada por falha lógica: colinearidade consecutiva não implica sobreposição. A atingibilidade permanece em aberto. Ver os dois arquivos de M12.\n- **CI:** run `48881630372` estava na etapa de auditoria da família-limite/testemunha M12 na última consulta; não declarar o workflow completo até resultado terminal.\n- **Apresentação/manuscrito:** esta atualização sincroniza o estado dos resultados, sem promover conjecturas a teoremas nem alterar `main`.\n
+\n\n## Atualização de estado — M10 a M12 (11/12/2026)\n\n- **M10:** construção exata com $A_{10}=\sin36^\circ$, máximo atingido. Verificador `M10/verificadores/verificar_A10.py` aprovado no CI do projeto (run 48881630372, etapa M10).\n- **M11:** construção exata com $A_{11}=1/2$, máximo atingido. Verificador `M11/verificadores/verificar_A11.py` aprovado no mesmo run (etapa M11).\n- **M12:** cota superior $A_{12}\leq1/2$ e família-limite documentada. A prova de não atingibilidade foi retirada por falha lógica: colinearidade consecutiva não implica sobreposição. A atingibilidade permanece em aberto. Ver os dois arquivos de M12.\n- **CI:** run `48881630372` estava na etapa de auditoria da família-limite/testemunha M12 na última consulta; não declarar o workflow completo até resultado terminal.\n- **Apresentação/manuscrito:** esta atualização sincroniza o estado dos resultados, sem promover conjecturas a teoremas nem alterar `main`.\n
 
 ## Novo teorema — M=13 (11/12/2026)
 
-Foi construída uma trajetória admissível de 13 segmentos que atinge a cota angular geral: \\(A_{13}=\\sin(\\pi/7)\\), com máximo atingido. A construção usa direções \\(\\theta_i=(i-1)\\pi/14\\) e offsets racionais para 13 retas-suporte. O verificador SymPy exato certifica 242 desigualdades estritas de incidência e 286 determinantes de triplas não nulos. Os 66 pares não consecutivos cruzam propriamente em pontos distintos.
+Foi construída uma trajetória admissível de 13 segmentos que atinge a cota angular geral: $A_{13}=\sin(\pi/7)$, com máximo atingido. A construção usa direções $\theta_i=(i-1)\pi/14$ e offsets racionais para 13 retas-suporte. O verificador SymPy exato certifica 242 desigualdades estritas de incidência e 286 determinantes de triplas não nulos. Os 66 pares não consecutivos cruzam propriamente em pontos distintos.
 
 Arquivos centrais:
 - M13/teorema_A13_sin_pi_7.md — enunciado e prova.
@@ -389,10 +389,10 @@ Arquivos centrais:
 ## Novo teorema — M=14 (11/12/2026)
 
 Foi encontrada uma construção admissível com 14 segmentos que atinge a cota angular geral:
-\\[
-A_{14}=\\sin(\\pi/7),
-\\]
-com máximo atingido. A construção usa 14 retas-suporte com direções \\(\\theta_i=(i-1)\\pi/14\\) e offsets racionais explícitos.
+$$
+A_{14}=\sin(\pi/7),
+$$
+com máximo atingido. A construção usa 14 retas-suporte com direções $\theta_i=(i-1)\pi/14$ e offsets racionais explícitos.
 
 O verificador SymPy exato certifica 288 desigualdades estritas de incidência e 364 determinantes de triplas não nulos. Os endpoints livres das duas retas extremas são escolhidos além dos cruzamentos finitos correspondentes. Assim, todos os pares não consecutivos cruzam propriamente em pontos distintos.
 
@@ -555,8 +555,8 @@ Ressalva: a implementação equivalente foi executada nesta sessão; o arquivo v
 
 ## Retificação de consistência — 13/12/2026
 
-A tabela de estado por caso e a seção “Resultado geral angular” acima são a referência vigente para o funcional \(A_M\). As atualizações datadas e append-only abaixo preservam o histórico de investigação; quando contiverem afirmações incompatíveis com o teorema geral, devem ser lidas como registros de hipóteses anteriores, não como estado atual.
+A tabela de estado por caso e a seção “Resultado geral angular” acima são a referência vigente para o funcional $A_M$. As atualizações datadas e append-only abaixo preservam o histórico de investigação; quando contiverem afirmações incompatíveis com o teorema geral, devem ser lidas como registros de hipóteses anteriores, não como estado atual.
 
-Em particular, as antigas alegações de que as construções igualmente espaçadas para M=10, 14, 16, 18 e 20 atingiam a cota superior estavam erradas. Para \(M=2n\), a sequência \(\theta_i=(i-1)\pi/(2n)\) tem um par não consecutivo de extremidades \((S_1,S_M)\) cuja distância projetiva é \(\pi/(2n)\), e não \(\pi/n\). Assim, as configurações certificadas podem preservar valor como realizações geométricas e certificados de admissibilidade, mas não atingem \(A_M=\sin(\pi/n)\). As correções individuais estão registradas nos documentos M10, M14, M16, M18 e M20.
+Em particular, as antigas alegações de que as construções igualmente espaçadas para M=10, 14, 16, 18 e 20 atingiam a cota superior estavam erradas. Para $M=2n$, a sequência $\theta_i=(i-1)\pi/(2n)$ tem um par não consecutivo de extremidades $(S_1,S_M)$ cuja distância projetiva é $\pi/(2n)$, e não $\pi/n$. Assim, as configurações certificadas podem preservar valor como realizações geométricas e certificados de admissibilidade, mas não atingem $A_M=\sin(\pi/n)$. As correções individuais estão registradas nos documentos M10, M14, M16, M18 e M20.
 
 **Limites de validação:** o teorema está demonstrado nos documentos internos do projeto, mas ainda não recebeu revisão matemática independente formal. A auditoria bibliográfica permanece preliminar; não se reivindicam originalidade, novidade ou prioridade científica. A CI verifica regressões computacionais finitas dos scripts codificados e não substitui a prova analítica, revisão independente ou auditoria bibliográfica.

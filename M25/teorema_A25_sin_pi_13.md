@@ -35,7 +35,7 @@ L_i:\quad -\sin\theta_i\,x+\cos\theta_i\,y=c_i.
 Defina
 \[
 N_i=(-1)^{i-1}(-\sin\theta_i,\cos\theta_i),\qquad
-U_i=(-1)^{i-1}(\cos\theta_i,\sin\theta_i).
+U_i=(-1)^i(\cos\theta_i,\sin\theta_i).
 \]
 Então \(L_i\) tem a parametrização
 \[

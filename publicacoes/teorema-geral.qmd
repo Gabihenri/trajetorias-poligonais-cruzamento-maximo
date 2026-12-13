@@ -2,8 +2,7 @@
 title: "Teorema geral — valor exato do funcional angular"
 subtitle: "Exposição guiada: intuição, definições, teorema e demonstração completa"
 bibliography: artigos/referencias.bib
-nocite: |
-  @*
+nocite: '@*'
 author: "Leandro Sabino dos Santos"
 ---
 

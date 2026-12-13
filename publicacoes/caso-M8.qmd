@@ -1,6 +1,7 @@
 ---
 title: "Caso M=8 — supremo e não atingibilidade"
 subtitle: "Cota superior, construção racional e prova de não atingibilidade"
+author: "Leandro Sabino dos Santos"
 ---
 
 # Caso M=8 — documentação matemática consolidada
@@ -231,3 +232,13 @@ A prova acima é um argumento matemático registrado no repositório; ainda não
 - [Índice mestre da pesquisa](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md)
 
 **Limites de revisão:** a demonstração não recebeu revisão matemática independente formal. A auditoria bibliográfica permanece preliminar. Não se reivindica originalidade ou prioridade científica.
+
+## Autoria e como citar
+
+**Autor:** Leandro Sabino dos Santos.
+
+**Citação sugerida:**
+
+> SANTOS, Leandro Sabino dos. *Trajetórias Poligonais de Cruzamento Máximo*. Publicação online, 13 dez. 2026. Disponível em: https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/. Acesso em: [inserir data de acesso].
+
+Identificação bibliográfica e metadados de citação: [CITATION.cff](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/CITATION.cff). A autoria identifica a responsabilidade pelo trabalho aqui documentado; não implica revisão matemática independente nem altera as ressalvas sobre prioridade e originalidade apresentadas nesta publicação.

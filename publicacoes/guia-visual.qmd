@@ -5,13 +5,13 @@ subtitle: "Leitura geométrica do teorema geral e dos casos M=5 e M=8"
 
 # Guia visual da pesquisa
 
-Esta página complementa as demonstrações analíticas com diagramas, gráficos e tabelas de consulta. As figuras são esquemáticas e vetoriais; os valores matemáticos e as condições de admissibilidade são os estabelecidos no [teorema geral](teorema-geral.qmd).
+Esta página acompanha o [estudo completo](teorema-geral.qmd), no qual estão as definições, hipóteses, lemas, teorema e demonstração. Complementa as demonstrações analíticas com diagramas, gráficos e tabelas de consulta. As figuras são esquemáticas e vetoriais; os valores matemáticos e as condições de admissibilidade são os estabelecidos no [teorema geral](teorema-geral.qmd).
 
 ::: {.callout-note}
 **Como ler as figuras.** O círculo tracejado tem raio 3; as linhas cinzas são retas-suporte tangentes; os segmentos coloridos formam a trajetória; os pontos escuros assinalam cruzamentos próprios entre segmentos não consecutivos. As figuras de construção não substituem as provas de interioridade, distinção dos cruzamentos ou ausência de concorrências múltiplas.
 :::
 
-## 1. Construção tangencial
+## 1. Construção tangencial {#sec-tangentes}
 
 A construção usa retas
 $$
@@ -102,7 +102,7 @@ $$
 
 A repetição de cada valor em dois casos consecutivos decorre de $\lceil M/2\rceil$: os casos $M=2n-1$ e $M=2n$ têm o mesmo valor de $A_M$, mas diferem quanto à atingibilidade.
 
-## 5. Tabela de símbolos e notação
+## 5. Tabela de símbolos e notação {#sec-notacao}
 
 ::: {.table-responsive}
 
@@ -131,7 +131,7 @@ A repetição de cada valor em dois casos consecutivos decorre de $\lceil M/2\rc
 | $d_\pi$ | Distância angular projetiva entre direções, em $[0,\pi/2]$. |
 | $\mathbb{RP}^1$ | Círculo projetivo das direções de retas, de comprimento angular $\pi$. |
 
-## 6. Tabela dos casos: valor e atingibilidade
+## 6. Tabela dos casos: valor e atingibilidade {#sec-casos}
 
 A fórmula geral fornece a classificação de todos os casos abaixo. A coluna “valor exato” usa simplificações conhecidas quando convenientes; nos demais casos, mantém-se $\sin(\pi/n)$.
 

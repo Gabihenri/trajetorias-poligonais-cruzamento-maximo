@@ -1,85 +1,108 @@
 ---
 title: "Trajetórias poligonais com cruzamento próprio entre segmentos não consecutivos"
-subtitle: "Formulação do problema e estado dos resultados"
+subtitle: "Teorema geral para a otimização angular"
 abstract: |
-  Estudamos trajetórias poligonais planas nas quais todo par de segmentos não consecutivos se cruza propriamente. O problema angular consiste em maximizar o menor seno do ângulo entre as direções de tais segmentos, sob condições de não degenerescência, distinção dos pontos de cruzamento e ausência de concorrências triplas. Este manuscrito organiza a formulação e apresenta o estado dos resultados registrados no projeto; a consolidação das demonstrações e a auditoria bibliográfica precedem a submissão editorial.
+  Consideramos trajetórias poligonais planas nas quais todo par de segmentos não consecutivos se cruza propriamente, sem degenerescências, coincidência de pontos de cruzamento ou concorrências múltiplas. Para o menor seno do ângulo entre direções de segmentos não consecutivos, determinamos exatamente o supremo para todo número de segmentos M maior ou igual a 3. O valor é atingido quando M é ímpar e não é atingido quando M é par. Apresentamos o argumento de empacotamento angular, a construção tangencial e o caso M=8, além de delimitar o estado da revisão matemática, da auditoria bibliográfica e da verificação computacional.
 keywords:
   - geometria combinatória
   - trajetórias poligonais
-  - cruzamentos próprios
+  - path thrackles
+  - ângulos de cruzamento
   - otimização angular
 lang: pt-BR
 bibliography: referencias.bib
-csl: https://www.zotero.org/styles/apa
 ---
 
-## 1. Formulação
+## 1. Problema e admissibilidade
 
 Considere uma trajetória poligonal
 \[
 P_0\to P_1\to\cdots\to P_M,
 \]
-com segmentos \(S_i=P_{i-1}P_i\) e direções angulares \(\theta_i\), consideradas módulo \(\pi\).
+com segmentos \(S_i=P_{i-1}P_i\) e direções \(\theta_i\), consideradas módulo \(\pi\). Exigimos que:
 
-A trajetória é admissível quando:
-
-1. todos os segmentos são não degenerados;
-2. todo par de segmentos não consecutivos se cruza propriamente;
-3. os pontos de cruzamento são distintos;
-4. não há concorrência de três ou mais segmentos;
-5. não há sobreposições colineares.
+1. todos os segmentos sejam não degenerados;
+2. todo par não consecutivo se cruze propriamente, nos interiores;
+3. os pontos de cruzamento sejam dois a dois distintos;
+4. não haja concorrência de três ou mais segmentos;
+5. não haja sobreposição colinear, inclusive entre segmentos consecutivos.
 
 Definimos
 \[
-a(P)=\min_{|i-j|\geq 2}|\sin(\theta_i-\theta_j)|
-\]
-e
-\[
+a(P)=\min_{j-i\ge2}|\sin(\theta_i-\theta_j)|,
+\qquad
 A_M=\sup_{P\in\mathcal C_M}a(P),
 \]
-onde \(\mathcal C_M\) é a classe das trajetórias admissíveis com \(M\) segmentos.
+onde \(\mathcal C_M\) é a classe das trajetórias admissíveis com M segmentos.
 
-## 2. Estado matemático dos resultados
+## 2. Teorema geral
 
-Esta seção distingue resultados demonstrados de investigações ainda abertas. A fórmula geral discutida durante a pesquisa,
-
+**Teorema.** Para todo inteiro \(M\ge3\),
 \[
-A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right),
+\boxed{A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).}
 \]
+Além disso:
+- se M é ímpar, existe uma trajetória admissível que atinge o valor;
+- se M é par, o valor é um supremo e nenhuma trajetória admissível o atinge.
 
-é mantida **como conjectura**, não como teorema para todo \(M\). A existência de construções combinatórias com o número máximo de cruzamentos não implica, por si só, que essas construções otimizem o funcional angular.
+A demonstração analítica completa, incluindo as condições de admissibilidade das construções, está em [TEOREMA_GERAL_VALOR_EXATO_A_M.md](../../TEOREMA_GERAL_VALOR_EXATO_A_M.md). O presente resumo não substitui essa demonstração.
 
-### 2.1 Casos com demonstrações registradas
+## 3. Ideia da cota superior
 
-- **\(M=4\):** \(A_4=1\), com supremo não atingido. A demonstração usa uma família admissível cujo funcional tende a 1.
-- **\(M=5\):** \(A_5=\sqrt{3}/2\), com máximo atingido por uma construção exata.
-- **\(M=6\):** \(A_6=\sqrt{3}/2\), com supremo não atingido. A prova por transformação linear e sua auditoria independente estão documentadas no repositório.
-
-- **\\(M=10\\):** \\(A_{10}=\\sin(\\pi/5)\\), com máximo atingido por construção exata em dez retas-suporte. O verificador exato passou no CI: 120 margens internas, 16 margens extremas e 120 determinantes triplos não nulos.\n- **\\(M=11\\):** \\(A_{11}=1/2\\), com máximo atingido por construção exata em onze retas-suporte. O verificador exato passou no CI: 144 margens internas, 36 margens extremas e 165 determinantes triplos não nulos.\n\nAs demonstrações completas, hipóteses e verificadores devem ser consultados nos diretórios específicos de cada caso; este resumo não os substitui. A aprovação do verificador confirma os certificados computacionais codificados, não substitui a revisão matemática independente de cada argumento.
-
-### 2.2 Caso \(M=7\): classificação parcial
-
-Para **\(M=7\)**, a pesquisa contém a classificação de 63 padrões de sinais dos 35 determinantes na normalização \(0<p<1<q<r<s<v\), 63 testemunhas racionais e certificados de inviabilidade para sistemas específicos. Esses resultados são válidos dentro das classes e hipóteses formalizadas nos respectivos verificadores.
-
-Ainda falta provar que a normalização cobre todos os tipos de ordem globais e integrar a classificação das condições de interioridade e das componentes admissíveis. Portanto, a igualdade \(A_7=\sqrt2/2\), registrada historicamente como candidata, **não é apresentada como teorema global**.
-
-### 2.3 Caso \(M=8\): limite superior e não atingibilidade
-
-Para oito segmentos, os quatro segmentos ímpares são dois a dois não consecutivos. Suas quatro direções no círculo projetivo de comprimento \(\pi\) têm separação angular mínima \(\alpha=\arcsin(a(P))\). Os quatro gaps cíclicos somam \(\pi\), logo \(4\alpha\leq\pi\) e
+As direções dos segmentos ímpares \(S_1,S_3,S_5,\ldots\) são distintas no círculo projetivo de comprimento angular \(\pi\), pois cada par desses segmentos é não consecutivo e deve cruzar propriamente. Há
 \[
-A_8\leq\sin(\pi/4)=\frac{\sqrt2}{2}.
+n=\left\lceil\frac M2\right\rceil
 \]
-O mesmo empacotamento aplicado aos segmentos pares, junto às restrições cruzadas, caracteriza o padrão direcional necessário à igualdade.
+direções ímpares. As lacunas cíclicas entre elas somam \(\pi\), então pelo menos uma tem tamanho não superior a \(\pi/n\). Como seus extremos correspondem a segmentos não consecutivos,
+\[
+a(P)\le\sin(\pi/n).
+\]
+Isso fornece a cota superior universal.
 
-A igualdade não pode ocorrer em uma trajetória admissível. O padrão rígido força \(S_1\) e \(S_2\) a terem a mesma reta-suporte, com interiores disjuntos pela proibição de sobreposição colinear consecutiva. Entretanto, \(S_4\) é obrigado a cruzar propriamente ambos. Como sua reta-suporte encontra a reta comum em um único ponto, esse ponto teria de pertencer aos dois interiores disjuntos, contradição.
+## 4. Construções e atingibilidade
 
-Assim, \\(a(P)<\\sqrt2/2\\) para toda trajetória admissível. A cota inferior foi fechada por uma família racional explícita \\(P_i(\\varepsilon)=P_i^*+\\varepsilon U_i\\), com \\(a(P(\\varepsilon))\\to\\sqrt2/2\\). O certificado simbólico exato verifica os 21 cruzamentos próprios, a distinção dos pontos de cruzamento, a ausência de concorrências triplas, a não colinearidade dos pares consecutivos e a não degenerescência dos segmentos para todo \\(\\varepsilon>0\\) suficientemente pequeno. Em particular, \\(S_2(\\varepsilon)=(3985648\\varepsilon/10^6,0)\\) é exatamente horizontal. Portanto,
-\\[\\boxed{A_8=\\frac{\\sqrt2}{2},\\quad\\text{com supremo não atingido}.}\\]
-A construção e o verificador estão em `M8/construcao_limite_A8_raiz2_sobre_2_nao_atingido.md` e `M8/verificadores/verificar_familia_limite_A8.py`; a reprodução independente está registrada em `M8/auditorias/auditoria_independente_familia_limite_A8.md`. A verificação computacional da família não substitui a demonstração angular da cota superior nem a prova geométrica de não atingibilidade.
+A construção usa retas-suporte tangentes a um círculo, offsets alternados e a ordenação dos pontos de interseção ao longo de cada suporte.
 
-### 2.4 Caso \\(M=12\\): supremo determinado e não atingido\\n\\nOs seis segmentos ímpares fornecem \\(A_{12}\\leq1/2\\). A família parametrizada por \\(\\varepsilon>0\\), com offsets racionais, fornece a cota inferior e, portanto, \\(A_{12}=1/2\\). A não atingibilidade decorre de uma obstrução geométrica: na hipótese de igualdade, \\(S_{11}\\) e \\(S_{12}\\) têm a mesma reta-suporte e ambos precisam cruzar propriamente \\(S_1,S_3,S_5,S_7,S_9\\). Os cinco pontos de interseção com a reta comum teriam de estar no interior de ambos os segmentos consecutivos, o que contradiz a proibição de sobreposição colinear. Ver `M12/obstrucao_nao_atingibilidade_um_meio.md`.
+- **M ímpar:** direções igualmente espaçadas com passo \(\pi/(M+1)\) produzem uma trajetória admissível que atinge \(\sin(\pi/n)\).
+- **M par:** uma perturbação angular \(\varepsilon\), com \(0<\varepsilon<\pi/n\), produz uma família admissível cujo funcional tende a \(\sin(\pi/n)\) quando \(\varepsilon\to0^+\). A igualdade é impossível: a rigidez angular força pares consecutivos colineares, e os cruzamentos obrigatórios de um mesmo segmento com ambos os membros de um par colinear sem sobreposição dão uma contradição.
 
-### 2.5 Caso M=13: máximo atingido
+O documento técnico detalha os parâmetros, os intervalos de cruzamento e os argumentos de não concorrência. A verificação computacional é apresentada apenas como regressão de identidades e amostras finitas; a validade universal decorre dos argumentos analíticos.
 
-Para treze segmentos, os sete segmentos ímpares são dois a dois não consecutivos. O empacotamento de suas direções no círculo projetivo fornece \\(A_{13}\\leq\\sin(\\pi/7)\\). A igualdade é atingida por uma construção de treze retas-suporte com direções \\(\\theta_i=(i-1)\\pi/14\\) e offsets racionais. O verificador algébrico exato confirma 242 desigualdades estritas de incidência dos cruzamentos nos segmentos e 286 determinantes de triplas não nulos. Os endpoints livres dos segmentos extremos podem ser escolhidos além dos cruzamentos mais distantes. A construção é, portanto, admissível e realiza todos os 66 cruzamentos não consecutivos em pontos distintos. Conclui-se \\[\\boxed{A_{13}=\\sin(\\pi/7),\\quad\\text{máximo atingido}.}\\] A lista dos offsets, a demonstração e o verificador estão em M13/teorema_A13_sin_pi_7.md e M13/verificadores/verificar_A13_exato.py.
+## 5. Caso M=8
 
+Para oito segmentos,
+\[
+\boxed{A_8=\frac{\sqrt2}{2},\qquad\text{supremo não atingido}.}
+\]
+A cota superior segue do empacotamento das quatro direções ímpares. Uma família racional específica fecha a cota inferior; seu verificador simbólico examina os 21 cruzamentos obrigatórios, a distinção dos pontos, a ausência de concorrências triplas, a não colinearidade consecutiva e a não degenerescência. A prova de não atingibilidade é geométrica. Os documentos locais estão em [M8/README.md](../../M8/README.md), [construção aproximante](../../M8/construcao_limite_A8_raiz2_sobre_2_nao_atingido.md), [cota superior e rigidez](../../M8/limite_superior_rigidez_direcional.md) e [não atingibilidade](../../M8/nao_atingibilidade_limite_sqrt2_2.md).
+
+## 6. Resultados que não são resolvidos pelo teorema
+
+O teorema determina apenas o funcional angular \(A_M\) sob a classe admissível definida acima. Ele não resolve automaticamente:
+- a classificação global das componentes admissíveis;
+- a otimização do comprimento total ou mínimo;
+- a maximização de separação entre pontos de cruzamento;
+- a realização com coordenadas inteiras sob restrições adicionais;
+- outros problemas combinatórios de número de cruzamentos.
+
+Os estudos históricos e computacionais desses temas permanecem separados no repositório.
+
+## 7. Estado de revisão e limites das afirmações
+
+O teorema e suas demonstrações estão documentados no repositório, mas **não houve revisão matemática independente formal**. A prova foi desenvolvida e consolidada internamente; a sua publicação científica deve aguardar leitura crítica externa, verificação de todos os detalhes e revisão editorial.
+
+A auditoria bibliográfica disponível é **preliminar**. Ela identificou conexões com straight-line path thrackles e com crossing-angle resolution, mas a busca retrospectiva, a análise dos trabalhos citantes e a comparação sistemática com a literatura ainda não foram concluídas. Não reivindicamos originalidade, novidade ou prioridade científica.
+
+A CI executa verificações computacionais finitas e regressões dos scripts associados. Um resultado PASS confirma apenas que os testes codificados passaram naquela execução; não constitui prova universal, revisão independente ou validação bibliográfica.
+
+## 8. Arquivos centrais
+
+- [Teorema geral e demonstração](../../TEOREMA_GERAL_VALOR_EXATO_A_M.md)
+- [Índice mestre e estado consolidado](../../INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md)
+- [README do repositório](../../README.md)
+- [Auditoria bibliográfica preliminar](../../bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md)
+- [Workflow da regressão do teorema geral](../../.github/workflows/verify-general-angle-theorem.yml)
+
+## Referências e contexto
+
+A relação com a literatura de path thrackles e crossing-angle resolution é discutida, sem alegação de prioridade, na [auditoria bibliográfica preliminar](../../bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md). Essa auditoria inclui as referências e os links bibliográficos consultados.

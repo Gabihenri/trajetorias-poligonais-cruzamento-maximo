@@ -1,12 +1,6 @@
 name: Publicar site Quarto no GitHub Pages
 
 on:
-  push:
-    branches:
-      - integracao/quarto-publicacoes
-    paths:
-      - "publicacoes/**"
-      - ".github/workflows/publish-quarto-pages.yml"
   workflow_dispatch:
 
 permissions:

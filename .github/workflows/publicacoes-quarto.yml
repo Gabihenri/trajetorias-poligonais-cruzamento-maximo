@@ -99,7 +99,7 @@ jobs:
         run: quarto render publicacoes
 
       - name: Confirmar PDF do teorema no site renderizado
-        run: test -s _site/teorema-geral.pdf
+        run: test -s publicacoes/_site/teorema-geral.pdf
 
       - name: Guardar site renderizado para inspeção
         uses: actions/upload-artifact@v4

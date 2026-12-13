@@ -1,0 +1,25 @@
+name: Verify M23 rational certificate
+
+on:
+  push:
+    branches:
+      - integracao/quarto-publicacoes
+    paths:
+      - "M23/verificadores/verificar_M23_intervalos_racionais.py"
+      - ".github/workflows/verify-m23.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  m23:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Verify M23 rational certificate
+        run: python M23/verificadores/verificar_M23_intervalos_racionais.py

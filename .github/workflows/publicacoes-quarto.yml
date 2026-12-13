@@ -92,6 +92,9 @@ jobs:
       - name: Configurar Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
+      - name: Gerar PDF estático do teorema geral
+        run: quarto render publicacoes/teorema-geral.qmd --to typst
+
       - name: Renderizar site Quarto completo
         run: quarto render publicacoes
 
@@ -102,6 +105,41 @@ jobs:
           path: publicacoes/_site/
           if-no-files-found: error
 
+  verificar-renderizacao-navegador:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    needs: deploy-pages
+    steps:
+      - name: Configurar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Instalar Chromium e Playwright
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Abrir publicação em navegador limpo e validar MathJax
+        run: |
+          node --input-type=module <<'NODE'
+          import { chromium } from 'playwright';
+          const browser = await chromium.launch({ headless: true });
+          const context = await browser.newContext();
+          const page = await context.newPage();
+          const response = await page.goto('https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/teorema-geral.html', { waitUntil: 'networkidle', timeout: 120000 });
+          if (!response || !response.ok()) throw new Error('Página pública não respondeu com sucesso');
+          await page.waitForFunction(() => document.querySelectorAll('mjx-container').length >= 10, { timeout: 60000 });
+          const check = await page.evaluate(() => ({
+            title: document.title,
+            math: document.querySelectorAll('mjx-container').length,
+            theorem: document.querySelector('#thm-main')?.innerText ?? '',
+            lemma1: document.querySelector('#lem-upper')?.innerText ?? '',
+            lemma2: document.querySelector('#lem-tangents')?.innerText ?? '',
+            pdf: [...document.querySelectorAll('a')].some(a => a.getAttribute('href') === 'teorema-geral.pdf')
+          }));
+          if (!check.theorem.includes('Teorema principal') || !check.lemma1.includes('Lema 1') || !check.lemma2.includes('Lema 2') || !check.pdf) throw new Error('Faltam seções ou link PDF na página: ' + JSON.stringify(check));
+          console.log(JSON.stringify(check));
+          await browser.close();
+          NODE
   deploy-pages:
     if: github.event.repository.private == false
     runs-on: ubuntu-latest

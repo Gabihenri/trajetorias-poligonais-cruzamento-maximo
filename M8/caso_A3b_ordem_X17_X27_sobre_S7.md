@@ -1,4 +1,8 @@
-# M8 — Caso A3b: ordem dos cruzamentos iniciais sobre S7
+# M8 — Caso A3b: fórmula correta para a ordem de X17 e X27 sobre S7
+
+## Correção da versão anterior
+
+A expressão anterior usava indevidamente o mesmo vetor r=P1−P6 para os dois segmentos iniciais. Como S1 começa em P0 e S2 começa em P1, os vetores de referência precisam ser diferentes. A fatoração anterior por [u1,u2] é inválida e deve ser desconsiderada.
 
 ## Notação
 
@@ -7,46 +11,45 @@ Em cada trajetória finita:
 u_1=P_1-P_0,\
 u_2=P_2-P_1,\
 w_7=P_7-P_6,\
-r=P_1-P_6.
+a_7=P_0-P_6.
 ]
-Use [a,b]=a_xb_y-a_yb_x.
+Use [a,b]=a_xb_y−a_yb_x.
 
-Como S7 cruza propriamente S1 e S2, os parâmetros de interseção sobre a reta de S7, partindo de P6, são bem definidos:
-[
-t_{17}=\frac{[r,u_1]}{[w_7,u_1]},\qquad
-t_{27}=\frac{[r,u_2]}{[w_7,u_2]}.
-]
-Para cruzamentos próprios em S7, ambos pertencem a (0,1).
+## Parâmetros corretos
 
-## Diferença dos parâmetros
+Para X17=S1∩S7, resolva P6+t17w7=P0+s u1:
+[
+t_{17}=\frac{[a_7,u_1]}{[w_7,u_1]}.
+]
+Para X27=S2∩S7:
+[
+t_{27}=\frac{[a_7+u_1,u_2]}{[w_7,u_2]}.
+]
+Os denominadores são não nulos por transversalidade dos cruzamentos próprios. Ambos os parâmetros pertencem a (0,1).
 
-Subtraindo:
-[
-t_{17}-t_{27}=
-\frac{[r,u_1][w_7,u_2]-[r,u_2][w_7,u_1]}
-{[w_7,u_1][w_7,u_2]}.
-]
-A identidade determinantal em dimensão dois:
-[
-[a,b][c,d]-[a,d][c,b]=[a,c][b,d]
-]
-dá:
+## Diferença exata
+
 [
 \boxed{
 t_{17}-t_{27}=
-\frac{[r,w_7][u_1,u_2]}
-{[w_7,u_1][w_7,u_2]}.
+\frac{
+[a_7,u_1][w_7,u_2]
+-[a_7+u_1,u_2][w_7,u_1]
+}{
+[w_7,u_1][w_7,u_2]
+}.
 }
 ]
+Expandindo o segundo determinante:
+[
+[a_7+u_1,u_2]=[a_7,u_2]+[u_1,u_2].
+]
+Não há, em geral, fator comum [u1,u2] que permita a fatoração publicada anteriormente.
 
-Logo, a ordem de X17 e X27 ao percorrer S7 de P6 para P7 é determinada pelo sinal desse quociente.
+## Consequência
 
-## Interpretação
+A ordem de X17 e X27 sobre S7 é determinada pelo sinal da expressão exata acima. As incidências-limite conhecidas não fixam esse sinal. A comparação com S8 deve ser refeita usando a mesma correção de ponto inicial.
 
-O fator [r,w7] mede a orientação de P1 em relação à reta de S7. O fator [u1,u2] mede a orientação relativa dos dois segmentos iniciais. Os denominadores medem as orientações relativas entre S7 e cada segmento inicial.
+## Classificação
 
-No limite do Caso A, u1 e u2 têm direções paralelas (mesma orientação dos vetores da trajetória), de modo que [u1,u2] tende a zero após normalizações limitadas. Isso não fixa o sinal para cada trajetória finita e não determina a ordem limite dos parâmetros.
-
-## Limite lógico
-
-A identidade é exata. Ela não demonstra que a ordem de X17,X27 sobre S7 coincide ou difere da ordem correspondente sobre S8. Para comparar as ordens será necessário controlar os fatores de orientação de ambas as retas e suas escalas de aproximação.
+A fórmula corrigida é uma identidade algébrica. A identidade simplificada da versão anterior fica revogada. Nenhuma conclusão sobre coincidência/oposição das ordens em S7 e S8 deve ser mantida com base naquela fatoração.

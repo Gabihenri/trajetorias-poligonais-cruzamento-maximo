@@ -1,4 +1,4 @@
-# M10 — demonstração de A10 = sin(36 graus), máximo atingido
+# M10 — auditoria da construção igualmente espaçada (alegação de máximo corrigida)
 
 ## Teorema
 

@@ -1,4 +1,8 @@
-# M20 — certificação intervalar racional independente
+# M20 — certificação intervalar racional independente (conclusão angular corrigida)
+
+> **Correção angular — 13/12/2026.** A certificação geométrica desta configuração não implica que ela atinja o valor ótimo. Como \(\theta_i=(i-1)\pi/20\) para 20 segmentos, o par não consecutivo \((S_1,S_{20})\) tem distância projetiva \(\pi/20\). Portanto, se a configuração certificada é admissível, seu funcional é \(\sin(\pi/20)\), e não \(\sin(\pi/10)\). O teorema geral estabelece \(A_{20}=\sin(\pi/10)\), com supremo não atingido. Esta nota preserva a certificação de admissibilidade, mas revoga a conclusão de atingibilidade abaixo.
+
+
 
 Data: 12/12/2026. Branch: `integracao/quarto-publicacoes`.
 
@@ -23,9 +27,7 @@ O verificador independente versionado é `M20/verificadores/verificar_M20_interv
 
 ## Conclusão
 
-A construção é admissível. A menor separação projetiva entre direções de segmentos não consecutivos é `pi/10`; a cota geral `A20<=sin(pi/10)` é atingida. Portanto:
-
-`A20=sin(pi/10)`, com máximo atingido.
+A construção é certificada como admissível. A distância projetiva mínima para todos os pares não consecutivos inclui o par de extremidades (S1,S20), de valor pi/20; portanto seu funcional é sin(pi/20). Ela não atinge o supremo geral A20=sin(pi/10), que, pelo teorema geral, não é atingido.
 
 ## Limites
 

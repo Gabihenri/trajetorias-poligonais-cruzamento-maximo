@@ -9,6 +9,7 @@ on:
       - "M21/verificadores/**"
       - "M22/verificadores/**"
       - "M23/verificadores/**"
+      - "M24/verificadores/**"
       - ".github/workflows/verify-angle-certificates.yml"
   workflow_dispatch:
 
@@ -36,3 +37,5 @@ jobs:
         run: python M22/verificadores/verificar_M22_limite_parametrico.py
       - name: Verify M23
         run: python M23/verificadores/verificar_M23_intervalos_racionais.py
+      - name: Verify M24 perturbative limit
+        run: python M24/verificadores/verificar_M24_limite_parametrico.py

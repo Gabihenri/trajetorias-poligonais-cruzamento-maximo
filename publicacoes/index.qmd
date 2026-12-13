@@ -17,6 +17,10 @@ Este espaço reúne versões editoriais da pesquisa, com foco em textos matemát
 
 Apresentação renderizada em Quarto Reveal.js, com os diagramas vetoriais disponíveis e links para as demonstrações e arquivos-fonte. A revisão matemática independente e a auditoria bibliográfica completa ainda estão pendentes.
 
+## Guia visual de estudo
+
+[Diagramas das construções tangenciais, exemplos M=5 e M=8, gráficos de $A_M$, tabela de símbolos e tabela de casos](guia-visual.qmd). A página reúne recursos visuais de apoio sem substituir as demonstrações analíticas.
+
 ## Resultado matemático central
 
 O teorema geral está documentado para todo $M\geq3$:

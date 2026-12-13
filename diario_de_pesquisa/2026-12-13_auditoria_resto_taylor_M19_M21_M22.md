@@ -55,3 +55,17 @@ Execução mais recente observada:
 - estado na última consulta: em andamento, etapa M19 ainda executando; M21 e M22 aguardando.
 
 Não há ainda conclusão de aprovação ou falha. Os resultados permanecem sob revalidação até a conclusão do workflow e inspeção das saídas.
+
+
+## Primeira reexecução automatizada concluída
+
+A execução GitHub Actions run 49063980527, no commit c301084310c5ea779645792592f071c9150ad5cc, terminou com conclusão `success`.
+
+Saídas:
+- M19: PASS; 969/969 determinantes; 272/272 ordenações; extremos t=-10 e t=10 certificados. Margem determinantal inferior 0.0108017143598.
+- M21: PASS; 1330/1330 determinantes; 684/684 ordenações; 76/76 condições extremas. Margens inferiores 0.0142497992057608, 15.3062173840899 e 0.308965837074767.
+- M22: PASS; 1540/1540 determinantes; 760/760 ordenações; 80/80 condições extremas. Margens inferiores 0.0138914012668082, 10.6340707737586 e 0.214234626776742.
+
+Link da execução: https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49063980527
+
+Essa execução já continha a substituição da série direta do cosseno por cos(x)=sin(pi/2-x). Ela antecede os commits que passaram a tratar explicitamente os argumentos extremos 0 e pi/2. Três execuções adicionais, disparadas por esses commits posteriores, ainda estavam em andamento na última consulta. Portanto, o primeiro conjunto corrigido passou; a versão mais recente com casos extremos exatos aguarda confirmação própria.

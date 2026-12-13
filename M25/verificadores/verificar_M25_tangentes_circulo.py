@@ -22,9 +22,6 @@ assert max(abs(r) for r in residues[1:]) == 24
 
 # Hence all nonconsecutive crossings have |tau| <= 3 tan(6pi/13) < 30.
 # Adjacent vertices have |tau| = 3 cot(pi/52) > 30.
-assert F(3) * 10 < 30 * 10  # positivity/scaling sanity check
-assert F(3) * 10 < 30 * 10
-
 print("M25 tangent-circle rational inequalities: PASS")
 print("pi bounds: 157/50 < pi < 22/7")
 print("tan(pi/52) < 1/10; adjacent-vertex parameter 3*cot(pi/52) > 30")

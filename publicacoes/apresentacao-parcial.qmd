@@ -1,10 +1,9 @@
 ---
 title: "Trajetórias Poligonais de Cruzamento Máximo"
-subtitle: "Formulação do problema e resultados parciais"
+subtitle: "Formulação, teorema geral e documentação para avaliação"
 author: "Leandro Sabino dos Santos"
 lang: pt-BR
 bibliography: artigos/referencias.bib
-csl: https://www.zotero.org/styles/apa
 format:
   revealjs:
     theme: simple
@@ -19,345 +18,125 @@ format:
     height: 720
 ---
 
-## Motivação e pergunta central
+## Pergunta matemática
 
-- Considere uma trajetória poligonal no plano.
-- Exigimos que **todo par de segmentos não consecutivos se cruze propriamente**.
-- Entre todas as trajetórias admissíveis com \(M\) segmentos, queremos maximizar o menor seno do ângulo entre essas direções.
+Considere uma trajetória poligonal no plano. Exigimos que todo par de segmentos não consecutivos se cruze propriamente.
 
-**Pergunta:** quão bem separados angularmente podem ficar todos os pares de segmentos que precisam se cruzar?
-
----
+Entre todas as trajetórias admissíveis com \(M\) segmentos, qual é o maior valor possível do menor seno do ângulo entre as direções que precisam se cruzar?
 
 ## Objeto geométrico
 
-Seja
 \[
 P_0\to P_1\to\cdots\to P_M,
 \qquad S_i=P_{i-1}P_i.
 \]
 
-Denotamos por \(\theta_i\) a direção de \(S_i\), considerada módulo \(\pi\), pois uma reta não possui orientação privilegiada.
-
-O problema combina duas exigências:
-
-1. incidência geométrica dos segmentos finitos;
-2. otimização angular das direções.
-
----
+As direções \(\theta_i\) são consideradas módulo \(\pi\), pois a direção de uma reta não distingue sentidos opostos.
 
 ## Admissibilidade
 
 Uma trajetória é admissível quando:
 
 1. todos os segmentos são não degenerados;
-2. todo par não consecutivo \((S_i,S_j)\), com \(|i-j|\geq2\), tem um cruzamento próprio;
-3. cada cruzamento pertence ao interior dos dois segmentos;
-4. os pontos de cruzamento são dois a dois distintos;
-5. não há concorrência de três ou mais segmentos;
-6. não há sobreposição colinear, inclusive entre segmentos consecutivos.
+2. todo par não consecutivo se cruza propriamente, nos interiores;
+3. os pontos de cruzamento são dois a dois distintos;
+4. não há concorrência de três ou mais segmentos;
+5. não há sobreposição colinear, inclusive entre segmentos consecutivos.
 
-**Atenção:** cruzamento das retas-suporte não basta. É necessário verificar os parâmetros estritamente entre 0 e 1 nos dois segmentos.
-
----
+Cruzamentos das retas-suporte não bastam: os parâmetros de interseção devem pertencer estritamente a \((0,1)\) nos dois segmentos finitos.
 
 ## Funcional angular
 
-Definimos
 \[
-a(P)=\min_{\substack{1\leq i<j\leq M\\j-i\geq2}}
-|\sin(\theta_i-\theta_j)|.
+a(P)=\min_{j-i\geq2}|\sin(\theta_i-\theta_j)|,
+\qquad
+A_M=\sup_{P\in\mathcal C_M}a(P).
 \]
 
-E o valor extremal:
+O objetivo é maximizar a separação angular mínima entre direções de segmentos não consecutivos.
+
+## Teorema geral
+
+**Resultado matemático central**
+
+Para todo inteiro \(M\geq3\), escrevendo \(n=\lceil M/2\rceil\),
+
 \[
-A_M=\sup_{P\in\mathcal C_M}a(P),
-\]
-onde \(\mathcal C_M\) é a classe das trajetórias admissíveis com \(M\) segmentos.
-
-Como o seno absoluto mede a separação angular entre duas direções de retas, maximizar \(a(P)\) significa evitar pares de direções não consecutivas quase paralelas.
-
----
-
-## Uma ferramenta: círculo projetivo
-
-As direções de retas pertencem ao círculo \(\mathbb R/\pi\mathbb Z\), de comprimento angular \(\pi\).
-
-Para três direções, pelo menos um dos três intervalos circulares consecutivos tem comprimento no máximo \(\pi/3\). Consequentemente, entre essas três direções existe um par cujo seno absoluto é no máximo
-\[
-\sin(\pi/3)=\frac{\sqrt3}{2}.
+\boxed{A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).}
 \]
 
-Essa observação fornece limites superiores quando escolhemos trios de segmentos dois a dois não consecutivos.
+- Se \(M\) é ímpar, o máximo é atingido.
+- Se \(M\) é par, o valor é um supremo não atingido.
 
----
+A demonstração analítica completa está na página [Teorema geral](teorema-geral.qmd).
 
-## Caso \(M=4\): supremo igual a 1
+## Ideia da cota superior
 
-**Resultado demonstrado**
+As direções dos segmentos ímpares \(S_1,S_3,S_5,\ldots\) são distintas no círculo projetivo de comprimento \(\pi\), pois cada par desses segmentos é não consecutivo.
+
+Há \(n=\lceil M/2\rceil\) direções. As lacunas cíclicas somam \(\pi\), logo alguma lacuna tem tamanho no máximo \(\pi/n\). Portanto,
+
 \[
-\boxed{A_4=1,\qquad\text{supremo não atingido}.}
+a(P)\leq\sin(\pi/n).
 \]
 
-Uma família explícita, para \(0<d<1/3\), é
-\[
-\begin{aligned}
-P_0&=(2,-2d),&P_1&=(0,0),\\
-P_2&=(1,d),&P_3&=(1,-3d),\\
-P_4&=(1-d^2,3d).
-\end{aligned}
-\]
+## Construções e atingibilidade
 
-Os três pares não consecutivos cruzam propriamente, com pontos distintos. O funcional tende a 1 quando \(d\to0^+\), mas nenhum membro da família atinge 1.
+A construção analítica usa retas-suporte tangentes a um círculo, offsets alternados e controle da ordem dos pontos de interseção nos segmentos finitos.
 
-<small>Prova e verificador: M4/demonstracao_A4_familia_e_supremo.md.</small>
+- **M ímpar:** direções igualmente espaçadas fornecem uma trajetória admissível que atinge a cota.
+- **M par:** uma perturbação angular produz uma família admissível que se aproxima da cota; uma análise das fases das direções ímpares e pares prova que nenhuma trajetória admissível a atinge.
 
-![](figuras/M4_familia_d_1_5.svg){fig-alt="Trajetória admissível com quatro segmentos e três cruzamentos próprios" width=78%}
+Os parâmetros e as verificações geométricas estão detalhados no documento do teorema geral.
 
----
+## Caso M=8
 
-## Caso \(M=5\): máximo atingido
-
-**Resultado demonstrado**
-\[
-\boxed{A_5=\frac{\sqrt3}{2},\qquad\text{máximo atingido}.}
-\]
-
-A construção exata possui direções, módulo \(\pi\),
-\[
-0^\circ,\ 30^\circ,\ 60^\circ,\ 90^\circ,\ 120^\circ.
-\]
-
-Os seis pares não consecutivos cruzam propriamente em seis pontos distintos. Os senos absolutos relevantes são \(\sqrt3/2\) ou 1; portanto, o mínimo é \(\sqrt3/2\).
-
-<small>Coordenadas, parâmetros de interseção e prova: M5/demonstracao_A5_construcao_exata.md.</small>
-
-![](figuras/M5_construcao_exata.svg){fig-alt="Construção com cinco segmentos e seis cruzamentos próprios" width=78%}
-
----
-
-## Caso \(M=6\): supremo não atingido
-
-**Resultado registrado como demonstrado e auditado**
-\[
-\boxed{A_6=\frac{\sqrt3}{2},\qquad\text{supremo não atingido}.}
-\]
-
-A prova combina:
-
-- limite superior universal obtido com os trios \((S_1,S_3,S_5)\) e \((S_2,S_4,S_6)\);
-- uma família interpolante admissível;
-- verificação simbólica exata de 40 determinantes de cruzamento e 20 determinantes de concorrência;
-- seis segmentos não degenerados e cinco pares consecutivos não colineares em todo o intervalo pertinente;
-- transformação linear invertível que leva as três direções-limite a \(0^\circ,60^\circ,120^\circ\);
-- prova de que nenhuma trajetória admissível finita atinge o limite.
-
-<small>Prova: M6/prova_A6_raiz3_sobre_2_por_transformacao_linear.md. Auditoria: M6/auditoria_independente_prova_A6_raiz3_sobre_2.md.</small>
-
-![](figuras/M6_testemunha_racional.svg){fig-alt="Testemunha racional inferior para seis segmentos" width=78%}
-
----
-
-## O papel da computação em \(M=6\)
-
-O experimento de 1.000 trajetórias é evidência computacional, não é a prova de \(A_6\).
-
-A conclusão angular vem da família interpolante certificada e do argumento geométrico do limite superior e da não atingibilidade.
-
-A auditoria independente reproduziu os testes geométricos. Além disso, a versão ampliada do verificador foi executada localmente com SymPy e passou por:
-
-- 6 segmentos não degenerados em todo \\(0\\leq e\\leq1\\);
-- 5 pares consecutivos não colineares em \\(0<e\\leq1\\);
-- 10 pares não consecutivos com cruzamento próprio;
-- 20 determinantes de concorrência tripla sem raízes em \\(0<e\\leq1\\).
-
-A execução em checkout limpo foi aprovada no workflow de publicações, run 48879803833.
-
-A separação entre experimento e demonstração é parte do resultado científico.
-
----
-
-## Caso \(M=7\): classificação global ainda em aberto
-
-O valor
-\[
-A_7=\frac{\sqrt2}{2}
-\]
-aparece em registros anteriores como candidato, mas **não está demonstrado como resultado global**. Não o apresentamos como máximo nem como supremo estabelecido.
-
-Resultados parciais efetivamente certificados:
-
-- classificação de 63 padrões de sinais dos 35 determinantes na normalização \(0<p<1<q<r<s<v\);
-- 63 testemunhas racionais, com as condições de interioridade verificadas;
-- certificados de inviabilidade para subconjuntos específicos de assinaturas e orientações;
-- verificações exatas de simetria e de direções fixas.
-
-**Pendências:** provar que a normalização cobre todos os tipos de ordem globais, integrar todas as condições de interioridade na classificação e distinguir assinaturas algébricas de regiões e componentes conexas. Os 63 padrões não representam uma classificação global de todas as trajetórias.
-
----
-
-## Caso \(M=8\): supremo determinado, não atingido
-
-**Teorema demonstrado**
 \[
 \boxed{A_8=\frac{\sqrt2}{2},\qquad\text{supremo não atingido}.}
 \]
 
-A cota superior decorre do empacotamento das quatro direções ímpares e das quatro pares no círculo projetivo. A hipótese de igualdade força pares consecutivos de segmentos a terem a mesma reta-suporte, com interiores disjuntos. Esse padrão é incompatível com os cruzamentos próprios obrigatórios, provando a não atingibilidade.
+O fechamento específico combina:
 
-A cota inferior é fechada por uma família racional explícita
-\[
-P_i(\varepsilon)=P_i^*+\varepsilon U_i,
-\qquad a(P(\varepsilon))\longrightarrow\frac{\sqrt2}{2}.
-\]
-O segmento \(S_2(\varepsilon)=(3985648\varepsilon/10^6,0)\) é exatamente horizontal. O verificador simbólico exato certifica os 21 cruzamentos próprios, a distinção dos pontos, a ausência de concorrências triplas, a não colinearidade consecutiva e a não degenerescência dos segmentos.
+1. cota superior por empacotamento das quatro direções ímpares;
+2. família racional admissível aproximante;
+3. prova geométrica de não atingibilidade.
 
-A auditoria independente e a execução em checkout limpo no GitHub Actions foram aprovadas no run 48879803833.
+A página [Caso M=8](caso-M8.qmd) reúne a cota, a família, a tabela de dados racionais e os certificados das 21 interseções obrigatórias.
 
-<small>Construção: M8/construcao_limite_A8_raiz2_sobre_2_nao_atingido.md. Verificador: M8/verificadores/verificar_familia_limite_A8.py. Auditoria: M8/auditorias/auditoria_independente_familia_limite_A8.md.</small>
+## Diagramas e exemplos geométricos
 
----
+### M=4 — família aproximante
 
-## Caso \(M=9\): máximo atingido
+![](figuras/M4_familia_d_1_5.svg){fig-alt="Trajetória admissível com quatro segmentos e três cruzamentos próprios" width=78%}
 
-**Teorema demonstrado**
-\[
-\boxed{A_9=\sin(36^\circ)=\sin(\pi/5),\qquad
-\text{máximo atingido}.}
-\]
+### M=5 — construção com máximo atingido
 
-A cota superior vem dos cinco segmentos ímpares, cujas direções são dois a dois não consecutivas. Como os cinco gaps no círculo projetivo somam \(\pi\), algum deles não excede \(\pi/5\).
+![](figuras/M5_construcao_exata.svg){fig-alt="Construção com cinco segmentos e seis cruzamentos próprios" width=78%}
 
-A construção usa nove retas com direções
-\[
-0^\circ,18^\circ,36^\circ,54^\circ,72^\circ,
-90^\circ,108^\circ,126^\circ,144^\circ.
-\]
-Offsets racionais determinam os vértices consecutivos; os extremos são escolhidos de modo a conter todos os cruzamentos obrigatórios.
+### M=6 — testemunha racional
 
-A certificação algébrica verifica:
+![](figuras/M6_testemunha_racional.svg){fig-alt="Testemunha racional inferior para seis segmentos" width=78%}
 
-- 91 margens estritamente positivas nos sete segmentos internos;
-- 28 margens positivas nos dois segmentos extremos;
-- 84 determinantes de triplas não nulos, garantindo a distinção dos cruzamentos;
-- ausência de segmentos degenerados e de pares consecutivos colineares.
+As figuras são vetoriais SVG. Os arquivos-fonte e verificadores correspondentes estão no repositório.
 
-Assim, os 28 pares não consecutivos cruzam propriamente em pontos distintos e o funcional vale exatamente \(\sin36^\circ\).
+## Papel da computação
 
-<small>Demonstração: M9/demonstracao_A9_sin36_atingido.md. Verificador: M9/verificadores/verificar_A9.py. A execução em checkout limpo do GitHub Actions foi aprovada no workflow de publicações, run 48879803833.</small>
+A computação é usada para conferir identidades algébricas, determinantes, interioridade, não concorrência e regressões de construções específicas.
 
----
+O CI passou nas verificações automatizadas configuradas. Isso confirma apenas os testes finitos efetivamente executados; não substitui a demonstração analítica nem uma revisão matemática independente.
 
-## Caso \\(M=10\\): máximo atingido\n\n**Resultado com construção exata e auditoria automatizada**\n\\[\\boxed{A_{10}=\\sin36^\\circ=\\sin(\\pi/5),\\quad\\text{máximo atingido}.}\\]\n\nA cota superior usa os cinco segmentos ímpares. A construção por dez retas-suporte, com offsets racionais, certifica os 36 cruzamentos próprios, 120 margens internas, 16 margens extremas e 120 determinantes triplos não nulos. O verificador `M10/verificadores/verificar_A10.py` passou no CI do projeto.\n\n---\n\n## Caso \\(M=11\\): máximo atingido\n\n**Resultado com construção exata e auditoria automatizada**\n\\[\\boxed{A_{11}=\\frac12,\\quad\\text{máximo atingido}.}\\]\n\nA cota superior usa os seis segmentos ímpares. A construção por onze retas-suporte, com offsets racionais, certifica os 45 cruzamentos próprios, 144 margens internas, 36 margens extremas e 165 determinantes triplos não nulos. O verificador `M11/verificadores/verificar_A11.py` passou no CI do projeto.\n\n---\n\n## Caso \\(M=12\\): supremo determinado, não atingido\\n\\n**Teorema demonstrado**\\n\\[\\boxed{A_{12}=\\frac12,\\qquad\\text{supremo não atingido}.}\\]\\n\\nOs seis segmentos ímpares dão a cota superior \\(A_{12}\\leq1/2\\). A família-limite com offsets racionais fornece a cota inferior. Para a não atingibilidade, a igualdade força \\(S_{11}\\) e \\(S_{12}\\) a terem a mesma reta-suporte. Ambos precisam cruzar propriamente \\(S_1,S_3,S_5,S_7,S_9\\); cada cruzamento ocorre no mesmo ponto único dessa reta, que teria de pertencer ao interior de ambos os segmentos consecutivos colineares. Isso contradiz a proibição de sobreposição colinear.\\n\\nDemonstração: `M12/obstrucao_nao_atingibilidade_um_meio.md`. Família e verificador: `M12/demonstracao_A12_supremo_um_meio_nao_atingido.md`.\n\n---\n\n## Resultado combinatório separado: número máximo de cruzamentos
+## Estado de revisão e integridade científica
 
-O número de pares não consecutivos é
-\[
-Q(M)=\binom M2-(M-1)
-=\frac{(M-1)(M-2)}2.
-\]
+- A demonstração está documentada no repositório, mas ainda não recebeu revisão matemática independente formal.
+- A auditoria bibliográfica é preliminar; não reivindicamos originalidade, novidade ou prioridade científica.
+- A CI é regressão computacional, não prova universal.
+- Resultados angulares, evidências numéricas e questões distintas são apresentados separadamente.
 
-Há uma construção explícita inteira, válida para todo \(M\geq3\), que faz todos esses pares se cruzarem propriamente em pontos distintos.
+## Materiais para avaliação
 
-Uma família de pontos de suporte é
-\[
-C_k=(k,k^2+\tfrac{k^3}{10M^3}),
-\qquad k=0,\ldots,M,
-\]
-visitados na ordem dos índices pares seguida dos ímpares.
-
-Após homotetia, as coordenadas são inteiras. A prova exclui concorrências triplas por determinantes.
-
-**Escopo:** este teorema é combinatório; não determina \(A_M\).
-
-<small>Prova: M3_M30_construcoes_maximas/demonstracao_geral_existencia_M_todo.md.</small>
-
-
----
-
-## Literatura relacionada e delimitação
-
-A literatura sobre cruzamentos em grafos geométricos oferece antecedentes importantes. Furry e Kleitman estudam o máximo de cruzamentos retilíneos em ciclos [@furry1977], enquanto Álvarez-Rebollar et al. tratam de famílias de grafos geométricos cruzantes e do máximo de cruzamentos em ciclos hamiltonianos sobre conjuntos de pontos [@alvarezrebollar2024].
-
-Fulek e Suk investigam famílias disjuntas de cruzamentos em grafos geométricos [@fulek2011]. Aichholzer et al. estudam famílias de segmentos mutuamente cruzantes em conjuntos planares de pontos [@aichholzer2022]. Pach, Rubin e Tardos obtêm famílias grandes de segmentos dois a dois cruzantes em conjuntos de pontos [@pach2021]. Mais recentemente, Sakai apresenta limites para o número de cruzamentos em ciclos hamiltonianos sobre conjuntos dados de pontos [@sakai2025].
-
-Eppstein, Goodrich e Strash investigam algoritmos para grafos geométricos com número sublinear de cruzamentos e técnicas relacionadas à planarização de cadeias poligonais auto-intersectantes [@eppstein2010].
-
-Esses trabalhos contextualizam o tema, mas **não resolvem diretamente** o problema aqui definido: uma única trajetória com ordem fixa dos segmentos, cruzamento próprio obrigatório entre todo par não consecutivo e maximização do menor seno angular.
-
-As referências identificadas até aqui não bastam para afirmar prioridade ou ineditismo. A revisão bibliográfica permanece aberta.
-
----
-
-## Referências bibliográficas
-
-As referências completas são geradas a partir do arquivo BibTeX compartilhado com o manuscrito: `artigos/referencias.bib`.
-
-# Referências
-
----
-
-## O que ainda não está concluído
-
-- A fórmula geral conjecturada Aₘ = sin(π/⌈M/2⌉) ainda requer fechamento da construção admissível e da não atingibilidade nos casos pertinentes.
-- Em M = 7, a cobertura global dos tipos de ordem e a classificação completa da geometria permanecem pendentes.
-- Em M = 8, \(A_8=\sqrt2/2\); o supremo está determinado e não é atingido.
-- Em M = 9, o máximo \(A_9=\sin36^\circ\) está demonstrado e atingido.
-- A revisão bibliográfica ainda não autoriza uma afirmação de ineditismo.
-
-A apresentação não transforma evidência numérica em teorema nem extrapola resultados particulares.
-
----
-
-## Síntese dos resultados apresentados
-
-**M = 4:** A₄ = 1; supremo não atingido — demonstrado.
-
-**M = 5:** A₅ = √3/2; máximo atingido — demonstrado.
-
-**M = 6:** A₆ = √3/2; supremo não atingido — prova e auditoria registradas.
-
-**M = 7:** classificação parcial de sinais na normalização estudada; resultado angular global em aberto.
-
-**M = 8:** \(A_8=\sqrt2/2\); supremo não atingido — demonstrado.
-
-**M = 9:** \(A_9=\sin36^\circ\); máximo atingido — demonstrado.
-
-**Todo M ≥ 3:** máximo combinatório \(Q(M)=(M−1)(M−2)/2\) — demonstrado.
-
----
-
-## Próximas etapas científicas
-
-1. Reproduzir as figuras diretamente das coordenadas exatas e dos verificadores.
-2. Executar os verificadores em checkout limpo e registrar ambiente, comando e saída.
-3. Consolidar a auditoria bibliográfica e a terminologia relacionada.
-4. Fechar as pendências globais de \(M=7\), especialmente a cobertura das normalizações e a classificação semialgébrica.
-5. Investigar se o limite superior de \(M=8\) pode ser aproximado por trajetórias admissíveis.
-6. Executar o verificador de \(M=9\) em checkout limpo e integrá-lo ao CI.
-7. Avançar nos demais casos sem extrapolar a fórmula conjecturada.
-
----
-
-## Encerramento
-
-O problema possui uma estrutura dupla:
-
-- **combinatória:** quantos cruzamentos próprios podem ser impostos simultaneamente;
-- **angular:** quão grande pode ser o menor seno entre direções não consecutivas.
-
-A primeira parte dispõe de uma construção geral para todo \(M\geq3\). A segunda já possui resultados demonstrados em casos específicos, mas sua teoria geral permanece em desenvolvimento.
-
-**A distinção entre o que foi provado, o que foi certificado computacionalmente e o que continua conjectural é central para a apresentação.**
-
-## Caso M=13: máximo atingido
-
-**Novo teorema com construção racional e verificador algébrico exato**
-
-\\[\\boxed{A_{13}=\\sin(\\pi/7),\\qquad\\text{máximo atingido}.}\\]
-
-A cota superior geral é \\(A_{13}\\leq\\sin(\\pi/7)\\). Para atingi-la, usamos treze retas-suporte com direções \\(\\theta_i=(i-1)\\pi/14\\) e offsets racionais. O verificador exato confirma 242 desigualdades estritas de incidência e 286 determinantes de triplas não nulos. Assim, todos os 66 pares não consecutivos se cruzam propriamente em pontos distintos, sem concorrência tripla. Os endpoints livres dos dois segmentos extremos são escolhidos além dos cruzamentos mais distantes.
-
-A construção e o certificado estão em M13/teorema_A13_sin_pi_7.md e M13/verificadores/verificar_A13_exato.py.
-
-**Correção metodológica:** a auditoria numérica anterior classificou incorretamente um LP ilimitado como inviável. O erro foi corrigido; a conclusão atual não depende do LP, mas da construção racional verificada em aritmética algébrica exata.
-
+- [Teorema geral e demonstração completa](teorema-geral.qmd)
+- [Caso M=8 — cota, construção e não atingibilidade](caso-M8.qmd)
+- [Resumo de pesquisa](artigos/estado-da-pesquisa.qmd)
+- [Índice detalhado, tabela por M e histórico](indice-detalhado.qmd)
+- [Repositório e arquivos-fonte](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/tree/integracao/quarto-publicacoes)
+- [Execução da CI Quarto](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/actions/runs/49106905498)

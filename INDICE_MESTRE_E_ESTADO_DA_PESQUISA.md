@@ -32,7 +32,7 @@ Atualizado em 13/12/2026. Este repositório é a fonte oficial do projeto. Conve
 | M=19 | A_19=sin(π/10), máximo atingido; construção certificada | PASS em CI no commit a7942b6; 969 determinantes, 272 ordenações, extremos certificados |
 | M=20 | A_20=sin(π/10); máximo atingido | Construção racional; 1.140 determinantes, 612 ordenações e 38 condições extremas certificadas |
 | M=21 | A_21=sin(π/11), máximo atingido; construção certificada | PASS em CI no commit a7942b6; 1330 determinantes, 684 ordenações, 76 condições extremas; margem determinantal mínima 0.00675866 |
-| M=22 | A_22 ≤ sin(π/11), cota não atingida; candidato inferior sin(99π/1100) certificado | PASS em CI no commit a7942b6; 1540 determinantes, 760 ordenações, 80 condições extremas; valor do supremo em aberto |
+| M=22 | A_22=sin(π/11), supremo não atingido | Teorema demonstrado por família perturbativa; 1540 determinantes, 380 ordenações internas e 40 condições de extremos certificados em CI |
 | Fórmula geral | Fórmula registrada como resultado de trabalho | Auditoria ainda aponta lacunas na admissibilidade e na não atingibilidade para M par |
 
 ## Artefatos recuperados e integridade

@@ -119,6 +119,20 @@ A página [Caso M=8](caso-M8.qmd) reúne a cota, a família, a tabela de dados r
 
 As figuras são vetoriais SVG. Os arquivos-fonte e verificadores correspondentes estão no repositório.
 
+## Visualização das construções
+
+![](figuras/tangentes_circulo.svg){fig-alt="Retas tangentes a um círculo de raio 3, com normais e pontos de contato." width=72%}
+
+A construção é organizada por suportes tangentes; a ordem angular das normais controla a posição dos cruzamentos nos segmentos finitos.
+
+## Comparação: máximo e supremo
+
+![](figuras/caso_impar_M5_atingido.svg){fig-alt="Construção M=5 com máximo atingido e seis cruzamentos próprios." width=78%}
+
+![](figuras/caso_par_M8_aproximante.svg){fig-alt="Família aproximante M=8 com 21 cruzamentos próprios." width=78%}
+
+Os diagramas, os gráficos $A_M$ e a tabela de notação/casos estão no [guia visual](guia-visual.qmd).
+
 ## Papel da computação
 
 A computação é usada para conferir identidades algébricas, determinantes, interioridade, não concorrência e regressões de construções específicas.

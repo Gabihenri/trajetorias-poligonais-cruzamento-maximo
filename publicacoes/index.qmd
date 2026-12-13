@@ -42,7 +42,7 @@ A demonstração está documentada, mas ainda não recebeu revisão matemática 
 
 A bibliografia e a comparação com trabalhos relacionados estão no [estudo completo](teorema-geral.qmd#sec-revisao) e na [auditoria bibliográfica preliminar](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md).
 
-## Fontes do projeto
+## Repositório e arquivos-fonte
 
 - [Repositório GitHub](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/tree/integracao/quarto-publicacoes)
 - [Teorema e demonstração em Markdown](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/TEOREMA_GERAL_VALOR_EXATO_A_M.md)

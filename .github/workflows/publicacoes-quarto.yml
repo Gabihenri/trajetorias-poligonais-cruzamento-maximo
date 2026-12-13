@@ -1,5 +1,9 @@
 name: Validar publicacoes Quarto
 
+concurrency:
+  group: publicacoes-quarto-${{ github.ref }}
+  cancel-in-progress: true
+
 on:
   push:
     branches:
@@ -14,6 +18,9 @@ on:
       - "M11/**"
       - "M12/**"
       - "INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md"
+      - "TEOREMA_GERAL_VALOR_EXATO_A_M.md"
+      - "README.md"
+      - "bibliografia/**"
       - ".github/workflows/publicacoes-quarto.yml"
   workflow_dispatch:
 

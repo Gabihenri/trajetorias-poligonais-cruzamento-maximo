@@ -35,7 +35,7 @@ Atualizado em 13/12/2026. Este repositório é a fonte oficial do projeto. Conve
 | M=22 | A_22=sin(π/11), supremo não atingido | Teorema demonstrado por família perturbativa; 1540 determinantes, 380 ordenações internas e 40 condições de extremos certificados em CI |
 | M=23 | A_23=sin(π/12), máximo atingido | Construção explícita certificada: 1771 determinantes, 840 ordenações internas e 84 condições extremas aprovadas em CI |
 | M=24 | A_24=sin(π/12), supremo não atingido | Família perturbativa certificada no limite: 2024 determinantes, 462 ordenações internas e 44 condições extremas aprovadas em CI |
-| M=25 | Cota superior A_25≤sin(π/13); valor exato em aberto | Direções equiespaçadas identificadas como candidatas; offsets e admissibilidade ainda não certificados; ver M25/estado_inicial_M25.md |
+| M=25 | A_25=sin(π/13), máximo atingido | Construção tangencial explícita: 25 suportes tangentes a círculo de raio 3; offsets alternados ±3; prova analítica e verificador racional em M25/ |
 | Fórmula geral | Fórmula registrada como resultado de trabalho | Auditoria ainda aponta lacunas na admissibilidade e na não atingibilidade para M par |
 
 ## Artefatos recuperados e integridade

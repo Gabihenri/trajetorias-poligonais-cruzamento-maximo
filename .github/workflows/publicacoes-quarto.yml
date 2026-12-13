@@ -98,8 +98,37 @@ jobs:
       - name: Gerar PDF estático do teorema geral
         run: quarto render publicacoes/teorema-geral.qmd --to typst
 
-      - name: Confirmar PDF do teorema no site renderizado
-        run: test -s publicacoes/_site/teorema-geral.pdf
+      - name: Confirmar PDF e bibliografia completa na extração de texto
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          test -s publicacoes/_site/teorema-geral.pdf
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+
+          pdf = Path("publicacoes/_site/teorema-geral.pdf")
+          text = subprocess.run(
+              ["pdftotext", "-layout", str(pdf), "-"],
+              check=True, capture_output=True, text=True
+          ).stdout
+          normalized = " ".join(text.split()).casefold()
+          required = [
+              "pammer", "didimo", "liotta", "arikushi",
+              "tóth", "dehkordi", "álvarez-rebollar",
+              "eppstein", "furry", "fulek", "aichholzer",
+              "sakai", "pach"
+          ]
+          missing = [name for name in required if name.casefold() not in normalized]
+          if missing:
+              raise SystemExit("Bibliografia ausente/incompleta no PDF: " + ", ".join(missing))
+          pages = [page.strip() for page in text.split("\\f") if page.strip()]
+          if not pages or "bibliografia" not in " ".join(pages[-2:]).casefold():
+              raise SystemExit("A seção Bibliografia não aparece nas páginas finais do PDF.")
+          if not any(name in pages[-1].casefold() for name in ["pammer", "didimo", "arikushi", "dehkordi", "sakai", "pach"]):
+              raise SystemExit("A última página não contém entradas bibliográficas.")
+          print(f"PDF validado: {len(pages)} páginas; {len(required)} autores/referências conferidos.")
+          PY
 
       - name: Guardar site renderizado para inspeção
         uses: actions/upload-artifact@v4

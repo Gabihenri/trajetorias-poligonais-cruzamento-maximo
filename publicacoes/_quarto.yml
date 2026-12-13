@@ -18,7 +18,7 @@ website:
       - href: artigos/estado-da-pesquisa.qmd
         text: Resumo
       - href: teorema-geral.qmd
-        text: Teorema geral
+        text: Estudo completo
       - href: guia-visual.qmd
         text: Guia visual
       - href: caso-M8.qmd

@@ -61,7 +61,10 @@ def trig(k, kind):
     if k > 10:
         z=trig(20-k,"cos"); return -z[1],-z[0]
     xl, xh = F(k,20)*PI[0], F(k,20)*PI[1]
-    return alternating_bounds(xh,"cos")[0], alternating_bounds(xl,"cos")[1]
+    # cos(x)=sin(pi/2-x) gives a valid alternating-series enclosure
+    # on the full reduced interval, unlike the direct cosine series.
+    ylo, yhi = PI[0]/2 - xh, PI[1]/2 - xl
+    return alternating_bounds(ylo,"sin")[0], alternating_bounds(yhi,"sin")[1]
 
 def crossing_parameter(i,j):
     # Parameter t on support i at its intersection with support j.

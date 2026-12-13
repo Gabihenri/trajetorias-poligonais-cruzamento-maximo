@@ -47,6 +47,6 @@ As direções dos segmentos são igualmente espaçadas por \(\pi/28\). Entre par
 - Verificador: M27/verificadores/verificar_M27_tangentes_circulo.py
 - Workflow: .github/workflows/verify-m27.yml
 
-Aguardando execução remota da CI para marcar a certificação automatizada.
+CI Python 3.13: PASS — execução 49065683748. O verificador confirmou as cotas racionais e os 25 resíduos não consecutivos.
 
 Nenhuma alteração em main.

@@ -51,6 +51,7 @@ def alternating_bounds(x, kind, n=18):
 @lru_cache(None)
 def trig(k, kind):
     k %= 40
+    if k == 10: return (F(1), F(1)) if kind == "sin" else (F(0), F(0))
     if kind == "sin":
         if k > 20:
             z=trig(40-k,"sin"); return -z[1],-z[0]

@@ -1,6 +1,7 @@
 ---
 title: "Guia visual — construções, gráficos e notação"
 subtitle: "Leitura geométrica do teorema geral e dos casos M=5 e M=8"
+author: "Leandro Sabino dos Santos"
 ---
 
 # Guia visual da pesquisa
@@ -171,3 +172,13 @@ A fórmula geral fornece a classificação de todos os casos abaixo. A coluna �
 ## 7. Limites científicos
 
 Os diagramas e gráficos são recursos explicativos derivados das construções e da fórmula demonstrada. Eles não substituem a demonstração das condições de admissibilidade. A demonstração ainda não recebeu revisão matemática independente formal. A auditoria bibliográfica permanece preliminar; não se reivindica originalidade, novidade ou prioridade científica. A CI verifica regressões computacionais finitas e não constitui prova universal.
+
+## Autoria e como citar
+
+**Autor:** Leandro Sabino dos Santos.
+
+**Citação sugerida:**
+
+> SANTOS, Leandro Sabino dos. *Trajetórias Poligonais de Cruzamento Máximo*. Publicação online, 13 dez. 2026. Disponível em: https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/. Acesso em: [inserir data de acesso].
+
+Identificação bibliográfica e metadados de citação: [CITATION.cff](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/CITATION.cff). A autoria identifica a responsabilidade pelo trabalho aqui documentado; não implica revisão matemática independente nem altera as ressalvas sobre prioridade e originalidade apresentadas nesta publicação.

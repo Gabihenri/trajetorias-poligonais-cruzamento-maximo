@@ -1,6 +1,7 @@
 ---
 title: "Trajetórias Poligonais de Cruzamento Máximo"
 subtitle: "Um estudo matemático: intuição, definições, teorema, demonstração e visualizações"
+author: "Leandro Sabino dos Santos"
 ---
 
 # Roteiro de leitura
@@ -47,3 +48,13 @@ A bibliografia e a comparação com trabalhos relacionados estão no [estudo com
 - [Repositório GitHub](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/tree/integracao/quarto-publicacoes)
 - [Teorema e demonstração em Markdown](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/TEOREMA_GERAL_VALOR_EXATO_A_M.md)
 - [Índice mestre](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md)
+
+## Autoria e como citar
+
+**Autor:** Leandro Sabino dos Santos.
+
+**Citação sugerida:**
+
+> SANTOS, Leandro Sabino dos. *Trajetórias Poligonais de Cruzamento Máximo*. Publicação online, 13 dez. 2026. Disponível em: https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/. Acesso em: [inserir data de acesso].
+
+Identificação bibliográfica e metadados de citação: [CITATION.cff](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/CITATION.cff). A autoria identifica a responsabilidade pelo trabalho aqui documentado; não implica revisão matemática independente nem altera as ressalvas sobre prioridade e originalidade apresentadas nesta publicação.

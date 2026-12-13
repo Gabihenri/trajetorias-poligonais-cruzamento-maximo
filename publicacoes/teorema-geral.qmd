@@ -645,10 +645,6 @@ A demonstração está documentada neste repositório, mas ainda não recebeu re
 
 A literatura citada trata problemas relacionados, mas com classes geométricas e objetivos que não devem ser confundidos com o presente enunciado. Pammer (2014) estuda *rotation systems*, desenhos bons e *path thrackles*, incluindo a existência de desenhos retilíneos de caminhos; não formula aqui a otimização do menor seno angular global sob a exigência simultânea de cruzamento próprio de todo par não consecutivo. Didimo e Liotta (2013) tratam *crossing-angle resolution* como critério de qualidade em desenhos de grafos, em contexto geral, sem impor que toda dupla de arestas não incidentes de um caminho se cruze propriamente. Arikushi e Tóth (2014) estudam o *crossing angle number* de grafos geométricos e padrões de ângulos de cruzamento, objetivo distinto do supremo do mínimo global nesta classe restrita. Dehkordi et al. (2013) estudam desenhos circulares com grandes ângulos de cruzamento, cuja restrição de representação também difere da classe de trajetórias poligonais aqui definida. Neste estudo, exige-se que **todo par de segmentos não consecutivos se cruze propriamente**, e otimiza-se **o menor ângulo global** entre esses pares. Essa comparação delimita hipóteses e objetivos; não reivindica prioridade, novidade ou ausência de resultados anteriores. A auditoria bibliográfica permanece preliminar.
 
-# Bibliografia
-
-::: {#refs}
-:::
 
 ## Nota de auditoria: cota $r\geq R/2$
 
@@ -675,3 +671,8 @@ A regressão também verifica numericamente a ordem de parâmetros na família p
 > SANTOS, Leandro Sabino dos. *Trajetórias Poligonais de Cruzamento Máximo*. Publicação online, 13 dez. 2026. Disponível em: https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/. Acesso em: [inserir data de acesso].
 
 Identificação bibliográfica e metadados de citação: [CITATION.cff](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/CITATION.cff). A autoria identifica a responsabilidade pelo trabalho aqui documentado; não implica revisão matemática independente nem altera as ressalvas sobre prioridade e originalidade apresentadas nesta publicação.
+
+# Bibliografia
+
+::: {#refs}
+:::

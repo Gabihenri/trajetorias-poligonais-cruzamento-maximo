@@ -49,7 +49,7 @@ A fórmula que antes estava registrada como conjectura foi demonstrada para todo
 \[
 A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
 \]
-A prova fornece uma construção tangencial explícita com offsets alternados \(+3,-3\): no caso ímpar, uma trajetória que atinge o máximo; no caso par, uma família admissível que se aproxima do supremo, acompanhada de prova de não atingibilidade. O argumento de admissibilidade é analítico e uniforme; a CI faz regressão da identidade inteira de resíduos usada na prova ímpar. CI Python 3.13: PASS (run 49066162210; n=2..10000).
+A prova fornece uma construção tangencial explícita com offsets alternados \(+3,-3\): no caso ímpar, uma trajetória que atinge o máximo; no caso par, uma família admissível que se aproxima do supremo, acompanhada de prova de não atingibilidade. O argumento de admissibilidade é analítico e uniforme; a CI faz regressão da identidade inteira de resíduos usada na prova ímpar. CI Python 3.13: PASS (run 49066543163; resíduos n=2..2000 e regressão numérica da família par n=2..60).
 
 - Teorema: TEOREMA_GERAL_VALOR_EXATO_A_M.md
 - Verificador de consistência algébrica: verificadores/verificar_lema_residuos_teorema_geral.py

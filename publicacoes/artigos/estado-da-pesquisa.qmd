@@ -11,6 +11,7 @@ keywords:
   - otimização angular
 lang: pt-BR
 bibliography: referencias.bib
+author: "Leandro Sabino dos Santos"
 ---
 
 *Versão de trabalho consolidada em 13/12/2026 para compartilhamento e revisão.*
@@ -108,3 +109,13 @@ A CI executa verificações computacionais finitas e regressões dos scripts ass
 ## Referências e contexto
 
 A relação com a literatura de path thrackles e crossing-angle resolution é discutida, sem alegação de prioridade, na [auditoria bibliográfica preliminar](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md). Essa auditoria inclui as referências e os links bibliográficos consultados.
+
+## Autoria e como citar
+
+**Autor:** Leandro Sabino dos Santos.
+
+**Citação sugerida:**
+
+> SANTOS, Leandro Sabino dos. *Trajetórias Poligonais de Cruzamento Máximo*. Publicação online, 13 dez. 2026. Disponível em: https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/. Acesso em: [inserir data de acesso].
+
+Identificação bibliográfica e metadados de citação: [CITATION.cff](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/CITATION.cff). A autoria identifica a responsabilidade pelo trabalho aqui documentado; não implica revisão matemática independente nem altera as ressalvas sobre prioridade e originalidade apresentadas nesta publicação.

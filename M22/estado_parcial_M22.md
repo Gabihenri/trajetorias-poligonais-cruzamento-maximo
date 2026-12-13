@@ -43,7 +43,7 @@ Logo \(\delta=0\): os conjuntos de direções ímpares e pares coincidem. Como d
 \[
 (S_1,S_2),(S_3,S_4),\ldots,(S_{21},S_{22}).
 \]
-Em particular, \(S_1\) e \(S_2\) têm a mesma reta-suporte. O segmento \(S_4\) deve cruzar propriamente ambos, pois os pares \((1,4)\) e \((2,4)\) são não consecutivos. Mas uma reta-suporte de \(S_4\) encontra a reta comum de \(S_1,S_2\) em no máximo um ponto. Os dois cruzamentos seriam coincidentes, contradizendo a exigência de pontos de cruzamento distintos.
+Em particular, \(S_1\) e \(S_2\) têm a mesma reta-suporte, pois são paralelos e compartilham o vértice \(P_1\). O segmento \(S_4\) deve cruzar propriamente ambos, pois os pares \((1,4)\) e \((2,4)\) são não consecutivos. Uma transversal à reta-suporte comum encontra-a em um único ponto; para cruzar propriamente os dois segmentos, esse ponto teria de pertencer simultaneamente aos interiores de \(S_1\) e \(S_2\). Isso é impossível: se os segmentos colineares adjacentes seguem em sentidos opostos a partir de \(P_1\), seus interiores são disjuntos; se seguem no mesmo sentido, há sobreposição colinear, proibida pela admissibilidade. Contradição.
 
 Portanto nenhuma trajetória admissível atinge \(\sin(\pi/11)\).
 

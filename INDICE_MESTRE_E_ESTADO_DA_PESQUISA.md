@@ -17,12 +17,12 @@ Atualizado em 13/12/2026. Este repositório é a fonte oficial do projeto. Conve
 | M=4 | A4=1; supremo não atingido | Demonstração e verificador em M4/ |
 | M=5 | A5=√3/2; atingido | Construção exata e verificador em M5/ |
 | M=6 | (A_6=\sqrt3/2); supremo não atingido | Prova construtiva por família interpolante admissível e transformação linear exata; ver M6/prova_A6_raiz3_sobre_2_por_transformacao_linear.md |
-| M=7 | Valor global ainda não estabelecido | 63 padrões de sinais e testemunhas na normalização geral estudada; seção simétrica separada com 1.024 assinaturas; cobertura global e componentes ainda em aberto |
+| M=7 | A_7=sin(π/4)=√2/2; máximo atingido | Corolário do teorema geral construtivo; os antigos estudos de câmaras permanecem como auditoria histórica, não como lacuna do valor angular |
 | M=8 | A_8=√2/2; supremo não atingido | Cota superior, família racional admissível aproximante e não atingibilidade demonstradas; ver M8/README.md e documentos centrais |
 | M=9 | \(A_9=\sin36^\circ\); máximo atingido | Construção por nove retas-suporte, 28 cruzamentos próprios distintos; ver M9/demonstracao_A9_sin36_atingido.md e M9/verificadores/verificar_A9.py |
 | M=10 | A_10=sin(π/5); máximo atingido | Construção exata e verificador aprovado no CI; atualização registrada em 11/12/2026 |
 | M=11 | A_11=1/2; máximo atingido | Construção exata e verificador aprovado no CI; atualização registrada em 11/12/2026 |
-| M=12 | A_12≤1/2; atingibilidade em aberto | Cota superior e família-limite documentadas; prova anterior de não atingibilidade retirada por falha lógica |
+| M=12 | A_12=1/2; supremo não atingido | Corolário do teorema geral construtivo; a antiga pendência de atingibilidade está resolvida pela prova geral |
 | M=13 | A_13=sin(π/7); máximo atingido | Construção exata com 242 desigualdades de incidência e 286 determinantes de triplas certificados |
 | M=14 | A_14=sin(π/7); máximo atingido | Construção exata com 288 desigualdades de incidência e 364 determinantes de triplas certificados |
 | M=15 | A_15=sin(π/8); máximo atingido | Construção racional com certificação intervalar de 338 ordenações e 455 determinantes |
@@ -39,7 +39,21 @@ Atualizado em 13/12/2026. Este repositório é a fonte oficial do projeto. Conve
 | M=26 | A_26=sin(π/13), supremo não atingido | Família tangencial perturbativa; prova geométrica de admissibilidade e não atingibilidade; CI Python 3.13 PASS (run 49065499579); ver M26/ |
 | M=27 | A_27=sin(π/14), máximo atingido | Construção tangencial explícita; prova analítica de admissibilidade; CI Python 3.13 PASS (run 49065683748); ver M27/ |
 | M=28 | A_28=sin(π/14), supremo não atingido | Família tangencial perturbativa; prova de admissibilidade e não atingibilidade; CI Python 3.13 PASS (run 49065797686); ver M28/ |
-| Fórmula geral | Fórmula registrada como resultado de trabalho | Auditoria ainda aponta lacunas na admissibilidade e na não atingibilidade para M par |
+| Fórmula geral | A_M=sin(π/ceil(M/2)) para todo M≥3 | Teorema geral demonstrado para paridade ímpar e par; máximo atingido se M ímpar e supremo não atingido se M par; ver TEOREMA_GERAL_VALOR_EXATO_A_M.md |
+
+## Resultado geral angular — atualização de 13/12/2026
+
+A fórmula que antes estava registrada como conjectura foi demonstrada para todo \(M\geq3\):
+\[
+A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).
+\]
+A prova fornece uma construção tangencial explícita com offsets alternados \(+3,-3\): no caso ímpar, uma trajetória que atinge o máximo; no caso par, uma família admissível que se aproxima do supremo, acompanhada de prova de não atingibilidade. O argumento de admissibilidade é analítico e uniforme; a CI apenas faz regressão da identidade inteira de resíduos usada na prova ímpar.
+
+- Teorema: TEOREMA_GERAL_VALOR_EXATO_A_M.md
+- Verificador de consistência algébrica: verificadores/verificar_lema_residuos_teorema_geral.py
+- Workflow: .github/workflows/verify-general-angle-theorem.yml
+
+Este resultado substitui, quanto ao funcional angular A_M, as antigas marcações de lacuna para M7, M12 e para os casos pares. Não altera as conclusões separadas sobre número máximo de cruzamentos, coordenadas inteiras ou outros funcionais.
 
 ## Artefatos recuperados e integridade
 

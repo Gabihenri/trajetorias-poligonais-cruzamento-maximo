@@ -20,17 +20,17 @@ Atualizado em 13/12/2026 — consolidação editorial do teorema geral. Este rep
 | M=7 | A_7=sin(π/4)=√2/2; máximo atingido | Corolário do teorema geral construtivo; os antigos estudos de câmaras permanecem como auditoria histórica, não como lacuna do valor angular |
 | M=8 | A_8=√2/2; supremo não atingido | Cota superior, família racional admissível aproximante e não atingibilidade demonstradas; ver M8/README.md e documentos centrais |
 | M=9 | \(A_9=\sin36^\circ\); máximo atingido | Construção por nove retas-suporte, 28 cruzamentos próprios distintos; ver M9/demonstracao_A9_sin36_atingido.md e M9/verificadores/verificar_A9.py |
-| M=10 | A_10=sin(π/5); supremo não atingido | Construção exata e verificador aprovado no CI; atualização registrada em 11/12/2026 |
+| M=10 | A_10=sin(π/5); supremo não atingido | Teorema geral; construção igualmente espaçada antiga tem funcional sin(π/10), não atinge o supremo; certificado geométrico preservado como histórico |
 | M=11 | A_11=1/2; máximo atingido | Construção exata e verificador aprovado no CI; atualização registrada em 11/12/2026 |
 | M=12 | A_12=1/2; supremo não atingido | Corolário do teorema geral construtivo; a antiga pendência de atingibilidade está resolvida pela prova geral |
 | M=13 | A_13=sin(π/7); máximo atingido | Construção exata com 242 desigualdades de incidência e 286 determinantes de triplas certificados |
-| M=14 | A_14=sin(π/7); supremo não atingido | Construção exata com 288 desigualdades de incidência e 364 determinantes de triplas certificados |
+| M=14 | A_14=sin(π/7); supremo não atingido | Teorema geral; a construção igualmente espaçada histórica tem funcional sin(π/14); certificados geométricos não provam atingibilidade |
 | M=15 | A_15=sin(π/8); máximo atingido | Construção racional com certificação intervalar de 338 ordenações e 455 determinantes |
-| M=16 | A_16=sin(π/8); supremo não atingido | Construção exata; 560 determinantes e 210 condições de ordenação/extremos certificados |
+| M=16 | A_16=sin(π/8); supremo não atingido | Teorema geral; testemunha igualmente espaçada histórica tem funcional sin(π/16); certificados geométricos não provam atingibilidade |
 | M=17 | A_17=sin(π/9); máximo atingido | Construção racional; 680 determinantes, 210 ordenações e 62 condições extremas certificados independentemente |
-| M=18 | A_18=sin(π/9); supremo não atingido | Construção racional com certificação intervalar independente; reprodução direta do script ainda a registrar |
+| M=18 | A_18=sin(π/9); supremo não atingido | Teorema geral; construção igualmente espaçada histórica tem funcional sin(π/18); ver corrigendum no relatório M18 |
 | M=19 | A_19=sin(π/10), máximo atingido; construção certificada | PASS em CI no commit a7942b6; 969 determinantes, 272 ordenações, extremos certificados |
-| M=20 | A_20=sin(π/10); supremo não atingido | Construção racional; 1.140 determinantes, 612 ordenações e 38 condições extremas certificadas |
+| M=20 | A_20=sin(π/10); supremo não atingido | Teorema geral; construção igualmente espaçada histórica tem funcional sin(π/20); certificados geométricos não provam atingibilidade |
 | M=21 | A_21=sin(π/11), máximo atingido; construção certificada | PASS em CI no commit a7942b6; 1330 determinantes, 684 ordenações, 76 condições extremas; margem determinantal mínima 0.00675866 |
 | M=22 | A_22=sin(π/11), supremo não atingido | Teorema demonstrado por família perturbativa; 1540 determinantes, 380 ordenações internas e 40 condições de extremos certificados em CI |
 | M=23 | A_23=sin(π/12), máximo atingido | Construção explícita certificada: 1771 determinantes, 840 ordenações internas e 84 condições extremas aprovadas em CI |
@@ -546,3 +546,12 @@ Artefatos:
 - `M20/auditoria_certificacao_intervalar_racional_2026-12-12.md`
 
 Ressalva: a implementação equivalente foi executada nesta sessão; o arquivo versionado ainda deve passar por execução direta em ambiente limpo. `main` intacta.
+
+
+## Retificação de consistência — 13/12/2026
+
+A tabela de estado por caso e a seção “Resultado geral angular” acima são a referência vigente para o funcional \(A_M\). As atualizações datadas e append-only abaixo preservam o histórico de investigação; quando contiverem afirmações incompatíveis com o teorema geral, devem ser lidas como registros de hipóteses anteriores, não como estado atual.
+
+Em particular, as antigas alegações de que as construções igualmente espaçadas para M=10, 14, 16, 18 e 20 atingiam a cota superior estavam erradas. Para \(M=2n\), a sequência \(\theta_i=(i-1)\pi/(2n)\) tem um par não consecutivo de extremidades \((S_1,S_M)\) cuja distância projetiva é \(\pi/(2n)\), e não \(\pi/n\). Assim, as configurações certificadas podem preservar valor como realizações geométricas e certificados de admissibilidade, mas não atingem \(A_M=\sin(\pi/n)\). As correções individuais estão registradas nos documentos M10, M14, M16, M18 e M20.
+
+**Limites de validação:** o teorema está demonstrado nos documentos internos do projeto, mas ainda não recebeu revisão matemática independente formal. A auditoria bibliográfica permanece preliminar; não se reivindicam originalidade, novidade ou prioridade científica. A CI verifica regressões computacionais finitas dos scripts codificados e não substitui a prova analítica, revisão independente ou auditoria bibliográfica.

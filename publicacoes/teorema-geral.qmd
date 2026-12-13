@@ -40,14 +40,16 @@ Denotamos por $\mathcal C_M$ a classe dessas trajetórias. A palavra “propriam
 
 Seja $\theta_i$ a direção de $S_i$, considerada módulo $\pi$. Definimos
 
-$$
+<div class="math display">
+\\[
 
 a(P)=\min_{\substack{1\leq i<j\leq M\\ j-i\geq2}}
 \left|\sin(\theta_i-\theta_j)\right|,
 \qquad
 A_M=\sup_{P\in\mathcal C_M}a(P).
 
-$$
+\\]
+</div>
 
 Assim, $a(P)$ mede o menor seno do ângulo agudo entre direções de segmentos não consecutivos, e $A_M$ é o melhor limite superior possível dentro da classe admissível.
 
@@ -76,12 +78,14 @@ A tabela expandida, com distância projetiva e outras convenções, está no [gu
 
 **Hipóteses.** Seja $M\geq3$ um inteiro. Considere exatamente a classe $\mathcal C_M$ definida em [Definição 1](#def-admissible), e o funcional $a(P)$ de [Definição 2](#def-functional). Escreva $n=\lceil M/2\rceil$. Então
 
-$$
+<div class="math display">
+\\[
 
 \boxed{A_M=\sin\left(\frac{\pi}{n}\right)
 =\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).}
 
-$$
+\\]
+</div>
 
 Além disso:
 - se $M$ é ímpar, o máximo é atingido;
@@ -119,39 +123,47 @@ A demonstração completa a seguir transforma essa intuição em desigualdades e
 
 **Demonstração.** As direções dos segmentos são pontos no círculo projetivo $\mathbb{RP}^1$, de comprimento angular $\pi$. Em uma trajetória admissível, quaisquer dois segmentos não consecutivos se cruzam propriamente; portanto suas direções não podem ser paralelas. Em particular, os $n=\lceil M/2\rceil$ segmentos ímpares
 
-$$
+<div class="math display">
+\\[
 
 S_1,S_3,S_5,\ldots
 
-$$
+\\]
+</div>
 
 têm direções distintas, pois são dois a dois não consecutivos.
 
 Ordene essas $n$ direções no círculo projetivo e denote por $g$ a menor das $n$ lacunas cíclicas. Como elas somam $\pi$,
 
-$$
+<div class="math display">
+\\[
 
 g\leq\frac{\pi}{n}\leq\frac{\pi}{2}.
 
-$$
+\\]
+</div>
 
 Os extremos da lacuna $g$ correspondem a dois segmentos ímpares distintos, portanto não consecutivos. A lacuna menor é precisamente a distância projetiva entre essas duas direções; assim,
 
-$$
+<div class="math display">
+\\[
 
 \left|\sin(\theta_i-\theta_j)\right|=\sin g
 \leq\sin\left(\frac{\pi}{n}\right),
 
-$$
+\\]
+</div>
 
 onde usamos que o seno é crescente em $[0,\pi/2]$. Como esse par integra o mínimo que define $a(P)$, segue que $a(P)\leq\sin(\pi/n)$.
 Assim,
 
-$$
+<div class="math display">
+\\[
 
 \boxed{A_M\leq\sin(\pi/n).}
 
-$$
+\\]
+</div>
 
 ### Lema 2 — geometria das tangentes {#lem-tangents}
 
@@ -159,49 +171,59 @@ $$
 
 Considere uma sequência de ângulos $\theta_i$ e offsets $c_i=3(-1)^{i-1}$. Defina os suportes
 
-$$
+<div class="math display">
+\\[
 
 L_i:\quad-\sin\theta_i\,x+\cos\theta_i\,y=c_i.
 
-$$
+\\]
+</div>
 
 Ponha
 
-$$
+<div class="math display">
+\\[
 
 N_i=(-1)^{i-1}(-\sin\theta_i,\cos\theta_i),\qquad
 V_i=(-1)^i(\cos\theta_i,\sin\theta_i).
 
-$$
+\\]
+</div>
 
 Então
 
-$$
+<div class="math display">
+\\[
 
 L_i:\quad N_i\cdot(x,y)=3,\qquad
 X_i(\tau)=3N_i+\tau V_i.
 
-$$
+\\]
+</div>
 
 O vetor $V_i$ é a rotação positiva de $90^\circ$ de $N_i$. Todos os suportes são tangentes ao círculo de centro na origem e raio 3.
 
 Se $\Delta\in(-\pi,\pi)$ é a diferença angular principal entre as normais $N_i,N_j$, então
 
-$$
+<div class="math display">
+\\[
 
 N_j=\cos\Delta\,N_i+\sin\Delta\,V_i.
 
-$$
+\\]
+</div>
 
 Substituindo $X_i(\tau)$ na equação $N_j\cdot(x,y)=3$, obtemos
 
-$$
+<div class="math display">
+\\[
 
 3\cos\Delta+\tau\sin\Delta=3,
 \qquad
 \boxed{\tau_{ij}=3\tan(\Delta/2).}
 
-$$
+\\]
+</div>
 
 A função $\Delta\mapsto3\tan(\Delta/2)$ é estritamente crescente em $(-\pi,\pi)$. Logo a ordem angular das normais determina a ordem dos pontos de interseção em cada suporte.
 
@@ -213,58 +235,71 @@ Três tangentes distintas a um círculo não podem ser concorrentes. De fato, po
 
 Seja $M=2n-1$, com $n\geq2$, e ponha $D=2n=M+1$. Escolha
 
-$$
+<div class="math display">
+\\[
 
 \theta_i=(i-1)\frac{\pi}{D},\qquad
 c_i=3(-1)^{i-1},\qquad i=1,\ldots,D-1.
 
-$$
+\\]
+</div>
 
 Use os suportes e a parametrização do [Lema geométrico das tangentes](#lem-tangents). Defina
 
-$$
+<div class="math display">
+\\[
 
 R=4\cot\left(\frac{\pi}{D}\right),
 
-$$
+\\]
+</div>
 
-$$
+<div class="math display">
+\\[
 
 P_i=L_i\cap L_{i+1}\quad(1\leq i\leq D-2),
 \qquad
 P_0=X_1(R),\quad P_{D-1}=X_{D-1}(-R).
 
-$$
+\\]
+</div>
 
 #### Todos os cruzamentos não consecutivos ficam nos segmentos
 
 O ângulo da normal $N_i$ é
 
-$$
+<div class="math display">
+\\[
 
 \phi_i=\frac{\pi}{2}+(i-1)\frac{(D+1)\pi}{D}.
 
-$$
+\\]
+</div>
 
 Para $m=j-i$, a diferença angular é $(D+1)m\pi/D$. Seja $r_m$ o representante assinado de $(D+1)m$ módulo $2D$, escolhido em $[-D,D]$. O parâmetro da interseção é
 
-$$
+<div class="math display">
+\\[
 
 \tau_{ij}=3\tan\left(\frac{r_m\pi}{2D}\right).
 
-$$
+\\]
+</div>
 
 Para $m=1$, $r_m=1-D$; para $m=-1$, $r_m=D-1$. Portanto os dois vértices adjacentes de cada suporte interno têm parâmetros
 
-$$
+<div class="math display">
+\\[
 
 \pm3\cot\left(\frac{\pi}{2D}\right).
 
-$$
+\\]
+</div>
 
 Para $2\leq |m|\leq D-2$, a identidade de resíduos é:
 
-$$
+<div class="math display">
+\\[
 
 r_m=
 \begin{cases}
@@ -273,26 +308,31 @@ m-D,&m\text{ ímpar},
 \end{cases}
 \quad(m>0),
 
-$$
+\\]
+</div>
 
 e $r_{-m}=-r_m$. Consequentemente $|r_m|\leq D-2$, e
 
-$$
+<div class="math display">
+\\[
 
 |\tau_{ij}|
 \leq3\tan\left(\frac{(D-2)\pi}{2D}\right)
 =3\cot\left(\frac{\pi}{D}\right).
 
-$$
+\\]
+</div>
 
 Como
 
-$$
+<div class="math display">
+\\[
 
 \cot\left(\frac{\pi}{2D}\right)>
 \cot\left(\frac{\pi}{D}\right),
 
-$$
+\\]
+</div>
 
 todos os cruzamentos não consecutivos ficam estritamente entre os parâmetros dos dois vértices adjacentes em cada suporte interno.
 
@@ -304,36 +344,44 @@ Não há paralelismo: $D$ não divide $m$ para $1\leq|m|\leq D-2$, e $\gcd(D+1,D
 
 As direções são $\theta_i=(i-1)\pi/(2n)$, módulo $\pi$. Para $m=|j-i|$, a distância angular projetiva é
 
-$$
+<div class="math display">
+\\[
 
 d_{ij}=\frac{\pi}{2n}\min(m,2n-m).
 
-$$
+\\]
+</div>
 
 Para pares não consecutivos, $2\leq m\leq2n-2$, e portanto
 
-$$
+<div class="math display">
+\\[
 
 \frac{\pi}{n}\leq d_{ij}
 =\frac{\pi}{2n}\min(m,2n-m)\leq\frac{\pi}{2}.
 
-$$
+\\]
+</div>
 
 No intervalo $[\pi/n,\pi/2]$ o seno é crescente; o menor valor ocorre para $m=2$ (ou $m=2n-2$), quando $d_{ij}=\pi/n$. Assim a construção satisfaz
 
-$$
+<div class="math display">
+\\[
 
 a(P)=\sin(\pi/n).
 
-$$
+\\]
+</div>
 
 Junto à cota superior,
 
-$$
+<div class="math display">
+\\[
 
 \boxed{A_{2n-1}=\sin(\pi/n),}
 
-$$
+\\]
+</div>
 
 e o máximo é atingido.
 
@@ -343,45 +391,54 @@ e o máximo é atingido.
 
 Seja $M=2n$, $n\geq2$, e ponha $h=\pi/n$. Para $k=0,\ldots,n-1$, escolha
 
-$$
+<div class="math display">
+\\[
 
 \theta_{2k+1}=kh,\qquad
 \theta_{2k+2}=kh+\varepsilon,
 \qquad 0<\varepsilon<h,
 
-$$
+\\]
+</div>
 
 com os mesmos offsets $c_i=3(-1)^{i-1}$. Defina
 
-$$
+<div class="math display">
+\\[
 
 R=4\cot(h/2).
 
-$$
+\\]
+</div>
 
 Os vértices internos são $P_i=L_i\cap L_{i+1}$, e os extremos são
 
-$$
+<div class="math display">
+\\[
 
 P_0=X_1(R),\qquad P_{2n}=X_{2n}(-R).
 
-$$
+\\]
+</div>
 
 #### Admissibilidade para todo $0<\varepsilon<h$
 
 Escreva $A_k=L_{2k+1}$ e $B_k=L_{2k+2}$. Módulo $\pi$, as normais aparecem na ordem estrita
 
-$$
+<div class="math display">
+\\[
 
 A_0,B_0,A_1,B_1,\ldots,A_{n-1},B_{n-1}.
 
-$$
+\\]
+</div>
 
 Logo não há suportes paralelos. Pelo Lema 2, não há concorrências triplas.
 
 Para um suporte interno $A_k$, $1\leq k\leq n-1$, escreva os ângulos orientados das normais como
 
-$$
+<div class="math display">
+\\[
 
 \alpha_j=\frac{\pi}{2}+jh
 \quad\text{para }A_j,
@@ -389,29 +446,35 @@ $$
 \beta_j=-\frac{\pi}{2}+jh+\varepsilon
 \quad\text{para }B_j.
 
-$$
+\\]
+</div>
 
 Tomando diferenças principais módulo $2\pi$ na faixa $(-\pi,\pi)$, as duas normais dos suportes adjacentes dão
 
-$$
+<div class="math display">
+\\[
 
 \Delta(A_k,B_k)=-\pi+\varepsilon,
 \qquad
 \Delta(A_k,B_{k-1})=\pi-h+\varepsilon.
 
-$$
+\\]
+</div>
 
 Para as demais normais, temos
 
-$$
+<div class="math display">
+\\[
 
 \Delta(A_k,A_j)=(j-k)h\quad(j\ne k),
 
-$$
+\\]
+</div>
 
 e
 
-$$
+<div class="math display">
+\\[
 
 \Delta(A_k,B_j)=
 \begin{cases}
@@ -419,31 +482,37 @@ $$
 \pi-(k-j)h+\varepsilon,&j\leq k-2.
 \end{cases}
 
-$$
+\\]
+</div>
 
 Todas essas diferenças ficam estritamente entre $-\pi+\varepsilon$ e $\pi-h+\varepsilon$. Isso também se vê diretamente da ordem circular: depois de retirar $B_k$ e $B_{k-1}$, os demais ângulos estão no arco aberto entre eles. Pela monotonicidade de $3\tan(\Delta/2)$, todos os cruzamentos não consecutivos ficam estritamente entre os dois vértices do segmento.
 
 Para um suporte interno $B_k$, $0\leq k\leq n-2$, as normais adjacentes são $A_k$ e $A_{k+1}$, com
 
-$$
+<div class="math display">
+\\[
 
 \Delta(B_k,A_k)=\pi-\varepsilon,
 \qquad
 \Delta(B_k,A_{k+1})=-\pi+h-\varepsilon.
 
-$$
+\\]
+</div>
 
 Para as demais normais,
 
-$$
+<div class="math display">
+\\[
 
 \Delta(B_k,B_j)=(j-k)h\quad(j\ne k),
 
-$$
+\\]
+</div>
 
 e
 
-$$
+<div class="math display">
+\\[
 
 \Delta(B_k,A_j)=
 \begin{cases}
@@ -451,48 +520,57 @@ $$
 -\pi+(j-k)h-\varepsilon,&j\geq k+2.
 \end{cases}
 
-$$
+\\]
+</div>
 
 Todas essas diferenças ficam estritamente entre $-\pi+h-\varepsilon$ e $\pi-\varepsilon$. Portanto as outras normais estão no arco aberto determinado pelos suportes adjacentes; pela monotonicidade de $3\tan(\Delta/2)$, todos os cruzamentos não consecutivos ficam estritamente entre os dois vértices do segmento.
 
 No suporte terminal $A_0$, o vértice com $B_0$ é o extremo angular inferior. Todas as outras normais ficam entre $-\pi+\varepsilon$ e $\pi-h$, de modo que os cruzamentos não consecutivos têm parâmetros no intervalo
 
-$$
+<div class="math display">
+\\[
 
 \left(-3\cot(\varepsilon/2),\;3\cot(h/2)\right].
 
-$$
+\\]
+</div>
 
 O extremo livre está em $+R$, com $R=4\cot(h/2)>3\cot(h/2)$.
 
 No suporte terminal $B_{n-1}$, o vértice com $A_{n-1}$ é o extremo angular superior. Para os outros suportes, as diferenças principais são
 
-$$
+<div class="math display">
+\\[
 
 \Delta(B_{n-1},B_j)=(j-n+1)h\quad(0\leq j\leq n-2),
 
-$$
+\\]
+</div>
 
 e
 
-$$
+<div class="math display">
+\\[
 
 \Delta(B_{n-1},A_j)=
 \begin{cases}
 \pi-(n-1-j)h-\varepsilon,&0\leq j\leq n-2.
 \end{cases}
 
-$$
+\\]
+</div>
 
 Entre os suportes não consecutivos, o menor parâmetro ocorre em $B_0$, para o qual
 
-$$
+<div class="math display">
+\\[
 
 \Delta(B_{n-1},B_0)=-(n-1)h=-\pi+h,
 \qquad
 \tau_{B_{n-1},B_0}=-3\cot(h/2).
 
-$$
+\\]
+</div>
 
 Todas as demais diferenças principais são maiores que $-\pi+h$ e menores que a diferença correspondente ao vértice adjacente $A_{n-1}$. Pela monotonicidade de $3\tan(\Delta/2)$, os parâmetros dos cruzamentos não consecutivos são, portanto, maiores ou iguais a $-3\cot(h/2)>-R$ e menores que o parâmetro desse vértice. O extremo livre está em $-R$.
 
@@ -502,29 +580,35 @@ Portanto todos os cruzamentos não consecutivos ficam estritamente no interior d
 
 No círculo projetivo, as direções aparecem na ordem
 
-$$
+<div class="math display">
+\\[
 
 A_0,B_0,A_1,B_1,\ldots,A_{n-1},B_{n-1}.
 
-$$
+\\]
+</div>
 
 As lacunas alternam entre $\varepsilon$ e $h-\varepsilon$. Todas as lacunas, exceto a última, ligam direções de segmentos consecutivos na cadeia. A lacuna de tamanho $h-\varepsilon$ entre $B_{n-1}$ e $A_0$ liga $S_{2n}$ a $S_1$, que são não consecutivos.
 
 Considere as duas direções de qualquer par não vizinho na ordem circular. Existem dois arcos que as ligam no círculo projetivo. Cada um desses arcos contém pelo menos duas lacunas consecutivas; como as lacunas alternam entre $\varepsilon$ e $h-\varepsilon$, a soma de quaisquer duas consecutivas é $h$. Logo ambos os arcos têm comprimento pelo menos $h$, e a distância projetiva desse par é pelo menos $h$. Os únicos pares vizinhos na ordem circular que não correspondem a segmentos consecutivos da cadeia são $B_{n-1},A_0$; a lacuna entre eles mede $h-\varepsilon$. Os demais pares vizinhos correspondem a pares consecutivos e não entram na definição de $a(P)$. Portanto, a menor distância projetiva entre direções de segmentos não consecutivos é exatamente $h-\varepsilon$. Como $0<h-\varepsilon<h\leq\pi/2$, segue que
 
-$$
+<div class="math display">
+\\[
 
 a(P_\varepsilon)=\sin(h-\varepsilon).
 
-$$
+\\]
+</div>
 
 Fazendo $\varepsilon\to0^+$, obtemos $A_{2n}\geq\sin h$. Com a cota superior,
 
-$$
+<div class="math display">
+\\[
 
 \boxed{A_{2n}=\sin(\pi/n).}
 
-$$
+\\]
+</div>
 
 #### Não atingibilidade
 
@@ -532,22 +616,26 @@ Suponha que uma trajetória admissível com $2n$ segmentos atinja $a(P)=\sin h$.
 
 Se $0<\delta<h$, os vizinhos ímpar-par na ordem circular formam exatamente os $2n$ pares distintos
 
-$$
+<div class="math display">
+\\[
 
 (O_k,E_k),\qquad(E_k,O_{k+1}),
 \quad k=0,\ldots,n-1,
 
-$$
+\\]
+</div>
 
 com os índices de $O_k$ tomados módulo $n$. Suas separações angulares são, respectivamente, $\delta$ e $h-\delta$, ambas estritamente menores que $h$. Na cadeia de índices $S_1,\ldots,S_{2n}$ há somente $2n-1$ pares consecutivos. Como os $2n$ pares acima são distintos, pelo menos um deles corresponde a segmentos não consecutivos; isso contradiz $a(P)=\sin h$.
 
 Resta a fase coincidente $\delta=0$. Nesse caso cada direção ocorre em um segmento ímpar e em um par. Para não haver segmentos não consecutivos paralelos, cada par coincidente precisa ser adjacente. O único emparelhamento perfeito do caminho de $2n$ índices é
 
-$$
+<div class="math display">
+\\[
 
 (S_1,S_2),(S_3,S_4),\ldots,(S_{2n-1},S_{2n}).
 
-$$
+\\]
+</div>
 
 Em particular, $S_1,S_2$ são colineares e adjacentes. O segmento $S_4$ teria de cruzar propriamente ambos, pois é não consecutivo a $S_1$ e $S_2$. Uma reta transversal encontra a reta-suporte comum em um único ponto; não pode cruzar propriamente os interiores dos dois segmentos colineares adjacentes em pontos distintos. Se os interiores forem disjuntos, isso é impossível; se houver sobreposição, a admissibilidade é violada. Contradição.
 
@@ -575,11 +663,13 @@ Neste caso $n=4$ e $A_8=\sqrt2/2$, mas o valor é supremo não atingido. A figur
 
 Para todo $M\geq3$, com $n=\lceil M/2\rceil$,
 
-$$
+<div class="math display">
+\\[
 
 \boxed{A_M=\sin\left(\frac{\pi}{\lceil M/2\rceil}\right).}
 
-$$
+\\]
+</div>
 
 O máximo é atingido quando $M$ é ímpar; quando $M$ é par, o valor é apenas um supremo.
 

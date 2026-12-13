@@ -6,9 +6,9 @@ subtitle: "Cota superior, construção racional e prova de não atingibilidade"
 # Caso M=8 — documentação matemática consolidada
 
 O resultado é
-\[
+$$
 \boxed{A_8=\frac{\sqrt2}{2},\qquad\text{supremo não atingido}.}
-\]
+$$
 
 O caso está fechado por três componentes: cota superior e rigidez, família racional admissível aproximante, e prova de não atingibilidade. Os certificados computacionais verificam predicados algébricos finitos da família; não substituem os argumentos geométricos.
 
@@ -20,41 +20,41 @@ O caso está fechado por três componentes: cota superior e rigidez, família ra
 ## 1. Funcional e distância projetiva
 
 Para oito segmentos, seja
-\[
+$$
 a(P)=\min_{1\le i<j\le8,\ j-i\ge2}|\sin(\theta_i-\theta_j)|.
-\]
+$$
 Use
-\[
+$$
 d_\pi(\theta_i,\theta_j)=\min_{k\in\mathbb Z}|\theta_i-\theta_j-k\pi|\in[0,\pi/2].
-\]
-Defina \(\alpha=\arcsin(a(P))\). Toda dupla não consecutiva satisfaz \(d_\pi\ge\alpha\).
+$$
+Defina $\alpha=\arcsin(a(P))$. Toda dupla não consecutiva satisfaz $d_\pi\ge\alpha$.
 
 ## 2. Cota superior por paridade
 
-Os quatro segmentos ímpares \(S_1,S_3,S_5,S_7\) são dois a dois não consecutivos. Suas quatro direções distintas no círculo projetivo de comprimento angular \(\pi\) têm quatro gaps cíclicos, cada um com tamanho pelo menos \(\alpha\). Como a soma é \(\pi\), temos \(4\alpha\le\pi\). Portanto
-\[
+Os quatro segmentos ímpares $S_1,S_3,S_5,S_7$ são dois a dois não consecutivos. Suas quatro direções distintas no círculo projetivo de comprimento angular $\pi$ têm quatro gaps cíclicos, cada um com tamanho pelo menos $\alpha$. Como a soma é $\pi$, temos $4\alpha\le\pi$. Portanto
+$$
 \boxed{A_8\le\sin(\pi/4)=\frac{\sqrt2}{2}.}
-\]
+$$
 O mesmo argumento vale para os quatro segmentos pares.
 
 ## 3. Rigidez necessária na igualdade
 
-Se \(a(P)=\sqrt2/2\), então \(\alpha=\pi/4\). Os quatro gaps das direções ímpares precisam ser todos iguais a \(\pi/4\). A mesma conclusão vale para as direções pares. As restrições cruzadas forçam, a menos de rotação e reflexão,
-\[
+Se $a(P)=\sqrt2/2$, então $\alpha=\pi/4$. Os quatro gaps das direções ímpares precisam ser todos iguais a $\pi/4$. A mesma conclusão vale para as direções pares. As restrições cruzadas forçam, a menos de rotação e reflexão,
+$$
 (\theta_1,\ldots,\theta_8)
 \equiv(0,0,\pi/4,\pi/4,\pi/2,\pi/2,3\pi/4,3\pi/4)\pmod\pi.
-\]
+$$
 Assim, cada classe direcional aparece em um par consecutivo.
 
 Esta rigidez é uma condição necessária; a contradição com a admissibilidade é demonstrada no documento de não atingibilidade.
 
 ## 4. Fechamento do caso M=8
 
-A cota inferior é fornecida pela família racional admissível descrita em [construção racional completa](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/M8/construcao_limite_A8_raiz2_sobre_2_nao_atingido.md), cujo funcional tende a \(\sqrt2/2\). A não atingibilidade é provada em [prova de não atingibilidade](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/M8/nao_atingibilidade_limite_sqrt2_2.md). Em conjunto,
-\[
+A cota inferior é fornecida pela família racional admissível descrita em [construção racional completa](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/M8/construcao_limite_A8_raiz2_sobre_2_nao_atingido.md), cujo funcional tende a $\sqrt2/2$. A não atingibilidade é provada em [prova de não atingibilidade](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/M8/nao_atingibilidade_limite_sqrt2_2.md). Em conjunto,
+$$
 \boxed{A_8=\frac{\sqrt2}{2},\qquad\text{o supremo não é atingido}.}
-\]
-O resultado também segue do teorema geral, pois \(\lceil8/2\rceil=4\).
+$$
+O resultado também segue do teorema geral, pois $\lceil8/2\rceil=4$.
 
 A família e o verificador simbólico são evidência reprodutível das condições algébricas codificadas; não substituem a prova analítica nem constituem revisão matemática independente.
 
@@ -65,22 +65,22 @@ A família e o verificador simbólico são evidência reprodutível das condiç�
 ## Teorema
 
 Para trajetórias poligonais admissíveis com oito segmentos, vale:
-\[
+$$
 \boxed{A_8=\frac{\sqrt2}{2},\qquad
 \text{o supremo não é atingido}.}
-\]
+$$
 
 A cota superior e a não atingibilidade já haviam sido demonstradas na investigação anterior. Este documento fecha a cota inferior por uma família explícita, com certificado simbólico de todas as condições de admissibilidade.
 
 ## Família racional
 
 Defina:
-\[
+$$
 P_i(\varepsilon)=P_i^*+\varepsilon U_i,
 \qquad 0<\varepsilon<\varepsilon_0,
-\]
+$$
 com
-\[
+$$
 \begin{array}{c|c|c}
 i&P_i^*&U_i\\\hline
 0&(1,0)&(0,0)\\
@@ -93,33 +93,33 @@ i&P_i^*&U_i\\\hline
 7&(1,-1)&(59073/125000,\ -900847/10^6)\\
 8&(-1,1)&(1226553/10^6,\ 348117/500000)
 \end{array}
-\]
+$$
 
 O esqueleto-limite tem as quatro classes de direções:
-\[
+$$
 (0,0,\pi/4,\pi/4,\pi/2,\pi/2,3\pi/4,3\pi/4)
 \pmod\pi.
-\]
-O segmento S2 colapsa em Q=(0,0), enquanto os outros sete têm limites não degenerados. A correção decisiva é \\(U_{2,y}=U_{1,y}\\), de modo que \\(S_2(\\varepsilon)=(3985648\\varepsilon/10^6,0)\\) é exatamente horizontal para todo \\(\\varepsilon>0\\).
+$$
+O segmento S2 colapsa em Q=(0,0), enquanto os outros sete têm limites não degenerados. A correção decisiva é $U_{2,y}=U_{1,y}$, de modo que $S_2(\varepsilon)=(3985648\varepsilon/10^6,0)$ é exatamente horizontal para todo $\varepsilon>0$.
 
 ## Certificado das 21 interseções próprias
 
-Para cada par não consecutivo \((i,j)\), com \(1\le i<j\le8\) e \(j-i\ge2\), defina:
-\[
+Para cada par não consecutivo $(i,j)$, com $1\le i<j\le8$ e $j-i\ge2$, defina:
+$$
 \begin{aligned}
 a_1&=\det(P_i-P_{i-1},P_{j-1}-P_{i-1}),\\
 a_2&=\det(P_i-P_{i-1},P_j-P_{i-1}),\\
 b_1&=\det(P_j-P_{j-1},P_{i-1}-P_{j-1}),\\
 b_2&=\det(P_j-P_{j-1},P_i-P_{j-1}).
 \end{aligned}
-\]
-O cruzamento é próprio exatamente quando \(a_1a_2<0\) e \(b_1b_2<0\).
+$$
+O cruzamento é próprio exatamente quando $a_1a_2<0$ e $b_1b_2<0$.
 
-Há 21 pares e 42 produtos. Para a família acima, o primeiro termo não nulo de cada um dos 42 polinômios-produto em \(\varepsilon\) tem coeficiente estritamente negativo. Logo, existe \(\varepsilon_1>0\) tal que os 42 produtos são negativos simultaneamente para todo \(0<\varepsilon<\varepsilon_1\). Isso prova os 21 cruzamentos próprios.
+Há 21 pares e 42 produtos. Para a família acima, o primeiro termo não nulo de cada um dos 42 polinômios-produto em $\varepsilon$ tem coeficiente estritamente negativo. Logo, existe $\varepsilon_1>0$ tal que os 42 produtos são negativos simultaneamente para todo $0<\varepsilon<\varepsilon_1$. Isso prova os 21 cruzamentos próprios.
 
 ## Distinção dos cruzamentos e ausência de concorrências triplas
 
-Os pontos de interseção são funções racionais de \(\varepsilon\). A verificação simbólica confirma:
+Os pontos de interseção são funções racionais de $\varepsilon$. A verificação simbólica confirma:
 - para cada um dos 210 pares de pontos de cruzamento, ao menos uma coordenada da diferença tem numerador polinomial não identicamente nulo;
 - para cada um dos 126 casos formados por um cruzamento e uma terceira reta-suporte, o determinante de colinearidade tem numerador polinomial não identicamente nulo.
 
@@ -133,28 +133,28 @@ Além disso:
 - os sete pares consecutivos têm determinante de direções não identicamente nulo, portanto não são colineares para epsilon suficientemente pequeno;
 - não há sobreposição colinear de segmentos consecutivos.
 
-Todas essas afirmações são simultâneas porque há apenas um número finito de polinômios a controlar. Cada polinômio relevante tem primeiro coeficiente não nulo; reduzindo \(\varepsilon_0\), se necessário, todos mantêm o sinal ou permanecem não nulos em \((0,\varepsilon_0)\).
+Todas essas afirmações são simultâneas porque há apenas um número finito de polinômios a controlar. Cada polinômio relevante tem primeiro coeficiente não nulo; reduzindo $\varepsilon_0$, se necessário, todos mantêm o sinal ou permanecem não nulos em $(0,\varepsilon_0)$.
 
 ## Limite do funcional angular
 
 As direções dos oito segmentos convergem, módulo pi, a:
-\[
+$$
 0,0,\pi/4,\pi/4,\pi/2,\pi/2,3\pi/4,3\pi/4.
-\]
+$$
 Como cada classe aparece em um par de segmentos consecutivos, todo par não consecutivo tem classes-limite distintas. Assim:
-\[
+$$
 \lim_{\varepsilon\to0^+}a(P(\varepsilon))
 =\min\{\sin(\pi/4),\sin(\pi/2)\}
 =\frac{\sqrt2}{2}.
-\]
+$$
 Logo:
-\[
+$$
 A_8\ge\frac{\sqrt2}{2}.
-\]
-Com a cota superior anterior \(A_8\le\sqrt2/2\), conclui-se:
-\[
+$$
+Com a cota superior anterior $A_8\le\sqrt2/2$, conclui-se:
+$$
 \boxed{A_8=\sqrt2/2.}
-\]
+$$
 A não atingibilidade já provada implica que o valor é um supremo não máximo.
 
 ## Reprodutibilidade
@@ -169,52 +169,52 @@ Ele verifica simbolicamente:
 - 7 testes de não colinearidade de pares consecutivos;
 - não degenerescência dos segmentos.
 
-O verificador não depende de aproximações de ponto flutuante. Ele também verifica explicitamente que \\(S_2\\) é exatamente horizontal. A versão anterior tinha uma pequena inclinação residual em \\(S_2\\), que reduzia o limite angular; essa versão corrigida substitui a anterior.
+O verificador não depende de aproximações de ponto flutuante. Ele também verifica explicitamente que $S_2$ é exatamente horizontal. A versão anterior tinha uma pequena inclinação residual em $S_2$, que reduzia o limite angular; essa versão corrigida substitui a anterior.
 
 ## Classificação
 
-- Cota superior \(A_8\le\sqrt2/2\): **provada anteriormente**.
+- Cota superior $A_8\le\sqrt2/2$: **provada anteriormente**.
 - Família admissível para todo epsilon suficientemente pequeno: **provada por certificado polinomial exato**.
-- Cota inferior \(A_8\ge\sqrt2/2\): **provada pela família corrigida**.
-- Valor \(A_8=\sqrt2/2\): **provado**.
+- Cota inferior $A_8\ge\sqrt2/2$: **provada pela família corrigida**.
+- Valor $A_8=\sqrt2/2$: **provado**.
 - Atingibilidade: **não atingido**, pela prova anterior.
 
 
 ## 3. Não atingibilidade
 
 
-**Estado atualizado em 13/12/2026.** Este documento prova que nenhuma trajetória admissível de oito segmentos atinge \(\sqrt2/2\). Com a família admissível aproximante de construcao_limite_A8_raiz2_sobre_2_nao_atingido.md (ou, equivalentemente, com o teorema geral), isso estabelece que \(A_8=\sqrt2/2\) é um supremo não atingido.
+**Estado atualizado em 13/12/2026.** Este documento prova que nenhuma trajetória admissível de oito segmentos atinge $\sqrt2/2$. Com a família admissível aproximante de construcao_limite_A8_raiz2_sobre_2_nao_atingido.md (ou, equivalentemente, com o teorema geral), isso estabelece que $A_8=\sqrt2/2$ é um supremo não atingido.
 
 ## Enunciado
 
 Nenhuma trajetória admissível com oito segmentos satisfaz
-\[
+$$
 a(P)=\frac{\sqrt2}{2}.
-\]
+$$
 
 ## Prova
 
-Suponha, por contradição, que \(a(P)=\sqrt2/2\). O empacotamento angular dos quatro índices ímpares e dos quatro pares, junto às restrições cruzadas, força, módulo \(\pi\) e a menos de rotação/reflexão,
-\[
+Suponha, por contradição, que $a(P)=\sqrt2/2$. O empacotamento angular dos quatro índices ímpares e dos quatro pares, junto às restrições cruzadas, força, módulo $\pi$ e a menos de rotação/reflexão,
+$$
 (\theta_1,\ldots,\theta_8)
 =(0,0,\pi/4,\pi/4,\pi/2,\pi/2,3\pi/4,3\pi/4).
-\]
-Em particular, \(S_1\) e \(S_2\) têm a mesma reta-suporte e compartilham o vértice \(P_1\). Como a admissibilidade proíbe sobreposição colinear consecutiva, seus interiores são disjuntos.
+$$
+Em particular, $S_1$ e $S_2$ têm a mesma reta-suporte e compartilham o vértice $P_1$. Como a admissibilidade proíbe sobreposição colinear consecutiva, seus interiores são disjuntos.
 
-O segmento \(S_4\) é não consecutivo tanto a \(S_1\) quanto a \(S_2\), logo deve cruzar propriamente ambos. Entretanto, a reta-suporte de \(S_4\) encontra a reta-suporte comum de \(S_1,S_2\) em um único ponto. Para cruzar propriamente os dois segmentos, esse ponto teria de pertencer simultaneamente aos interiores disjuntos de \(S_1\) e \(S_2\), o que é impossível. Contradição.
+O segmento $S_4$ é não consecutivo tanto a $S_1$ quanto a $S_2$, logo deve cruzar propriamente ambos. Entretanto, a reta-suporte de $S_4$ encontra a reta-suporte comum de $S_1,S_2$ em um único ponto. Para cruzar propriamente os dois segmentos, esse ponto teria de pertencer simultaneamente aos interiores disjuntos de $S_1$ e $S_2$, o que é impossível. Contradição.
 
 Portanto, toda trajetória admissível satisfaz
-\[
+$$
 a(P)<\frac{\sqrt2}{2}.
-\]
+$$
 
 ## Consequência para o supremo
 
-A desigualdade estrita para cada trajetória não implica, sozinha, que o supremo seja estritamente menor. A família admissível aproximante documentada em construcao_limite_A8_raiz2_sobre_2_nao_atingido.md fornece \(a(P_\varepsilon)\to\sqrt2/2\). A cota superior fornece \(A_8\le\sqrt2/2\). Logo
-\[
+A desigualdade estrita para cada trajetória não implica, sozinha, que o supremo seja estritamente menor. A família admissível aproximante documentada em construcao_limite_A8_raiz2_sobre_2_nao_atingido.md fornece $a(P_\varepsilon)\to\sqrt2/2$. A cota superior fornece $A_8\le\sqrt2/2$. Logo
+$$
 \boxed{A_8=\frac{\sqrt2}{2},\qquad\text{o supremo não é atingido}.}
-\]
-A conclusão também é o caso \(M=8\) do teorema geral em ../TEOREMA_GERAL_VALOR_EXATO_A_M.md.
+$$
+A conclusão também é o caso $M=8$ do teorema geral em ../TEOREMA_GERAL_VALOR_EXATO_A_M.md.
 
 A prova acima é um argumento matemático registrado no repositório; ainda não passou por revisão matemática independente formal.
 

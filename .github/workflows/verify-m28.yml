@@ -1,0 +1,25 @@
+name: Verify M28 tangent-family bound
+
+on:
+  push:
+    branches:
+      - integracao/quarto-publicacoes
+    paths:
+      - "M28/verificadores/verificar_M28_familia_tangencial.py"
+      - ".github/workflows/verify-m28.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  m28:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Verify rational endpoint bound
+        run: python M28/verificadores/verificar_M28_familia_tangencial.py

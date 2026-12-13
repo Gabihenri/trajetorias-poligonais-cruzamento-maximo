@@ -54,6 +54,7 @@ A prova fornece uma construção tangencial explícita com offsets alternados \(
 - Teorema: TEOREMA_GERAL_VALOR_EXATO_A_M.md
 - Verificador de consistência algébrica: verificadores/verificar_lema_residuos_teorema_geral.py
 - Workflow: .github/workflows/verify-general-angle-theorem.yml
+- Auditoria bibliográfica preliminar: bibliografia/auditoria_preliminar_thrackles_e_crossing_angle_resolution_2026-12-13.md
 
 Este resultado substitui, quanto ao funcional angular A_M, as antigas marcações de lacuna para M7, M12 e para os casos pares. Não altera as conclusões separadas sobre número máximo de cruzamentos, coordenadas inteiras ou outros funcionais.
 

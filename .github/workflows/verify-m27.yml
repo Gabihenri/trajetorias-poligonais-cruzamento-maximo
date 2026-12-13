@@ -1,0 +1,25 @@
+name: Verify M27 tangent-circle construction
+
+on:
+  push:
+    branches:
+      - integracao/quarto-publicacoes
+    paths:
+      - "M27/verificadores/verificar_M27_tangentes_circulo.py"
+      - ".github/workflows/verify-m27.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  m27:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Verify rational bounds and residues
+        run: python M27/verificadores/verificar_M27_tangentes_circulo.py

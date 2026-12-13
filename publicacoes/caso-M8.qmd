@@ -50,7 +50,7 @@ Esta rigidez é uma condição necessária; a contradição com a admissibilidad
 
 ## 4. Fechamento do caso M=8
 
-A cota inferior é fornecida pela família racional admissível descrita em [construcao_limite_A8_raiz2_sobre_2_nao_atingido.md](construcao_limite_A8_raiz2_sobre_2_nao_atingido.md), cujo funcional tende a \(\sqrt2/2\). A não atingibilidade é provada em [nao_atingibilidade_limite_sqrt2_2.md](nao_atingibilidade_limite_sqrt2_2.md). Em conjunto,
+A cota inferior é fornecida pela família racional admissível descrita em [construção racional completa](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/M8/construcao_limite_A8_raiz2_sobre_2_nao_atingido.md), cujo funcional tende a \(\sqrt2/2\). A não atingibilidade é provada em [prova de não atingibilidade](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/M8/nao_atingibilidade_limite_sqrt2_2.md). Em conjunto,
 \[
 \boxed{A_8=\frac{\sqrt2}{2},\qquad\text{o supremo não é atingido}.}
 \]

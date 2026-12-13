@@ -1,5 +1,19 @@
 # Caso M=8
 
+## Nota de consolidação editorial — 12/12/2026
+
+**Estado matemático consolidado:** o caso M=8 está fechado nos documentos centrais desta pasta:
+\[
+\boxed{A_8=\frac{\sqrt2}{2},\qquad\text{o supremo não é atingido}.}
+\]
+A conclusão combina (i) a cota superior angular, (ii) a família racional admissível que aproxima a cota e (iii) a prova independente de não atingibilidade. A auditoria exata da família valida os predicados algébricos enumerados no relatório; ela não substitui as provas geométricas da cota superior e da não atingibilidade.
+
+**Leitura das seções posteriores deste README:** os registros intitulados “Degeneração em sequências quase ótimas” e seguintes documentam uma rota exploratória anterior, baseada em compactação, coalescências e análise de ramos degenerados. Devem ser preservados como histórico matemático e como resultados condicionais locais, mas **não** devem ser lidos como pendência para fechar M=8 nem como fundamento necessário da construção racional final. Afirmações antigas de que o supremo ainda estaria em aberto descrevem o estágio em que foram escritas e estão superadas pelo fechamento documentado acima.
+
+**Pendências reais:** (a) revisão editorial dos documentos históricos para identificar explicitamente seu escopo e estágio; (b) auditoria bibliográfica de novidade, ainda não concluída. O fechamento matemático de M=8 não autoriza, por si só, alegação de novidade na literatura.
+
+---
+
 ## Estado matemático — 11/12/2026
 
 Foi demonstrado o limite superior

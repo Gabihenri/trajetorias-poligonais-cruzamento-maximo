@@ -279,11 +279,15 @@ Cada resultado deve ser classificado como:
 
 Não apagar resultados antigos sem registrar a razão, a versão anterior e a correção.
 
-## 9. Estado de auditoria da fórmula geral — 2026-12-10
+## 9. Histórico de auditoria e estado atual da fórmula geral
 
-A fórmula acima permanece registrada como resultado histórico da pesquisa. Entretanto, a auditoria documental da versão atual do repositório identificou que a prova do limite superior é recuperável, mas a demonstração geral da admissibilidade da construção tangencial não está expandida em todos os casos de sinais e intervalos. A prova de não atingimento no caso par também não está desenvolvida integralmente no texto atual.
+**Nota histórica de 10/12/2026 — superada em 13/12/2026:** a qualificação abaixo registrava pendências documentais reais naquela data. Ela não representa o estado matemático atual. A demonstração completa para todo \(M\geq3\), incluindo admissibilidade uniforme e não atingibilidade no caso par, foi consolidada em [TEOREMA_GERAL_VALOR_EXATO_A_M.md](TEOREMA_GERAL_VALOR_EXATO_A_M.md). Para o estado vigente, prevalece esse teorema e o índice mestre.
 
-Por integridade científica, **não considerar a prova geral integralmente auditada apenas com base neste documento**. A afirmação não foi apagada nem substituída por conjectura; seu estado documental foi qualificado até que os lemas faltantes sejam escritos e verificados.
+
+
+Na data da auditoria, a fórmula permanecia sem demonstração geral integral neste documento. As pendências então listadas foram resolvidas no documento do teorema geral, sem apagar este registro histórico.
+
+A nota abaixo é preservada apenas como histórico da etapa de auditoria de 10/12/2026; não deve ser usada para descrever o estado atual.
 
 Relatório detalhado: [Auditoria matemática da fórmula geral para A_M](demonstracoes/auditoria_formula_geral_AM.md).
 
@@ -294,7 +298,7 @@ Pendências centrais:
 - verificar todas as diferenças angulares no caso par;
 - provar a não atingibilidade no caso par.
 
-Esta nota preserva a afirmação e o histórico do documento, mas prevalece como qualificação do estado de auditoria até a conclusão das tarefas acima.
+Esta nota preserva o histórico e foi supersedida pela demonstração consolidada em 13/12/2026. A prova ainda não recebeu revisão matemática independente formal; a auditoria bibliográfica permanece preliminar.
 
 
 ## 10. Registros técnicos M4–M6 recuperados em 2026-12-10

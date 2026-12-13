@@ -53,6 +53,10 @@ a(P)\le\sin(\pi/n).
 
 ### 2.2 Construção por retas tangentes
 
+> **Nota de precedência documental — 13/12/2026:** as subseções 2.2–2.4 abaixo preservam um esboço histórico e não são a demonstração normativa atual. Para a construção tangencial com orientação, parâmetros de interseção, admissibilidade nos segmentos finitos e prova de não atingibilidade no caso par, prevalece exclusivamente [TEOREMA_GERAL_VALOR_EXATO_A_M.md](TEOREMA_GERAL_VALOR_EXATO_A_M.md). Não use as fórmulas preliminares desta seção para contradizer ou substituir a prova consolidada.
+
+
+
 Para ângulos ordenados
 [
 0\le\theta_1<\cdots<\theta_M<\pi,

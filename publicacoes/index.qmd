@@ -5,6 +5,8 @@ subtitle: "Trajetórias Poligonais de Cruzamento Máximo"
 
 Este espaço reúne versões editoriais da pesquisa, com foco em textos matemáticos reproduzíveis, demonstrações auditáveis e resultados computacionais acompanhados de seus verificadores.
 
+[README e visão geral do repositório](../README.md) · [Índice mestre da pesquisa](../INDICE_MESTRE_E_ESTADO_DA_PESQUISA.md)
+
 ::: {.callout-note}
 **Estado editorial:** manuscrito em preparação para compartilhamento e revisão. A demonstração está documentada, mas ainda não recebeu revisão matemática independente formal. A auditoria bibliográfica é preliminar; não se reivindica originalidade ou prioridade científica. A CI verifica regressões computacionais finitas e não substitui a prova nem a revisão independente.
 :::

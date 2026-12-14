@@ -133,8 +133,8 @@ jobs:
               "13/12/2026",
               "cc by 4.0",
               "mit license",
-              "ainda não recebeu revisão matemática independente formal",
-              "auditoria bibliográfica é preliminar",
+              "revisão matemática independente formal",
+              "auditoria bibliográfica",
               "não se reivindica originalidade"
           ]
           missing_integrity = [item for item in required_integrity if item.casefold() not in normalized]

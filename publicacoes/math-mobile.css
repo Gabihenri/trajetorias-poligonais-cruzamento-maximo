@@ -248,3 +248,42 @@ table {
     padding-left: 0.75rem;
   }
 }
+
+
+/* Corrige o contêiner intermediário real do título do Quarto.
+   O .navbar-brand-container possui margem automática (mx-auto); em telas
+   estreitas seu tamanho intrínseco pode alargar a linha mesmo quando o link
+   interno já tem max-width. */
+@media (max-width: 991.98px) {
+  .navbar .navbar-brand-container {
+    box-sizing: border-box;
+    flex: 1 1 0%;
+    width: 0;
+    min-width: 0;
+    max-width: calc(100% - 3.5rem);
+    margin-left: 0 !important;
+    margin-right: 0.5rem !important;
+  }
+
+  .navbar .navbar-brand-container .navbar-brand {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  #quarto-content,
+  #quarto-content > main,
+  main.content {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  /* Fórmulas inline extensas não podem aumentar a largura da página. */
+  mjx-container:not([display="true"]) {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}

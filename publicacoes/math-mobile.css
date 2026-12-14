@@ -207,3 +207,44 @@ table {
     -webkit-overflow-scrolling: touch;
   }
 }
+
+
+/* Numeração de seções: os títulos das fontes já trazem numeração editorial.
+   Oculta apenas o contador automático do Quarto, evitando "1.1 1.". */
+.header-section-number {
+  display: none !important;
+}
+
+/* O MathJax usa div.math.display em blocos; manter a rolagem no bloco,
+   não na página inteira, para expressões longas em telas estreitas. */
+.math.display {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 0.35rem;
+}
+
+.math.display mjx-container[display="true"] {
+  display: inline-block;
+  width: max-content;
+  max-width: none;
+}
+
+#quarto-margin-sidebar {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  #quarto-margin-sidebar {
+    box-sizing: border-box;
+    width: 15rem;
+    max-width: 15rem;
+    padding-left: 0.75rem;
+  }
+}

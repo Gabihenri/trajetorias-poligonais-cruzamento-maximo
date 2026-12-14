@@ -5,6 +5,28 @@ bibliography: artigos/referencias.bib
 nocite: '@*'
 citeproc: true
 author: "Leandro Sabino dos Santos"
+abstract: |
+  Estudamos trajetórias poligonais planas nas quais todo par de segmentos não consecutivos se cruza propriamente. Para o funcional angular definido como o menor seno do ângulo entre essas direções, determinamos o valor exato do supremo para todo número de segmentos M≥3: A_M = sin(π/⌈M/2⌉). Demonstramos que o máximo é atingido quando M é ímpar e que, quando M é par, o supremo não é atingido. A prova combina uma cota angular no círculo projetivo com construções por retas tangentes a um círculo, controlando a posição dos cruzamentos nos segmentos finitos.
+format:
+  pdf:
+    pdf-engine: xelatex
+    include-in-header: teorema-geral-pdf-header.tex
+    filters:
+      - teorema-geral-pdf.lua
+    papersize: a4
+    fontsize: 11pt
+    geometry:
+      - top=2.5cm
+      - bottom=2.5cm
+      - left=2.8cm
+      - right=2.8cm
+    mainfont: "Latin Modern Roman"
+    mathfont: "Latin Modern Math"
+    number-sections: false
+    number-equations: true
+    toc: false
+    linestretch: 1.12
+    colorlinks: false
 ---
 
 # Teorema geral — valor exato do funcional angular

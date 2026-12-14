@@ -116,7 +116,9 @@ jobs:
               ["pdftotext", "-layout", str(pdf), "-"],
               check=True, capture_output=True, text=True
           ).stdout
-          normalized = " ".join(text.split()).casefold()
+          # Remove hifenizacao automática no fim de linha antes de comparar o texto extraído.
+          dehyphenated = re.sub(r"-\s*\n\s*", "", text)
+          normalized = " ".join(dehyphenated.split()).casefold()
           required_references = [
               "pammer", "didimo", "liotta", "arikushi",
               "tóth", "dehkordi", "álvarez-rebollar",
@@ -141,7 +143,7 @@ jobs:
           if missing_integrity:
               raise SystemExit("Metadados/ressalvas ausentes no PDF: " + ", ".join(missing_integrity))
 
-          pages = [page.strip() for page in text.split("\\f") if page.strip()]
+          pages = [page.strip() for page in text.split("\f") if page.strip()]
           if not pages or "resumo" not in pages[0].casefold():
               raise SystemExit("O resumo não aparece na primeira página do PDF.")
           if "bibliografia" not in " ".join(pages[-2:]).casefold():

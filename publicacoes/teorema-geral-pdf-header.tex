@@ -1,0 +1,32 @@
+% Tipografia clássica, compatível com XeLaTeX e Latin Modern.
+\usepackage{mathtools,amssymb}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titling}
+
+\setlength{\droptitle}{-1.2em}
+\pretitle{\begin{center}\LARGE\bfseries}
+\posttitle{\par\end{center}\vspace{0.4em}}
+\preauthor{\begin{center}\large}
+\postauthor{\par\end{center}}
+\renewcommand{\abstractname}{Resumo}
+
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0.28em}
+\setlength{\emergencystretch}{3em}
+\setlist{topsep=0.35em,itemsep=0.15em,parsep=0.1em}
+
+% Numeração das equações vinculada à seção.
+\numberwithin{equation}{section}
+
+% Ambientes próprios para o enunciado principal e os lemas.
+% Os títulos numerados permanecem nos cabeçalhos do manuscrito.
+\newenvironment{theorem}
+  {\par\medskip\begingroup\leftskip=1.1em\rightskip=1.1em\parindent=0pt\par\hrule\smallskip}
+  {\par\smallskip\hrule\endgroup\medskip}
+\newenvironment{lemma}
+  {\par\medskip\begingroup\leftskip=1.1em\rightskip=1.1em\parindent=0pt\par\hrule\smallskip}
+  {\par\smallskip\hrule\endgroup\medskip}

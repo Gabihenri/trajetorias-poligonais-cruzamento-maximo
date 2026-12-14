@@ -152,6 +152,7 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Abrir publicação em navegador limpo e validar MathJax
         run: |
+          mkdir -p responsive-screenshots
           node --input-type=module <<'NODE'
           import { chromium } from 'playwright';
           const browser = await chromium.launch({ headless: true });
@@ -171,9 +172,46 @@ jobs:
           const pdfResponse = check.pdfUrl ? await page.request.get(check.pdfUrl) : null;
           check.pdfStatus = pdfResponse?.status() ?? null;
           if (!check.theorem.includes('Teorema principal') || !check.lemma1.includes('Lema 1') || !check.lemma2.includes('Lema 2') || !check.pdfUrl || !pdfResponse?.ok()) throw new Error('Faltam seções ou PDF acessível na página: ' + JSON.stringify(check));
-          console.log(JSON.stringify(check));
+
+          // Verificação de layout em desktop e smartphone (390 px).
+          await page.setViewportSize({ width: 1440, height: 1000 });
+          await page.reload({ waitUntil: 'networkidle' });
+          await page.screenshot({ path: 'responsive-screenshots/desktop-1440.png', fullPage: true });
+          const desktop = await page.evaluate(() => ({
+            width: innerWidth,
+            documentWidth: document.documentElement.scrollWidth,
+            brand: document.querySelector('.navbar-brand')?.innerText ?? '',
+            brandClipped: !!document.querySelector('.navbar-brand') && document.querySelector('.navbar-brand').scrollWidth > document.querySelector('.navbar-brand').clientWidth + 2,
+            tocWidth: document.querySelector('#quarto-margin-sidebar')?.getBoundingClientRect().width ?? 0
+          }));
+          if (desktop.documentWidth > desktop.width + 2 || desktop.brandClipped || desktop.tocWidth < 220) throw new Error('Falha de layout desktop: ' + JSON.stringify(desktop));
+
+          await page.setViewportSize({ width: 390, height: 844 });
+          await page.reload({ waitUntil: 'networkidle' });
+          await page.screenshot({ path: 'responsive-screenshots/mobile-390.png', fullPage: true });
+          const mobile = await page.evaluate(() => {
+            const toc = document.querySelector('#quarto-margin-sidebar');
+            const brand = document.querySelector('.navbar-brand');
+            return {
+              width: innerWidth,
+              documentWidth: document.documentElement.scrollWidth,
+              brand: brand?.innerText ?? '',
+              brandClipped: !!brand && brand.scrollWidth > brand.clientWidth + 2,
+              tocPosition: toc ? getComputedStyle(toc).position : 'missing',
+              tocWidth: toc?.getBoundingClientRect().width ?? 0
+            };
+          });
+          if (mobile.documentWidth > mobile.width + 2 || mobile.brandClipped || mobile.tocPosition !== 'static' || mobile.tocWidth > mobile.width + 2) throw new Error('Falha de layout mobile: ' + JSON.stringify(mobile));
+          console.log(JSON.stringify({ content: check, desktop, mobile }));
           await browser.close();
           NODE
+
+      - name: Guardar capturas responsivas para inspeção visual
+        uses: actions/upload-artifact@v4
+        with:
+          name: capturas-layout-desktop-mobile
+          path: responsive-screenshots/
+          if-no-files-found: error
   deploy-pages:
     if: github.event.repository.private == false
     runs-on: ubuntu-latest

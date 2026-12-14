@@ -95,7 +95,7 @@ jobs:
       - name: Instalar XeLaTeX, fontes e ferramentas de validação
         run: |
           sudo apt-get update
-          sudo apt-get install -y texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-lmodern librsvg2-bin poppler-utils
+          sudo apt-get install -y texlive-xetex texlive-latex-extra texlive-fonts-recommended texlive-lang-portuguese fonts-lmodern librsvg2-bin poppler-utils
 
       - name: Renderizar site Quarto completo
         run: quarto render publicacoes

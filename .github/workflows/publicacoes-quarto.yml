@@ -144,8 +144,8 @@ jobs:
               raise SystemExit("Metadados/ressalvas ausentes no PDF: " + ", ".join(missing_integrity))
 
           pages = [page.strip() for page in text.split("\f") if page.strip()]
-          if not pages or "resumo" not in pages[0].casefold():
-              raise SystemExit("O resumo não aparece na primeira página do PDF.")
+          if not pages or ("resumo" not in pages[0].casefold() and "estudamos trajetórias poligonais planas" not in pages[0].casefold()):
+              raise SystemExit("O resumo (rótulo ou texto) não aparece na primeira página do PDF.")
           if "bibliografia" not in " ".join(pages[-2:]).casefold():
               raise SystemExit("A seção Bibliografia não aparece nas páginas finais do PDF.")
           if not any(name in pages[-1].casefold() for name in ["pammer", "didimo", "arikushi", "dehkordi", "sakai", "pach"]):

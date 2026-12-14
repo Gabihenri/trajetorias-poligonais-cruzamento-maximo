@@ -95,15 +95,19 @@ jobs:
       - name: Renderizar site Quarto completo
         run: quarto render publicacoes
 
-      - name: Gerar PDF estático do teorema geral
-        run: quarto render publicacoes/teorema-geral.qmd --to typst
-
-      - name: Confirmar PDF e bibliografia completa na extração de texto
+      - name: Instalar XeLaTeX, fontes e ferramentas de validação
         run: |
           sudo apt-get update
-          sudo apt-get install -y poppler-utils
+          sudo apt-get install -y texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-lmodern librsvg2-bin poppler-utils
+
+      - name: Gerar PDF estático clássico em LaTeX
+        run: quarto render publicacoes/teorema-geral.qmd --to pdf
+
+      - name: Confirmar integridade do PDF e bibliografia completa
+        run: |
           test -s publicacoes/_site/teorema-geral.pdf
           python - <<'PY'
+          import re
           import subprocess
           from pathlib import Path
 
@@ -113,21 +117,40 @@ jobs:
               check=True, capture_output=True, text=True
           ).stdout
           normalized = " ".join(text.split()).casefold()
-          required = [
+          required_references = [
               "pammer", "didimo", "liotta", "arikushi",
               "tóth", "dehkordi", "álvarez-rebollar",
               "eppstein", "furry", "fulek", "aichholzer",
               "sakai", "pach"
           ]
-          missing = [name for name in required if name.casefold() not in normalized]
+          missing = [name for name in required_references if name.casefold() not in normalized]
           if missing:
               raise SystemExit("Bibliografia ausente/incompleta no PDF: " + ", ".join(missing))
+
+          required_integrity = [
+              "leandro sabino dos santos",
+              "10.5281/zenodo.25167553",
+              "13/12/2026",
+              "cc by 4.0",
+              "mit license",
+              "não recebeu revisão matemática independente formal",
+              "auditoria bibliográfica é preliminar",
+              "não se reivindica originalidade"
+          ]
+          missing_integrity = [item for item in required_integrity if item.casefold() not in normalized]
+          if missing_integrity:
+              raise SystemExit("Metadados/ressalvas ausentes no PDF: " + ", ".join(missing_integrity))
+
           pages = [page.strip() for page in text.split("\f") if page.strip()]
-          if not pages or "bibliografia" not in " ".join(pages[-2:]).casefold():
+          if not pages or "resumo" not in pages[0].casefold():
+              raise SystemExit("O resumo não aparece na primeira página do PDF.")
+          if "bibliografia" not in " ".join(pages[-2:]).casefold():
               raise SystemExit("A seção Bibliografia não aparece nas páginas finais do PDF.")
           if not any(name in pages[-1].casefold() for name in ["pammer", "didimo", "arikushi", "dehkordi", "sakai", "pach"]):
               raise SystemExit("A última página não contém entradas bibliográficas.")
-          print(f"PDF validado: {len(pages)} páginas; {len(required)} autores/referências conferidos.")
+          if not re.search(r"\(\d+\.\d+\)", text):
+              raise SystemExit("Não foram detectadas equações numeradas por seção.")
+          print(f"PDF LaTeX validado: {len(pages)} páginas; {len(required_references)} referências e metadados conferidos.")
           PY
 
       - name: Guardar site renderizado para inspeção

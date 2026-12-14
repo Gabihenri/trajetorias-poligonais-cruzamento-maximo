@@ -151,7 +151,7 @@ jobs:
           if not any(name in pages[-1].casefold() for name in ["pammer", "didimo", "arikushi", "dehkordi", "sakai", "pach"]):
               raise SystemExit("A última página não contém entradas bibliográficas.")
           if not re.search(r"\(\d+\.\d+\)", text):
-              raise SystemExit("Não foram detectadas equações numeradas por seção.")
+              raise SystemExit("Não foram detectadas equações numeradas no PDF.")
           print(f"PDF LaTeX validado: {len(pages)} páginas; {len(required_references)} referências e metadados conferidos.")
           PY
 

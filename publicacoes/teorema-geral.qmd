@@ -695,6 +695,10 @@ A regressão também verifica numericamente a ordem de parâmetros na família p
 
 DOI permanente: [10.5281/zenodo.25167553](https://doi.org/10.5281/zenodo.25167553) (versão v1.0.3). Registro: [Zenodo](https://zenodo.org/records/25167553). Identificação bibliográfica e metadados de citação: [CITATION.cff](https://github.com/Gabihenri/trajetorias-poligonais-cruzamento-maximo/blob/integracao/quarto-publicacoes/CITATION.cff). A autoria identifica a responsabilidade pelo trabalho aqui documentado; não implica revisão matemática independente nem altera as ressalvas sobre prioridade e originalidade apresentadas nesta publicação.
 
+## Licenças
+
+O texto, os diagramas, os gráficos e as tabelas desta publicação são disponibilizados sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Os códigos dos verificadores e scripts são licenciados separadamente sob a [MIT License](https://opensource.org/license/mit/). Materiais de terceiros permanecem sujeitos às respectivas licenças e condições.
+
 # Bibliografia
 
 ::: {#refs}

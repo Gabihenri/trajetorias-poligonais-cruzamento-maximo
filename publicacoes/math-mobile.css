@@ -1,13 +1,209 @@
-/* Mantém fórmulas longas acessíveis em telas estreitas. */
+/* Layout responsivo da publicação — ajustes exclusivamente visuais. */
+
+/* Navegação: título integral e links sem quebra interna ou corte. */
+.navbar {
+  min-width: 0;
+}
+
+.navbar .container,
+.navbar .container-fluid {
+  min-width: 0;
+}
+
+.navbar-brand {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.2;
+}
+
+.navbar-nav .nav-link {
+  white-space: nowrap;
+}
+
+/* Em telas grandes, título em sua própria linha e navegação em faixa flexível.
+   Isso evita comprimir ou cortar os itens quando há muitos links. */
+@media (min-width: 992px) {
+  .navbar > .container,
+  .navbar > .container-fluid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .navbar .navbar-brand {
+    flex: 0 0 100%;
+    margin-right: 0;
+    padding-bottom: 0.35rem;
+    font-size: 1.12rem;
+  }
+
+  .navbar .navbar-collapse {
+    flex-basis: 100%;
+    min-width: 0;
+  }
+
+  .navbar .navbar-nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.15rem 0.35rem;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 0.45rem 0.55rem;
+  }
+}
+
+/* Smartphone: título pode ocupar duas linhas, sem invadir o botão do menu. */
+@media (max-width: 991.98px) {
+  .navbar > .container,
+  .navbar > .container-fluid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .navbar .navbar-brand {
+    flex: 1 1 0;
+    width: auto;
+    max-width: calc(100% - 3.5rem);
+    margin-right: 0.5rem;
+    font-size: clamp(0.88rem, 3.8vw, 1.05rem);
+    overflow-wrap: break-word;
+  }
+
+  .navbar .navbar-toggler {
+    flex: 0 0 auto;
+    margin-left: auto;
+  }
+
+  .navbar .navbar-collapse {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+
+  .navbar .navbar-nav {
+    align-items: stretch;
+  }
+
+  .navbar-nav .nav-link {
+    white-space: normal;
+    padding: 0.45rem 0.25rem;
+  }
+}
+
+/* Índice lateral: reserva espaço suficiente no desktop. */
+@media (min-width: 1200px) {
+  :root {
+    --quarto-margin-width: 18rem;
+  }
+
+  #quarto-margin-sidebar {
+    box-sizing: border-box;
+    width: 17rem;
+    max-width: 17rem;
+    padding-left: 1rem;
+    padding-right: 0.75rem;
+  }
+
+  #quarto-margin-sidebar .toc-actions,
+  #quarto-margin-sidebar nav,
+  #quarto-margin-sidebar .toc-active {
+    max-width: 100%;
+  }
+
+  #quarto-margin-sidebar a {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Em telas estreitas, o índice deixa de ocupar uma coluna lateral.
+   O aside passa ao fluxo normal abaixo da área principal. */
+@media (max-width: 991.98px) {
+  :root {
+    --quarto-margin-width: 0px;
+  }
+
+  #quarto-margin-sidebar {
+    position: static !important;
+    float: none !important;
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 1.5rem 0 0;
+    padding: 1rem 0 0;
+    border-top: 1px solid var(--bs-border-color, #dee2e6);
+  }
+
+  #quarto-margin-sidebar .toc,
+  #quarto-margin-sidebar nav {
+    max-width: 100%;
+  }
+
+  #quarto-margin-sidebar a {
+    overflow-wrap: anywhere;
+  }
+
+  .page-columns {
+    display: block;
+  }
+}
+
+/* Leitura matemática: expressões extensas rolam dentro do próprio bloco. */
 span.math.display {
   display: block;
+  box-sizing: border-box;
+  width: 100%;
   max-width: 100%;
   overflow-x: auto;
   overflow-y: hidden;
   overscroll-behavior-x: contain;
   -webkit-overflow-scrolling: touch;
+  padding-bottom: 0.35rem;
 }
 
 span.math.display mjx-container[display="true"] {
+  display: inline-block;
+  width: max-content;
   max-width: none;
+}
+
+mjx-container {
+  max-width: 100%;
+}
+
+pre,
+table {
+  max-width: 100%;
+}
+
+@media (max-width: 575.98px) {
+  main.content {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  h1 {
+    font-size: clamp(1.55rem, 7vw, 2rem);
+    line-height: 1.18;
+    overflow-wrap: break-word;
+  }
+
+  h2 {
+    font-size: clamp(1.2rem, 5.2vw, 1.5rem);
+    line-height: 1.25;
+  }
+
+  p,
+  li {
+    overflow-wrap: break-word;
+  }
+
+  .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }

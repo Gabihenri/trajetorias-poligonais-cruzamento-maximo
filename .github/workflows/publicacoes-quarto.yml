@@ -183,8 +183,21 @@ jobs:
           const browser = await chromium.launch({ headless: true });
           const context = await browser.newContext();
           const page = await context.newPage();
-          const response = await page.goto('https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/teorema-geral.html', { waitUntil: 'networkidle', timeout: 120000 });
-          if (!response || !response.ok()) throw new Error('Página pública não respondeu com sucesso');
+          const publicUrl = 'https://gabihenri.github.io/trajetorias-poligonais-cruzamento-maximo/teorema-geral.html';
+          let response = null;
+          // O GitHub Pages pode levar alguns segundos para propagar um deploy recém-concluído.
+          // Repetir apenas respostas transitórias (404/5xx ou falha de rede), sem mascarar erros persistentes.
+          for (let attempt = 1; attempt <= 10; attempt++) {
+            try {
+              response = await page.goto(publicUrl, { waitUntil: 'networkidle', timeout: 120000 });
+              if (response?.ok()) break;
+              console.log(`Tentativa ${attempt}: HTTP ${response?.status() ?? 'sem resposta'} em ${publicUrl}`);
+            } catch (error) {
+              console.log(`Tentativa ${attempt}: ${error.message}`);
+            }
+            if (attempt < 10) await new Promise(resolve => setTimeout(resolve, 15000));
+          }
+          if (!response || !response.ok()) throw new Error(`Página pública não respondeu após 10 tentativas; último HTTP: ${response?.status() ?? 'sem resposta'}`);
           await page.waitForFunction(() => document.querySelectorAll('mjx-container').length >= 10, { timeout: 60000 });
           const check = await page.evaluate(() => ({
             title: document.title,

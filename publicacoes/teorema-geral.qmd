@@ -316,7 +316,7 @@ Para $2\leq |m|\leq D-2$, a identidade de resíduos é:
 
 
 $$
-r_m= \begin{cases} m,&m\text{ par},\ m-D,&m\text{ ímpar}, \end{cases} \quad(m>0),
+r_m= \begin{cases} m,&m\text{ par},\\ m-D,&m\text{ ímpar}, \end{cases} \quad(m>0),
 $$
 
 
@@ -474,7 +474,7 @@ e
 
 
 $$
-\Delta(A_k,B_j)= \begin{cases} -\pi+(j-k)h+\varepsilon,&j\geq k+1,\ \pi-(k-j)h+\varepsilon,&j\leq k-2. \end{cases}
+\Delta(A_k,B_j)= \begin{cases} -\pi+(j-k)h+\varepsilon,&j\geq k+1,\\ \pi-(k-j)h+\varepsilon,&j\leq k-2. \end{cases}
 $$
 
 
@@ -506,7 +506,7 @@ e
 
 
 $$
-\Delta(B_k,A_j)= \begin{cases} \pi-(k-j)h-\varepsilon,&j\leq k-1,\ -\pi+(j-k)h-\varepsilon,&j\geq k+2. \end{cases}
+\Delta(B_k,A_j)= \begin{cases} \pi-(k-j)h-\varepsilon,&j\leq k-1,\\ -\pi+(j-k)h-\varepsilon,&j\geq k+2. \end{cases}
 $$
 
 
